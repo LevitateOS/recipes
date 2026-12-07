@@ -24,7 +24,8 @@ Regenerate (network; a few minutes, ~70 MB):
     python3 -I generators/desktop-runtime-pins.py
 
 `--check` only reports what would change (network, no download, no write):
-it exits 1 when the pinned packages differ from the file on disk.
+it exits 1 when the rendered file, header included, differs from the file on
+disk.
 
 The script writes nothing inside the checkout except the pins file. The
 downloaded RPMs go to `$XDG_CACHE_HOME/levitate-pins/rpms` (or
@@ -347,11 +348,13 @@ def main():
         print("  - " + x.split(" ")[0] + " " + x.split(" ")[4].rsplit("/", 1)[1])
     for x in sorted(new_lines - old_lines):
         print("  + " + x.split(" ")[0] + " " + x.split(" ")[4].rsplit("/", 1)[1])
+    if old != text and old_lines == new_lines:
+        print("  ~ header only", file=sys.stderr)
     if a.check:
-        sys.exit(1 if old_lines != new_lines or pin_lines(old) != pin_lines(text) else 0)
+        sys.exit(0 if old == text else 1)
     files = download_verified(rpms, a.cache)
     check_signatures(files, a.key)
-    if old_lines == new_lines and pin_lines(old) == pin_lines(text):
+    if old == text:
         print(f"{a.out} is current", file=sys.stderr)
         return
     open(a.out, "w").write(text)
