@@ -72,8 +72,12 @@ committed. A push whose index is behind the recipes fails the Index check.
   cache is `~/.cache/levitate-pins/rpms`, never the checkout),
   `check-upstream-signatures.py` downloads the hand-made pins of codecs,
   steam and antigravity again and checks each digest and upstream's signature
-  chain (run it after changing one of those pins), and `check-closure.sh`
-  checks a published sdk with the host's `readelf`. The public keys these
+  chain (run it after changing one of those pins), `check-closure.sh`
+  checks a published sdk with the host's `readelf`, and `check-licences.sh`
+  (run by CI) checks that every recipe without pins whose `ABOUT.license`
+  does not start with `proprietary` installs its licence texts under
+  `share/licenses/NAME/`, as [eza](eza.rhai) does, unless
+  `licence-exempt.txt` names it with the reason. The public keys these
   scripts check with are in `generators/keys/`.
 - A recipe runs without defines the OS builder would have to pass. The recipes
   that build the OS images are not here; they are in the builder.

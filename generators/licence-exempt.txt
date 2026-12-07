@@ -1,0 +1,7 @@
+# Recipes check-licences.sh does not ask for a share/licenses/NAME/ row, one per line: "NAME: reason".
+cmake: build tool (tools output, never activated into a profile); the release tree it installs whole holds CMake's licence at doc/cmake/LICENSE.rst, with the bundled libraries' texts beside it under doc/cmake/, CMake's own documentation folder.
+go: build tool (tools output); the release tree it installs whole under lib/go/ holds Go's LICENSE and PATENTS at lib/go/LICENSE and lib/go/PATENTS, where Go keeps them in its root.
+python: build tool (tools output); the release tree it installs whole holds Python's licence at lib/python3.14/LICENSE.txt, the file Python's license() reads.
+codecs: system recipe that unpacks five RPMs whole at their own paths; x265-libs and vvenc-libs bring usr/share/licenses/<package>/ and x264-libs usr/share/doc/x264/COPYING, FFmpeg's LICENSE.md and COPYING.GPLv2 come with the system's libavcodec-free (desktop-libs); the libavcodec-freeworld and numactl-libs RPMs ship no licence file.
+rec-apps: system recipe whose FILES install the apps' texts under usr/share/licenses/desktop-apps/ (LICENSE-MIT, LICENSE-APACHE, NOTICE), named after the desktop-apps project rather than the recipe.
+login-screen: system recipe whose files come from the login-screen prebuilt tree through build() and PLACED, not FILES, so no FILES row can carry its texts; reclogin's licence files and third-party notice go into that prebuilt tree and PLACED (design 04 section 7).

@@ -2,11 +2,12 @@ const RECIPE_API = 1;
 // OpenAI Codex CLI rust-v0.167.2, static-pie musl x86_64 release: runs on both the glibc and musl OS variants.
 // Archive SHA-256: the digest GitHub publishes for the release asset (verified against our own download).
 // The tarball holds one file, codex-x86_64-unknown-linux-musl; its digest below was computed from the verified archive.
-// file(1) checked: ELF 64-bit PIE, static-pie linked. Nothing is compiled. Nothing but the binary is installed:
-// the archive carries no licence file (the project is Apache-2.0, see the repository).
+// file(1) checked: ELF 64-bit PIE, static-pie linked. Nothing is compiled.
+// The archive carries no licence file, so LICENSE (Apache-2.0) and NOTICE come from the same pinned upstream tag;
+// their SHA-256 values were computed from downloads on 2026-12-07.
 const NEEDS = #{
     outputs: #{ "package": "directory" },
-    network: ["github.com:443", "release-assets.githubusercontent.com:443"],
+    network: ["github.com:443", "release-assets.githubusercontent.com:443", "raw.githubusercontent.com:443"],
     network_max_bytes: 125829120,
     timeout_secs: 3600,
 };
@@ -19,13 +20,13 @@ const ABOUT = #{
     license: "Apache-2.0",
     adds: #{ programs: ["codex"], menu: [] },
     steps: #{
-        download: "Downloads the pinned upstream musl release archive and checks it against the digest GitHub publishes for it.",
-        install: "Puts the codex command in bin.",
+        download: "Downloads the pinned upstream musl release archive and its licence and notice files, checking every SHA-256.",
+        install: "Puts the codex command in bin and its licence and notice in share/licenses/codex.",
     },
     keeps: [],
 };
 
-const PACKAGE = #{ name: "codex", version: "0.167.2", description: "OpenAI Codex terminal coding agent" };
+const PACKAGE = #{ name: "codex", version: "0.167.2-1", description: "OpenAI Codex terminal coding agent" };
 const UPSTREAM = #{ github: "openai/codex", prefix: "rust-v" };
 
 const SOURCES = #{
@@ -33,9 +34,19 @@ const SOURCES = #{
         url: "https://github.com/openai/codex/releases/download/rust-v0.167.2/codex-x86_64-unknown-linux-musl.tar.gz",
         sha256: "8246e846c550ea21197fcc4067bc270dca895e94ea42ed6a282e6f4e0125b15f",
     },
+    licence: #{
+        url: "https://raw.githubusercontent.com/openai/codex/rust-v0.167.2/LICENSE",
+        sha256: "d17f227e4df5da1600391338865ce0f3055211760a36688f816941d58232d8dc",
+    },
+    notice: #{
+        url: "https://raw.githubusercontent.com/openai/codex/rust-v0.167.2/NOTICE",
+        sha256: "9d71575ecfd9a843fc1677b0efb08053c6ba9fd686a0de1a6f5382fd3c220915",
+    },
 };
 
-// One source holding one file: the source name is left out.
+// The release archive holds one file; the licence and notice are single files.
 const FILES = [
-    ["codex-x86_64-unknown-linux-musl", "bin/codex", 0o755],
+    ["release/codex-x86_64-unknown-linux-musl", "bin/codex", 0o755],
+    ["licence",                                 "share/licenses/codex/LICENSE"],
+    ["notice",                                  "share/licenses/codex/NOTICE"],
 ];

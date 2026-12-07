@@ -1,0 +1,25 @@
+name: Licences
+
+# Every recipe that installs open-source software it fetches itself puts the
+# licence texts beside it, under share/licenses/NAME/, or is named with a
+# reason in generators/licence-exempt.txt. Reads the recipes only.
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  licences:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - name: Every open-source recipe installs its licence texts
+        run: generators/check-licences.sh

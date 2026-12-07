@@ -5,10 +5,11 @@ const RECIPE_API = 1;
 // libc: one source per C library (SOURCES, by libc); Recipe fetches only this system's. The musl build is
 // opencode-linux-x64-musl.tar.gz, sha256 e8d5be23bf8f3f69bc3206f3311215c049329cd6afa7c06d733987cc2d33b568
 // (inner opencode sha256 528058cf8f2a7196ec94dc113052b785f8f94f6802ced3980ad7359369ddacc8).
-// Nothing is compiled. The archive carries no licence file (the project is MIT, see the repository).
+// Nothing is compiled. The archive carries no licence file, so LICENSE (MIT) comes from the same pinned upstream tag;
+// its SHA-256 was computed from a download on 2026-12-07.
 const NEEDS = #{
     outputs: #{ "package": "directory" },
-    network: ["github.com:443", "release-assets.githubusercontent.com:443"],
+    network: ["github.com:443", "release-assets.githubusercontent.com:443", "raw.githubusercontent.com:443"],
     network_max_bytes: 83886080,
     timeout_secs: 3600,
 };
@@ -22,13 +23,13 @@ const ABOUT = #{
     license: "MIT",
     adds: #{ programs: ["opencode"], menu: [] },
     steps: #{
-        download: "Downloads the pinned upstream release archive and checks it against the digest GitHub publishes for it.",
-        install: "Puts the opencode command in bin.",
+        download: "Downloads the pinned upstream release archive and its licence file, checking every SHA-256.",
+        install: "Puts the opencode command in bin and its licence in share/licenses/opencode.",
     },
     keeps: [],
 };
 
-const PACKAGE = #{ name: "opencode", version: "1.19.5", description: "opencode terminal coding agent" };
+const PACKAGE = #{ name: "opencode", version: "1.19.5-1", description: "opencode terminal coding agent" };
 const UPSTREAM = #{ github: "anomalyco/opencode", prefix: "v" };
 
 const SOURCES = #{
@@ -42,10 +43,15 @@ const SOURCES = #{
         sha256: "e8d5be23bf8f3f69bc3206f3311215c049329cd6afa7c06d733987cc2d33b568",
         libc: "musl",
     },
+    licence: #{
+        url: "https://raw.githubusercontent.com/anomalyco/opencode/v1.19.5/LICENSE",
+        sha256: "625f0f619133f89bbbb2abe37369613dfa1885eba1e50d02170deb62bb42cb6b",
+    },
 };
 
 // Each source is an archive holding one file, opencode; the entry of the other C library's source is left out with it.
 const FILES = [
     ["glibc/opencode", "bin/opencode", 0o755],
     ["musl/opencode", "bin/opencode", 0o755],
+    ["licence",       "share/licenses/opencode/LICENSE"],
 ];

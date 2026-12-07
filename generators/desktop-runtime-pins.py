@@ -205,6 +205,9 @@ def primary(repo, newest):
             ),
             "size": int(size.get("package")),
             "installed": int(size.get("installed")),
+            # The pins LICENCE column is the rest of the line, so inner runs of
+            # whitespace become one space (as `cargo xtask base groups` writes it).
+            "license": " ".join((fmt.findtext("rpm:license", namespaces=ns) or "").split()) or "-",
             "provides": [e.get("name") for e in fmt.findall("rpm:provides/rpm:entry", ns)]
             + [f.text for f in fmt.findall("c:file", ns)],
             "requires": [e.get("name") for e in fmt.findall("rpm:requires/rpm:entry", ns)],
@@ -308,7 +311,7 @@ def render(rpms, today):
         "[any rpm]",
     ]
     for p in rpms:
-        lines.append(f'{p["name"]} {p["sha256"]} {p["size"]} - {p["url"]} -')
+        lines.append(f'{p["name"]} {p["sha256"]} {p["size"]} - {p["url"]} {p["license"]}')
     return "\n".join(lines) + "\n"
 
 
