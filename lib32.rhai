@@ -49,7 +49,7 @@ const ABOUT = #{
     homepage: "https://fedoraproject.org/wiki/Multilib",
     license: "LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND MPL-2.0",
     steps: #{
-        download: "Takes each pinned package by its SHA-256, from the install medium's cache or the distribution's mirror.",
+        download: "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
         build: "Unpacks the packages natively into one system tree, without running their scripts, keeping only the 32-bit libraries of the i686 packages.",
         install: "Writes the system tree into the system root, with a receipt.",
     },

@@ -1,16 +1,16 @@
 # mousepad.pins: written by `cargo xtask base groups`; do not edit.
-# No glibc build. musl: Alpine v3.24, locked 2026-11-16.
-version 2026.11.16
+# No glibc build. musl: Alpine v3.25, locked 2026-12-07.
+version 2026.12.07
 
 [musl apk]
-enchant2-data 1be5d65bf122c5c375728af9af52dde63412ef6d98c5089c99095b0d9c8ff869 1697 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/enchant2-data-2.8.15-r0.apk LGPL-2.1-or-later
-enchant2-hunspell 0c8cc525327dc6937aa8aea0af2cb341a6ba16b00858c1267b8a0c9a8c45233f 12685 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/enchant2-hunspell-2.8.15-r0.apk LGPL-2.1-or-later
-enchant2-libs 34c7fdeb0b5313e362f0bd0fcd4d96ee636ac906770e67bb8fc5406d0ae3de5e 26651 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/enchant2-libs-2.8.15-r0.apk LGPL-2.1-or-later
-gspell 27bc7825fdbe1660a22d1e1b624c60b29d67b371ef029077abbc0b6111275768 117797 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/gspell-1.14.4-r0.apk LGPL-2.1-or-later
-gtksourceview4 fbc1905d4a5f7cbb1e33723ae1e9aef194da0878fde1134ec7840eea9afe843c 587178 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/gtksourceview4-4.8.4-r4.apk GPL-2.0-or-later
-libgtop 810cfc7f4a50c2633ab6d022c63158b8512b788045a34524845d738301959f11 44438 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/libgtop-2.41.3-r1.apk LGPL-2.1-or-later
-libxfce4ui 19db529ac4d013e935470bbc2d3bc36278f9722bd7a5de234abf08e909ed4e70 150199 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/libxfce4ui-4.20.1-r1.apk GPL-2.0-only
-libxfce4util 15e4802fe99771c93089080754a5f237221f6d5c7d676299aeccf19979a1e8e3 37431 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/libxfce4util-4.20.1-r0.apk GPL-2.0-only
-mousepad 1d18dde5eeefb5087f50382304889f2c81e4cd094a65a6454283c34ff7b74453 188904 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/mousepad-0.7.0-r0.apk GPL-2.0-or-later
-xfconf c936df109484021fb9d903f77acdd1b5b6365127a654280e3d835b82aa93dfd1 93660 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/xfconf-4.20.0-r2.apk GPL-2.0-only
-xfconf-bash-completion 5693c2c21a2a78980cedf6220a455a49974015de7f765105e8095f4b6c411498 2649 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/xfconf-bash-completion-4.20.0-r2.apk GPL-2.0-only
+enchant2-data 7a246a30f582430b56d903796093a2e91abe54b0a48d742f5cf1e9cd15c881e0 1692 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/enchant2-data-2.8.15-r0.apk LGPL-2.1-or-later
+enchant2-hunspell 107952c4ee880f8bca7427a07f83e947f1c701ee0a4638c3b6326a7548c81e93 12682 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/enchant2-hunspell-2.8.15-r0.apk LGPL-2.1-or-later
+enchant2-libs 6ca8d0e046539d15ff45ef5fb274c4563bbcd85dbcfaf231395950df2c267514 26648 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/enchant2-libs-2.8.15-r0.apk LGPL-2.1-or-later
+gspell b3f9ee2607349ceecfb567724b802102191cae2cdf3cc6fc36ad4e5e1f740f06 117798 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/gspell-1.14.6-r0.apk LGPL-2.1-or-later
+gtksourceview4 c707e77a90730898527454a15e75c0604d5434694eca1a87fea83436921958a6 587237 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/gtksourceview4-4.8.4-r4.apk GPL-2.0-or-later
+libgtop 43efe2de302ce6c52353d0e3db7a99b1bae38e5dab7d76bf1078892f49bcb422 44439 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libgtop-2.41.3-r1.apk LGPL-2.1-or-later
+libxfce4ui 282a262b54c08ad75425931297026e9a71e899cef075b89f10b38a59f946b2d4 150200 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libxfce4ui-4.20.1-r1.apk GPL-2.0-only
+libxfce4util 57eb2cc1aea182bd8fc922796c91aea2d89da16f0afd869e1fdd746a24adb0ba 37429 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libxfce4util-4.20.1-r0.apk GPL-2.0-only
+mousepad cf598db06632b66b4961389881c09ca7703272dde16615d9ed471cd5a1d8077e 188892 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/mousepad-0.7.0-r0.apk GPL-2.0-or-later
+xfconf ebe243316734c47bb739c390954b465a6b1ffc8422e55ef56d8f24fbc1bdb66e 93713 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/xfconf-4.20.0-r2.apk GPL-2.0-only
+xfconf-bash-completion ca5a12ea395bc363fa2b5f36382587518571dabf3e5a13405be45b1f319c538b 2647 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/xfconf-bash-completion-4.20.0-r2.apk GPL-2.0-only

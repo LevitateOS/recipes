@@ -41,7 +41,7 @@ const ABOUT = #{
     homepage: "https://github.com/X11Libre",
     license: "MIT AND X11 AND LGPL-2.1-or-later",
     steps: #{
-        download: "Takes each pinned package and the pinned display-server prebuilt by their SHA-256, from the install medium's cache or the distribution's mirror and GitHub.",
+        download: "Takes each pinned package and the pinned display-server prebuilt by their SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror, and GitHub.",
         install: "Unpacks the packages natively into one system tree, without running their scripts, adds the X server's files from the prebuilt, the wrapper setuid root, and writes the tree into the system root with a receipt.",
     },
     keeps: [],

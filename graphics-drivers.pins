@@ -1,17 +1,17 @@
 # graphics-drivers.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-11-18. musl: Alpine v3.24, locked 2026-11-16.
-version 2026.11.18
+# glibc: Fedora 45, locked 2026-12-07. musl: Alpine v3.25, locked 2026-12-07.
+version 2026.12.07
 
 [glibc rpm]
 intel-gmmlib 123828b6b1ce74813f2c6b1653a7232d07aab0734aadb35fb28853de4d44b00e 209261 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/i/intel-gmmlib-22.10.2-1.fc45.x86_64.rpm MIT AND BSD-3-Clause
 libva-intel-media-driver 6003f6eea5ca5fff7361714a733fc9965ffe80f585de93637308dbc17724a576 3591941 - https://kojipkgs.fedoraproject.org/packages/intel-media-driver-free/26.3.5/1.fc45/data/signed/f577861e/x86_64/libva-intel-media-driver-26.3.5-1.fc45.x86_64.rpm MIT and BSD
-mesa-vulkan-drivers e644e5d7a4b6a80d38756e27add2b0416232fc794f9b25fafa94749eaac1442a 29018593 - https://kojipkgs.fedoraproject.org/packages/mesa/26.2.7/1.fc45/data/signed/f577861e/x86_64/mesa-vulkan-drivers-26.2.7-1.fc45.x86_64.rpm MIT AND BSD-3-Clause AND SGI-B-2.0
+mesa-vulkan-drivers 355c89da5bab154de52bfab0245c9f529a9b10c3dc08f42d8e64e89f43d128f7 29017961 - https://kojipkgs.fedoraproject.org/packages/mesa/26.2.8/1.fc45/data/signed/f577861e/x86_64/mesa-vulkan-drivers-26.2.8-1.fc45.x86_64.rpm MIT AND BSD-3-Clause AND SGI-B-2.0
 
 [musl apk]
-intel-gmmlib 6b7d2f7ec0d28216c4f4a8f9a737bf5eb05cb835cf00ddb069344f194db6fe43 299738 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/intel-gmmlib-22.10.1-r0.apk MIT
-intel-media-driver af46dd5c13bdbab4e22831a3e5d6be706a9dd1d0f9dbcfa6ac09557ef101f8f4 12253500 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/intel-media-driver-26.2.1-r0.apk BSD-3-Clause AND MIT
-libdisplay-info f356bc2fd3ea269f58de6688a550503318216bba87899281c36dbb16285f873c 79051 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/libdisplay-info-0.3.0-r0.apk MIT
-mesa-dri-gallium 91a8c6d8186a0f855e545cd7d7fedeb6265e90b0d74fda2538652665941d1de5 21894 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/mesa-dri-gallium-26.1.6-r0.apk MIT AND SGI-B-2.0 AND BSL-1.0
-mesa-va-gallium 553dbf9f323d1d8b30281f40e3d26df7230cbc1c8af32005a56a83ff281e2cf4 1674 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/mesa-va-gallium-26.1.6-r0.apk MIT AND SGI-B-2.0 AND BSL-1.0
-mesa-vulkan-ati 4d70c9ca8f38df444443db84fb4d20547b35143420fa9c90c58e7906825df27f 4375409 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/mesa-vulkan-ati-26.1.6-r0.apk MIT AND SGI-B-2.0 AND BSL-1.0
-mesa-vulkan-intel 8e30f65bdd8df951f165be81794b27289c272991b117048e502161263d82fe73 9675200 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/mesa-vulkan-intel-26.1.6-r0.apk MIT AND SGI-B-2.0 AND BSL-1.0
+intel-gmmlib b0cbd5c133cae98e8b288f48e24742e43097e9a6af539775fd9d2a4accbeef58 299736 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/intel-gmmlib-22.10.1-r0.apk MIT
+intel-media-driver 07f0d3b5c042917a19eb3d8781d9b976ae64f7da39d1e2b2efa63bf8c427f1a9 12506799 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/intel-media-driver-26.2.4-r0.apk BSD-3-Clause AND MIT
+libdisplay-info 0e38540bfdbaea48979b82ece0cd16ace42e176dccc482358221b8adfaf31aa3 79051 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libdisplay-info-0.3.0-r1.apk MIT
+mesa-dri-gallium 8c71c09d4e68143c005be4e1d989bec65186b44bb986a7efd57a3940175138a2 21994 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/mesa-dri-gallium-26.3.1-r0.apk MIT AND SGI-B-2.0 AND BSL-1.0
+mesa-va-gallium efbe3845d3b6ff34cb4c87e5263d7a0faf64a97ca1b67ac7f877e3ad48da8cf6 1729 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/mesa-va-gallium-26.3.1-r0.apk MIT AND SGI-B-2.0 AND BSL-1.0
+mesa-vulkan-ati b1d6dbf5fc3013f5cfa504d06adce7abc65b58eab2f1a967b1c77f67035b22dc 4584496 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/mesa-vulkan-ati-26.3.1-r0.apk MIT AND SGI-B-2.0 AND BSL-1.0
+mesa-vulkan-intel a0dba445e3341e569f5c15dc3b1d5157b2acc7644afc0ab0baab4dc13cc29ad9 10575729 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/mesa-vulkan-intel-26.3.1-r0.apk MIT AND SGI-B-2.0 AND BSL-1.0

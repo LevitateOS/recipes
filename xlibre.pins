@@ -1,12 +1,12 @@
 # xlibre.pins: written by `cargo xtask base groups`; do not edit.
-# No glibc build. musl: Alpine v3.24, locked 2026-11-16.
-version 2026.11.16
+# No glibc build. musl: Alpine v3.25, locked 2026-12-07.
+version 2026.12.07
 
 [musl apk]
-font-alias 754e5c1d19c2c69d5a2c3c02c7340cad7df3c26e63789516372ea164b564b927 3949 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/font-alias-1.0.6-r0.apk custom
-font-cursor-misc a1a0c0659a9a48e24b4cc4b35583f4e57da9d2a0ae2cc8adb9be1143b66911b4 7013 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/font-cursor-misc-1.0.4-r1.apk Public Domain
-font-misc-misc 2c48f2a8529ac63243a0bdd5e7ab2329e0a8b8f996ffe95faed8b79fb05b4a52 3688045 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/font-misc-misc-1.1.3-r1.apk Public Domain
-libxcvt 809b454981887c1d1d835c909c46a80650ca72a73a92268a2cf8a666ad82b6b7 6870 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/libxcvt-0.1.3-r0.apk custom
-libxfont2 f8bf87b9ce835cb307eb8a3d270e226c4437757478c52ba3ad384cecc2ac6fef 102320 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/libxfont2-2.0.8-r0.apk MIT
-util-macros 7c129d085b646b13ccef3738e93038221aec840c1a6764279c5adc9950ba1bdc 24899 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/util-macros-1.20.2-r0.apk MIT
-xkbcomp 8bfbd3c8ce7180e8cf599d5a0b791993b61fa98f3a19c47aaf5fcbe30c12d0ba 80380 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/xkbcomp-1.5.0-r0.apk MIT
+font-alias dda061dfb11e15d2037a712e52b09ba95cde0657131b61648c33a67c519649b6 3950 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/font-alias-1.0.6-r0.apk custom
+font-cursor-misc da54ba4ef2a6fa85f79280e54ebb63fc51e1a6c1cadefd85804eac9ca1c60349 7016 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/font-cursor-misc-1.0.4-r1.apk Public Domain
+font-misc-misc 85ba315489359ee5877d3859cce55b25f88222eebdaf12692c02bef0c156fd41 3688044 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/font-misc-misc-1.1.3-r1.apk Public Domain
+libxcvt 3bd1262ee9dfc29df7de33b3918b0813abb79dffd8152c3331281cd3edf29ace 6867 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libxcvt-0.1.3-r0.apk custom
+libxfont2 0faab2901a63a4f2a15ee5cb8520fa1c3947caffab4c088c39dbfd9dbcb64bc4 82864 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libxfont2-2.0.10-r0.apk MIT
+util-macros d975ef99b58cf010a6b22888fff31303293b86eef739b754a05b183c1d79b5be 24901 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/util-macros-1.20.2-r0.apk MIT
+xkbcomp 70e272c27ff143ebe5b5e546d4c1025776779472965642bdd7d0486b4c856c4d 80378 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/xkbcomp-1.5.0-r0.apk MIT

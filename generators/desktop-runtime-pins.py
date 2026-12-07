@@ -14,7 +14,8 @@ narrowed to what a carried runtime needs:
   package that only a program, daemon, scriptlet or data dependency pulls in;
   providers are chosen by the same rule as base.rs;
 - download each RPM once into the cache, check it against the index
-  SHA-256 and the release signing key (rpmkeys --checksig);
+  SHA-256 and the release signing key (rpmkeys --checksig, against a
+  throwaway rpmdb in a temporary directory);
 - write the pins file `desktop-runtime.pins` beside the recipe (section 2.7).
   The recipe's own text is never touched.
 
@@ -24,6 +25,13 @@ Regenerate (network; a few minutes, ~70 MB):
 
 `--check` only reports what would change (network, no download, no write):
 it exits 1 when the pinned packages differ from the file on disk.
+
+The script writes nothing inside the checkout except the pins file. The
+downloaded RPMs go to `$XDG_CACHE_HOME/levitate-pins/rpms` (or
+`~/.cache/levitate-pins/rpms`); `--cache DIR` picks another directory. The
+Fedora 45 public key is vendored as `generators/keys/RPM-GPG-KEY-fedora-45-primary`
+(fingerprint 4F50 A611 4CD5 C697 6A7F 1179 655A 4B02 F577 861E); `--key PATH`
+uses another key file.
 """
 
 import argparse
@@ -34,6 +42,7 @@ import os
 import re
 import subprocess
 import sys
+import tempfile
 import urllib.request
 import xml.etree.ElementTree as ET
 
@@ -50,9 +59,13 @@ REPOS = [
 # LevitateOS xtask/src/tasks/base.rs. The key id is Fedora 45's.
 KOJI = "https://kojipkgs.fedoraproject.org/packages"
 KOJI_KEY = "f577861e"
-KEY = "/home/vince/Projects/LevitateOS/distro/variants/levitate/keys/RPM-GPG-KEY-fedora-45-primary"
 HERE = os.path.dirname(os.path.abspath(__file__))
-CACHE = os.path.join(os.path.dirname(HERE), "rpms")
+KEY = os.path.join(HERE, "keys", f"RPM-GPG-KEY-fedora-{RELEASE}-primary")
+CACHE = os.path.join(
+    os.environ.get("XDG_CACHE_HOME") or os.path.join(os.path.expanduser("~"), ".cache"),
+    "levitate-pins",
+    "rpms",
+)
 
 # The seeds are the recipe's PACKAGES (what Electron 3x/4x and Chrome declare,
 # plus the libraries those load by name rather than link, and the packages that
@@ -250,11 +263,11 @@ def nevra(p):
     return f'{p["name"]}-{p["ver"]}-{p["rel"]}.{p["arch"]}'
 
 
-def download_verified(rpms):
-    os.makedirs(CACHE, exist_ok=True)
+def download_verified(rpms, cache):
+    os.makedirs(cache, exist_ok=True)
     files = []
     for p in rpms:
-        path = os.path.join(CACHE, p["url"].rsplit("/", 1)[1])
+        path = os.path.join(cache, p["url"].rsplit("/", 1)[1])
         def ok():
             if not os.path.isfile(path):
                 return False
@@ -274,11 +287,12 @@ def download_verified(rpms):
     return files
 
 
-def check_signatures(files):
-    db = os.path.join(os.path.dirname(HERE), "rpmdb")
-    os.makedirs(db, exist_ok=True)
-    subprocess.run(["rpmkeys", "--dbpath", db, "--import", KEY], check=True)
-    out = subprocess.run(["rpmkeys", "--dbpath", db, "--checksig", *files], capture_output=True, text=True)
+def check_signatures(files, key):
+    if not os.path.isfile(key):
+        sys.exit(f"the signing key {key} does not exist; pass the Fedora {RELEASE} primary key file with --key PATH")
+    with tempfile.TemporaryDirectory(prefix="levitate-pins-rpmdb-") as db:
+        subprocess.run(["rpmkeys", "--dbpath", db, "--import", key], check=True)
+        out = subprocess.run(["rpmkeys", "--dbpath", db, "--checksig", *files], capture_output=True, text=True)
     bad = [l for l in out.stdout.splitlines() if not l.endswith("signatures OK")]
     if out.returncode or bad or len(out.stdout.splitlines()) != len(files):
         sys.exit("signature check failed:\n" + "\n".join(bad) + out.stderr)
@@ -306,7 +320,9 @@ def pin_lines(text):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default=PINS, help="the pins file to write (default: desktop-runtime.pins beside the recipe)")
-    ap.add_argument("--check", action="store_true")
+    ap.add_argument("--check", action="store_true", help="report what would change and exit 1 if anything would; downloads and writes nothing")
+    ap.add_argument("--key", default=KEY, help=f"the Fedora {RELEASE} primary public key file (default: {KEY})")
+    ap.add_argument("--cache", default=CACHE, help=f"where downloaded RPMs are kept (default: {CACHE})")
     ap.add_argument("--skipped", action="store_true", help="list the requires not followed")
     a = ap.parse_args()
     seeds = [s for s in read_seeds(RECIPE) if s not in FILES_ONLY]
@@ -330,8 +346,8 @@ def main():
         print("  + " + x.split(" ")[0] + " " + x.split(" ")[4].rsplit("/", 1)[1])
     if a.check:
         sys.exit(1 if old_lines != new_lines or pin_lines(old) != pin_lines(text) else 0)
-    files = download_verified(rpms)
-    check_signatures(files)
+    files = download_verified(rpms, a.cache)
+    check_signatures(files, a.key)
     if old_lines == new_lines and pin_lines(old) == pin_lines(text):
         print(f"{a.out} is current", file=sys.stderr)
         return

@@ -7,7 +7,10 @@ const RECIPE_API = 1;
 // runs on LevitateOS without the host providing any of them.
 // Archive SHA-256: computed from our own download. Google publishes no checksum for this tarball, so the pin below is
 // trust on first use of the bytes the pinned URL served on 2026-11-13 (size 189909829). The archive's checksum covers
-// every file in it; nothing is compiled.
+// every file in it; nothing is compiled. Google's signed package repositories (us-central1-apt.pkg.dev and
+// us-central1-yum.pkg.dev, project antigravity-auto-updater-dev) carry only the older Antigravity IDE, 1.x up to 1.23.2,
+// and not this App build (checked 2026-12-07), so there is no signed chain to check; ABOUT says so.
+// generators/check-upstream-signatures.py still checks that the pinned URL serves the pinned bytes.
 // Left out: chrome-sandbox (a setuid helper; packages hold no setuid files, Chromium falls back to user namespaces).
 // Kept: resources/app-update.yml (electron-updater reads it; whether the app tolerates its absence is unverified).
 // The icon is icon.png inside app.asar (an uncompressed archive: the PNG is read by its offset and checked against
@@ -68,7 +71,7 @@ const ABOUT = #{
     license: "proprietary (Google terms; bundles Electron MIT, Chromium and Apache-2.0 parts)",
     adds: #{ programs: ["antigravity"], menu: ["Antigravity"] },
     steps: #{
-        download: "Downloads the pinned Antigravity tarball from Google's storage. Google publishes no checksum for it; the digest is of the bytes first downloaded.",
+        download: "Downloads the pinned Antigravity tarball from Google's storage and checks its SHA-256. Google publishes no checksum; the digest is from our own download on 2026-11-13.",
         build: "Puts the application under lib/antigravity without its setuid helper, adds the desktop runtime's data, rewrites the program and its libraries to the carried C library and libraries, and adds a starter, a menu entry and an icon; nothing is compiled.",
         install: "Activates the package in the profile.",
     },

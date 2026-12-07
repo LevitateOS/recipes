@@ -1,17 +1,17 @@
 # bluetooth.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-11-18. musl: Alpine v3.24, locked 2026-11-16.
-version 2026.11.18
+# glibc: Fedora 45, locked 2026-12-07. musl: Alpine v3.25, locked 2026-12-07.
+version 2026.12.07
 
 [glibc rpm]
-bluedevil ed44581b5aab6bee3b1c002ea1222fa1ad8167f545dbdc34627c3dbc106e9f36 829649 - https://kojipkgs.fedoraproject.org/packages/bluedevil/6.8.3/1.fc45/data/signed/f577861e/x86_64/bluedevil-6.8.3-1.fc45.x86_64.rpm GPL-2.0-or-later
+bluedevil e203f1bdf9ba59993038232fe1dbc35ecb5c3fccab4a873dcb8b30d196db5b6a 836182 - https://kojipkgs.fedoraproject.org/packages/bluedevil/6.8.4/1.fc45/data/signed/f577861e/x86_64/bluedevil-6.8.4-1.fc45.x86_64.rpm GPL-2.0-or-later
 bluez 89cf1c66846d19819be4584f1e9d67230fa8d715297c768064e98b11c6c3d350 1580448 var https://kojipkgs.fedoraproject.org/packages/bluez/5.88/1.fc45/data/signed/f577861e/x86_64/bluez-5.88-1.fc45.x86_64.rpm GPL-2.0-or-later
 bluez-obexd 835b4e5e895dea044afe7c7003b300478584d2e3c362f8b1a5f560e0f459ed4f 159558 - https://kojipkgs.fedoraproject.org/packages/bluez/5.88/1.fc45/data/signed/f577861e/x86_64/bluez-obexd-5.88-1.fc45.x86_64.rpm GPL-2.0-or-later
 libical b4cc2ec06f12d5d3e63a8c1ae6d1b60c02a334d45a6d41080788718f670673be 268267 - https://kojipkgs.fedoraproject.org/packages/libical/3.0.20/11.fc45/data/signed/f577861e/x86_64/libical-3.0.20-11.fc45.x86_64.rpm LGPL-2.1-only OR MPL-2.0
 
 [musl apk]
-blueman a3814ab6f6f684663f70eb908de96873744a82fb9a7a9b08f389db9f68b66459 789764 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/blueman-2.4.6-r2.apk GPL-3.0-or-later
-blueman-pyc 2eae06c602af1f1efada8505222ba03aa0071f74473cab12d5fcefef67d3b7f3 522049 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/blueman-pyc-2.4.6-r2.apk GPL-3.0-or-later
-bluez 86234f76696b0394417ce4abb42a57528ac36874c7388d6735d47d2d98b30d80 1133082 var https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/bluez-5.86-r2.apk GPL-2.0-or-later AND BSD-2-Clause AND MIT
-bluez-libs 205c2962915346c73622c896bdbeb07ef384601df0ae78cd469a98e0c20a1797 70165 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/bluez-libs-5.86-r2.apk GPL-2.0-or-later AND BSD-2-Clause AND MIT
-bluez-openrc 26d39dd50380d9b6fe9ab9e75efa2cc287a06de3c4d60f06e96171faab4f61be 1754 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/bluez-openrc-5.86-r2.apk GPL-2.0-or-later AND BSD-2-Clause AND MIT
-networkmanager-bluetooth 2ec67f95a0d2de11fadf193398b7167555aad72a996871e7805d0a1917c563c4 28746 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/networkmanager-bluetooth-1.52.2-r0.apk GPL-2.0-or-later
+blueman 2774a2008a0952fd6baf11028c58db2316bc2a1758d413effe5406cd67f36d45 791936 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/blueman-2.4.6-r3.apk GPL-3.0-or-later
+blueman-pyc a2c175a11d126490e7eabf5056d0c923ecc9f1409ec978e2151e1308b7c2eac6 522047 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/blueman-pyc-2.4.6-r3.apk GPL-3.0-or-later
+bluez ae30dbe7b5f2877705a0c6a4a376eb20204fa4b861f52bd4d60081d756c7d35e 1201959 var https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/bluez-5.88-r0.apk GPL-2.0-or-later AND BSD-2-Clause AND MIT
+bluez-libs 8032f2d7cccf55140654145f8b0b4d5beeb955f5f1212c3ddf003b38f9a6d2ec 70292 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/bluez-libs-5.88-r0.apk GPL-2.0-or-later AND BSD-2-Clause AND MIT
+bluez-openrc 02977111c517b1f7577a6466b2458b2a43f00c531f38cde279da213343e10597 1751 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/bluez-openrc-5.88-r0.apk GPL-2.0-or-later AND BSD-2-Clause AND MIT
+networkmanager-bluetooth 6b439fbe22451a9c298489ee8748e8def0638796a77719b6a81dfcc4fb8786eb 28720 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/networkmanager-bluetooth-1.58.1-r1.apk GPL-2.0-or-later

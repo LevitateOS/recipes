@@ -1,6 +1,6 @@
 # thumbnailers.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-11-18. musl: Alpine v3.24, locked 2026-11-16.
-version 2026.11.18
+# glibc: Fedora 45, locked 2026-12-07. musl: Alpine v3.25, locked 2026-12-07.
+version 2026.12.07
 
 [glibc rpm]
 ffmpegthumbs 1a651126ef1a22d153dee33b8ce500eca152aa753020ef86bb045bea3eaf416b 53771 - https://kojipkgs.fedoraproject.org/packages/ffmpegthumbs/26.08.3/1.fc45/data/signed/f577861e/x86_64/ffmpegthumbs-26.08.3-1.fc45.x86_64.rpm GPL-2.0-or-later
@@ -8,25 +8,25 @@ kdegraphics-thumbnailers 520599508b8c0bcd5c3f785445bb856860951f44514b9a1eb76cd35
 libkdcraw 508d811e73b9f56c624309f34e2bc871b353b45b708baf813b4d035f4cb7f7dd 52549 - https://kojipkgs.fedoraproject.org/packages/libkdcraw/26.08.3/1.fc45/data/signed/f577861e/x86_64/libkdcraw-26.08.3-1.fc45.x86_64.rpm BSD-3-Clause AND CC0-1.0 AND GPL-2.0-or-later
 
 [musl apk]
-cjson b1aca971a5ba46e42169311ef7bcfa96eac40d39207b22dbd3af8d4f3103d1d8 12866 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/cjson-1.7.19-r1.apk MIT
-ffmpeg-libavfilter 8d9d2d27fc7938cd111c8086202d486b4ab1eacaca51427265bd898276535755 2595295 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/ffmpeg-libavfilter-8.1.3-r0.apk GPL-2.0-or-later AND LGPL-2.1-or-later
-ffmpeg-libavformat 1caff4921405cf58423c368c47268309d772e0b9b9203f9c46fad7eea9096911 1506381 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/ffmpeg-libavformat-8.1.3-r0.apk GPL-2.0-or-later AND LGPL-2.1-or-later
-ffmpeg-libswscale ae2ef558edd6105bf6e4a30c34320de525e2fdf045c234fbd3d903bb1a50688c 723880 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/ffmpeg-libswscale-8.1.3-r0.apk GPL-2.0-or-later AND LGPL-2.1-or-later
-ffmpegthumbnailer aecc4c323c340dc2ea32347c29489e13de0a011bbe871144842a4b7e96b79df8 86167 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/ffmpegthumbnailer-2.2.4-r0.apk GPL-2.0-or-later
-glslang-libs a2c7450ac81c486d333c3a40072912a6a1dac9cc8a26136f48c7f1ae35d27257 779435 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/glslang-libs-1.4.341.0-r0.apk BSD-3-Clause AND BSD-2-Clause AND MIT AND Apache-2.0 AND GPL-3.0-or-later
-libdovi 3e1405d1da7bde37ae5672fc7e12b8bbf36357dd25b62ec6863a23535693e4fb 214926 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/libdovi-3.3.2-r0.apk MIT
-libopenmpt 77b18055ea24127458c647b8a9aa9480bdeb4dd2b8daf9fdc87a9ef18fcd41a8 659311 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/libopenmpt-0.8.10-r0.apk BSD-3-Clause
-libplacebo fbd0f174d5e56b22b6bd7b335519b7eb7a32bf25e2c66baec38e8d57d40f541a 464485 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/libplacebo-7.360.1-r0.apk LGPL-2.1-or-later
-librist 11d25fc6691b34002c8d3b65c8a0587660c3cbc5d843424c80196583edf8b80d 72240 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/librist-0.2.15-r0.apk BSD-2-Clause
-libsodium 9104e01a043d92f1f646e5750a6ba9d8a030f4d87f6c5690e8a015f0d9a4ab73 199175 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/libsodium-1.0.22-r0.apk ISC
-libssh ad36fea448d82f3ed08fcd8eefeabb60f56ef94d1c8c66e1282443521fe72d01 206002 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/libssh-0.12.2-r0.apk LGPL-2.1-or-later BSD-2-Clause
-libzmq 6bdc93b3ca98fea14a1fb29c6874fc8c460096d03b956f92632cbad58cdf444d 261408 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/libzmq-4.3.5-r2.apk MPL-2.0
-lilv-libs f3b94634be78ac1f559d2931c3a5cf1980d1721cf21dae79068c861dc9a907f7 35855 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/lilv-libs-0.24.26-r1.apk ISC
-mbedtls3 d4ac9dec9efd61bb7cc72929eaf944279439068b0b07c7d2167bfab98dce9273 413074 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/mbedtls3-3.6.7-r0.apk Apache-2.0 OR GPL-2.0-or-later
-serd-libs b26dd784ba24cb00acec0b850989dedd95ce47ca35abdb6c62e65b8fa612dae3 30370 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/serd-libs-0.32.8-r0.apk ISC
-shaderc 8ffad05b20d790ea5b09f0d103376daea80941fffc020d698712179beab558dc 90769 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/shaderc-2026.1-r0.apk Apache-2.0
-sord-libs 2ab4e710b606ac2514ab4a886dbe3b6191e493c6c71f9db61788531b6fb9380a 11982 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/sord-libs-0.16.22-r0.apk ISC
-sratom cf27a7eead059a191f6a511a2287fadaf83981386b02cb2049f3cb491b4f68aa 12309 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/sratom-0.6.20-r0.apk ISC
-vidstab 810859baf5ba90b6012941a321025009fd2f45aaa45141ad682f57967e04fdec 33373 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/vidstab-1.1.1-r0.apk GPL-2.0-or-later
-zimg e3ca9fe60ce24910956c2372ab92550daa41b9d8e8fb72ec9fbf108c6d83671b 225722 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/zimg-3.0.6-r0.apk WTFPL
-zix-libs 3467af7fcaad89aeef62ed9d21a5e5b837465c02e685f4c006e939cdbfa382d9 21037 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/zix-libs-0.8.0-r0.apk ISC
+cjson 556c49b26d77b3ae5c2fccc2dcf489b33b1767da4a7ddeb03b885a706720eb3a 12868 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/cjson-1.7.19-r1.apk MIT
+ffmpeg-libavfilter b2533ef042e89ae1a3161d7be2498229453496c3237bfe468e9baf72a9e220c5 2716687 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/ffmpeg-libavfilter-9.1-r0.apk GPL-2.0-or-later AND LGPL-2.1-or-later
+ffmpeg-libavformat fb16fe6b11d2092d533fc04dfd4ac78449da27ab8b695447a0032640df793e4b 1565166 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/ffmpeg-libavformat-9.1-r0.apk GPL-2.0-or-later AND LGPL-2.1-or-later
+ffmpeg-libswscale 09354f0d5b4316a0a2bd1a1a26290ef223509a27e81e92859d2f7cbbdd23117a 767340 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/ffmpeg-libswscale-9.1-r0.apk GPL-2.0-or-later AND LGPL-2.1-or-later
+ffmpegthumbnailer 83385ca395314d54a4fb40a1f87b7b4a04c1ac97a331720a2e22759138c77fb2 86156 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/ffmpegthumbnailer-2.2.4-r1.apk GPL-2.0-or-later
+glslang-libs d18b0ce650132268b6c3218382e6bbf2847549da341c599654a447758f8d6440 779435 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/glslang-libs-1.4.341.0-r0.apk BSD-3-Clause AND BSD-2-Clause AND MIT AND Apache-2.0 AND GPL-3.0-or-later
+libdovi b198ad6c959e5c474a2e2ff65ccde5e578c74a286c1b2f559316bba15296f3dd 213686 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libdovi-3.3.2-r0.apk MIT
+libopenmpt 4609fc1cdc3eed8212e9ffc6723d3873dda08fd2ecef3f347a249263b3d41bd9 659316 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libopenmpt-0.8.10-r0.apk BSD-3-Clause
+libplacebo ee44633ba395568d4426cbc01a321c0c95fc477caa9e910d5079efb9e28950f2 502459 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libplacebo-7.387.0-r0.apk LGPL-2.1-or-later
+librist a7c1e3d84e3e38b209db4d3553754a355324e832c15fc5fe8b79eb8ed77b286d 72243 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/librist-0.2.15-r0.apk BSD-2-Clause
+libsodium 97a8a7e01e1ed87d7040f7165b659e6fcdc89497e7dcfaf3deaf3efcba3f27ce 199173 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libsodium-1.0.22-r0.apk ISC
+libssh e2451fa84c42822ccd66956777f1cd2e05d29c9e9714f67bea4ede57d360da8c 206152 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libssh-0.12.2-r0.apk LGPL-2.1-or-later BSD-2-Clause
+libzmq 26be3257e193a3fd7656d7ad3e7e0acf4fd648262f87934876f47962cccb1f32 261407 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libzmq-4.3.5-r2.apk MPL-2.0
+lilv-libs 1096bea165d948b58d3542e7cf6711b6e086bbad1e2728363c02ba44df1ab7b1 39567 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/lilv-libs-0.28.0-r0.apk ISC
+mbedtls3 3f3e22948ea869311471a2fcdbe86e19718016453e2c3bcc0926ab5ebbe9fdf9 415856 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/mbedtls3-3.6.8-r0.apk Apache-2.0 OR GPL-2.0-or-later
+serd-libs 085a7af15aba228fe8ac58d9eb18e924ec047501c96feb1a54c4db55db54da4c 30397 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/serd-libs-0.32.10-r0.apk ISC
+shaderc d4b16f67044df0fc66e15664c7eeec98ad4480da7e3bf3532adae72e6031a77e 90777 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/shaderc-2026.1-r0.apk Apache-2.0
+sord-libs ce962249684767aee720ad3b4b7cdf8e2a897e82a863a92fa6a5fa2e60e1f3dd 11980 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/sord-libs-0.16.22-r0.apk ISC
+sratom 1f5db77757fd6c9e7729cdc174f4a8e807f2f6df65595ab25fa4ca9c708f8866 12410 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/sratom-0.6.22-r0.apk ISC
+vidstab 6c125ce5e00a49d16fbf33f65072045598a25a05f466eb36428fb86c1becea54 33156 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/vidstab-1.1.2-r0.apk GPL-2.0-or-later
+zimg e0b9dcfbbea0aff7faba8b3912d59cbade262a4f3376eda4512e3025a15183b4 225721 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/zimg-3.0.6-r0.apk WTFPL
+zix-libs 5101d7069225f7b964e4d23a9648ddaa1c96f3cc57885c03446a421e4e942d95 21043 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/zix-libs-0.8.2-r0.apk ISC

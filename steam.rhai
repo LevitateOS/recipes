@@ -8,9 +8,12 @@ const RECIPE_API = 1;
 // What it installs, and where each part comes from (2026-11-15):
 // - The launcher, from Valve's own server: the steam-launcher tarball 1.0.0.87,
 //   https://repo.steampowered.com/steam/archive/stable/steam_1.0.0.87.tar.gz,
-//   SHA-256 of our own download (Valve publishes the archive's checksum only in
-//   its signed apt Release files; the pin is trust on first use of the bytes
-//   served on 2026-11-15, 20409598 bytes). Fetched by this recipe on the user's
+//   20409598 bytes, SHA-256 of our own download of 2026-11-15. Valve lists the
+//   tarball's SHA-256 and size in its apt source index, steam/source/Sources.gz,
+//   whose SHA-256 is in the signed dists/stable/InRelease: signature checked
+//   with Valve's archive keys (b05498b7 and 879d59cb, generators/keys/valve-steam.gpg)
+//   on 2026-12-07 by generators/check-upstream-signatures.py, and the index
+//   lists exactly this pin. Fetched by this recipe on the user's
 //   machine and never mirrored or redistributed by LevitateOS. The tarball
 //   carries the launcher script (bin_steam.sh, installed as /usr/bin/steam),
 //   the client bootstrap (bootstraplinux_ubuntu12_32.tar.xz, which the
@@ -49,7 +52,7 @@ const RECIPE_API = 1;
 // pins' bytes.
 const NEEDS = #{
     outputs: #{ system: "directory" },
-    network: ["dl.fedoraproject.org:443", "repo.steampowered.com:443"],
+    network: ["dl.fedoraproject.org:443", "kojipkgs.fedoraproject.org:443", "repo.steampowered.com:443"],
     network_max_bytes: 20971520,
     memory_mib: 4096,
     storage_max_objects: 262144,
@@ -66,7 +69,7 @@ const ABOUT = #{
     license: "proprietary (Valve: Steam Subscriber Agreement) AND MIT (steam-devices); Fedora packages under their own licences",
     adds: #{ programs: ["steam"], menu: ["Steam"] },
     steps: #{
-        download: "Downloads Valve's pinned Steam launcher tarball from repo.steampowered.com and checks its SHA-256, and takes each pinned Fedora package by its SHA-256 from the install medium's cache or the distribution's mirror.",
+        download: "Downloads Valve's pinned Steam launcher tarball from repo.steampowered.com and checks its SHA-256, and takes each pinned Fedora package by its SHA-256 from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
         install: "Unpacks the Fedora packages natively into one system tree, without running their scripts, places Valve's launcher, client bootstrap, menu entry, icons and device rules in it (nothing is compiled), and writes the tree into the system root with a receipt.",
     },
     keeps: [],

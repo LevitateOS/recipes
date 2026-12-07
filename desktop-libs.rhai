@@ -29,7 +29,7 @@ const ABOUT = #{
     homepage: "https://levitateos.org",
     license: "LGPL-2.1-or-later AND LGPL-3.0-only AND GPL-2.0-or-later AND MIT AND BSD-3-Clause",
     steps: #{
-        download: "Takes each pinned package by its SHA-256, from the install medium's cache or the distribution's mirror.",
+        download: "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
         install: "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt.",
     },
     keeps: [],

@@ -32,7 +32,7 @@ const ABOUT = #{
     license: "GPL-2.0-or-later",
     adds: #{ programs: ["qterminal"], menu: ["QTerminal"] },
     steps: #{
-        download: "Takes each pinned package by its SHA-256, from the install medium's cache or the distribution's mirror.",
+        download: "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
         install: "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt.",
     },
     keeps: [],

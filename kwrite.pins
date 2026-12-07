@@ -1,6 +1,6 @@
 # kwrite.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-11-18. No musl build.
-version 2026.11.18
+# glibc: Fedora 45, locked 2026-12-07. No musl build.
+version 2026.12.07
 
 [glibc rpm]
 kate-libs 3d806af49250cc16a047c0c8fa3822d9bf15d1824ec7c575fe98b526911f6a8e 851375 - https://kojipkgs.fedoraproject.org/packages/kate/26.08.3/1.fc45/data/signed/f577861e/x86_64/kate-libs-26.08.3-1.fc45.x86_64.rpm LGPL-2.0-only AND LGPL-2.0-or-later AND GPL-2.0-or-later

@@ -1,6 +1,6 @@
 # kcalc.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-11-18. No musl build.
-version 2026.11.18
+# glibc: Fedora 45, locked 2026-12-07. No musl build.
+version 2026.12.07
 
 [glibc rpm]
 kcalc ddf0995731a3d9209a517f1eda641d044bd42da3582a66e8ffcd0c2a604e6ae5 828537 - https://kojipkgs.fedoraproject.org/packages/kcalc/26.08.3/1.fc45/data/signed/f577861e/x86_64/kcalc-26.08.3-1.fc45.x86_64.rpm GPL-2.0-or-later

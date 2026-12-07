@@ -68,8 +68,13 @@ committed. A push whose index is behind the recipes fails the Index check.
 - [`repo.toml`](repo.toml) is what this source says about itself.
 - [`generators/`](generators) holds scripts that write pinned parts of a
   recipe, not recipes: `desktop-runtime-pins.py` regenerates the Fedora pins
-  of [desktop-runtime](desktop-runtime.rhai) (`--check` only reports), and
-  `check-closure.sh` checks a published sdk with the host's `readelf`.
+  of [desktop-runtime](desktop-runtime.rhai) (`--check` only reports; its RPM
+  cache is `~/.cache/levitate-pins/rpms`, never the checkout),
+  `check-upstream-signatures.py` downloads the hand-made pins of codecs,
+  steam and antigravity again and checks each digest and upstream's signature
+  chain (run it after changing one of those pins), and `check-closure.sh`
+  checks a published sdk with the host's `readelf`. The public keys these
+  scripts check with are in `generators/keys/`.
 - A recipe runs without defines the OS builder would have to pass. The recipes
   that build the OS images are not here; they are in the builder.
 
@@ -78,3 +83,10 @@ To work on recipes with Recipe reading this checkout as it is, edits included:
 ```sh
 recipe source add --path .
 ```
+
+## Licence
+
+The recipe files, pins, generators and index are MIT OR Apache-2.0, at your
+option (`LICENSE-MIT`, `LICENSE-APACHE`). This covers every commit, including
+those made before these files existed. The `license` field inside a recipe is
+the licence of the program it installs, not of the recipe.

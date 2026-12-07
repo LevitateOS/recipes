@@ -1,5 +1,7 @@
 const RECIPE_API = 1;
 // RPM SHA-256 values: Rocky 10.2 AppStream/BaseOS primary repository metadata.
+// The URLs are Rocky's vault: 10.2 left pub/rocky/ when 10.3 came out, and the
+// vault keeps it for good.
 // These C++ components match the shared compiler image GCC 14.3.1-4.4.el10.
 // This is a native x86_64 extension of that image, not a replacement C toolchain.
 // COPYING3 and COPYING.RUNTIME are pinned upstream texts, hashed on 2026-11-11.
@@ -41,19 +43,19 @@ const PACKAGE = #{ name: "gxx", version: "14.3.1-4.4.el10", description: "C++ fr
 // The three RPMs keep their top folder (usr/): they merge into one tree.
 const SOURCES = #{
     frontend: #{
-        url: "https://dl.rockylinux.org/pub/rocky/10.2/AppStream/x86_64/os/Packages/g/gcc-c++-14.3.1-4.4.el10.x86_64.rpm",
+        url: "https://dl.rockylinux.org/vault/rocky/10.2/AppStream/x86_64/os/Packages/g/gcc-c++-14.3.1-4.4.el10.x86_64.rpm",
         sha256: "3c7fdc3cef30a2f293e6f02e4fbf71019e9ff6db43e00e04d11127ea4363f6c4",
         format: "rpm",
         strip: false,
     },
     headers: #{
-        url: "https://dl.rockylinux.org/pub/rocky/10.2/AppStream/x86_64/os/Packages/l/libstdc++-devel-14.3.1-4.4.el10.x86_64.rpm",
+        url: "https://dl.rockylinux.org/vault/rocky/10.2/AppStream/x86_64/os/Packages/l/libstdc++-devel-14.3.1-4.4.el10.x86_64.rpm",
         sha256: "7ce2f001978b0891c83c011e70443d318beaaf289cc670ae09d7aa25f6cab359",
         format: "rpm",
         strip: false,
     },
     runtime: #{
-        url: "https://dl.rockylinux.org/pub/rocky/10.2/BaseOS/x86_64/os/Packages/l/libstdc++-14.3.1-4.4.el10.x86_64.rpm",
+        url: "https://dl.rockylinux.org/vault/rocky/10.2/BaseOS/x86_64/os/Packages/l/libstdc++-14.3.1-4.4.el10.x86_64.rpm",
         sha256: "342c4128ad2e04b518871c3029132405d0a8a36a94c0449262d08cc8350e62ba",
         format: "rpm",
         strip: false,

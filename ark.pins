@@ -1,6 +1,6 @@
 # ark.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-11-18. No musl build.
-version 2026.11.18
+# glibc: Fedora 45, locked 2026-12-07. No musl build.
+version 2026.12.07
 
 [glibc rpm]
 7zip e0433aea31df70e410c2e8c271706c4e5e3d22c1c7c196ebcce39b9eb7253e7b 1353954 - https://kojipkgs.fedoraproject.org/packages/7zip/26.06/1.fc45/data/signed/f577861e/x86_64/7zip-26.06-1.fc45.x86_64.rpm LGPL-2.1-or-later AND BSD-3-Clause AND BSD-2-Clause AND LicenseRef-Fedora-Public-Domain

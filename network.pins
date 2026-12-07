@@ -1,6 +1,6 @@
 # network.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-11-18. musl: Alpine v3.24, locked 2026-11-16.
-version 2026.11.18
+# glibc: Fedora 45, locked 2026-12-07. musl: Alpine v3.25, locked 2026-12-07.
+version 2026.12.07
 
 [glibc rpm]
 NetworkManager d671027360305dbedf54553eb37d49a9072c2ce291d29bc7c800d21f47cfeb47 2440040 var https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/n/NetworkManager-1.58.1-3.fc45.x86_64.rpm GPL-2.0-or-later AND LGPL-2.1-or-later
@@ -8,18 +8,19 @@ NetworkManager-libnm 2a678dcf3676c22ae0f4bcbf6635d7216a3eff34266f3b9f739527037ae
 NetworkManager-wifi 87fee075a32918648afe466f90b860575c63cad603697169cb11521d913f7515 141477 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/n/NetworkManager-wifi-1.58.1-3.fc45.x86_64.rpm GPL-2.0-or-later AND LGPL-2.1-or-later
 libndp 0a7dda4e5c4c6249f7796b5c88ea3f19e0fc09cef346f2de6a88b51e5e6dcadb 37961 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/libndp-1.9-6.fc45.x86_64.rpm LGPL-2.1-or-later
 pkcs11-provider c136e282fafec2b162401b14b6b62594e841be3f9bb0bad0f29d87dd7c0ebe94 214078 - https://kojipkgs.fedoraproject.org/packages/pkcs11-provider/1.3.0/1.fc45/data/signed/f577861e/x86_64/pkcs11-provider-1.3.0-1.fc45.x86_64.rpm Apache-2.0
-wpa_supplicant 5aed14fde99c7473765ec32fceef7cee7112bee527726388fe80a2aacbb9fba0 1870528 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/w/wpa_supplicant-2.11-13.fc45.x86_64.rpm BSD-3-Clause
+wpa_supplicant ce191e3d6298e0b510a6e213e6f508711bd6fdae5d3425d8fe23c13d64531c3a 1988409 - https://kojipkgs.fedoraproject.org/packages/wpa_supplicant/2.12.1/1.fc45/data/signed/f577861e/x86_64/wpa_supplicant-2.12.1-1.fc45.x86_64.rpm BSD-3-Clause
 
 [musl apk]
-ifupdown-ng-wifi 1e2ac354da99c601210a60d236938ec7e2325a9d8adc0fd04f4af4cceaff3af6 3039 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/ifupdown-ng-wifi-0.13.0-r0.apk ISC
-libndp 5249e4624947046729bfc2c48de77ff90a5ed59d934b9f9b1f099f899eea86d1 16962 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/libndp-1.9-r1.apk LGPL-2.1-or-later
-libnm 4cf09c5edbf337138c7bafac0246977e4e0543846d844bd5c97e2d789ebf9491 460235 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/libnm-1.52.2-r0.apk GPL-2.0-or-later
-networkmanager e94d73bfaeceed7cbae6c10d7197ac7258a6b32b158117c84c2f91f32fcff92b 1491034 var https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/networkmanager-1.52.2-r0.apk GPL-2.0-or-later
-networkmanager-bash-completion 4585b4804c60503d4dfa7d5a0f8d0a6d8ccd2f823d6624655435fc1fb0767bd8 3188 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/networkmanager-bash-completion-1.52.2-r0.apk GPL-2.0-or-later
-networkmanager-cli 4de109d73f3632174933acdf1f6bacb3c3c167e32ca1185d7926a1e7404d8ccc 257437 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/networkmanager-cli-1.52.2-r0.apk GPL-2.0-or-later
-networkmanager-openrc bb4cc3fa4b0bfe17cfc6ec80a20903eb60c2886fa3fc6d7e6fb92616a4ea407b 1962 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/networkmanager-openrc-1.52.2-r0.apk GPL-2.0-or-later
-networkmanager-wifi b67f197513616e1d8649c0f2bfb2139ae35017654d8598ef8cb6a4f9242675f4 106123 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/networkmanager-wifi-1.52.2-r0.apk GPL-2.0-or-later
-networkmanager-wwan 871e3075cc9fac4dbd0ba6579ed8f64efd4559623bc9ce0edc411b0fbd1cf83a 57692 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/networkmanager-wwan-1.52.2-r0.apk GPL-2.0-or-later
-pcsc-lite-libs f01c9af6f32a01dc385e7959dd2215711ab1037afe45f0cbf34efb19c7cb39ac 22767 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/pcsc-lite-libs-2.4.0-r4.apk BSD-3-Clause AND BSD-2-Clause AND ISC
-wpa_supplicant 6b3dc3546634cebd64570162b6b399582a83d6d00635d7436804e39a7850a0ef 1933646 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/wpa_supplicant-2.11-r4.apk BSD-3-Clause
-wpa_supplicant-openrc 0241a61765f1ff2416b034f8f4a6fb225aafc43df06beaee4a6c9a711b95dfa4 3162 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/wpa_supplicant-openrc-2.11-r4.apk BSD-3-Clause
+ifupdown-ng-wifi 289e55474c0507b6d6fca40bbfef5394974196d1b66b1e18712f2c96a752d376 3036 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/ifupdown-ng-wifi-0.13.0-r0.apk ISC
+libbpf f7f5b0a0a833e3a3b150bdca1f852fca6f8fbefa66aa3cc3a1d7fe32dcced09a 178022 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libbpf-1.8.0-r0.apk LGPL-2.1-only OR BSD-2-Clause
+libndp 3e2eabad80d7ccd543aa6f14d5a211b88bec8a5ae95ff8dd4e870626958a58af 16960 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libndp-1.9-r1.apk LGPL-2.1-or-later
+libnm fdd0ec83ab883a08887b85a562e93901217045717872ab135c9a54b353878173 472747 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libnm-1.58.1-r1.apk GPL-2.0-or-later
+networkmanager 2171042df09eb33d42f1aa3bb0996e65a5f9564de23efa1cb37d4eccf84c84d8 1537235 var https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/networkmanager-1.58.1-r1.apk GPL-2.0-or-later
+networkmanager-bash-completion b4f3a758bd79739708a2d3be2c604c67fc6c29cb31fa7a07393dda53fb42d51c 3305 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/networkmanager-bash-completion-1.58.1-r1.apk GPL-2.0-or-later
+networkmanager-cli 3615e506ea7da5bda7d11b183ea7bd5618fb6506250813d80d63385adec56648 264937 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/networkmanager-cli-1.58.1-r1.apk GPL-2.0-or-later
+networkmanager-openrc e572bbb4a975a31232ef17a6ab9d74e52670c88c66369d47b1830cd6f79c5e25 1958 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/networkmanager-openrc-1.58.1-r1.apk GPL-2.0-or-later
+networkmanager-wifi a0ea7c5a41d04ef1b90a309d35c033db2808f4452742c0222d2defea4fbee11d 108955 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/networkmanager-wifi-1.58.1-r1.apk GPL-2.0-or-later
+networkmanager-wwan b9e3baace0dad849ea78ce39c569e09b9358b593f0c18aba9cb218b06011ee1a 57825 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/networkmanager-wwan-1.58.1-r1.apk GPL-2.0-or-later
+pcsc-lite-libs a87e7e7db13d8327f90ede1a4607b10a843636c3e2eb9f12ac0dc97e9be2431c 23301 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/pcsc-lite-libs-2.5.2-r0.apk BSD-3-Clause AND BSD-2-Clause AND ISC
+wpa_supplicant d9960e223caa0ef5ab3f953a7d324206e359f08277713627050d15c8f54c5404 2021157 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/wpa_supplicant-2.12.1-r0.apk BSD-3-Clause
+wpa_supplicant-openrc 1e91df2bcf7e1133bf73e38b864f603cfc4788e00cea9eca6722f5f814c319c6 3263 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/wpa_supplicant-openrc-2.12.1-r0.apk BSD-3-Clause

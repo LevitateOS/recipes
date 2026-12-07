@@ -1,13 +1,14 @@
 # filesystems.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-11-18. musl: Alpine v3.24, locked 2026-11-16.
-version 2026.11.18
+# glibc: Fedora 45, locked 2026-12-07. musl: Alpine v3.25, locked 2026-12-07.
+version 2026.12.07
 
 [glibc rpm]
-exfatprogs 5005f8ea88719eec4c6405c047597df1d8f5acfb4e5db6c10a004d796e996dd2 156060 - https://kojipkgs.fedoraproject.org/packages/exfatprogs/1.4.4/1.fc45/data/signed/f577861e/x86_64/exfatprogs-1.4.4-1.fc45.x86_64.rpm GPL-2.0-only
+exfatprogs 3a8f2199c74ebd25ca69da8467e50c51a24d7f712f7a4eba04c5dfa55fe498a4 157138 - https://kojipkgs.fedoraproject.org/packages/exfatprogs/1.4.5/1.fc45/data/signed/f577861e/x86_64/exfatprogs-1.4.5-1.fc45.x86_64.rpm GPL-2.0-only
 ntfs-3g 55f4485880d557fd74ceb44a7cb53dab6a58b3d51fedcecbba36af4c5be8030b 136676 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/n/ntfs-3g-2026.2.25-3.fc45.x86_64.rpm GPL-2.0-or-later
 ntfs-3g-libs ff325017b0a427cd575fcfe32e2d570ef03589cf9020acdf110ce0c03c2b4697 188950 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/n/ntfs-3g-libs-2026.2.25-3.fc45.x86_64.rpm GPL-2.0-or-later
 
 [musl apk]
-exfatprogs b3878aa3e2edb0e1ab88c38fe49e2996ba0ca5d6b83aa2c3dff1a4878e03c0b8 163554 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/exfatprogs-1.4.1-r0.apk GPL-2.0-or-later
-ntfs-3g 5ce9a3df2de103b2ecda773267b9f182bda8f68549e839fd523795faff963f31 97027 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/ntfs-3g-2026.2.25-r0.apk GPL-2.0-only
-ntfs-3g-libs 49a1bcce726057237048fc16745a24ce159979f897218f486d2cd03c5a3f92dc 138522 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/ntfs-3g-libs-2026.2.25-r0.apk GPL-2.0-only
+exfatprogs c2de40ebbcb303fe9d93e11a2e567a21212e906905670c7d6f674460757ce071 228405 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/exfatprogs-1.4.5-r0.apk GPL-2.0-or-later
+musl-fts 9c8991d21920307140327b4c78ef07f8517f5b92c371021843476c417d985191 7580 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/musl-fts-1.2.7-r7.apk BSD-3-Clause
+ntfs-3g 601d1874de48d047930ab18dd020694336ef74b74b50c27134916bf029b69553 97236 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/ntfs-3g-2026.11.23-r0.apk GPL-2.0-only
+ntfs-3g-libs 443b4326874f8a44179e7233572a627e0258d6c34700866cc17375572cff406d 140246 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/ntfs-3g-libs-2026.11.23-r0.apk GPL-2.0-only

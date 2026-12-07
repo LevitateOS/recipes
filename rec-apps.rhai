@@ -2,13 +2,17 @@ const RECIPE_API = 1;
 // rec-apps: LevitateOS's own desktop apps, Recipe (recipe-gui) and Recdirstat
 // (disk-gui), installed into the system root (`recipe --system install
 // rec-apps`) with a receipt. The prebuilt archives also hold two apps that
-// are NOT installed here, because only one kind of installation gets each:
-// the Recab app (recab-gui, A/B systems only) and the Updater (updater-gui,
-// mutable systems only). The installer places them from recsetup's
-// /usr/lib/recsetup/ab-only and /usr/lib/recsetup/mutable-only trees
-// (distro/contract AB_DESKTOP_APP_FILES and MUTABLE_DESKTOP_APP_FILES: the
-// program, .desktop file, icon and polkit policy of each), so FILES leaves
-// out every file with "recab" or "updater" in its path, icons included.
+// are NOT installed here: the Recab app (recab-gui) and the Updater
+// (updater-gui). Their programs and polkit policies are in every system's
+// base (distro/contract BASE_DESKTOP_APP_FILES, added by the builder), so an
+// update replaces them with the base; only their launchers and icons depend
+// on the kind of installation, and the installer places those from
+// recsetup's /usr/lib/recsetup/ab-only and /usr/lib/recsetup/mutable-only
+// trees (AB_DESKTOP_APP_FILES, MUTABLE_DESKTOP_APP_FILES). So FILES leaves
+// out every file with "recab" or "updater" in its path, icons included. FILES
+// does carry usr/share/licenses/desktop-apps (LICENSE-MIT, LICENSE-APACHE and
+// NOTICE: the licence of all four apps and the notice that they use Qt under
+// the LGPL-3.0).
 //
 // The programs are the OS builder's pinned prebuilt tree (the
 // LevitateOS/prebuilt release `desktop-apps-<key16>` that `prebuilt publish
@@ -37,12 +41,12 @@ const ABOUT = #{
     license: "MIT OR Apache-2.0",
     steps: #{
         download: "Downloads the pinned prebuilt archive for this system's C library and checks its SHA-256.",
-        install: "Unpacks it, keeps the two apps' programs, menu entries and icons and Recipe's polkit action (not the Recab app or the Updater, which the installer places), and writes them into the system root with a receipt.",
+        install: "Unpacks it, keeps the two apps' programs, menu entries and icons, Recipe's polkit action, and the apps' licence and Qt notice (not the Recab app or the Updater, which the installer places), and writes them into the system root with a receipt.",
     },
     keeps: [],
 };
 
-const PACKAGE = #{ name: "rec-apps", version: "2026.11.17", description: "Recipe and Recdirstat, LevitateOS's desktop apps" };
+const PACKAGE = #{ name: "rec-apps", version: "2026.12.07", description: "Recipe and Recdirstat, LevitateOS's desktop apps" };
 
 let deps = ["desktop-libs"];
 
@@ -73,6 +77,9 @@ const FILES = [
     ["glibc/usr/share/polkit-1/actions/org.levitateos.recipe.policy", "usr/share/polkit-1/actions/org.levitateos.recipe.policy", 0o644],
     ["glibc/usr/share/icons/hicolor/scalable/apps/org.levitateos.recipe.svg", "usr/share/icons/hicolor/scalable/apps/org.levitateos.recipe.svg", 0o644],
     ["glibc/usr/share/icons/hicolor/scalable/apps/org.levitateos.disk.svg",   "usr/share/icons/hicolor/scalable/apps/org.levitateos.disk.svg", 0o644],
+    ["glibc/usr/share/licenses/desktop-apps/LICENSE-MIT",           "usr/share/licenses/desktop-apps/LICENSE-MIT", 0o644],
+    ["glibc/usr/share/licenses/desktop-apps/LICENSE-APACHE",        "usr/share/licenses/desktop-apps/LICENSE-APACHE", 0o644],
+    ["glibc/usr/share/licenses/desktop-apps/NOTICE",                "usr/share/licenses/desktop-apps/NOTICE", 0o644],
     ["musl/usr/bin/recipe-gui",                                     "usr/bin/recipe-gui", 0o755],
     ["musl/usr/bin/disk-gui",                                       "usr/bin/disk-gui", 0o755],
     ["musl/usr/share/applications/org.levitateos.recipe.desktop",   "usr/share/applications/org.levitateos.recipe.desktop", 0o644],
@@ -80,4 +87,7 @@ const FILES = [
     ["musl/usr/share/polkit-1/actions/org.levitateos.recipe.policy", "usr/share/polkit-1/actions/org.levitateos.recipe.policy", 0o644],
     ["musl/usr/share/icons/hicolor/scalable/apps/org.levitateos.recipe.svg", "usr/share/icons/hicolor/scalable/apps/org.levitateos.recipe.svg", 0o644],
     ["musl/usr/share/icons/hicolor/scalable/apps/org.levitateos.disk.svg",   "usr/share/icons/hicolor/scalable/apps/org.levitateos.disk.svg", 0o644],
+    ["musl/usr/share/licenses/desktop-apps/LICENSE-MIT",            "usr/share/licenses/desktop-apps/LICENSE-MIT", 0o644],
+    ["musl/usr/share/licenses/desktop-apps/LICENSE-APACHE",         "usr/share/licenses/desktop-apps/LICENSE-APACHE", 0o644],
+    ["musl/usr/share/licenses/desktop-apps/NOTICE",                 "usr/share/licenses/desktop-apps/NOTICE", 0o644],
 ];

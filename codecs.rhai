@@ -16,11 +16,13 @@ const RECIPE_API = 1;
 //   https://download1.rpmfusion.org/free/fedora/releases/45/Everything/x86_64/os/Packages/l/libavcodec-freeworld-9.0.2-3.fc45.x86_64.rpm
 //   (the frozen releases/45 tree; it holds the same 9.0.2-3 build the system's
 //   libavcodec-free has, so no updates tree is needed). Licence tag GPLv3+.
-//   6413044 bytes. SHA-256 of our own download: the package is signed with
-//   RPM Fusion's key (V4 RSA/SHA256, key ID d651ff2e) but that signature was
-//   not checked and no checksum was published for it, so the pin is trust on
-//   first use of the bytes served on 2026-11-16. Fetched by this recipe on the
-//   user's machine and never mirrored or redistributed by LevitateOS.
+//   6413044 bytes. SHA-256 of our own download of 2026-11-16; RPM Fusion
+//   publishes no separate checksum, but the package is signed with its key:
+//   signature checked with RPM Fusion's free key for Fedora (key ID d651ff2e,
+//   fingerprint E9A4 91A3 DE24 7814 E7E0 67EA E06F 8ECD D651 FF2E) on
+//   2026-12-07 by generators/check-upstream-signatures.py. Fetched by this
+//   recipe on the user's machine and never mirrored or redistributed by
+//   LevitateOS.
 // - Its three kinds of files, placed exactly as the package places them: the
 //   library libavcodec.so.63.1.102 and its link libavcodec.so.63 in
 //   /usr/lib64/ffmpeg/, the build-id link into it, and
@@ -34,13 +36,16 @@ const RECIPE_API = 1;
 //   same Requires except three libraries, checked with `rpm -qpR` on 2026-11-16:
 //   libx264.so.165, libx265.so.217 and libvvenc.so.1.14. Each is pinned here,
 //   whole, from RPM Fusion free's frozen releases/45 tree, at its own paths
-//   (trust on first use of the bytes served on 2026-11-16, like the first):
+//   (SHA-256 of our own download of 2026-11-16; signature checked with RPM
+//   Fusion's free key d651ff2e on 2026-12-07, like the first):
 //   x264-libs 0.165-10.20250608gitb35605ac.fc45 (660115 bytes, GPL-2.0-or-later
 //   and Khronos), x265-libs 4.3-1.fc45 (1474694 bytes, tag "GPLv2+ and BSD"),
 //   vvenc-libs 1.14.0-1.fc45 (1400435 bytes, BSD-3-Clause-Clear).
 // - libnuma.so.1, which x265-libs needs and no glibc lock has (the numactl in
 //   desktop-libs.pins is Alpine's): Fedora's numactl-libs 2.0.19-5.fc45 from
-//   dl.fedoraproject.org, 32625 bytes, LGPL-2.1-only and GPL-2.0-only. It is a
+//   dl.fedoraproject.org, 32625 bytes, LGPL-2.1-only and GPL-2.0-only
+//   (signature checked with the Fedora 45 primary key, key ID f577861e, on
+//   2026-12-07 by generators/check-upstream-signatures.py). It is a
 //   Fedora package pinned here because this recipe is the only one that needs
 //   it. (The library libavcodec also needs, liboapv.so.3, comes from
 //   openapv-libs 0.3.0.0-1.fc45, which the base lock already has.)

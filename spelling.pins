@@ -1,6 +1,6 @@
 # spelling.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-11-18. musl: Alpine v3.24, locked 2026-11-16.
-version 2026.11.18
+# glibc: Fedora 45, locked 2026-12-07. musl: Alpine v3.25, locked 2026-12-07.
+version 2026.12.07
 
 [glibc rpm]
 hunspell d0aef462490b0f533872e1c4906b108c026e5b6d8443a38f39272f110a324972 475372 - https://kojipkgs.fedoraproject.org/packages/hunspell/1.7.6/1.fc45/data/signed/f577861e/x86_64/hunspell-1.7.6-1.fc45.x86_64.rpm LGPL-2.1-or-later OR GPL-2.0-or-later OR MPL-1.1
@@ -8,28 +8,28 @@ hunspell-en-US efb6564e75afab50bc1615565e2add0647516a46e67c4fd07f0276303d5a62ea 
 hunspell-filesystem 7882079824d8775dc603aca10081390fc7ee5225579c82b50e97c5b75a54b6e0 8060 - https://kojipkgs.fedoraproject.org/packages/hunspell/1.7.6/1.fc45/data/signed/f577861e/x86_64/hunspell-filesystem-1.7.6-1.fc45.x86_64.rpm LGPL-2.1-or-later OR GPL-2.0-or-later OR MPL-1.1
 
 [musl apk]
-hunspell bd98c4e5f93c07e491396dcd8b8a78840272f3064a7383659b8dbe207ecd48c0 84238 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/hunspell-1.7.3-r0.apk GPL-2.0-or-later OR LGPL-2.1-or-later OR MPL-1.1
-hunspell-en 7469bf74b34bdb13d5005bb1fe63668ba16bb0ed1347a4d70d832c390acda62e 1365 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/hunspell-en-2020.12.07-r4.apk custom
-hunspell-en-ag 3fc00dcecf42682eaa3a1f7dca9ae8f402e9c3477ceeb24588941b3d88972334 1673 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/hunspell-en-ag-2020.12.07-r4.apk custom
-hunspell-en-au aecef7fe7197e7d5e9c13b2f863a120e99552e5f9f29501a3a296c46e4eb6745 194708 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/hunspell-en-au-2020.12.07-r4.apk custom
-hunspell-en-bs 9631e046d773d28fac992353d493b21c6ba9c28cccca8a5efa4fc2eadf876807 1670 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/hunspell-en-bs-2020.12.07-r4.apk custom
-hunspell-en-bw d7e0f6de818b10c019511c679b11534bc979a8dfc38c5ace5d556a56e39ac235 1673 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/hunspell-en-bw-2020.12.07-r4.apk custom
-hunspell-en-bz fdf1c8a37adbcdf0917f78f8596cae03a090fc80be2fa7124d1e607c01808b6a 1673 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/hunspell-en-bz-2020.12.07-r4.apk custom
-hunspell-en-ca e012aa6b33f1dc5c838a8326581e4643cc69d933fd3bb1935c45b3807185e1e9 193804 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/hunspell-en-ca-2020.12.07-r4.apk custom
-hunspell-en-dk 5bfc28bd842e0efd5e48b824045c5a7b8fc4df94a00b37de52c5572d07f33a86 1678 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/hunspell-en-dk-2020.12.07-r4.apk custom
-hunspell-en-gb 07a6ae9f23e4dc1273da24e6e0e47d2275e8b437f3543fb4225434b7911ba0b3 311672 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/hunspell-en-gb-2020.12.07-r4.apk custom
-hunspell-en-gh 3caf0f181156994233dbb6eba0e05a0acddcb1cd83d27a2b1d956c0f328375b9 1674 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/hunspell-en-gh-2020.12.07-r4.apk custom
-hunspell-en-hk 0edb758cdc3a82a12404956dc7fc99a57e8e3c888cd3f91400d34ca54e855fa9 1675 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/hunspell-en-hk-2020.12.07-r4.apk custom
-hunspell-en-ie 4fc39ad86e3c70f388750118cce33bc916408bb147d7a707c0b51a7bc774687f 1672 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/hunspell-en-ie-2020.12.07-r4.apk custom
-hunspell-en-in 71da9963c377a2e39daa7a6074705a967417b45ad6530c6d594e4851e7c4239b 1677 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/hunspell-en-in-2020.12.07-r4.apk custom
-hunspell-en-jm e43239679113bc09803b093f885d5f662f0ff639a03ac487054ce53451e2ca7a 1678 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/hunspell-en-jm-2020.12.07-r4.apk custom
-hunspell-en-na e44d42cb5bd2abdf0fac26f082667bcc8956f77f3fbd3585f44b37506d9d0ad9 1673 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/hunspell-en-na-2020.12.07-r4.apk custom
-hunspell-en-ng 85f8f435fe79e9068adcb421c1d84e5b9762519aca27f82c7d1f3f35fa2edee2 1669 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/hunspell-en-ng-2020.12.07-r4.apk custom
-hunspell-en-nz 7a9da838de9e2a9e703ea1568ed74ceb511f9092a2ade3713ff6982079febf74 1676 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/hunspell-en-nz-2020.12.07-r4.apk custom
-hunspell-en-ph db44406fe0c9475d1f825331befd808d752bc44936dd4c59f8d463a22e433a76 1670 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/hunspell-en-ph-2020.12.07-r4.apk custom
-hunspell-en-sg f91f18cdf2d8f63e59344e781839039412d76839dbc1a5792f89520e0d57918e 1674 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/hunspell-en-sg-2020.12.07-r4.apk custom
-hunspell-en-tt a1c7e683f3388257bb7f9cc40d27ed1c57cbc67fd9f6bee881f1dfa44badd307 1669 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/hunspell-en-tt-2020.12.07-r4.apk custom
-hunspell-en-us 70184eb80a7aadacdd4f0c6127b46404632d66e6e4ab89c82ffdba7ea4f0d5d1 193914 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/hunspell-en-us-2020.12.07-r4.apk custom
-hunspell-en-za a15eee71065cc37fa2b9d4b373a7d3cc645378888f190caddac83d17550e4487 1677 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/hunspell-en-za-2020.12.07-r4.apk custom
-hunspell-en-zw 2c1b759b0caaa210c314c495882c249e944f644980d611eec1483de98fe49d92 1679 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/hunspell-en-zw-2020.12.07-r4.apk custom
-libhunspell 2063f6fdac221ff1ed97e5914c75f6551d462c6034b501782ae9f4d1d2a1e58e 352617 - https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/libhunspell-1.7.3-r0.apk GPL-2.0-or-later OR LGPL-2.1-or-later OR MPL-1.1
+hunspell 0f1dbd6c80a1be5c5fdc38d493c1419723d9c912b52f8f4d620d10b9c60bc929 84230 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/hunspell-1.7.3-r0.apk GPL-2.0-or-later OR LGPL-2.1-or-later OR MPL-1.1
+hunspell-en b14339f41a7194cab4133586b67551982bfcaf895fbb5e2aab84ea55d1479b0e 1367 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/hunspell-en-2020.12.07-r4.apk custom
+hunspell-en-ag 53d1fbf1beeaea504e90c0060fe73c5bc453dc0733e708e2d785c579a10a0235 1679 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/hunspell-en-ag-2020.12.07-r4.apk custom
+hunspell-en-au 2dac350d3b2ef21530205aae58a2cc9db2b2ba6d531f65744a73323c55ac20d4 194713 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/hunspell-en-au-2020.12.07-r4.apk custom
+hunspell-en-bs e77bec1327a5840caba4c9a44f691f819b03c7cd687c4dabefd70b586a077623 1673 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/hunspell-en-bs-2020.12.07-r4.apk custom
+hunspell-en-bw 5cd64c758f1ade091df3235220bc76411d34e00fae384f669a6fa82e31dfd968 1680 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/hunspell-en-bw-2020.12.07-r4.apk custom
+hunspell-en-bz a8e39c7640d85953f67126f048eac69b7509c6d898b3ecc37841949c6fd78a70 1677 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/hunspell-en-bz-2020.12.07-r4.apk custom
+hunspell-en-ca 99c21f01a18be915c2c343a719c4af7e64a09f87fbf798162f62e4ad52373c2e 193809 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/hunspell-en-ca-2020.12.07-r4.apk custom
+hunspell-en-dk d79b25b8fff155e9d34dd9d84a14e28734ccb094e0f66371ef36cb1edd30982b 1678 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/hunspell-en-dk-2020.12.07-r4.apk custom
+hunspell-en-gb 022722967a7bd6200fa9fb3213d28e4c8b511ae4cdfd85e1d6fa1d8df7825c92 311676 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/hunspell-en-gb-2020.12.07-r4.apk custom
+hunspell-en-gh e1670beff22c2d720c7c360ade67491c0a57a40578a18ca937eacdbc544abb3f 1677 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/hunspell-en-gh-2020.12.07-r4.apk custom
+hunspell-en-hk bef41965fd6ca80c292130ce9490e3d34e162f058a53920d8e4a5b50a62cfd1c 1674 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/hunspell-en-hk-2020.12.07-r4.apk custom
+hunspell-en-ie 63eb17b9d7ebdcc3e07062c5b003616e30ca91f76f961401646a7f404766ab1e 1674 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/hunspell-en-ie-2020.12.07-r4.apk custom
+hunspell-en-in 7d29dbd1cfde00ad8db02ae4de1f52df228223dc5ae24df80cbb8d88ecdd49fc 1680 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/hunspell-en-in-2020.12.07-r4.apk custom
+hunspell-en-jm 73a6cdac1106b12808bbadbbf518662222cf4da830686a1c6fb65cf3b2ee5f66 1677 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/hunspell-en-jm-2020.12.07-r4.apk custom
+hunspell-en-na 9ab7547b6b6e4f552dee65aff8acd2710af8216cf02259b13af37176b44f0999 1678 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/hunspell-en-na-2020.12.07-r4.apk custom
+hunspell-en-ng 24d5dd39871848c7292a07f7207840662d32d14761ba16dbeecfaaded2df62fd 1671 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/hunspell-en-ng-2020.12.07-r4.apk custom
+hunspell-en-nz 7199806f7e9f1506bb7a2a3ff6700aeee872bf5e997b40415d96cfeaf87d8d7f 1684 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/hunspell-en-nz-2020.12.07-r4.apk custom
+hunspell-en-ph 3a9e2d6c806891093f970ac493e5c3da48d35f839e422381767e569c0d04cdde 1668 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/hunspell-en-ph-2020.12.07-r4.apk custom
+hunspell-en-sg 4de2ffc4ebc223da1ab9d13e2612af07bda1f6fd454d28d4c24510259fd5e106 1673 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/hunspell-en-sg-2020.12.07-r4.apk custom
+hunspell-en-tt e22dbca8ec5ddf5998c593f5fca92308e92e5956b6041497154417c6d3a919e6 1677 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/hunspell-en-tt-2020.12.07-r4.apk custom
+hunspell-en-us 61f305dee3db28671f04ede8be8add2e29188eb86fd0bcb158020dfc4b1a0534 193922 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/hunspell-en-us-2020.12.07-r4.apk custom
+hunspell-en-za a31cf03c2a99f7f0e05a1e7a21ddcc2f974a7e7d059ddaa6a5dd01824ff957f1 1680 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/hunspell-en-za-2020.12.07-r4.apk custom
+hunspell-en-zw eb238cff8492df52d3f17839dcbad02f35e4e3d99e2332cca6bd6d9f7d5ba9d1 1680 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/hunspell-en-zw-2020.12.07-r4.apk custom
+libhunspell e20698fbcee5754a0e68c15f125ef9b16063a1d1745078375a176702da6f9e07 352618 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libhunspell-1.7.3-r0.apk GPL-2.0-or-later OR LGPL-2.1-or-later OR MPL-1.1

@@ -1,6 +1,6 @@
 # fonts.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-11-18. musl: Alpine v3.24, locked 2026-11-16.
-version 2026.11.18
+# glibc: Fedora 45, locked 2026-12-07. musl: Alpine v3.25, locked 2026-12-07.
+version 2026.12.07
 
 [glibc rpm]
 google-noto-color-emoji-fonts 0af92354a225427763272b93ac791640b67f90a3d64a889f5b46f63d947cc19a 2532912 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/g/google-noto-color-emoji-fonts-20260921-1.fc45.noarch.rpm OFL-1.1 AND Apache-2.0
@@ -8,7 +8,7 @@ google-noto-sans-fonts b6fe61f52057664366f26150bc72c673d7071b31d5ca4f68e540018c8
 google-noto-sans-mono-fonts 3f89ca24bd623823af7407b1f2c985ed7f4f1720adbe627cc6c107400708996d 5083509 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/g/google-noto-sans-mono-fonts-20260601-3.fc45.noarch.rpm OFL-1.1
 
 [musl apk]
-font-noto 20963034f8fcce766feaff461d02e1c83989f43311b4537761017ca8986b8e2f 4690658 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/font-noto-2026.11.01-r0.apk OFL-1.1
-font-noto-common c23cf44fdaaf825cc379c4194f1b4e5824a3acc6cc470d40d5be973a01f96b10 3543 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/font-noto-common-2026.11.01-r0.apk OFL-1.1
-font-noto-math 6b6a4129878765fdee7715730611a60184b0c8f67c20e337d727d4aee2b402f4 467150 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/font-noto-math-2026.11.01-r0.apk OFL-1.1
-font-noto-symbols de6174cd813dd96631a7eb326ad05af77e7b23cc5853255f5856a18615b7b56b 1382087 - https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/font-noto-symbols-2026.11.01-r0.apk OFL-1.1
+font-noto 54d098bbfcb51246e9a29e90ee62f89a97e0403c5f8d5d76311c7b2fe5f7a093 4690671 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/font-noto-2026.12.01-r0.apk OFL-1.1
+font-noto-common d7adfb2896a528707e2b0d4dab40f8db7f4d54db79f9f8ae0cbfd7286f28b395 3541 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/font-noto-common-2026.12.01-r0.apk OFL-1.1
+font-noto-math eaa520e75591523b4b8ea25bb83093a3a13db54deadfa0d99d122e6da4c5065a 467148 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/font-noto-math-2026.12.01-r0.apk OFL-1.1
+font-noto-symbols c9579c8cf7db79c1fa5ca4028959779e18edb66c498906970a180f4c10b7103e 1382082 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/font-noto-symbols-2026.12.01-r0.apk OFL-1.1
