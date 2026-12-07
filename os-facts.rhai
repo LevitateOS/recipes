@@ -9,7 +9,7 @@ fn of(format) {
         return #{
             id: "acornos",
             name: "AcornOS",
-            home_url: "",
+            home_url: "https://levitateos.org/acorn/",
             desktop: "lxqt",
             appearance: "dark",
             light: #{

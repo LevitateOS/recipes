@@ -51,8 +51,8 @@ let deps = ["desktop-libs"];
 // preferences keep everything but the distribution's start page and pinned
 // new-tab sites (renamed for the OS), and a policy turns off telemetry,
 // studies, the first-run and what's-new pages and the browser's own updater
-// (Recipe updates it), opens the OS's website at start where it has one, and
-// gives one bookmark: levitateos.org, on the toolbar.
+// (Recipe updates it), and gives one toolbar bookmark: the OS's website, named
+// after the OS, where it has one. No page of ours opens at start.
 fn configure(tree) {
     let os = os_facts::of(PACKAGE_FORMAT);
     let dir = if PACKAGE_FORMAT == "rpm" { "usr/lib64/firefox/" } else { "usr/lib/firefox/" };
@@ -72,11 +72,12 @@ fn configure(tree) {
     let policies = "{\n  \"policies\": {\n";
     policies += "    \"DisableTelemetry\": true,\n    \"DisableFirefoxStudies\": true,\n    \"DisableAppUpdate\": true,\n";
     policies += "    \"DontCheckDefaultBrowser\": true,\n    \"OverrideFirstRunPage\": \"\",\n    \"OverridePostUpdatePage\": \"\",\n";
-    if os.home_url != "" {
-        policies += "    \"Homepage\": {\"URL\": \"" + os.home_url + "\", \"StartPage\": \"homepage\"},\n";
-    }
     policies += "    \"NoDefaultBookmarks\": true,\n";
-    policies += "    \"Bookmarks\": [{\"Title\": \"LevitateOS\", \"URL\": \"https://levitateos.org\", \"Placement\": \"toolbar\"}],\n";
+    // The OS's website is a toolbar bookmark, never a start page: Firefox opens no
+    // page of ours by itself. An OS without a website gets no bookmark.
+    if os.home_url != "" {
+        policies += "    \"Bookmarks\": [{\"Title\": \"" + os.name + "\", \"URL\": \"" + os.home_url + "\", \"Placement\": \"toolbar\"}],\n";
+    }
     policies += "    \"UserMessaging\": {\"ExtensionRecommendations\": false, \"FeatureRecommendations\": false, \"MoreFromMozilla\": false, \"SkipOnboarding\": true}\n";
     policies += "  }\n}\n";
     put(tree, dir + "distribution/policies.json", policies, 0o644);
