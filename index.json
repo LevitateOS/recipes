@@ -1,5 +1,5 @@
 {
-  "commit": "446187863ea14b0cc5da0d6460fb0e47b7f06880",
+  "commit": "7ff4e2b7eab1e53e3e3cfeaa0a93b626175cfd32",
   "recipes": [
     {
       "about": {
@@ -23,7 +23,7 @@
         "license": "proprietary (Google terms; bundles Electron MIT, Chromium and Apache-2.0 parts)",
         "steps": {
           "build": "Puts the application under lib/antigravity without its setuid helper, adds the desktop runtime's data, rewrites the program and its libraries to the carried C library and libraries, and adds a starter, a menu entry and an icon; nothing is compiled.",
-          "download": "Downloads the pinned Antigravity tarball from Google's storage. Google publishes no checksum for it; the digest is of the bytes first downloaded.",
+          "download": "Downloads the pinned Antigravity tarball from Google's storage and checks its SHA-256. Google publishes no checksum; the digest is from our own download on 2026-11-13.",
           "install": "Activates the package in the profile."
         }
       },
@@ -34,9 +34,9 @@
       "description": "Antigravity agent-first desktop application",
       "files": [
         {
-          "bytes": 9744,
+          "bytes": 10156,
           "path": "antigravity.rhai",
-          "sha256": "6816b97ae425e53936a34482eda18ab9aa3c38e9ce97bb604d54fc008250ce0a"
+          "sha256": "30f6d7aa9084b2e8da76ac0198a79ef415e6ef3ff2b73a0c954e98602cc34e35"
         }
       ],
       "functions": [
@@ -88,7 +88,7 @@
         ],
         "license": "GPL-2.0-or-later",
         "steps": {
-          "download": "Takes each pinned package by its SHA-256, from the install medium's cache or the distribution's mirror.",
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
@@ -102,14 +102,14 @@
       "description": "KDE's archive manager",
       "files": [
         {
-          "bytes": 1942,
+          "bytes": 1965,
           "path": "ark.rhai",
-          "sha256": "82fd102d644fbf4c80ffcbc5a17557f9099bb8a171c354d2c65a6108dcac7a12"
+          "sha256": "ff3108af1f3e789771fc89f721c291257cadda0fc929502d196230357133618e"
         },
         {
           "bytes": 1561,
           "path": "ark.pins",
-          "sha256": "b8a76f8bb83344e0732664a6b68e8487004e11e8ae5f97746f3a8afe1f9be285"
+          "sha256": "181669e40daf03318d01b6a321140cc72ae43a01bfb72251c54ff38490c00065"
         }
       ],
       "functions": [],
@@ -137,7 +137,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.18"
+      "version": "2026.12.07"
     },
     {
       "about": {
@@ -152,7 +152,7 @@
         ],
         "license": "MIT AND LGPL-2.1-or-later",
         "steps": {
-          "download": "Takes each pinned package by its SHA-256, from the install medium's cache or the distribution's mirror.",
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
@@ -167,14 +167,14 @@
       "description": "Sound: PipeWire and WirePlumber",
       "files": [
         {
-          "bytes": 3126,
+          "bytes": 3149,
           "path": "audio.rhai",
-          "sha256": "c4834b71ec7e45fb1e14a6ade2ce2b4790f6e03185e7ff734af2cb3560e3d94e"
+          "sha256": "c0c8ef35be35bcf6f4e0e6d1ac8a11d05fd82f8919b3d8d53b9dd7b186d977ce"
         },
         {
-          "bytes": 6118,
+          "bytes": 6288,
           "path": "audio.pins",
-          "sha256": "a0091ea1445f23f0d1ed89430d14aed1212b560a5e9b0fd5eb44eb1e0af4bed9"
+          "sha256": "24068a40887281bb7003f2c7187e4237790e867684a90df7321dbdbd43c59ee9"
         }
       ],
       "functions": [
@@ -204,7 +204,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.18"
+      "version": "2026.12.07"
     },
     {
       "about": {
@@ -277,7 +277,7 @@
         ],
         "license": "GPL-2.0-or-later AND LGPL-2.1-or-later",
         "steps": {
-          "download": "Takes each pinned package by its SHA-256, from the install medium's cache or the distribution's mirror.",
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
@@ -294,14 +294,14 @@
       "description": "Bluetooth",
       "files": [
         {
-          "bytes": 2112,
+          "bytes": 2135,
           "path": "bluetooth.rhai",
-          "sha256": "7d8ce56c86ac5e729ed46786b675a36464f1bfdf6cf4dcc87fcc51c77f0a6f15"
+          "sha256": "eb8ce77091ab2548fa9eb861fc42219e12d8807037c636188b008941e1b0f6d0"
         },
         {
           "bytes": 2301,
           "path": "bluetooth.pins",
-          "sha256": "34d7d5b1fe6162999a5562009ba84fbb62d06192089e53c64946e5c09a34e2dd"
+          "sha256": "50765f435622ed1e2ddfa6bd306b86eeb828fa25e7c0ebe132d724e33c5c7c6d"
         }
       ],
       "functions": [
@@ -331,7 +331,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.18"
+      "version": "2026.12.07"
     },
     {
       "about": {
@@ -536,9 +536,9 @@
       "description": "Full FFmpeg codecs: H.264, HEVC, AAC",
       "files": [
         {
-          "bytes": 9000,
+          "bytes": 9283,
           "path": "codecs.rhai",
-          "sha256": "67ab8f8ce83eac117da57cf7697072424e27b6d9d00ba8457866d6770dbe0c97"
+          "sha256": "a7ef9f31ca566a292540397c4ffaf4faf49397ec5a9ff95c4d930b7f3db2a4b2"
         }
       ],
       "functions": [],
@@ -582,8 +582,8 @@
         "kind": "tool",
         "license": "Apache-2.0",
         "steps": {
-          "download": "Downloads the pinned upstream musl release archive and checks it against the digest GitHub publishes for it.",
-          "install": "Puts the codex command in bin."
+          "download": "Downloads the pinned upstream musl release archive and its licence and notice files, checking every SHA-256.",
+          "install": "Puts the codex command in bin and its licence and notice in share/licenses/codex."
         }
       },
       "build_deps": [],
@@ -591,9 +591,9 @@
       "description": "OpenAI Codex terminal coding agent",
       "files": [
         {
-          "bytes": 2131,
+          "bytes": 2845,
           "path": "codex.rhai",
-          "sha256": "d3b46d71d8429c03ad79c3558f5486b0710589cfbc74786ea80158186f36a183"
+          "sha256": "cf00decbe9939c605d9872fb6614ecee649edbaefd3b89f0fc7a02c2da874e4b"
         }
       ],
       "functions": [],
@@ -604,6 +604,7 @@
         "memory_mib": 2048,
         "network": [
           "github.com:443",
+          "raw.githubusercontent.com:443",
           "release-assets.githubusercontent.com:443"
         ],
         "network_max_bytes": 125829120,
@@ -623,7 +624,7 @@
         "github": "openai/codex",
         "prefix": "rust-v"
       },
-      "version": "0.167.2"
+      "version": "0.167.2-1"
     },
     {
       "about": {
@@ -694,7 +695,7 @@
         ],
         "license": "LGPL-2.1-or-later AND LGPL-3.0-only AND GPL-2.0-or-later AND MIT AND BSD-3-Clause",
         "steps": {
-          "download": "Takes each pinned package by its SHA-256, from the install medium's cache or the distribution's mirror.",
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
@@ -707,14 +708,14 @@
       "description": "Libraries more than one desktop group needs",
       "files": [
         {
-          "bytes": 3951,
+          "bytes": 3974,
           "path": "desktop-libs.rhai",
-          "sha256": "45985d59a0830a78daebcf7771aa2e25eeb6d915cc4f8af72c02bb3afc9d2361"
+          "sha256": "4bf7bcac6f1db31f8e4cda2a47ac40405d6b1f3d6bde98ebc04860c1ec9709f1"
         },
         {
-          "bytes": 161561,
+          "bytes": 157180,
           "path": "desktop-libs.pins",
-          "sha256": "101c9c10f31757fba790017f7112daa4e49a2290f8ef5f3c6f88b65aa054ebdc"
+          "sha256": "8ec2cac309d6eb51ce4bc2672fe1aa2892b470623c3f48571502341c23502978"
         }
       ],
       "functions": [
@@ -745,7 +746,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.18"
+      "version": "2026.12.07"
     },
     {
       "about": {
@@ -774,9 +775,9 @@
           "sha256": "bb863521b0a44e556e4dec94bdfdb5d901a75bc3d22b3314a9ba03dcf6997d4e"
         },
         {
-          "bytes": 23649,
+          "bytes": 30678,
           "path": "desktop-runtime.pins",
-          "sha256": "c3d5f435f5a0dfcd4fa9bf2366dc47d8519becd19259d368b672100a688a6853"
+          "sha256": "8bdc3b96510d71b437871d03262297b046b7e82b871d30d8c2198a4152bbc851"
         }
       ],
       "functions": [
@@ -807,7 +808,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "45.20261118"
+      "version": "45.20261207"
     },
     {
       "about": {
@@ -829,7 +830,7 @@
         ],
         "license": "GPL-2.0-or-later",
         "steps": {
-          "download": "Takes each pinned package by its SHA-256, from the install medium's cache or the distribution's mirror.",
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
@@ -843,14 +844,14 @@
       "description": "KDE's file manager",
       "files": [
         {
-          "bytes": 1932,
+          "bytes": 1955,
           "path": "dolphin.rhai",
-          "sha256": "febc12d2c9e732470a7ac18d11add77a5a56d12fcd10959e44fc334e7b047bb6"
+          "sha256": "3f0aab3046ec6ada3d2f04b11b9394a0073cfae320a9fc3c0f5ca459c0556ca2"
         },
         {
           "bytes": 1312,
           "path": "dolphin.pins",
-          "sha256": "58801648a6769e3d174dc79668f9fe1c56541cbdc2de713a30179ad1df497900"
+          "sha256": "417abb7efcf57fdb8cc4556638a2c282b3646ff739962ff1bd142b358ee7fbdc"
         }
       ],
       "functions": [],
@@ -878,7 +879,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.18"
+      "version": "2026.12.07"
     },
     {
       "about": {
@@ -898,7 +899,7 @@
         ],
         "license": "GPL-2.0-or-later",
         "steps": {
-          "download": "Takes each pinned package by its SHA-256, from the install medium's cache or the distribution's mirror.",
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
@@ -914,14 +915,14 @@
       "description": "KDE's crash handler",
       "files": [
         {
-          "bytes": 2017,
+          "bytes": 2040,
           "path": "drkonqi.rhai",
-          "sha256": "a024ad0e9447f5c9b8c94c2b765585cc97932f0b1ef2146daab7b5c8cf6ad6ec"
+          "sha256": "0cf41dfb9402601fee58bd8f3743b01eefafc5d070ba985986eaf3b77c5002c1"
         },
         {
           "bytes": 3072,
           "path": "drkonqi.pins",
-          "sha256": "d64b1641e8057013a89cb5bfdd37c6410f486928ffad6bc800e04183b083f5cf"
+          "sha256": "292856d56869151acfc641b087e24d438c44a2d68d2fd1ac04f650b936f730a8"
         }
       ],
       "functions": [],
@@ -949,7 +950,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.18"
+      "version": "2026.12.07"
     },
     {
       "about": {
@@ -1081,7 +1082,7 @@
         ],
         "license": "GPL-2.0-or-later",
         "steps": {
-          "download": "Takes each pinned package by its SHA-256, from the install medium's cache or the distribution's mirror.",
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
@@ -1094,14 +1095,14 @@
       "description": "exFAT and NTFS drives",
       "files": [
         {
-          "bytes": 2003,
+          "bytes": 2026,
           "path": "filesystems.rhai",
-          "sha256": "032e5664c50946ea29ee9d56a5d8919a0d3222fe7822e6637333876125710d69"
+          "sha256": "e29b0798421d8b456f3602cc96b6e60436fc717164600b76f1f58e895d448185"
         },
         {
-          "bytes": 1430,
+          "bytes": 1604,
           "path": "filesystems.pins",
-          "sha256": "6229e13a75efc0655199ac4c2da9cdbae21b99c936e4566e4a758758fc31c2c4"
+          "sha256": "58dc129e3226da1e8ad1cc7fb2a9780cf698698cf0b2a4f8ee4672970209968f"
         }
       ],
       "functions": [],
@@ -1129,7 +1130,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.18"
+      "version": "2026.12.07"
     },
     {
       "about": {
@@ -1152,7 +1153,7 @@
         ],
         "license": "MPL-2.0",
         "steps": {
-          "download": "Takes each pinned package by its SHA-256, from the install medium's cache or the distribution's mirror.",
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
@@ -1167,19 +1168,19 @@
       "description": "The Firefox web browser",
       "files": [
         {
-          "bytes": 4451,
+          "bytes": 4543,
           "path": "firefox.rhai",
-          "sha256": "b1fbc769689869316b913459738ada82e84873f5b7c8a959796853c39fc67f98"
+          "sha256": "5b15aee82891d4ba3e4e51a7b7aa60530f25d77e072cb03493596218f98ef1c3"
         },
         {
-          "bytes": 2994,
+          "bytes": 3023,
           "path": "os-facts.rhai",
-          "sha256": "df29a3f420f2269e4dffc4018af4768f02c60af4bd864b48de2c2d5a837029f9"
+          "sha256": "3f2ca0cd533f860e4e785b0ae781fa615cd3827752a9b90b1a89e456c5106ddb"
         },
         {
-          "bytes": 1136,
+          "bytes": 1138,
           "path": "firefox.pins",
-          "sha256": "5f49d237a3b6643d7a48d802d6bb7cd9e7bbd1b6fbe59f342680529062821b4a"
+          "sha256": "558c64cb388a3978ff9b128680c20b7a75ec566370a1a7db61de527fedc5498e"
         }
       ],
       "functions": [
@@ -1209,7 +1210,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.18"
+      "version": "2026.12.07"
     },
     {
       "about": {
@@ -1224,7 +1225,7 @@
         ],
         "license": "GPL-2.0-or-later",
         "steps": {
-          "download": "Takes each pinned package by its SHA-256, from the install medium's cache or the distribution's mirror.",
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
@@ -1239,14 +1240,14 @@
       "description": "The firewalld firewall, with its settings",
       "files": [
         {
-          "bytes": 2616,
+          "bytes": 2639,
           "path": "firewall.rhai",
-          "sha256": "8574d31c116db4a7782ee46241eacf686d8e0553760ee2ac449740dc7d5910f4"
+          "sha256": "7ed5e269f5f782130633d65eabc5e2330e6858d9b580ae0c8b3c8b3d3ffb8f3c"
         },
         {
           "bytes": 5242,
           "path": "firewall.pins",
-          "sha256": "ba4723bf7872107277ad0b104d8a441ad0be62cb1273b39df9723aa155d57266"
+          "sha256": "e0b669e1186e1897f548eed8eb542ad3d96bd46a6fa2c722096f4df486e0292d"
         }
       ],
       "functions": [
@@ -1276,7 +1277,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.18"
+      "version": "2026.12.07"
     },
     {
       "about": {
@@ -1290,7 +1291,7 @@
         ],
         "license": "LGPL-2.1-or-later",
         "steps": {
-          "download": "Takes each pinned package by its SHA-256, from the install medium's cache or the distribution's mirror.",
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
@@ -1304,14 +1305,14 @@
       "description": "Firmware updates through fwupd",
       "files": [
         {
-          "bytes": 2277,
+          "bytes": 2300,
           "path": "firmware-updates.rhai",
-          "sha256": "8aa7764e53a9848da08096855952f6cd6c5e8e9b6d9c54ce28e167c38cbd2c2f"
+          "sha256": "6a00741ca1437a5ee7b21fc643ec9deeb06b0ef1fd1b5e013de689cd75057173"
         },
         {
-          "bytes": 4274,
+          "bytes": 2768,
           "path": "firmware-updates.pins",
-          "sha256": "b7d2b64a8bc5378257621167027f2904a4e88c322878070296b04c4db0e24af4"
+          "sha256": "b98b4a95395a7de05eecda168d2b3036b771b6f99d36ee4313a916d27ae47414"
         }
       ],
       "functions": [],
@@ -1338,7 +1339,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.16"
+      "version": "2026.12.07"
     },
     {
       "about": {
@@ -1353,7 +1354,7 @@
         ],
         "license": "OFL-1.1",
         "steps": {
-          "download": "Takes each pinned package by its SHA-256, from the install medium's cache or the distribution's mirror.",
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
@@ -1368,14 +1369,14 @@
       "description": "Fonts for Chinese, Japanese and Korean",
       "files": [
         {
-          "bytes": 1938,
+          "bytes": 1961,
           "path": "fonts-cjk.rhai",
-          "sha256": "c1428c3b02704575b068892316f9477f3cdc7ab67a308e6e369e91846cf80709"
+          "sha256": "349ced7e0c5cef86feaa204ff5f45593cb4ca07364f673ce93d3079b63f60d52"
         },
         {
           "bytes": 638,
           "path": "fonts-cjk.pins",
-          "sha256": "8a735c9cb8c04f94574a79c6ce3c61c519e85687c3f48ed89c006971a243fe8b"
+          "sha256": "4917b54ed0cf561af8eb6c485e3221696259810da80c97471494b0709c5d3e9a"
         }
       ],
       "functions": [],
@@ -1402,7 +1403,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.18"
+      "version": "2026.12.07"
     },
     {
       "about": {
@@ -1417,7 +1418,7 @@
         ],
         "license": "OFL-1.1",
         "steps": {
-          "download": "Takes each pinned package by its SHA-256, from the install medium's cache or the distribution's mirror.",
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
@@ -1432,14 +1433,14 @@
       "description": "Fonts for documents",
       "files": [
         {
-          "bytes": 2107,
+          "bytes": 2130,
           "path": "fonts-office.rhai",
-          "sha256": "deba771d19d9e5d4edb1938dbc68cd5204d121ce66a7d0972d85458250a2e0f8"
+          "sha256": "e0261ded79a349e5ddac702161faa2e7d3c81d8e29cc3d25e3037f347375b974"
         },
         {
           "bytes": 1364,
           "path": "fonts-office.pins",
-          "sha256": "c20fd30e6f5b3bc5f2b5895871f9ed4f56eb0bb109bf05b3e0e88ec0de592df7"
+          "sha256": "e15fc383849cf3ad29e787bdd812e489d7063c70293525de9564ef6259f6fbb3"
         }
       ],
       "functions": [],
@@ -1466,7 +1467,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.18"
+      "version": "2026.12.07"
     },
     {
       "about": {
@@ -1481,7 +1482,7 @@
         ],
         "license": "OFL-1.1",
         "steps": {
-          "download": "Takes each pinned package by its SHA-256, from the install medium's cache or the distribution's mirror.",
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
@@ -1496,14 +1497,14 @@
       "description": "The Noto fonts the desktop uses",
       "files": [
         {
-          "bytes": 2007,
+          "bytes": 2030,
           "path": "fonts.rhai",
-          "sha256": "09589fafa3c0bd0650a7b8ab40fb20f9945da0d9c9a07488fa6ff088af8afbda"
+          "sha256": "32c4a352d3d68116809b60bf7c47da19c136d78bffd2f243f2561e8985ec28c9"
         },
         {
           "bytes": 1729,
           "path": "fonts.pins",
-          "sha256": "c9108b5db4178d979686d635ec7f368c6f8f450ae8b9038cd11aab4853c1e3c9"
+          "sha256": "4b868934e8e9a9398500d04f7ad80e676b1b273bc6280383cfd42a77398c9bef"
         }
       ],
       "functions": [],
@@ -1530,7 +1531,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.18"
+      "version": "2026.12.07"
     },
     {
       "about": {
@@ -1718,7 +1719,7 @@
         ],
         "license": "MIT AND BSD-3-Clause",
         "steps": {
-          "download": "Takes each pinned package by its SHA-256, from the install medium's cache or the distribution's mirror.",
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
@@ -1733,14 +1734,14 @@
       "description": "Mesa's OpenGL, Vulkan and video decoding drivers",
       "files": [
         {
-          "bytes": 2171,
+          "bytes": 2194,
           "path": "graphics-drivers.rhai",
-          "sha256": "0ceb8a0eecaff44cf205ccf8001fc1c5315017cdb0595596a4092cdbf28b727f"
+          "sha256": "883441bc971081e098231ac88a5f21d63edd82e05a23eb7f42e2652bc1607882"
         },
         {
-          "bytes": 2371,
+          "bytes": 2372,
           "path": "graphics-drivers.pins",
-          "sha256": "7995e654e66acb16f5a3b4e533a5563efa70c35619559372d1a9cde0b5e73681"
+          "sha256": "53c775b45bd380d5d346520088ca6239a837a7d7e8112cb767f2d7285724409e"
         }
       ],
       "functions": [],
@@ -1768,7 +1769,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.18"
+      "version": "2026.12.07"
     },
     {
       "about": {
@@ -1788,9 +1789,9 @@
       "description": "C++ frontend and headers for the GCC 14 build image",
       "files": [
         {
-          "bytes": 5178,
+          "bytes": 5292,
           "path": "gxx.rhai",
-          "sha256": "d14d357b5140ece108ab76ee54ce344c14b637061e7959f3570061dc4a1b1d90"
+          "sha256": "bf604307a83be72ae5c8e2380abe667c8be2d71c79d434f31fa070c8baabc1bc"
         }
       ],
       "functions": [
@@ -1901,7 +1902,7 @@
         ],
         "license": "GPL-2.0-or-later",
         "steps": {
-          "download": "Takes each pinned package by its SHA-256, from the install medium's cache or the distribution's mirror.",
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
@@ -1915,14 +1916,14 @@
       "description": "KDE's calculator",
       "files": [
         {
-          "bytes": 1895,
+          "bytes": 1918,
           "path": "kcalc.rhai",
-          "sha256": "860cf5f0137f0fc720c28becf92f78e49462ddf4ae5d133574a1646cc2a8ff61"
+          "sha256": "2fb4da862b9c5d780b97bfa0ae4ff30fd94ab6adac4aa9c74cfe94ef88b6cb90"
         },
         {
           "bytes": 602,
           "path": "kcalc.pins",
-          "sha256": "b9ea92c47562fbabe5dbc82e2f09f1b9dc43c04956dde8baab60dd28ef802a61"
+          "sha256": "22a4a6dd14e4f88748aa53105504810b901e7583a8f689aec4bf243791ab0b79"
         }
       ],
       "functions": [],
@@ -1950,7 +1951,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.18"
+      "version": "2026.12.07"
     },
     {
       "about": {
@@ -1972,7 +1973,7 @@
         ],
         "license": "GPL-2.0-or-later",
         "steps": {
-          "download": "Takes each pinned package by its SHA-256, from the install medium's cache or the distribution's mirror.",
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
@@ -1986,9 +1987,9 @@
       "description": "KDE's terminal",
       "files": [
         {
-          "bytes": 2903,
+          "bytes": 2926,
           "path": "konsole.rhai",
-          "sha256": "d52762bf31a3cab374da929f7444ec8bd5724b4c263b75eded6b784fc969616c"
+          "sha256": "c4b205c702bf2ab0095da998d6d16ff28612d0cdc1e58227b17eb459d8e3a181"
         },
         {
           "bytes": 11199,
@@ -1996,14 +1997,14 @@
           "sha256": "2d9c598eba58d1609f228b59d53ca927100a1c5d8f8ff859736c9727a4b6f54d"
         },
         {
-          "bytes": 2994,
+          "bytes": 3023,
           "path": "os-facts.rhai",
-          "sha256": "df29a3f420f2269e4dffc4018af4768f02c60af4bd864b48de2c2d5a837029f9"
+          "sha256": "3f2ca0cd533f860e4e785b0ae781fa615cd3827752a9b90b1a89e456c5106ddb"
         },
         {
           "bytes": 1556,
           "path": "konsole.pins",
-          "sha256": "75d8e05d72832af468274e2e63db1f0d02e391f85fc669aee9b364aba2bce373"
+          "sha256": "67d37e6eb0b16b4f054dfd5347c0f877349fbdb3e30f18e0f4b4ac624745ed24"
         }
       ],
       "functions": [
@@ -2033,7 +2034,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.18"
+      "version": "2026.12.07"
     },
     {
       "about": {
@@ -2055,7 +2056,7 @@
         ],
         "license": "LGPL-2.0-or-later",
         "steps": {
-          "download": "Takes each pinned package by its SHA-256, from the install medium's cache or the distribution's mirror.",
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
@@ -2069,14 +2070,14 @@
       "description": "KDE's text editor",
       "files": [
         {
-          "bytes": 1935,
+          "bytes": 1958,
           "path": "kwrite.rhai",
-          "sha256": "cc51141aae11cf948a73f90e788779b969a0596e8f43e398df5b4442ebe7a7b3"
+          "sha256": "b0bc34b8bbaca24ffe84e2b8ed83f804c1f76d9ad16bb7f5a23aeda639bc58dc"
         },
         {
           "bytes": 645,
           "path": "kwrite.pins",
-          "sha256": "59209852cc1239f3a1685b2c4cfa62380638c535c7d00b42155f6811942e6d6e"
+          "sha256": "cf682545819bf30efeb1bdd389ffc873c169baad074e48ba2fded223868eda71"
         }
       ],
       "functions": [],
@@ -2104,7 +2105,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.18"
+      "version": "2026.12.07"
     },
     {
       "about": {
@@ -2118,7 +2119,7 @@
         "license": "LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND MPL-2.0",
         "steps": {
           "build": "Unpacks the packages natively into one system tree, without running their scripts, keeping only the 32-bit libraries of the i686 packages.",
-          "download": "Takes each pinned package by its SHA-256, from the install medium's cache or the distribution's mirror.",
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
           "install": "Writes the system tree into the system root, with a receipt."
         },
         "systems": [
@@ -2132,14 +2133,14 @@
       "description": "32-bit libraries for 32-bit programs and Steam",
       "files": [
         {
-          "bytes": 9339,
+          "bytes": 9362,
           "path": "lib32.rhai",
-          "sha256": "a6ba8f78c0db00dff0dbd38bde122fdf0b169073a222680dd912eef719c07ab8"
+          "sha256": "13f8b3c53ce324c540f9c472b5854efcc32fd9d3a38edf889f50f5af7fa43b5c"
         },
         {
-          "bytes": 35692,
+          "bytes": 35739,
           "path": "lib32.pins",
-          "sha256": "5ed0ce8f81c47d2590b65db95c22d1bf1dc44bc43d2a382550ff2d7852b41020"
+          "sha256": "383c52efe2b26dd685dd62108d5ebc30a206a3a2af19a052a14da239e78cd536"
         }
       ],
       "functions": [
@@ -2169,7 +2170,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.18"
+      "version": "2026.12.07"
     },
     {
       "about": {
@@ -2200,9 +2201,9 @@
       "description": "reclogin, the login screen",
       "files": [
         {
-          "bytes": 8141,
+          "bytes": 8491,
           "path": "login-screen.rhai",
-          "sha256": "9ec63d5f453886fdde33fa20d685db54dae085c023891e964e1f7360260318d7"
+          "sha256": "44e525b76b58a68955b827fae8110d55ebf772a641d13032118bc81082540cfd"
         }
       ],
       "functions": [
@@ -2233,7 +2234,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.16"
+      "version": "2026.12.09"
     },
     {
       "about": {
@@ -2255,7 +2256,7 @@
         ],
         "license": "GPL-2.0-or-later",
         "steps": {
-          "download": "Takes each pinned package by its SHA-256, from the install medium's cache or the distribution's mirror.",
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
@@ -2269,14 +2270,14 @@
       "description": "LXQt's image viewer",
       "files": [
         {
-          "bytes": 1928,
+          "bytes": 1951,
           "path": "lximage-qt.rhai",
-          "sha256": "99fff26163ad2811094df9cb69df66de9546a91ebf009091bfc08c5ec9636d0c"
+          "sha256": "41f4c6c7bc1d43b857abc0961a50d609332c4cb8245baab99d5a876a944bbb9d"
         },
         {
           "bytes": 346,
           "path": "lximage-qt.pins",
-          "sha256": "27da7d50ce23e6596d5f6a63eb1b3774705cc8ef06e5f7ac88e9106756b140a0"
+          "sha256": "18241a1df4718f46fc291820c49d6cbf84263ba0ee6a7ae8bb420f04af2c3e81"
         }
       ],
       "functions": [],
@@ -2303,7 +2304,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.16"
+      "version": "2026.12.07"
     },
     {
       "about": {
@@ -2325,7 +2326,7 @@
         ],
         "license": "GPL-2.0-or-later",
         "steps": {
-          "download": "Takes each pinned package by its SHA-256, from the install medium's cache or the distribution's mirror.",
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
@@ -2339,14 +2340,14 @@
       "description": "LXQt's archive manager",
       "files": [
         {
-          "bytes": 2018,
+          "bytes": 2041,
           "path": "lxqt-archiver.rhai",
-          "sha256": "b57f766fc9a34cf02a3c78b5320b13550fd68ac2e979164fa1ff93adbf545998"
+          "sha256": "83aefc4df755bd1f49d6dfb8870154e9f8cf9c939b662bc2ae7c761884efa189"
         },
         {
           "bytes": 683,
           "path": "lxqt-archiver.pins",
-          "sha256": "c74c76f7ac3314570bd58692bb5a0fbc4b9aef3d2bb93773af2f17b66c61ee99"
+          "sha256": "2002598975b7dfac6552956209212c5e441f7d02a37fffc7328b7c6374e0a763"
         }
       ],
       "functions": [],
@@ -2373,7 +2374,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.16"
+      "version": "2026.12.07"
     },
     {
       "about": {
@@ -2387,7 +2388,7 @@
         ],
         "license": "LGPL-2.1-or-later AND GPL-2.0-or-later AND GPL-3.0-or-later",
         "steps": {
-          "download": "Takes each pinned package by its SHA-256, from the install medium's cache or the distribution's mirror.",
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
@@ -2405,9 +2406,9 @@
       "description": "The LXQt desktop on X11",
       "files": [
         {
-          "bytes": 8528,
+          "bytes": 8551,
           "path": "lxqt.rhai",
-          "sha256": "5e70cc149a052d0b2433051916345526bea46b82082fd8832c70ebb6f7b9a9f8"
+          "sha256": "d8cc1d09c9718ab1f24afdbf4ad1bf1d99916550d3f5a4cca06f84726a86e9f5"
         },
         {
           "bytes": 11199,
@@ -2415,14 +2416,14 @@
           "sha256": "2d9c598eba58d1609f228b59d53ca927100a1c5d8f8ff859736c9727a4b6f54d"
         },
         {
-          "bytes": 2994,
+          "bytes": 3023,
           "path": "os-facts.rhai",
-          "sha256": "df29a3f420f2269e4dffc4018af4768f02c60af4bd864b48de2c2d5a837029f9"
+          "sha256": "3f2ca0cd533f860e4e785b0ae781fa615cd3827752a9b90b1a89e456c5106ddb"
         },
         {
-          "bytes": 22975,
+          "bytes": 23490,
           "path": "lxqt.pins",
-          "sha256": "92c2ce03194088aefc20a408f820be44dce182f3279a6332e28e89484292599d"
+          "sha256": "0b0f40701fa489b007fc1ed44822ffec5681da6043259a06aca40e817d8e6d10"
         }
       ],
       "functions": [
@@ -2451,7 +2452,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.16"
+      "version": "2026.12.07"
     },
     {
       "about": {
@@ -2466,7 +2467,7 @@
         ],
         "license": "GPL-2.0-or-later AND BSD-3-Clause",
         "steps": {
-          "download": "Takes each pinned package by its SHA-256, from the install medium's cache or the distribution's mirror.",
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
@@ -2479,14 +2480,14 @@
       "description": "Manual pages",
       "files": [
         {
-          "bytes": 2645,
+          "bytes": 2668,
           "path": "manuals.rhai",
-          "sha256": "3b86321b3d991ff008bf16e8c730f994168fef07d0bf7da70d41ff8ff67f364c"
+          "sha256": "2e0647d73ca062ddf7e5d79064f3bdca907923e79c5afc8781f8a0a58abcbee2"
         },
         {
           "bytes": 1325,
           "path": "manuals.pins",
-          "sha256": "e006e4c350e6892ab6736b1672bca1aaab6c948ff6614b0488d29026c6fc4ad5"
+          "sha256": "a1cd396ba9432e7765f2aa3c8429bb5a01320d0af9cca577a47a1d7456e555a5"
         }
       ],
       "functions": [
@@ -2515,7 +2516,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.18"
+      "version": "2026.12.07"
     },
     {
       "about": {
@@ -2595,7 +2596,7 @@
         ],
         "license": "GPL-2.0-or-later",
         "steps": {
-          "download": "Takes each pinned package by its SHA-256, from the install medium's cache or the distribution's mirror.",
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
@@ -2610,14 +2611,14 @@
       "description": "A text editor",
       "files": [
         {
-          "bytes": 1910,
+          "bytes": 1933,
           "path": "mousepad.rhai",
-          "sha256": "3994e430952f38b9ecb53156fe265c7bc0d4f40fffc66131c7ffc4a54bdca96b"
+          "sha256": "0f87d39cef5c84d963764277c8d633b9fc9bf2c545521ec7155de2c549a66450"
         },
         {
           "bytes": 2238,
           "path": "mousepad.pins",
-          "sha256": "19450bfa64debbdd007e3117795e7361232608e84f440f81cc4a5ed05564f8b8"
+          "sha256": "701c7682459d87df20c7b497a6cb542c896f7c1a54391d532c7fdbe51e489a71"
         }
       ],
       "functions": [],
@@ -2644,7 +2645,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.16"
+      "version": "2026.12.07"
     },
     {
       "about": {
@@ -2713,7 +2714,7 @@
         ],
         "license": "GPL-2.0-or-later AND LGPL-2.1-or-later",
         "steps": {
-          "download": "Takes each pinned package by its SHA-256, from the install medium's cache or the distribution's mirror.",
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
@@ -2729,14 +2730,14 @@
       "description": "Network settings in the desktop, with OpenVPN",
       "files": [
         {
-          "bytes": 2161,
+          "bytes": 2184,
           "path": "network-ui.rhai",
-          "sha256": "9a4e6f3089897365f00c287ac068b096652e3ec16b16bf9bfef757ec1e3ebab6"
+          "sha256": "1df6cb88b49ccfcdbc82f20a00122b2cba607420c31a98167029055378dc84b0"
         },
         {
-          "bytes": 4522,
+          "bytes": 4100,
           "path": "network-ui.pins",
-          "sha256": "ed1bd5249faf3e379fece753e63d8920411a23bc66be24a53b0e6f36e96bfe31"
+          "sha256": "7f67da6aaaa4cd0a358b6f4169a72417f27546b347a97851e0037360247b381e"
         }
       ],
       "functions": [],
@@ -2764,7 +2765,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.18"
+      "version": "2026.12.07"
     },
     {
       "about": {
@@ -2779,7 +2780,7 @@
         ],
         "license": "GPL-2.0-or-later AND LGPL-2.1-or-later AND BSD-3-Clause",
         "steps": {
-          "download": "Takes each pinned package by its SHA-256, from the install medium's cache or the distribution's mirror.",
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
@@ -2794,14 +2795,14 @@
       "description": "NetworkManager, with WiFi",
       "files": [
         {
-          "bytes": 2970,
+          "bytes": 2993,
           "path": "network.rhai",
-          "sha256": "7ad5ad4ad759d2fa52adb0184f162eb3ef4b5d3333c41295762035af42f4edb2"
+          "sha256": "ca5bef100ef1f5584f5b87b75286fe65f0c0d85ed290094e5903771ac8ced17a"
         },
         {
-          "bytes": 4035,
+          "bytes": 4238,
           "path": "network.pins",
-          "sha256": "77a3b6365a24d044a7cc6d6d15b3debcb62b446d844cccdec8828e8319df45e2"
+          "sha256": "8312be39e5c422bfff69d5b2c7f4ad60c9ed302e31129acada70db1b2c961709"
         }
       ],
       "functions": [
@@ -2832,7 +2833,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.18"
+      "version": "2026.12.07"
     },
     {
       "about": {
@@ -2905,8 +2906,8 @@
         ],
         "license": "MIT",
         "steps": {
-          "download": "Downloads the pinned upstream release archive and checks it against the digest GitHub publishes for it.",
-          "install": "Puts the opencode command in bin."
+          "download": "Downloads the pinned upstream release archive and its licence file, checking every SHA-256.",
+          "install": "Puts the opencode command in bin and its licence in share/licenses/opencode."
         }
       },
       "build_deps": [],
@@ -2914,9 +2915,9 @@
       "description": "opencode terminal coding agent",
       "files": [
         {
-          "bytes": 2713,
+          "bytes": 3105,
           "path": "opencode.rhai",
-          "sha256": "012a9b679d5d28fe38ab625af0cd9c1424ddb9cd9e5ef85b3b553015705884b1"
+          "sha256": "504facd6e4fcf898e3095052873df70c79d0863d1cc7db4d8d014bc87a9496e6"
         }
       ],
       "functions": [],
@@ -2927,6 +2928,7 @@
         "memory_mib": 2048,
         "network": [
           "github.com:443",
+          "raw.githubusercontent.com:443",
           "release-assets.githubusercontent.com:443"
         ],
         "network_max_bytes": 83886080,
@@ -2946,7 +2948,7 @@
         "github": "anomalyco/opencode",
         "prefix": "v"
       },
-      "version": "1.19.5"
+      "version": "1.19.5-1"
     },
     {
       "about": {
@@ -2968,7 +2970,7 @@
         ],
         "license": "GPL-2.0-or-later",
         "steps": {
-          "download": "Takes each pinned package by its SHA-256, from the install medium's cache or the distribution's mirror.",
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
@@ -2982,14 +2984,14 @@
       "description": "Sound volume and device settings",
       "files": [
         {
-          "bytes": 2015,
+          "bytes": 2038,
           "path": "pavucontrol-qt.rhai",
-          "sha256": "431dadc19136a08b678616be1577e3e0c762812cd0914a4556226437a7403bbe"
+          "sha256": "e8e6331b0636d3c5a9c501e688a988719f426a9f3f143b344962776766d61735"
         },
         {
-          "bytes": 566,
+          "bytes": 567,
           "path": "pavucontrol-qt.pins",
-          "sha256": "be839c5248cc1d33d1403c5546edff1cdb4ab1fabc86a47d5f1e55825a0e63ac"
+          "sha256": "a489469c961213b9c9a48e7e883276236f4b5e1e9d0b9c022aca92625ffd01b1"
         }
       ],
       "functions": [],
@@ -3016,7 +3018,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.16"
+      "version": "2026.12.07"
     },
     {
       "about": {
@@ -3038,7 +3040,7 @@
         ],
         "license": "GPL-2.0-or-later",
         "steps": {
-          "download": "Takes each pinned package by its SHA-256, from the install medium's cache or the distribution's mirror.",
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
@@ -3052,9 +3054,9 @@
       "description": "LXQt's file manager and desktop",
       "files": [
         {
-          "bytes": 3402,
+          "bytes": 3425,
           "path": "pcmanfm-qt.rhai",
-          "sha256": "844c30cf1d01d5565217c699352bb570808a80a79931179621f9b0c7ae718c43"
+          "sha256": "9c196325f12086475e301579f47895cc4a6539bf0d118c04c866dee0d518230a"
         },
         {
           "bytes": 11199,
@@ -3062,14 +3064,14 @@
           "sha256": "2d9c598eba58d1609f228b59d53ca927100a1c5d8f8ff859736c9727a4b6f54d"
         },
         {
-          "bytes": 2994,
+          "bytes": 3023,
           "path": "os-facts.rhai",
-          "sha256": "df29a3f420f2269e4dffc4018af4768f02c60af4bd864b48de2c2d5a837029f9"
+          "sha256": "3f2ca0cd533f860e4e785b0ae781fa615cd3827752a9b90b1a89e456c5106ddb"
         },
         {
           "bytes": 346,
           "path": "pcmanfm-qt.pins",
-          "sha256": "d68e7d29dafbde20b5e1c428a6f50a64f93c0edfede12007c5bff6c4311f57d4"
+          "sha256": "6c292e012199fbe83dae571b32fdaffb4197b17575fce4e680938fd3e7a7c061"
         }
       ],
       "functions": [
@@ -3098,7 +3100,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.16"
+      "version": "2026.12.07"
     },
     {
       "about": {
@@ -3119,8 +3121,8 @@
         "license": "MIT",
         "steps": {
           "build": "Writes the launcher bin/pi; nothing is compiled.",
-          "download": "Downloads the pinned upstream release archive and checks it against the digest in upstream's SHA256SUMS.",
-          "install": "Puts the program and its support files under lib/pi and the launcher in bin."
+          "download": "Downloads the pinned upstream release archive and its licence file, checking the archive against upstream's SHA256SUMS and every SHA-256.",
+          "install": "Puts the program and its support files under lib/pi, the launcher in bin and the licence in share/licenses/pi."
         }
       },
       "build_deps": [],
@@ -3128,9 +3130,9 @@
       "description": "pi terminal coding agent",
       "files": [
         {
-          "bytes": 2948,
+          "bytes": 3420,
           "path": "pi.rhai",
-          "sha256": "fd4cf12c92e56f4957fa62253a2cbcd522f397b361c010c931cdbc35378b4cbe"
+          "sha256": "67a005825b7c515c9f0ec00a484740a2e68b6c263466b361f99f8cffc6ffe24d"
         }
       ],
       "functions": [
@@ -3143,6 +3145,7 @@
         "memory_mib": 2048,
         "network": [
           "github.com:443",
+          "raw.githubusercontent.com:443",
           "release-assets.githubusercontent.com:443"
         ],
         "network_max_bytes": 62914560,
@@ -3163,7 +3166,7 @@
         "github": "earendil-works/pi",
         "prefix": "v"
       },
-      "version": "1.5.2"
+      "version": "1.5.2-1"
     },
     {
       "about": {
@@ -3185,7 +3188,7 @@
         ],
         "license": "GPL-2.0-or-later",
         "steps": {
-          "download": "Takes each pinned package by its SHA-256, from the install medium's cache or the distribution's mirror.",
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
@@ -3199,14 +3202,14 @@
       "description": "KDE's system monitor",
       "files": [
         {
-          "bytes": 2082,
+          "bytes": 2105,
           "path": "plasma-systemmonitor.rhai",
-          "sha256": "f429be687279251a4aad57650210ce4b80a2a69fcaf56df97c207f098463323e"
+          "sha256": "60c78ce739a3225d3ddc99106e0342be718887bc78c2d26a62befc6cd1e0d180"
         },
         {
           "bytes": 623,
           "path": "plasma-systemmonitor.pins",
-          "sha256": "a7c6e893ed15315a0855b18ecc80d67d875144c3092add4f43ca7f659faba61f"
+          "sha256": "385c3f7824348e15d5c437cbb347151e0a21b7528ee0649b5a6c216b6027af82"
         }
       ],
       "functions": [],
@@ -3234,7 +3237,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.18"
+      "version": "2026.12.07"
     },
     {
       "about": {
@@ -3248,7 +3251,7 @@
         ],
         "license": "GPL-2.0-or-later AND LGPL-2.1-or-later AND GPL-3.0-or-later",
         "steps": {
-          "download": "Takes each pinned package by its SHA-256, from the install medium's cache or the distribution's mirror.",
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
@@ -3265,9 +3268,9 @@
       "description": "The KDE Plasma desktop on Wayland",
       "files": [
         {
-          "bytes": 11562,
+          "bytes": 11585,
           "path": "plasma.rhai",
-          "sha256": "345d24558893fc93d6a1874f4f796ad28d6da3a1485f7197ae58903e05ac29ba"
+          "sha256": "9f7ba1b0d2e43ee61de354f63a9613317ddbd19e0db8cc28772531fdea17a1c8"
         },
         {
           "bytes": 11199,
@@ -3275,14 +3278,14 @@
           "sha256": "2d9c598eba58d1609f228b59d53ca927100a1c5d8f8ff859736c9727a4b6f54d"
         },
         {
-          "bytes": 2994,
+          "bytes": 3023,
           "path": "os-facts.rhai",
-          "sha256": "df29a3f420f2269e4dffc4018af4768f02c60af4bd864b48de2c2d5a837029f9"
+          "sha256": "3f2ca0cd533f860e4e785b0ae781fa615cd3827752a9b90b1a89e456c5106ddb"
         },
         {
-          "bytes": 48123,
+          "bytes": 50088,
           "path": "plasma.pins",
-          "sha256": "641512f3376d01b2b7668c9c6b976306f71e1cfe578c82079022971600facbac"
+          "sha256": "d7b0635505f3c3aa0dab284f4b9d65f0fcfba9a38c46509f2de02d30a672be01"
         }
       ],
       "functions": [
@@ -3312,7 +3315,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.18"
+      "version": "2026.12.07"
     },
     {
       "about": {
@@ -3330,7 +3333,7 @@
         ],
         "license": "GPL-2.0-or-later",
         "steps": {
-          "download": "Takes each pinned package by its SHA-256, from the install medium's cache or the distribution's mirror.",
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
@@ -3346,14 +3349,14 @@
       "description": "Plasma's printer settings",
       "files": [
         {
-          "bytes": 2074,
+          "bytes": 2097,
           "path": "print-manager.rhai",
-          "sha256": "d9bd42bb76c6d08fcee0b97622275dc63a9995a817f663c3c661674d3e553127"
+          "sha256": "054cdc821161d950a938d3cb92ade918b0445b27ba074cc72ba4828adf30e038"
         },
         {
           "bytes": 1412,
           "path": "print-manager.pins",
-          "sha256": "d34bcbd00ab0037410cea357acd9b7c56de46a70721af9a4ff978fdbe63cc733"
+          "sha256": "13c3e09bd25b8710d289db2362b0e2961eacaa7b6c5d22b845d2cd1e88309652"
         }
       ],
       "functions": [],
@@ -3381,7 +3384,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.18"
+      "version": "2026.12.07"
     },
     {
       "about": {
@@ -3396,7 +3399,7 @@
         ],
         "license": "Apache-2.0 WITH LLVM-exception AND GPL-2.0-or-later AND LGPL-2.1-or-later",
         "steps": {
-          "download": "Takes each pinned package by its SHA-256, from the install medium's cache or the distribution's mirror.",
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
@@ -3411,14 +3414,14 @@
       "description": "Printing: CUPS with driverless printers",
       "files": [
         {
-          "bytes": 4852,
+          "bytes": 4875,
           "path": "printing.rhai",
-          "sha256": "bbf2d9c070a0d647342f34e72eb6cdf1c7073a7bbd3aa2e04ead9fb0e3af0292"
+          "sha256": "320abab0a9f439c80ff6794d680926abd62587d6be19d17a77a9807bc47f927c"
         },
         {
-          "bytes": 15895,
+          "bytes": 15929,
           "path": "printing.pins",
-          "sha256": "232b0fc64ea322363cbeffb98008edf71b7259dbc83e0a03195be8ee920cfee2"
+          "sha256": "71ae067224ff8b49cda2a096e0fb4759c11bf3cdcd189f3036f0d55ea0fe7d4a"
         }
       ],
       "functions": [
@@ -3448,7 +3451,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.18"
+      "version": "2026.12.07"
     },
     {
       "about": {
@@ -3523,7 +3526,7 @@
         ],
         "license": "GPL-2.0-or-later",
         "steps": {
-          "download": "Takes each pinned package by its SHA-256, from the install medium's cache or the distribution's mirror.",
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
@@ -3537,14 +3540,14 @@
       "description": "A calculator",
       "files": [
         {
-          "bytes": 1943,
+          "bytes": 1966,
           "path": "qalculate-qt.rhai",
-          "sha256": "9974db9f8f0dba8edd82b8a10049e71ab1a2ae18914d068782f6d4413603ee46"
+          "sha256": "f11d922ada212b17189fd6e918dbf064b72b2dd8fb4a16c0d81536ef8d4c9b7b"
         },
         {
-          "bytes": 1372,
+          "bytes": 1546,
           "path": "qalculate-qt.pins",
-          "sha256": "7e1e872fe403913c07f9712d1d5654061fcc7eead389fdc79a38af1c20c1411a"
+          "sha256": "8fbf50ddc22eb35b6e1a50ac50f6ef1a605f5d2e5ea49ea41bba2559f3672426"
         }
       ],
       "functions": [],
@@ -3571,7 +3574,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.16"
+      "version": "2026.12.07"
     },
     {
       "about": {
@@ -3593,7 +3596,7 @@
         ],
         "license": "GPL-2.0-or-later",
         "steps": {
-          "download": "Takes each pinned package by its SHA-256, from the install medium's cache or the distribution's mirror.",
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
@@ -3607,14 +3610,14 @@
       "description": "A process viewer",
       "files": [
         {
-          "bytes": 1874,
+          "bytes": 1897,
           "path": "qps.rhai",
-          "sha256": "d9be6b66002a744aea090b021d644ac6090cd2c9a80a42d2087aa54b36a702ee"
+          "sha256": "17e2aaff949f2c87f70da9012e8c50c15e6a4a450a2ec0e43e13b5edfdbc6b80"
         },
         {
           "bytes": 326,
           "path": "qps.pins",
-          "sha256": "ac28883b33bfc335eaa95d134ed2e4afd33b174575a1dbf727da04da078c4727"
+          "sha256": "5e5bac82048374bad9d452f1870819d0b2063ce6db3e9c9670316d359f0921c8"
         }
       ],
       "functions": [],
@@ -3641,7 +3644,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.16"
+      "version": "2026.12.07"
     },
     {
       "about": {
@@ -3663,7 +3666,7 @@
         ],
         "license": "GPL-2.0-or-later",
         "steps": {
-          "download": "Takes each pinned package by its SHA-256, from the install medium's cache or the distribution's mirror.",
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
@@ -3677,9 +3680,9 @@
       "description": "LXQt's terminal",
       "files": [
         {
-          "bytes": 2725,
+          "bytes": 2748,
           "path": "qterminal.rhai",
-          "sha256": "2e64fb604636fbab3cf3fc64d884b3eee995a65fdf67f86a44d57e5f15eee801"
+          "sha256": "b0008ad77b0d5ddda331d4e72ad3581b8fa6300e0effa0598ce3456a2f6f9c8b"
         },
         {
           "bytes": 11199,
@@ -3687,14 +3690,14 @@
           "sha256": "2d9c598eba58d1609f228b59d53ca927100a1c5d8f8ff859736c9727a4b6f54d"
         },
         {
-          "bytes": 2994,
+          "bytes": 3023,
           "path": "os-facts.rhai",
-          "sha256": "df29a3f420f2269e4dffc4018af4768f02c60af4bd864b48de2c2d5a837029f9"
+          "sha256": "3f2ca0cd533f860e4e785b0ae781fa615cd3827752a9b90b1a89e456c5106ddb"
         },
         {
           "bytes": 533,
           "path": "qterminal.pins",
-          "sha256": "e10343a741c77b8acea842ae824ddfb8e21b9d2af41bc8eabc655ed184f5323a"
+          "sha256": "8ee2688f18f29509aeb20d9ca6817f0b5df0b519478b75e51663952286aaef4f"
         }
       ],
       "functions": [
@@ -3723,7 +3726,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.16"
+      "version": "2026.12.07"
     },
     {
       "about": {
@@ -3798,7 +3801,7 @@
         "license": "MIT OR Apache-2.0",
         "steps": {
           "download": "Downloads the pinned prebuilt archive for this system's C library and checks its SHA-256.",
-          "install": "Unpacks it, keeps the two apps' programs, menu entries and icons and Recipe's polkit action (not the Recab app or the Updater, which the installer places), and writes them into the system root with a receipt."
+          "install": "Unpacks it, keeps the two apps' programs, menu entries and icons, Recipe's polkit action, and the apps' licence and Qt notice (not the Recab app or the Updater, which the installer places), and writes them into the system root with a receipt."
         },
         "systems": [
           "levitateos",
@@ -3812,9 +3815,9 @@
       "description": "Recipe and Recdirstat, LevitateOS's desktop apps",
       "files": [
         {
-          "bytes": 5408,
+          "bytes": 6432,
           "path": "rec-apps.rhai",
-          "sha256": "3c2859159377f11ce0aa5eb972bf6c7a0ea3384f903e884d2a708cdb35125c95"
+          "sha256": "4324ace620cff917f6f533b54b32b91470f09087efedf975308a8318d87fd885"
         }
       ],
       "functions": [],
@@ -3842,7 +3845,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.17"
+      "version": "2026.12.07"
     },
     {
       "about": {
@@ -3914,7 +3917,7 @@
         ],
         "license": "LGPL-2.1-or-later AND GPL-2.0-or-later AND GPL-3.0-or-later",
         "steps": {
-          "download": "Takes each pinned package by its SHA-256, from the install medium's cache or the distribution's mirror.",
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
@@ -3931,14 +3934,14 @@
       "description": "The Orca screen reader, with speech",
       "files": [
         {
-          "bytes": 2784,
+          "bytes": 2807,
           "path": "screen-reader.rhai",
-          "sha256": "4a0f0c3f45d9e976187244fac912cf28e1395b80607950d40618f73e757814c5"
+          "sha256": "50863cdc85df02ad2f1398e68362db60c9d4a4b0acfffab16e6fd2c4c92c9add"
         },
         {
-          "bytes": 10361,
+          "bytes": 10568,
           "path": "screen-reader.pins",
-          "sha256": "29341ed1450485b22858d2e6bd4282bbac7eb4d10b20c18b16cc755f0838a6c1"
+          "sha256": "342ed8a4e32a0b8dc3ed63846f118d8d4aedd62b45bfd2a82b2aa149d387a15a"
         }
       ],
       "functions": [
@@ -3968,7 +3971,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.18"
+      "version": "2026.12.07"
     },
     {
       "about": {
@@ -3990,7 +3993,7 @@
         ],
         "license": "GPL-2.0-or-later",
         "steps": {
-          "download": "Takes each pinned package by its SHA-256, from the install medium's cache or the distribution's mirror.",
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
@@ -4004,14 +4007,14 @@
       "description": "A screenshot tool",
       "files": [
         {
-          "bytes": 1944,
+          "bytes": 1967,
           "path": "screengrab.rhai",
-          "sha256": "6c60e80d10a0126bc8ced16556909591cc34dc2ae54d89adda705ec688064a21"
+          "sha256": "fa88ff4ec0349bb19d8173515d377c1197df8a013a0d9d932e614cb5c31f0a67"
         },
         {
           "bytes": 345,
           "path": "screengrab.pins",
-          "sha256": "882c9d9f99c729f51c4ec4c298422d13e51dc6e818e9c47c09e482172750a0d5"
+          "sha256": "a7f1977820cf3d3f11efd5a2ddb679ebeb470c23b68a27f5bd193d787547d2d6"
         }
       ],
       "functions": [],
@@ -4038,7 +4041,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.16"
+      "version": "2026.12.07"
     },
     {
       "about": {
@@ -4060,7 +4063,7 @@
         ],
         "license": "GPL-3.0-or-later",
         "steps": {
-          "download": "Takes each pinned package by its SHA-256, from the install medium's cache or the distribution's mirror.",
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
@@ -4074,14 +4077,14 @@
       "description": "A scanning program, with the scanner drivers",
       "files": [
         {
-          "bytes": 2462,
+          "bytes": 2485,
           "path": "simple-scan.rhai",
-          "sha256": "2772705da29187755ef2288869112f8f6e695d3977f5d39bd7b1c35e263355cc"
+          "sha256": "d4e9c1f25933d92fa1b1b11b2c7191965281978e2af913819ab3d3de058c6b2b"
         },
         {
           "bytes": 25844,
           "path": "simple-scan.pins",
-          "sha256": "48df8a90fbbe10f109158bb5526200817bd6883d82c8c70d2fda94f335b823c1"
+          "sha256": "b6f02c6baeecf61ea96f9b1dd6d0f2cd1e8a578dcdafc450523b4e1ac5baae24"
         }
       ],
       "functions": [],
@@ -4108,7 +4111,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.16"
+      "version": "2026.12.07"
     },
     {
       "about": {
@@ -4130,7 +4133,7 @@
         ],
         "license": "GPL-2.0-or-later",
         "steps": {
-          "download": "Takes each pinned package by its SHA-256, from the install medium's cache or the distribution's mirror.",
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
@@ -4144,14 +4147,14 @@
       "description": "KDE's scanning program, with the scanner drivers",
       "files": [
         {
-          "bytes": 2069,
+          "bytes": 2092,
           "path": "skanlite.rhai",
-          "sha256": "e0737a263dfb235f19bf489d853c3458568ab4bf3d8dbd006bbc7ed867a37229"
+          "sha256": "9056c027010b7cc4762a39af1a6851e4239a8c130cca41371d6377fbee905b18"
         },
         {
           "bytes": 2895,
           "path": "skanlite.pins",
-          "sha256": "2027e8b5bac8a3611c20bc20f160b432581be10f11851522536b4af2c7630852"
+          "sha256": "a591f4a8bdde4d414602a19c9125d680b96a1e3d0061ea9d441ad6ecf82c5b2c"
         }
       ],
       "functions": [],
@@ -4179,7 +4182,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.18"
+      "version": "2026.12.07"
     },
     {
       "about": {
@@ -4201,7 +4204,7 @@
         ],
         "license": "GPL-2.0-or-later",
         "steps": {
-          "download": "Takes each pinned package by its SHA-256, from the install medium's cache or the distribution's mirror.",
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
@@ -4215,14 +4218,14 @@
       "description": "KDE's screenshot tool",
       "files": [
         {
-          "bytes": 1996,
+          "bytes": 2019,
           "path": "spectacle.rhai",
-          "sha256": "fd7a5009a61974fc196de734ce50af3a01ee3d70e0ffb0467b52cc994fa7ef8f"
+          "sha256": "7db6f6991b3f130e88fe7cd846016a25589002c183cebee937222f5ce301a1e4"
         },
         {
           "bytes": 1277,
           "path": "spectacle.pins",
-          "sha256": "46cdd480dc30759dd64cfcddc37e8765ae981b6e864cb40c44373d24700c9722"
+          "sha256": "0d52928b231d1f5f731dbaa9d157fde01ac42f64f684156e929afa69237eb9c8"
         }
       ],
       "functions": [],
@@ -4250,7 +4253,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.18"
+      "version": "2026.12.07"
     },
     {
       "about": {
@@ -4265,7 +4268,7 @@
         ],
         "license": "LGPL-2.1-or-later",
         "steps": {
-          "download": "Takes each pinned package by its SHA-256, from the install medium's cache or the distribution's mirror.",
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
@@ -4278,14 +4281,14 @@
       "description": "English spelling dictionaries",
       "files": [
         {
-          "bytes": 1976,
+          "bytes": 1999,
           "path": "spelling.rhai",
-          "sha256": "e0fc53be56526903f86039970dfdc88a074b613c138c807f155177ec1af751c7"
+          "sha256": "105f0cc19d27c0bf65795d57aea654a9f3e4fef18c56cc8bdf05959ede7e3a29"
         },
         {
           "bytes": 5653,
           "path": "spelling.pins",
-          "sha256": "4b05c75bb181155e7589e08321255c9a23b13d3f792129057790becd1a009293"
+          "sha256": "cbd9879deecbf47ffac891feec205c335a08e0b12c1edf417d529a42bf510f7e"
         }
       ],
       "functions": [],
@@ -4313,7 +4316,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.18"
+      "version": "2026.12.07"
     },
     {
       "about": {
@@ -4335,7 +4338,7 @@
         ],
         "license": "proprietary (Valve: Steam Subscriber Agreement) AND MIT (steam-devices); Fedora packages under their own licences",
         "steps": {
-          "download": "Downloads Valve's pinned Steam launcher tarball from repo.steampowered.com and checks its SHA-256, and takes each pinned Fedora package by its SHA-256 from the install medium's cache or the distribution's mirror.",
+          "download": "Downloads Valve's pinned Steam launcher tarball from repo.steampowered.com and checks its SHA-256, and takes each pinned Fedora package by its SHA-256 from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
           "install": "Unpacks the Fedora packages natively into one system tree, without running their scripts, places Valve's launcher, client bootstrap, menu entry, icons and device rules in it (nothing is compiled), and writes the tree into the system root with a receipt."
         },
         "systems": [
@@ -4351,14 +4354,14 @@
       "description": "Valve's Steam launcher and what it needs",
       "files": [
         {
-          "bytes": 10332,
+          "bytes": 10620,
           "path": "steam.rhai",
-          "sha256": "a794c4f831fdd53d13d56f02f0f3df0a7cdd48227e25fdd129a28b16d54c5f03"
+          "sha256": "ed965a75e8e70ad18b2027ec02c10cb84361d274c74b59c46799e0a73d12f3f8"
         },
         {
-          "bytes": 1266,
+          "bytes": 1267,
           "path": "steam.pins",
-          "sha256": "41dc45f891374c00b87a3084c7c270d1129141d43f4b9cb822823c0c62866ca4"
+          "sha256": "e54afe7b7cf6f0825d76b986829d2b70a9265c4a1a6bda6aaf7c08af7bef61e9"
         }
       ],
       "functions": [
@@ -4371,6 +4374,7 @@
         "memory_mib": 4096,
         "network": [
           "dl.fedoraproject.org:443",
+          "kojipkgs.fedoraproject.org:443",
           "repo.steampowered.com:443"
         ],
         "network_max_bytes": 20971520,
@@ -4387,7 +4391,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.18"
+      "version": "2026.12.07"
     },
     {
       "about": {
@@ -4402,7 +4406,7 @@
         ],
         "license": "GPL-2.0-or-later",
         "steps": {
-          "download": "Takes each pinned package by its SHA-256, from the install medium's cache or the distribution's mirror.",
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
@@ -4417,14 +4421,14 @@
       "description": "File thumbnails",
       "files": [
         {
-          "bytes": 1983,
+          "bytes": 2006,
           "path": "thumbnailers.rhai",
-          "sha256": "1425414331f1a4ca49c448ddbd072c9e77aaabe5870a9f71d8d8fc526a4600c8"
+          "sha256": "3e8f250c90e93d1cf15e456c5a3aee21f3460fdc92b969bf90be517d473a7904"
         },
         {
-          "bytes": 5072,
+          "bytes": 5066,
           "path": "thumbnailers.pins",
-          "sha256": "1795085504a6bef09a07fe9435328fdcec35ef22cdb10bc88b2b5175f81d20bd"
+          "sha256": "de387b03dfeb5915a8a3ff5d8b85dd5ef548408028d08752d8fdec9adae62524"
         }
       ],
       "functions": [],
@@ -4452,7 +4456,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.18"
+      "version": "2026.12.07"
     },
     {
       "about": {
@@ -4467,7 +4471,7 @@
         ],
         "license": "LGPL-2.1-or-later",
         "steps": {
-          "download": "Takes each pinned package by its SHA-256, from the install medium's cache or the distribution's mirror.",
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
@@ -4482,14 +4486,14 @@
       "description": "Thunderbolt device authorisation",
       "files": [
         {
-          "bytes": 2028,
+          "bytes": 2051,
           "path": "thunderbolt.rhai",
-          "sha256": "33f24424846745137f708fe799b15a1c2176081520bba79768ef892902479821"
+          "sha256": "bf64359e2b6d212e8c911184e74ac4ca36bcd0263fca9c0b1e3bdf1900602ce0"
         },
         {
-          "bytes": 925,
+          "bytes": 1110,
           "path": "thunderbolt.pins",
-          "sha256": "7b55dcc4a0536cb0d74ac6e99314adcc527908f42d19f272e07c90777e39e6dc"
+          "sha256": "136be9686421b29bd1d1d19924044608a1215ee7e93bf376cbcbd57a0d7a04bb"
         }
       ],
       "functions": [],
@@ -4517,7 +4521,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.18"
+      "version": "2026.12.07"
     },
     {
       "about": {
@@ -4591,7 +4595,7 @@
         ],
         "license": "GPL-3.0-or-later",
         "steps": {
-          "download": "Takes each pinned package by its SHA-256, from the install medium's cache or the distribution's mirror.",
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
@@ -4606,14 +4610,14 @@
       "description": "Guest agent for SPICE virtual machines",
       "files": [
         {
-          "bytes": 2624,
+          "bytes": 2647,
           "path": "vm-guest.rhai",
-          "sha256": "0c60aea02ca61fd6b91aaeea678fb6cf3d84d673698a40eedc2bd2c1bae45a39"
+          "sha256": "f4a14d959c6d594654e12b1f7f903e3102f400bce251d0e55c4bea889d9cb771"
         },
         {
           "bytes": 822,
           "path": "vm-guest.pins",
-          "sha256": "4e071d1bc6844adaa4437dfba3bb379a7adefe1acc9571bd4db08ef9eed5ad6b"
+          "sha256": "4e553f05bcdc470ea38d4a043fb5ed87c38703d767bb9040f99a2df3a8b500ed"
         }
       ],
       "functions": [
@@ -4642,7 +4646,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.18"
+      "version": "2026.12.07"
     },
     {
       "about": {
@@ -4656,7 +4660,7 @@
         ],
         "license": "MIT AND X11 AND LGPL-2.1-or-later",
         "steps": {
-          "download": "Takes each pinned package and the pinned display-server prebuilt by their SHA-256, from the install medium's cache or the distribution's mirror and GitHub.",
+          "download": "Takes each pinned package and the pinned display-server prebuilt by their SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror, and GitHub.",
           "install": "Unpacks the packages natively into one system tree, without running their scripts, adds the X server's files from the prebuilt, the wrapper setuid root, and writes the tree into the system root with a receipt."
         },
         "systems": [
@@ -4670,14 +4674,14 @@
       "description": "The XLibre display server and its run-time parts",
       "files": [
         {
-          "bytes": 7343,
+          "bytes": 7367,
           "path": "xlibre.rhai",
-          "sha256": "6842f692a9f1615b28ef492a3a96fefda923f3aeaaef2c28316ef2866b5cb3a3"
+          "sha256": "43734d39fbd612947ecd0088c97ac32e62ae36b22b11f4f17c9cb8c829ddabe0"
         },
         {
           "bytes": 1375,
           "path": "xlibre.pins",
-          "sha256": "f4681ba4ab2a464a35b47cf4dc87e0075c582aadedca67583948fdb79c2ecc72"
+          "sha256": "8bf5f0a6c4d833dbd417a916e86da4fcb5011795cf9aec38387a3218d30496ad"
         }
       ],
       "functions": [
@@ -4709,7 +4713,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.11.16"
+      "version": "2026.12.07"
     },
     {
       "about": {
