@@ -48,7 +48,7 @@ const ABOUT = #{
 
 const PACKAGE = #{ name: "rec-apps", version: "2026.12.07", description: "Recipe and Recdirstat, LevitateOS's desktop apps" };
 
-let deps = ["desktop-libs"];
+let deps = ["desktop-libs", "backup"];
 
 // The release asset per C library and the digest GitHub publishes for it.
 // Their paths start at usr/, so the top folder is kept (strip: false).
