@@ -1,5 +1,5 @@
 {
-  "commit": "7ff4e2b7eab1e53e3e3cfeaa0a93b626175cfd32",
+  "commit": "56de4e403cb4f3ccc83070456c2d220806bd3447",
   "recipes": [
     {
       "about": {
@@ -205,6 +205,74 @@
       ],
       "upstream": null,
       "version": "2026.12.07"
+    },
+    {
+      "about": {
+        "adds": {
+          "menu": [],
+          "programs": [
+            "restic"
+          ]
+        },
+        "category": "utilities",
+        "details": "restic, the backup program: versioned, deduplicated snapshots of your files, encrypted with a password you choose, kept on a USB disk, in another folder, on an SFTP server, or in cloud storage through rclone. A deleted or changed file is still in the earlier snapshots. The docs' backup page shows the setup, the daily command and how to read a disk back after a reinstall.",
+        "homepage": "https://restic.net",
+        "keeps": [],
+        "kind": "system",
+        "libc": [
+          "glibc",
+          "musl"
+        ],
+        "license": "BSD-2-Clause",
+        "steps": {
+          "build": "On AcornOS, unpacks Alpine's package and keeps the restic program. On LevitateOS the package is kept whole, with its man pages, completions and licences.",
+          "download": "Downloads the pinned restic package (Fedora's RPM on LevitateOS, Alpine's APK on AcornOS) and the licence text, and checks every SHA-256.",
+          "install": "Writes restic into the system root with a receipt."
+        },
+        "systems": [
+          "levitateos",
+          "acornos"
+        ]
+      },
+      "build_deps": [],
+      "deps": [],
+      "description": "Versioned, encrypted file backups with restic",
+      "files": [
+        {
+          "bytes": 5494,
+          "path": "backup.rhai",
+          "sha256": "07004e6f7bd23f16ca720e31475c94cc6c98ec31ebba9e6780ff65e00ea3f611"
+        }
+      ],
+      "functions": [
+        "build"
+      ],
+      "name": "backup",
+      "needs": {
+        "defines": {},
+        "inputs": {},
+        "memory_mib": 2048,
+        "network": [
+          "dl-cdn.alpinelinux.org:443",
+          "dl.fedoraproject.org:443",
+          "raw.githubusercontent.com:443"
+        ],
+        "network_max_bytes": 16777216,
+        "outputs": {
+          "system": "directory"
+        },
+        "storage_max_bytes": null,
+        "storage_max_objects": 4096,
+        "timeout_secs": 600
+      },
+      "steps": [
+        "download",
+        "build",
+        "install",
+        "cleanup"
+      ],
+      "upstream": null,
+      "version": "2026.12.09"
     },
     {
       "about": {
@@ -1992,9 +2060,9 @@
           "sha256": "c4b205c702bf2ab0095da998d6d16ff28612d0cdc1e58227b17eb459d8e3a181"
         },
         {
-          "bytes": 11199,
+          "bytes": 11310,
           "path": "look.rhai",
-          "sha256": "2d9c598eba58d1609f228b59d53ca927100a1c5d8f8ff859736c9727a4b6f54d"
+          "sha256": "ebf3ac2e450a2a5fd5968613942f2257c5b8bf4b89f59b70ca511c4f3eb33e2f"
         },
         {
           "bytes": 3023,
@@ -2411,9 +2479,9 @@
           "sha256": "d8cc1d09c9718ab1f24afdbf4ad1bf1d99916550d3f5a4cca06f84726a86e9f5"
         },
         {
-          "bytes": 11199,
+          "bytes": 11310,
           "path": "look.rhai",
-          "sha256": "2d9c598eba58d1609f228b59d53ca927100a1c5d8f8ff859736c9727a4b6f54d"
+          "sha256": "ebf3ac2e450a2a5fd5968613942f2257c5b8bf4b89f59b70ca511c4f3eb33e2f"
         },
         {
           "bytes": 3023,
@@ -3059,9 +3127,9 @@
           "sha256": "9c196325f12086475e301579f47895cc4a6539bf0d118c04c866dee0d518230a"
         },
         {
-          "bytes": 11199,
+          "bytes": 11310,
           "path": "look.rhai",
-          "sha256": "2d9c598eba58d1609f228b59d53ca927100a1c5d8f8ff859736c9727a4b6f54d"
+          "sha256": "ebf3ac2e450a2a5fd5968613942f2257c5b8bf4b89f59b70ca511c4f3eb33e2f"
         },
         {
           "bytes": 3023,
@@ -3268,14 +3336,14 @@
       "description": "The KDE Plasma desktop on Wayland",
       "files": [
         {
-          "bytes": 11585,
+          "bytes": 11687,
           "path": "plasma.rhai",
-          "sha256": "9f7ba1b0d2e43ee61de354f63a9613317ddbd19e0db8cc28772531fdea17a1c8"
+          "sha256": "dfc48851e7370321d509e940f13b7ddca508342c3b8d4d55f146c138dbbcc57d"
         },
         {
-          "bytes": 11199,
+          "bytes": 11310,
           "path": "look.rhai",
-          "sha256": "2d9c598eba58d1609f228b59d53ca927100a1c5d8f8ff859736c9727a4b6f54d"
+          "sha256": "ebf3ac2e450a2a5fd5968613942f2257c5b8bf4b89f59b70ca511c4f3eb33e2f"
         },
         {
           "bytes": 3023,
@@ -3685,9 +3753,9 @@
           "sha256": "b0008ad77b0d5ddda331d4e72ad3581b8fa6300e0effa0598ce3456a2f6f9c8b"
         },
         {
-          "bytes": 11199,
+          "bytes": 11310,
           "path": "look.rhai",
-          "sha256": "2d9c598eba58d1609f228b59d53ca927100a1c5d8f8ff859736c9727a4b6f54d"
+          "sha256": "ebf3ac2e450a2a5fd5968613942f2257c5b8bf4b89f59b70ca511c4f3eb33e2f"
         },
         {
           "bytes": 3023,
@@ -3801,7 +3869,7 @@
         "license": "MIT OR Apache-2.0",
         "steps": {
           "download": "Downloads the pinned prebuilt archive for this system's C library and checks its SHA-256.",
-          "install": "Unpacks it, keeps the two apps' programs, menu entries and icons, Recipe's polkit action, and the apps' licence and Qt notice (not the Recab app or the Updater, which the installer places), and writes them into the system root with a receipt."
+          "install": "Unpacks it, keeps the two apps' programs, menu entries and icons, Recipe's polkit action, and the apps' licence and Qt notice (not the Recab app or the Updater, whose programs and policies come from the base; only their launchers and icons come from the installer), and writes them into the system root with a receipt."
         },
         "systems": [
           "levitateos",
@@ -3810,14 +3878,15 @@
       },
       "build_deps": [],
       "deps": [
-        "desktop-libs"
+        "desktop-libs",
+        "backup"
       ],
       "description": "Recipe and Recdirstat, LevitateOS's desktop apps",
       "files": [
         {
-          "bytes": 6432,
+          "bytes": 6518,
           "path": "rec-apps.rhai",
-          "sha256": "4324ace620cff917f6f533b54b32b91470f09087efedf975308a8318d87fd885"
+          "sha256": "993a1fabb33e32e72ba66dac0f8d9d15a6479774ec58dc80a80ba2bb96aafc09"
         }
       ],
       "functions": [],
