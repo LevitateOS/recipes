@@ -21,8 +21,8 @@ const RECIPE_API = 1;
 const NEEDS = #{
     outputs: #{ system: "directory" },
     network: ["github.com:443", "release-assets.githubusercontent.com:443", "objects.githubusercontent.com:443"],
-    // Two stripped programs, the fonts and the background: the larger
-    // archive (glibc, 5525221 bytes), rounded up.
+    // Two stripped programs, the fonts, the background and the licences: the
+    // larger archive (glibc, 5583173 bytes), rounded up.
     network_max_bytes: 6291456,
     timeout_secs: 1800,
 };
@@ -43,7 +43,7 @@ const ABOUT = #{
     keeps: [],
 };
 
-const PACKAGE = #{ name: "login-screen", version: "2026.11.16", description: "reclogin, the login screen" };
+const PACKAGE = #{ name: "login-screen", version: "2026.12.09", description: "reclogin, the login screen" };
 
 let deps = ["desktop-libs"];
 
@@ -54,14 +54,14 @@ let deps = ["desktop-libs"];
 // so nothing is left out when it is unpacked (strip: false).
 const SOURCES = #{
     glibc: #{
-        url: "https://github.com/LevitateOS/prebuilt/releases/download/login-screen-d1b52d0912b41d7b/login-screen-levitate.tar.gz",
-        sha256: "7e4aa8e9ac295d078ad8cb3e95e23179de647e91b5ba2a55b93e813e88a102bc",
+        url: "https://github.com/LevitateOS/prebuilt/releases/download/login-screen-d6870b8f82ec4652/login-screen-levitate.tar.gz",
+        sha256: "1cdac1c070cd4209944455226b75923f3e9daa41d94711d0dad7e0d5161dc2fd",
         strip: false,
         libc: "glibc",
     },
     musl: #{
-        url: "https://github.com/LevitateOS/prebuilt/releases/download/login-screen-ffd914bc27cad91d/login-screen-acorn.tar.gz",
-        sha256: "9d029420be4574f2572f946e116c24018e98a316c5ed848b9d152d6417bdd4b9",
+        url: "https://github.com/LevitateOS/prebuilt/releases/download/login-screen-fb499b862bab2393/login-screen-acorn.tar.gz",
+        sha256: "b2e035277dda78654bb59bbc25cfd4ad26fd2ea21b4fae41bddc5fd5718047c9",
         strip: false,
         libc: "musl",
     },
@@ -102,6 +102,9 @@ const PLACED = [
     ["usr/lib/sysusers.d/reclogin.conf", 0o644],
     ["usr/share/reclogin/brand.json", 0o644],
     ["usr/share/reclogin/background.png", 0o644],
+    ["usr/share/licenses/reclogin/LICENSE-MIT", 0o644],
+    ["usr/share/licenses/reclogin/LICENSE-APACHE", 0o644],
+    ["usr/share/licenses/reclogin/THIRD-PARTY-LICENSES.txt", 0o644],
     ["usr/share/reclogin/fonts/Newsreader.ttf", 0o644],
     ["usr/share/reclogin/fonts/Newsreader-Italic.ttf", 0o644],
     ["usr/share/reclogin/fonts/NewsreaderDisplay.ttf", 0o644],
@@ -113,7 +116,9 @@ const PLACED = [
     ["etc/pam.d/reclogin-guest", 0o644],
     ["etc/security/limits.d/50-reclogin-guest.conf", 0o644],
     ["etc/ssh/sshd_config.d/50-reclogin-guest.conf", 0o644],
-    ["usr/share/polkit-1/rules.d/50-reclogin-guest.rules", 0o644],
+    // The guest's polkit rule: its name sorts before every other rule file
+    // (tools/reclogin/README.md, "The guest's polkit rule is read first").
+    ["usr/share/polkit-1/rules.d/00-reclogin-guest.rules", 0o644],
     ["usr/libexec/reclogin/reclogin-guest-notice", 0o755],
     ["usr/share/reclogin/guest-home/.config/autostart/reclogin-guest-notice.desktop", 0o644],
 ];
