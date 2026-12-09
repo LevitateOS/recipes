@@ -41,7 +41,7 @@ const ABOUT = #{
     license: "MIT OR Apache-2.0",
     steps: #{
         download: "Downloads the pinned prebuilt archive for this system's C library and checks its SHA-256.",
-        install: "Unpacks it, keeps the two apps' programs, menu entries and icons, Recipe's polkit action, and the apps' licence and Qt notice (not the Recab app or the Updater, which the installer places), and writes them into the system root with a receipt.",
+        install: "Unpacks it, keeps the two apps' programs, menu entries and icons, Recipe's polkit action, and the apps' licence and Qt notice (not the Recab app or the Updater, whose programs and policies come from the base; only their launchers and icons come from the installer), and writes them into the system root with a receipt.",
     },
     keeps: [],
 };

@@ -193,14 +193,15 @@ fn mimeapps(apps) {
     }
     text
 }
-// What a user at the machine (an active local session) may do without the
-// administrator's password beyond the packages' defaults: set the time zone,
-// and save a network for every user. In usr/share/polkit-1/rules.d: the
-// /etc one is polkit's own directory (root:polkitd 0750), which a group
-// that does not hold polkit cannot also own.
+// What a member of the wheel group at the machine (an active local session)
+// may do without the administrator's password beyond the packages' defaults:
+// set the time zone, and save a network for every user. Anyone else falls
+// through to the defaults and is asked for the administrator password. In
+// usr/share/polkit-1/rules.d: the guest is already refused by
+// 00-reclogin-guest.rules, which sorts first.
 fn desktop_polkit_rules() {
-    let rules = "// The desktop system (installed-system.rhai): what a user at the machine does without the administrator's password.\n";
-    rules += "polkit.addRule(function(action, subject) {\n    if (subject.active && subject.local &&\n";
+    let rules = "// The desktop system (installed-system.rhai): what wheel-group users at the machine do without the administrator's password.\n";
+    rules += "polkit.addRule(function(action, subject) {\n    if (subject.active && subject.local && subject.isInGroup(\"wheel\") &&\n";
     rules += "            (action.id == \"org.freedesktop.timedate1.set-timezone\" ||\n";
     rules += "             action.id == \"org.freedesktop.NetworkManager.settings.modify.system\")) {\n";
     rules += "        return polkit.Result.YES;\n    }\n});\n";

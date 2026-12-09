@@ -151,10 +151,11 @@ fn configure(tree) {
     put(tree, "etc/xdg/baloofilerc", "[General]\nexclude folders[$e]=$HOME\n", 0o644);
 
     put(tree, "usr/share/polkit-1/rules.d/50-" + os.id + "-desktop.rules", look::desktop_polkit_rules(), 0o644);
-    // Setting the clock in System Settings asks for no password (kde-settings
-    // allowed it for the wheel group).
+    // Setting the clock in System Settings asks for no password for the
+    // wheel group (kde-settings allowed it for the wheel group). Anyone else
+    // falls through to the defaults.
     put(tree, "usr/share/polkit-1/rules.d/50-" + os.id + "-plasma.rules",
-        "polkit.addRule(function(action, subject) {\n    if (subject.active && subject.local && action.id == \"org.kde.kcontrol.kcmclock.save\") {\n        return polkit.Result.YES;\n    }\n});\n", 0o644);
+        "polkit.addRule(function(action, subject) {\n    if (subject.active && subject.local && subject.isInGroup(\"wheel\") && action.id == \"org.kde.kcontrol.kcmclock.save\") {\n        return polkit.Result.YES;\n    }\n});\n", 0o644);
 
     // Guest defaults (docs/reclogin-guest.md): the login screen copies
     // /usr/share/reclogin/guest-home/ into the guest's new home at every
