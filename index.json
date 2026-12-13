@@ -1,5 +1,5 @@
 {
-  "commit": "4c847c428be634c3734b0701909d1458cad29690",
+  "commit": "8235dfd5aa6455603969c41f16d98044e0ce40a0",
   "recipes": [
     {
       "about": {
@@ -1313,9 +1313,9 @@
       "description": "The firewalld firewall, with its settings",
       "files": [
         {
-          "bytes": 2669,
+          "bytes": 2855,
           "path": "firewall.rhai",
-          "sha256": "60d5606b90d129e77385f1f058a76cf257436545fc4931b019992ed2161daf06"
+          "sha256": "deb1ebf92f5b9a6c38475120654b2697f8b24e4d4699d099fc634de51aa816fd"
         },
         {
           "bytes": 8413,
