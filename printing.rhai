@@ -66,8 +66,9 @@ let deps = ["desktop-libs"];
 // directory the owner and mode desktop-libs states.
 fn configure(tree) {
     if PACKAGE_FORMAT == "rpm" {
-        enable_service(tree, "cups.service", "");
-        enable_service(tree, "avahi-daemon.service", "");
+        // The socket starts CUPS on first use; avahi-daemon is D-Bus-activated
+        // on Fedora. Enabling either service here ran both from every boot.
+        enable_service(tree, "cups.socket", "");
         for pair in [["usr/bin/lpr", "lpr.cups"], ["usr/bin/lp", "lp.cups"], ["usr/bin/lpq", "lpq.cups"], ["usr/bin/lprm", "lprm.cups"],
                      ["usr/bin/lpstat", "lpstat.cups"], ["usr/bin/cancel", "cancel.cups"], ["usr/bin/lpc", "lpc.cups"],
                      ["usr/share/man/man1/cancel.1.gz", "cancel-cups.1.gz"], ["usr/share/man/man1/lp.1.gz", "lp-cups.1.gz"],

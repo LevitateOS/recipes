@@ -44,5 +44,7 @@ const PACKAGES = #{
 let deps = ["desktop-libs", "audio", "network"];
 
 fn configure(tree) {
-    enable_service(tree, "bluetooth.service", "bluetooth");
+    // bluetoothd is D-Bus-activated on Fedora; enabling the service ran it
+    // from every boot, Bluetooth hardware or not.
+    enable_service(tree, "", "bluetooth");
 }
