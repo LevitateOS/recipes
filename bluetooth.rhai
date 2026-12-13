@@ -44,7 +44,10 @@ const PACKAGES = #{
 let deps = ["desktop-libs", "audio", "network"];
 
 fn configure(tree) {
-    // bluetoothd is D-Bus-activated on Fedora; enabling the service ran it
-    // from every boot, Bluetooth hardware or not.
-    enable_service(tree, "", "bluetooth");
+    // org.bluez.service names SystemdService=dbus-org.bluez.service, which
+    // exists only as the Alias in bluetooth.service's [Install]; enabling the
+    // unit links it, so D-Bus can start bluetoothd. The unit's own
+    // ConditionPathIsDirectory=/sys/class/bluetooth keeps it from running
+    // without hardware.
+    enable_service(tree, "bluetooth.service", "bluetooth");
 }
