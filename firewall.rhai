@@ -47,8 +47,10 @@ let deps = ["desktop-libs"];
 fn configure(tree) {
     tree_text(tree, "usr/lib/firewalld/zones/public.xml");
     let zone = "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<zone>\n  <short>Public</short>\n";
-    zone += "  <description>Incoming connections are refused, except replies, ssh and DHCPv6.</description>\n";
-    zone += "  <service name=\"ssh\"/>\n  <service name=\"dhcpv6-client\"/>\n  <forward/>\n</zone>\n";
+    // mdns stays: printers answer discovery by multicast to UDP 5353, which
+    // conntrack does not count as a reply (avahi, recipes/printing.rhai).
+    zone += "  <description>Incoming connections are refused, except replies, ssh, DHCPv6 and mDNS.</description>\n";
+    zone += "  <service name=\"ssh\"/>\n  <service name=\"dhcpv6-client\"/>\n  <service name=\"mdns\"/>\n  <forward/>\n</zone>\n";
     put(tree, "etc/firewalld/zones/public.xml", zone, 0o644);
     enable_service(tree, "firewalld.service", "firewalld");
 }
