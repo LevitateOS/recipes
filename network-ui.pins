@@ -1,14 +1,14 @@
 # network-ui.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-07. musl: Alpine v3.25, locked 2026-12-07.
-version 2026.12.07
+# glibc: Fedora 45, locked 2026-12-13. musl: Alpine v3.25, locked 2026-12-07.
+version 2026.12.13
 
 [glibc rpm]
 NetworkManager-openvpn aa4e21e1573d96425c9bc3e90a04419eeeb4840794d8bdebc286d5f2d47c44ad 318926 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/n/NetworkManager-openvpn-1.12.5-5.fc45.x86_64.rpm GPL-2.0-or-later
-kf6-modemmanager-qt e37d630d8e12c04c52806b98873e3760943dd4cb8dceff3206fa4153a0d40164 273157 - https://kojipkgs.fedoraproject.org/packages/kf6-modemmanager-qt/6.32.0/1.fc45/data/signed/f577861e/x86_64/kf6-modemmanager-qt-6.32.0-1.fc45.x86_64.rpm GPL-2.0-only AND GPL-3.0-only AND LGPL-2.1-only AND LGPL-3.0-only AND (GPL-2.0-only OR GPL-3.0-only) AND (LGPL-2.1-only OR LGPL-3.0-only)
+kf6-modemmanager-qt 7a6c91c329437e1199f9a4b3c5c6b4bd46305dbc7a4d85b9ffe4e0d3c75a1874 273439 - https://kojipkgs.fedoraproject.org/packages/kf6-modemmanager-qt/6.33.0/1.fc45/data/signed/f577861e/x86_64/kf6-modemmanager-qt-6.33.0-1.fc45.x86_64.rpm GPL-2.0-only AND GPL-3.0-only AND LGPL-2.1-only AND LGPL-3.0-only AND (GPL-2.0-only OR GPL-3.0-only) AND (LGPL-2.1-only OR LGPL-3.0-only)
 openvpn fe44aa5b5689b71f3b390a45b0fbbbd1ff11375c0ec4c1c7b21e7d3852b48653 754259 - https://kojipkgs.fedoraproject.org/packages/openvpn/2.7.10/1.fc45/data/signed/f577861e/x86_64/openvpn-2.7.10-1.fc45.x86_64.rpm GPL-2.0-only
 pkcs11-helper ebf52773737eb613c0fa58db2725cfa6b0b09bec764c3fd776a666d74778c9d7 70967 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/p/pkcs11-helper-1.30.0-8.fc45.x86_64.rpm GPL-2.0-only OR BSD-3-Clause
-plasma-nm 8b7cc5ce4f13316580fac1d0cf4526e9e4e75485508fc745faca3d7990ad3dc8 1834927 - https://kojipkgs.fedoraproject.org/packages/plasma-nm/6.8.4/1.fc45/data/signed/f577861e/x86_64/plasma-nm-6.8.4-1.fc45.x86_64.rpm BSD-3-Clause AND CC0-1.0 AND GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-only AND LGPL-2.0-or-later AND LGPL-2.1-only AND LGPL-3.0-only AND (GPL-2.0-only OR GPL-3.0-only) AND (LGPL-2.1-only OR LGPL-3.0-only)
-plasma-nm-openvpn c5f5c699254fd8750deaa8fa2314c04af9c17d6dd0ff860ed34e301fe02f7c5c 277952 - https://kojipkgs.fedoraproject.org/packages/plasma-nm/6.8.4/1.fc45/data/signed/f577861e/x86_64/plasma-nm-openvpn-6.8.4-1.fc45.x86_64.rpm BSD-3-Clause AND CC0-1.0 AND GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-only AND LGPL-2.0-or-later AND LGPL-2.1-only AND LGPL-3.0-only AND (GPL-2.0-only OR GPL-3.0-only) AND (LGPL-2.1-only OR LGPL-3.0-only)
+plasma-nm a5a67d9815e2a0fea3f02cb164ef53d1eca9569c39840eb831b9dd42d277e2ca 1859436 - https://kojipkgs.fedoraproject.org/packages/plasma-nm/6.8.4/2.fc45/data/signed/f577861e/x86_64/plasma-nm-6.8.4-2.fc45.x86_64.rpm BSD-3-Clause AND CC0-1.0 AND GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-only AND LGPL-2.0-or-later AND LGPL-2.1-only AND LGPL-3.0-only AND (GPL-2.0-only OR GPL-3.0-only) AND (LGPL-2.1-only OR LGPL-3.0-only)
+plasma-nm-openvpn 4a48e7d7b49efd008476a9db078fb8c59610d12f80dfdc1260bc370958576d2a 278218 - https://kojipkgs.fedoraproject.org/packages/plasma-nm/6.8.4/2.fc45/data/signed/f577861e/x86_64/plasma-nm-openvpn-6.8.4-2.fc45.x86_64.rpm BSD-3-Clause AND CC0-1.0 AND GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-only AND LGPL-2.0-or-later AND LGPL-2.1-only AND LGPL-3.0-only AND (GPL-2.0-only OR GPL-3.0-only) AND (LGPL-2.1-only OR LGPL-3.0-only)
 qtkeychain-qt6 69fd8af41d0e683e538a8f5d1467271c2248960249d81ecabd29bdf90a35d7ad 81591 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/q/qtkeychain-qt6-0.17.0-1.fc45.x86_64.rpm BSD-3-Clause
 
 [musl apk]

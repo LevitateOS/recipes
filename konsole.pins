@@ -1,9 +1,9 @@
 # konsole.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-07. No musl build.
-version 2026.12.07
+# glibc: Fedora 45, locked 2026-12-13. No musl build.
+version 2026.12.13
 
 [glibc rpm]
-keditbookmarks dd1f06c195228fda3e566bbc49058c5a0e25c5db7b612aac40791d95235cff9f 450466 - https://kojipkgs.fedoraproject.org/packages/keditbookmarks/26.08.3/1.fc45/data/signed/f577861e/x86_64/keditbookmarks-26.08.3-1.fc45.x86_64.rpm GPL-2.0-only AND GPL-3.0-only AND LicenseRef-Callaway-GFDL
-keditbookmarks-libs 48d4c363efbe0256bbe7a887e63602f93505778dc79011a1c5a59af60f5b3315 52441 - https://kojipkgs.fedoraproject.org/packages/keditbookmarks/26.08.3/1.fc45/data/signed/f577861e/x86_64/keditbookmarks-libs-26.08.3-1.fc45.x86_64.rpm GPL-2.0-only AND GPL-3.0-only AND LicenseRef-Callaway-GFDL
-konsole 7a78e0f6a770dea8f4a3523d7774eb18b201f98367aa0f289a088fe90b8ed701 1490267 - https://kojipkgs.fedoraproject.org/packages/konsole/26.08.3/1.fc45/data/signed/f577861e/x86_64/konsole-26.08.3-1.fc45.x86_64.rpm CC0-1.0 AND GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-only AND LGPL-2.0-only AND LGPL-2.1-only AND LGPL-3.0-only AND (GPL-2.0-only OR GPL-3.0-only) AND (LGPL-2.1-only OR LGPL-3.0-only)
-konsole-part 5a61db346da0f9bd42265d97c7e0510390701b5d32d86f74afe8380c0f07f4f3 1124204 - https://kojipkgs.fedoraproject.org/packages/konsole/26.08.3/1.fc45/data/signed/f577861e/x86_64/konsole-part-26.08.3-1.fc45.x86_64.rpm CC0-1.0 AND GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-only AND LGPL-2.0-only AND LGPL-2.1-only AND LGPL-3.0-only AND (GPL-2.0-only OR GPL-3.0-only) AND (LGPL-2.1-only OR LGPL-3.0-only)
+keditbookmarks 6ae182f1ef799eebec8b9bced87548c3596b15f74a76d92257d23867f8f6913f 455892 - https://kojipkgs.fedoraproject.org/packages/keditbookmarks/26.12.0/1.fc45/data/signed/f577861e/x86_64/keditbookmarks-26.12.0-1.fc45.x86_64.rpm GPL-2.0-only AND GPL-3.0-only AND LicenseRef-Callaway-GFDL
+keditbookmarks-libs 71d097c08c7d06cd904533e82db6752be2e5dc909949e94b3200ed402eafd994 52822 - https://kojipkgs.fedoraproject.org/packages/keditbookmarks/26.12.0/1.fc45/data/signed/f577861e/x86_64/keditbookmarks-libs-26.12.0-1.fc45.x86_64.rpm GPL-2.0-only AND GPL-3.0-only AND LicenseRef-Callaway-GFDL
+konsole becf60696c3485bea9a1fead418ebe2a94c603f589d8efa743d4484c6c46c160 1540149 - https://kojipkgs.fedoraproject.org/packages/konsole/26.12.0/1.fc45/data/signed/f577861e/x86_64/konsole-26.12.0-1.fc45.x86_64.rpm CC0-1.0 AND GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-only AND LGPL-2.0-only AND LGPL-2.1-only AND LGPL-3.0-only AND (GPL-2.0-only OR GPL-3.0-only) AND (LGPL-2.1-only OR LGPL-3.0-only)
+konsole-part 6b20ace01d9eb0424774d4485ca5a7033d2701d99e46808402b665e9df552e7f 1112625 - https://kojipkgs.fedoraproject.org/packages/konsole/26.12.0/1.fc45/data/signed/f577861e/x86_64/konsole-part-26.12.0-1.fc45.x86_64.rpm CC0-1.0 AND GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-only AND LGPL-2.0-only AND LGPL-2.1-only AND LGPL-3.0-only AND (GPL-2.0-only OR GPL-3.0-only) AND (LGPL-2.1-only OR LGPL-3.0-only)

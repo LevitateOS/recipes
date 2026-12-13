@@ -1,7 +1,7 @@
 # kwrite.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-07. No musl build.
-version 2026.12.07
+# glibc: Fedora 45, locked 2026-12-13. No musl build.
+version 2026.12.13
 
 [glibc rpm]
-kate-libs 3d806af49250cc16a047c0c8fa3822d9bf15d1824ec7c575fe98b526911f6a8e 851375 - https://kojipkgs.fedoraproject.org/packages/kate/26.08.3/1.fc45/data/signed/f577861e/x86_64/kate-libs-26.08.3-1.fc45.x86_64.rpm LGPL-2.0-only AND LGPL-2.0-or-later AND GPL-2.0-or-later
-kwrite 7370db4022c9235258d9230da5bae7a91d950a1df79f4010094c1d4e290fa8f8 715862 - https://kojipkgs.fedoraproject.org/packages/kate/26.08.3/1.fc45/data/signed/f577861e/x86_64/kwrite-26.08.3-1.fc45.x86_64.rpm LGPL-2.0-or-later
+kate-libs c4e0bd1f3b75975bffa39ecf365cde8597f843de15b998057b7da8dc6a0b615f 862563 - https://kojipkgs.fedoraproject.org/packages/kate/26.12.0/1.fc45/data/signed/f577861e/x86_64/kate-libs-26.12.0-1.fc45.x86_64.rpm LGPL-2.0-only AND LGPL-2.0-or-later AND GPL-2.0-or-later
+kwrite 89db0cfb74bb4b1bc4f36e1bd6f9ae02ebe47fbe5ae04adc5a03f386924a8c3c 746841 - https://kojipkgs.fedoraproject.org/packages/kate/26.12.0/1.fc45/data/signed/f577861e/x86_64/kwrite-26.12.0-1.fc45.x86_64.rpm LGPL-2.0-or-later
