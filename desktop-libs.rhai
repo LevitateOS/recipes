@@ -14,7 +14,7 @@ const RECIPE_API = 1;
 // more groups' closures need.
 const NEEDS = #{
     outputs: #{ system: "directory" },
-    network: ["dl.fedoraproject.org:443", "kojipkgs.fedoraproject.org:443", "dl-cdn.alpinelinux.org:443"],
+    network: ["dl.fedoraproject.org:443", "kojipkgs.fedoraproject.org:443", "dl-cdn.alpinelinux.org:443", "dl.rockylinux.org:443"],
     memory_mib: 4096,
     storage_max_objects: 262144,
     timeout_secs: 7200,
@@ -24,7 +24,7 @@ const NEEDS = #{
 const ABOUT = #{
     kind: "library",
     libc: ["glibc", "musl"],
-    systems: ["levitateos", "acornos"],
+    systems: ["levitateos", "acornos", "emberos"],
     details: "What two or more of the desktop groups need, kept in one place so each group can be removed without taking another's libraries with it: Qt, the KDE Frameworks on LevitateOS, GTK, Mesa's libraries, codecs and the like. Its packages are chosen by the generator, not named by hand: every package more than one group's closure needs.",
     homepage: "https://levitateos.org",
     license: "LGPL-2.1-or-later AND LGPL-3.0-only AND GPL-2.0-or-later AND MIT AND BSD-3-Clause",

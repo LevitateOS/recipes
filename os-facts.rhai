@@ -1,11 +1,12 @@
 // os-facts.rhai: written by `cargo xtask base groups`; do not edit.
 // What a recipe needs to know about the system it is installed into (its name,
 // website, desktop and palettes), from each variant's distro.toml (identity,
-// profile, look). `of(format)` takes PACKAGE_FORMAT: `rpm` or `apk`.
+// profile, look). `of_os(os_id)` looks up any variant by its os-release ID;
+// `of(format)` takes PACKAGE_FORMAT (`rpm` or `apk`) for desktop recipes.
 
-fn of(format) {
+fn of_os(os_id) {
     // AcornOS: distro/variants/acorn/distro.toml
-    if format == "apk" {
+    if os_id == "acornos" {
         return #{
             id: "acornos",
             name: "AcornOS",
@@ -48,8 +49,52 @@ fn of(format) {
         },
         };
     }
+    // EmberOS: distro/variants/ember/distro.toml
+    if os_id == "emberos" {
+        return #{
+            id: "emberos",
+            name: "EmberOS",
+            home_url: "https://levitateos.org/ember/",
+            desktop: "none",
+            appearance: "dark",
+            light: #{
+            surface: "#E6DBDA",
+            surface_raised: "#EFE6E5",
+            surface_sunken: "#D9CBC9",
+            text: "#241416",
+            text_secondary: "#543E40",
+            text_muted: "#6E5558",
+            rule: "#C2AFAF",
+            hairline: "#D1C2C1",
+            accent: "#6D282E",
+            highlight: "#214438",
+            band: "#6D282E",
+            on_band: "#F2EEE4",
+            ok: "#2F6B3F",
+            warn: "#7F5200",
+            bad: "#B22F27",
+        },
+            dark: #{
+            surface: "#1E1314",
+            surface_raised: "#2A1B1D",
+            surface_sunken: "#140C0D",
+            text: "#F2EEE4",
+            text_secondary: "#D0BEBE",
+            text_muted: "#A89294",
+            rule: "#4F383B",
+            hairline: "#3A2729",
+            accent: "#E4C0BE",
+            highlight: "#C7D9BA",
+            band: "#6D282E",
+            on_band: "#F2EEE4",
+            ok: "#A9CF9A",
+            warn: "#F0B866",
+            bad: "#F0A497",
+        },
+        };
+    }
     // LevitateOS: distro/variants/levitate/distro.toml
-    if format == "rpm" {
+    if os_id == "levitateos" {
         return #{
             id: "levitateos",
             name: "LevitateOS",
@@ -92,5 +137,11 @@ fn of(format) {
         },
         };
     }
-    throw "os-facts.rhai: no facts for package format " + format;
+    throw "os-facts.rhai: no facts for os id " + os_id;
+}
+
+fn of(format) {
+    if format == "apk" { return of_os("acornos"); }
+    if format == "rpm" { return of_os("levitateos"); }
+    return of_os(format);
 }

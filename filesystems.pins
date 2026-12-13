@@ -1,6 +1,6 @@
 # filesystems.pins: written by `cargo xtask base groups`; do not edit.
 # glibc: Fedora 45, locked 2026-12-07. musl: Alpine v3.25, locked 2026-12-07.
-version 2026.12.07
+version 2026.12.13
 
 [glibc rpm]
 exfatprogs 3a8f2199c74ebd25ca69da8467e50c51a24d7f712f7a4eba04c5dfa55fe498a4 157138 - https://kojipkgs.fedoraproject.org/packages/exfatprogs/1.4.5/1.fc45/data/signed/f577861e/x86_64/exfatprogs-1.4.5-1.fc45.x86_64.rpm GPL-2.0-only
@@ -12,3 +12,18 @@ exfatprogs c2de40ebbcb303fe9d93e11a2e567a21212e906905670c7d6f674460757ce071 2284
 musl-fts 9c8991d21920307140327b4c78ef07f8517f5b92c371021843476c417d985191 7580 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/musl-fts-1.2.7-r7.apk BSD-3-Clause
 ntfs-3g 601d1874de48d047930ab18dd020694336ef74b74b50c27134916bf029b69553 97236 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/ntfs-3g-2026.11.23-r0.apk GPL-2.0-only
 ntfs-3g-libs 443b4326874f8a44179e7233572a627e0258d6c34700866cc17375572cff406d 140246 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/ntfs-3g-libs-2026.11.23-r0.apk GPL-2.0-only
+
+[emberos glibc rpm]
+device-mapper-event 66cf39e5670855f095e6bb1b9ce50f12ca16482d681632b4f9f7adcf333461c7 37252 - https://dl.rockylinux.org/vault/rocky/10.2/BaseOS/x86_64/os/Packages/d/device-mapper-event-1.02.210-2.el10.x86_64.rpm GPL-2.0-only
+device-mapper-event-libs c948764cc68fe8541afc822bdd3040460dca3da2f3f39c44b6beead3d7939d91 32211 - https://dl.rockylinux.org/vault/rocky/10.2/BaseOS/x86_64/os/Packages/d/device-mapper-event-libs-1.02.210-2.el10.x86_64.rpm LGPL-2.1-only
+device-mapper-persistent-data f278f15e525cf5ac11e274ab28a3f20cb889ec91768955d699c3194203140c72 1280785 - https://dl.rockylinux.org/vault/rocky/10.2/BaseOS/x86_64/os/Packages/d/device-mapper-persistent-data-1.3.0-1.el10.x86_64.rpm GPL-3.0-only AND (0BSD OR MIT OR Apache-2.0) AND Apache-2.0 AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND BSD-3-Clause AND MIT AND (MIT OR Apache-2.0) AND (MIT OR Zlib OR Apache-2.0) AND (Unlicense OR MIT) AND (Zlib OR Apache-2.0 OR MIT)
+exfatprogs 0718ae22e8a26b0f2ea9697ae99f858359cb2798af106d1b2e194ac1a190e056 97874 - https://dl.rockylinux.org/vault/rocky/10.2/BaseOS/x86_64/os/Packages/e/exfatprogs-1.2.8-1.el10.x86_64.rpm GPL-2.0-only
+inih 840f403b76e59ced98e4752d9de989342e4438a5b042d542988596ddbbfcb8a1 18450 - https://dl.rockylinux.org/vault/rocky/10.2/BaseOS/x86_64/os/Packages/i/inih-58-3.el10.x86_64.rpm BSD-3-Clause
+libaio 9d6afa18f923b6020b1dde5333184002f15a1c63fe3ad4e13792aca69d6bf477 24119 - https://dl.rockylinux.org/vault/rocky/10.2/BaseOS/x86_64/os/Packages/l/libaio-0.3.111-22.el10.x86_64.rpm LGPL-2.0-or-later
+libnvme 1854f174b6d690cdcd7cce74745675986a7a8199c0a5be9834f0fd7325f4a757 122438 - https://dl.rockylinux.org/vault/rocky/10.2/BaseOS/x86_64/os/Packages/l/libnvme-1.16.1-3.el10_2.x86_64.rpm LGPL-2.1-or-later
+lvm2 7e897302c1580dff5d580ddb1bb7a7b37ecb8ff73e7137282802c2e6d26314b5 1671095 - https://dl.rockylinux.org/vault/rocky/10.2/BaseOS/x86_64/os/Packages/l/lvm2-2.03.36-2.el10.x86_64.rpm GPL-2.0-only
+lvm2-libs c1154dac905245b48ce4a8f85853a6e44196fa6da1f465f559c70ebe90871b56 1076691 - https://dl.rockylinux.org/vault/rocky/10.2/BaseOS/x86_64/os/Packages/l/lvm2-libs-2.03.36-2.el10.x86_64.rpm LGPL-2.1-only
+mdadm b003e4d22228eb3792dda72acd6b6ac7d6dc133654af0e436cd31763de6b90c6 453072 - https://dl.rockylinux.org/vault/rocky/10.2/BaseOS/x86_64/os/Packages/m/mdadm-4.4-3.el10_2.2.x86_64.rpm GPLv2+
+parted ad5a816ebda76f24285196d14c123d5d0fdc7211e436574e2c82879baf556f1c 609495 - https://dl.rockylinux.org/vault/rocky/10.2/BaseOS/x86_64/os/Packages/p/parted-3.6-7.el10.x86_64.rpm GPL-3.0-or-later
+userspace-rcu bc0709b3bcbde0159f4dabddb211c36abceb113ba99d29f43740fa3c314d71f5 112049 - https://dl.rockylinux.org/vault/rocky/10.2/BaseOS/x86_64/os/Packages/u/userspace-rcu-0.14.0-7.el10.x86_64.rpm LGPL-2.1-or-later
+xfsprogs e7b3e6e019a1d25960d3e0b66e043ccdb2ef31e0aeb1bff50007ce092264b05d 1344846 - https://dl.rockylinux.org/vault/rocky/10.2/BaseOS/x86_64/os/Packages/x/xfsprogs-6.16.0-1.el10.x86_64.rpm GPL-1.0-or-later AND LGPL-2.1-or-later

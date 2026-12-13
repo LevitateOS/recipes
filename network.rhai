@@ -16,7 +16,7 @@ const RECIPE_API = 1;
 // and finishes the tree with the accounts below.
 const NEEDS = #{
     outputs: #{ system: "directory" },
-    network: ["dl.fedoraproject.org:443", "kojipkgs.fedoraproject.org:443", "dl-cdn.alpinelinux.org:443"],
+    network: ["dl.fedoraproject.org:443", "kojipkgs.fedoraproject.org:443", "dl-cdn.alpinelinux.org:443", "dl.rockylinux.org:443"],
     memory_mib: 4096,
     storage_max_objects: 262144,
     timeout_secs: 7200,
@@ -27,7 +27,7 @@ const ABOUT = #{
     kind: "system",
     category: "utilities",
     libc: ["glibc", "musl"],
-    systems: ["levitateos", "acornos"],
+    systems: ["levitateos", "acornos", "emberos"],
     details: "NetworkManager and its WiFi support over wpa_supplicant, which bring wired and wireless networks up and keep them up; nmcli comes with it.",
     homepage: "https://networkmanager.dev",
     license: "GPL-2.0-or-later AND LGPL-2.1-or-later AND BSD-3-Clause",
@@ -45,6 +45,7 @@ const PACKAGE = #{ name: "network", description: "NetworkManager, with WiFi" }; 
 const PACKAGES = #{
     glibc: ["NetworkManager", "NetworkManager-wifi", "wpa_supplicant"],
     musl:  ["networkmanager", "networkmanager-cli", "networkmanager-wifi", "wpa_supplicant"],
+    emberos: ["NetworkManager"],
 };
 
 // Accounts the packages' files or daemons need that their own

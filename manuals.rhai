@@ -11,7 +11,7 @@ const RECIPE_API = 1;
 // seeds below. A package more than one group needs belongs to desktop-libs.
 const NEEDS = #{
     outputs: #{ system: "directory" },
-    network: ["dl.fedoraproject.org:443", "dl-cdn.alpinelinux.org:443"],
+    network: ["dl.fedoraproject.org:443", "dl-cdn.alpinelinux.org:443", "dl.rockylinux.org:443"],
     memory_mib: 4096,
     storage_max_objects: 262144,
     timeout_secs: 7200,
@@ -21,7 +21,7 @@ const ABOUT = #{
     kind: "system",
     category: "utilities",
     libc: ["glibc", "musl"],
-    systems: ["levitateos", "acornos"],
+    systems: ["levitateos", "acornos", "emberos"],
     details: "The man command (man-db on LevitateOS, mandoc with the Linux man-pages on AcornOS).",
     homepage: "https://man-db.gitlab.io/man-db/",
     license: "GPL-2.0-or-later AND BSD-3-Clause",

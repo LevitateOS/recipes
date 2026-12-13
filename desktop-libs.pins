@@ -1,6 +1,6 @@
 # desktop-libs.pins: written by `cargo xtask base groups`; do not edit.
 # glibc: Fedora 45, locked 2026-12-07. musl: Alpine v3.25, locked 2026-12-07.
-version 2026.12.07
+version 2026.12.13
 
 [glibc rpm]
 LibRaw 5e74ee24bb2d324695d3f554b23a3600c2682d5357d011fcae386c028acfdb33 499919 - https://kojipkgs.fedoraproject.org/packages/LibRaw/0.22.3/1.fc45/data/signed/f577861e/x86_64/LibRaw-0.22.3-1.fc45.x86_64.rpm BSD-3-Clause and (CDDL-1.0 or LGPL-2.1-only)
@@ -667,3 +667,6 @@ xkeyboard-config e49ff30004aa3ba675fbc1629b79d22273b6d919d90cfb4bf80e4291e1c669e
 xprop 766a75ef149caa56999118b12cf3364a9b757207f6a55a79cb1c23c75c2c1132 17127 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/xprop-1.2.8-r0.apk MIT
 xset 98f616f43fbf140bf5dbd095588e9f886eb5188d5d42f930db2e27d12c505da7 12006 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/xset-1.2.5-r1.apk MIT
 xvidcore 057bd0ed0695bfc709e5bf732eab836167edf34df6f8a1e3fcaf7f4f2766d858 147709 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/xvidcore-1.3.7-r2.apk GPL-2.0-or-later
+
+[emberos glibc rpm]
+glib2 a783b6c0f6cb3c9c3f335ef0f8fac5edf6cd882fd32195386838d2b0ed39b298 3158205 - https://dl.rockylinux.org/vault/rocky/10.2/BaseOS/x86_64/os/Packages/g/glib2-2.80.4-12.el10_2.22.x86_64.rpm LGPL-2.1-or-later

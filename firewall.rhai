@@ -11,7 +11,7 @@ const RECIPE_API = 1;
 // seeds below. A package more than one group needs belongs to desktop-libs.
 const NEEDS = #{
     outputs: #{ system: "directory" },
-    network: ["dl.fedoraproject.org:443", "kojipkgs.fedoraproject.org:443", "dl-cdn.alpinelinux.org:443"],
+    network: ["dl.fedoraproject.org:443", "kojipkgs.fedoraproject.org:443", "dl-cdn.alpinelinux.org:443", "dl.rockylinux.org:443"],
     memory_mib: 4096,
     storage_max_objects: 262144,
     timeout_secs: 7200,
@@ -21,7 +21,7 @@ const ABOUT = #{
     kind: "system",
     category: "utilities",
     libc: ["glibc", "musl"],
-    systems: ["levitateos", "acornos"],
+    systems: ["levitateos", "acornos", "emberos"],
     details: "firewalld and its graphical settings (Plasma's firewall page on LevitateOS, firewall-config on AcornOS).",
     homepage: "https://firewalld.org",
     license: "GPL-2.0-or-later",
@@ -39,6 +39,7 @@ const PACKAGE = #{ name: "firewall", description: "The firewalld firewall, with 
 const PACKAGES = #{
     glibc: ["firewalld", "plasma-firewall", "plasma-firewall-firewalld"],
     musl:  ["firewalld", "firewalld-gui"],
+    emberos: ["firewalld"],
 };
 
 let deps = ["desktop-libs"];
