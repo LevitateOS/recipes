@@ -1,5 +1,5 @@
 {
-  "commit": "56de4e403cb4f3ccc83070456c2d220806bd3447",
+  "commit": "c1531ba19c2c3881078831450711ff8b87729d60",
   "recipes": [
     {
       "about": {
@@ -768,7 +768,8 @@
         },
         "systems": [
           "levitateos",
-          "acornos"
+          "acornos",
+          "emberos"
         ]
       },
       "build_deps": [],
@@ -776,14 +777,14 @@
       "description": "Libraries more than one desktop group needs",
       "files": [
         {
-          "bytes": 3974,
+          "bytes": 4010,
           "path": "desktop-libs.rhai",
-          "sha256": "4bf7bcac6f1db31f8e4cda2a47ac40405d6b1f3d6bde98ebc04860c1ec9709f1"
+          "sha256": "51f475c2670b493d431ad0861d07f19d80b1d6e283a7273bb81ce6442ac7661c"
         },
         {
-          "bytes": 157180,
+          "bytes": 157143,
           "path": "desktop-libs.pins",
-          "sha256": "8ec2cac309d6eb51ce4bc2672fe1aa2892b470623c3f48571502341c23502978"
+          "sha256": "cbf3b5b4603d80779d6d0d5485ce026a10734848fb4c99f3ff8552e5f7eb14ad"
         }
       ],
       "functions": [
@@ -797,6 +798,7 @@
         "network": [
           "dl-cdn.alpinelinux.org:443",
           "dl.fedoraproject.org:443",
+          "dl.rockylinux.org:443",
           "kojipkgs.fedoraproject.org:443"
         ],
         "network_max_bytes": 0,
@@ -814,7 +816,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.07"
+      "version": "2026.12.13"
     },
     {
       "about": {
@@ -1140,7 +1142,7 @@
     {
       "about": {
         "category": "utilities",
-        "details": "Tools to check and format exFAT drives, and NTFS-3G to read and write NTFS drives.",
+        "details": "Tools to check and format exFAT drives, and NTFS-3G to read and write NTFS drives. On EmberOS (Rocky Linux 10, which has no ntfs-3g package) it is the server filesystem tools instead: exFAT, XFS, LVM, mdadm RAID and parted.",
         "homepage": "https://github.com/exfatprogs/exfatprogs",
         "keeps": [],
         "kind": "system",
@@ -1155,7 +1157,8 @@
         },
         "systems": [
           "levitateos",
-          "acornos"
+          "acornos",
+          "emberos"
         ]
       },
       "build_deps": [],
@@ -1163,14 +1166,14 @@
       "description": "exFAT and NTFS drives",
       "files": [
         {
-          "bytes": 2026,
+          "bytes": 2427,
           "path": "filesystems.rhai",
-          "sha256": "e29b0798421d8b456f3602cc96b6e60436fc717164600b76f1f58e895d448185"
+          "sha256": "70d4d6e2d7b40db689a4180c840b86a0aa1238ef7985bd27f485f562ef9f9760"
         },
         {
-          "bytes": 1604,
+          "bytes": 4625,
           "path": "filesystems.pins",
-          "sha256": "58dc129e3226da1e8ad1cc7fb2a9780cf698698cf0b2a4f8ee4672970209968f"
+          "sha256": "922dc08a3c5504d70f1ff9ca77d4811f4f6a805dffd85bf51a46f28df9bcdea3"
         }
       ],
       "functions": [],
@@ -1182,6 +1185,7 @@
         "network": [
           "dl-cdn.alpinelinux.org:443",
           "dl.fedoraproject.org:443",
+          "dl.rockylinux.org:443",
           "kojipkgs.fedoraproject.org:443"
         ],
         "network_max_bytes": 0,
@@ -1198,7 +1202,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.07"
+      "version": "2026.12.13"
     },
     {
       "about": {
@@ -1241,9 +1245,9 @@
           "sha256": "5b15aee82891d4ba3e4e51a7b7aa60530f25d77e072cb03493596218f98ef1c3"
         },
         {
-          "bytes": 3023,
+          "bytes": 4578,
           "path": "os-facts.rhai",
-          "sha256": "3f2ca0cd533f860e4e785b0ae781fa615cd3827752a9b90b1a89e456c5106ddb"
+          "sha256": "69a0c4bd0e80ea2f1a3e7df5ceb699f177ebfee7cc11e2e698d20c8e665185b1"
         },
         {
           "bytes": 1138,
@@ -1298,7 +1302,8 @@
         },
         "systems": [
           "levitateos",
-          "acornos"
+          "acornos",
+          "emberos"
         ]
       },
       "build_deps": [],
@@ -1308,14 +1313,14 @@
       "description": "The firewalld firewall, with its settings",
       "files": [
         {
-          "bytes": 2639,
+          "bytes": 2703,
           "path": "firewall.rhai",
-          "sha256": "7ed5e269f5f782130633d65eabc5e2330e6858d9b580ae0c8b3c8b3d3ffb8f3c"
+          "sha256": "de8c8576f652565fcf7cf9836ab64d4ccc54aa14efb71004a6b2a659132c4021"
         },
         {
-          "bytes": 5242,
+          "bytes": 8413,
           "path": "firewall.pins",
-          "sha256": "e0b669e1186e1897f548eed8eb542ad3d96bd46a6fa2c722096f4df486e0292d"
+          "sha256": "63f338f7d7092f166b465064a8435f5f0bdf6cf8d5d1cde56dbfbe294676a3c8"
         }
       ],
       "functions": [
@@ -1329,6 +1334,7 @@
         "network": [
           "dl-cdn.alpinelinux.org:443",
           "dl.fedoraproject.org:443",
+          "dl.rockylinux.org:443",
           "kojipkgs.fedoraproject.org:443"
         ],
         "network_max_bytes": 0,
@@ -1345,7 +1351,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.07"
+      "version": "2026.12.13"
     },
     {
       "about": {
@@ -2065,9 +2071,9 @@
           "sha256": "ebf3ac2e450a2a5fd5968613942f2257c5b8bf4b89f59b70ca511c4f3eb33e2f"
         },
         {
-          "bytes": 3023,
+          "bytes": 4578,
           "path": "os-facts.rhai",
-          "sha256": "3f2ca0cd533f860e4e785b0ae781fa615cd3827752a9b90b1a89e456c5106ddb"
+          "sha256": "69a0c4bd0e80ea2f1a3e7df5ceb699f177ebfee7cc11e2e698d20c8e665185b1"
         },
         {
           "bytes": 1556,
@@ -2484,9 +2490,9 @@
           "sha256": "ebf3ac2e450a2a5fd5968613942f2257c5b8bf4b89f59b70ca511c4f3eb33e2f"
         },
         {
-          "bytes": 3023,
+          "bytes": 4578,
           "path": "os-facts.rhai",
-          "sha256": "3f2ca0cd533f860e4e785b0ae781fa615cd3827752a9b90b1a89e456c5106ddb"
+          "sha256": "69a0c4bd0e80ea2f1a3e7df5ceb699f177ebfee7cc11e2e698d20c8e665185b1"
         },
         {
           "bytes": 23490,
@@ -2540,7 +2546,8 @@
         },
         "systems": [
           "levitateos",
-          "acornos"
+          "acornos",
+          "emberos"
         ]
       },
       "build_deps": [],
@@ -2548,14 +2555,14 @@
       "description": "Manual pages",
       "files": [
         {
-          "bytes": 2668,
+          "bytes": 2704,
           "path": "manuals.rhai",
-          "sha256": "2e0647d73ca062ddf7e5d79064f3bdca907923e79c5afc8781f8a0a58abcbee2"
+          "sha256": "af7d1c65a92f1995f25cf67792eeb3e97b96ea3cb4fbb8ec3fe244ea18df3a83"
         },
         {
-          "bytes": 1325,
+          "bytes": 2084,
           "path": "manuals.pins",
-          "sha256": "a1cd396ba9432e7765f2aa3c8429bb5a01320d0af9cca577a47a1d7456e555a5"
+          "sha256": "6e10667576dcbd3e65395a7c174b951997fe07d53e33aa3b619855a576ed9457"
         }
       ],
       "functions": [
@@ -2568,7 +2575,8 @@
         "memory_mib": 4096,
         "network": [
           "dl-cdn.alpinelinux.org:443",
-          "dl.fedoraproject.org:443"
+          "dl.fedoraproject.org:443",
+          "dl.rockylinux.org:443"
         ],
         "network_max_bytes": 0,
         "outputs": {
@@ -2584,7 +2592,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.07"
+      "version": "2026.12.13"
     },
     {
       "about": {
@@ -2853,7 +2861,8 @@
         },
         "systems": [
           "levitateos",
-          "acornos"
+          "acornos",
+          "emberos"
         ]
       },
       "build_deps": [],
@@ -2863,14 +2872,14 @@
       "description": "NetworkManager, with WiFi",
       "files": [
         {
-          "bytes": 2993,
+          "bytes": 3062,
           "path": "network.rhai",
-          "sha256": "ca5bef100ef1f5584f5b87b75286fe65f0c0d85ed290094e5903771ac8ced17a"
+          "sha256": "6bdb4d8c6f62a1c6ca84e5736b26f0347f05b3fe5d5d9d68394c41c23841b913"
         },
         {
-          "bytes": 4238,
+          "bytes": 4934,
           "path": "network.pins",
-          "sha256": "8312be39e5c422bfff69d5b2c7f4ad60c9ed302e31129acada70db1b2c961709"
+          "sha256": "fad579a975a9f391fb53874b587345fbc811cb83102afd81ca064598a2154242"
         }
       ],
       "functions": [
@@ -2884,6 +2893,7 @@
         "network": [
           "dl-cdn.alpinelinux.org:443",
           "dl.fedoraproject.org:443",
+          "dl.rockylinux.org:443",
           "kojipkgs.fedoraproject.org:443"
         ],
         "network_max_bytes": 0,
@@ -2901,7 +2911,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.07"
+      "version": "2026.12.13"
     },
     {
       "about": {
@@ -3132,9 +3142,9 @@
           "sha256": "ebf3ac2e450a2a5fd5968613942f2257c5b8bf4b89f59b70ca511c4f3eb33e2f"
         },
         {
-          "bytes": 3023,
+          "bytes": 4578,
           "path": "os-facts.rhai",
-          "sha256": "3f2ca0cd533f860e4e785b0ae781fa615cd3827752a9b90b1a89e456c5106ddb"
+          "sha256": "69a0c4bd0e80ea2f1a3e7df5ceb699f177ebfee7cc11e2e698d20c8e665185b1"
         },
         {
           "bytes": 346,
@@ -3346,9 +3356,9 @@
           "sha256": "ebf3ac2e450a2a5fd5968613942f2257c5b8bf4b89f59b70ca511c4f3eb33e2f"
         },
         {
-          "bytes": 3023,
+          "bytes": 4578,
           "path": "os-facts.rhai",
-          "sha256": "3f2ca0cd533f860e4e785b0ae781fa615cd3827752a9b90b1a89e456c5106ddb"
+          "sha256": "69a0c4bd0e80ea2f1a3e7df5ceb699f177ebfee7cc11e2e698d20c8e665185b1"
         },
         {
           "bytes": 50088,
@@ -3758,9 +3768,9 @@
           "sha256": "ebf3ac2e450a2a5fd5968613942f2257c5b8bf4b89f59b70ca511c4f3eb33e2f"
         },
         {
-          "bytes": 3023,
+          "bytes": 4578,
           "path": "os-facts.rhai",
-          "sha256": "3f2ca0cd533f860e4e785b0ae781fa615cd3827752a9b90b1a89e456c5106ddb"
+          "sha256": "69a0c4bd0e80ea2f1a3e7df5ceb699f177ebfee7cc11e2e698d20c8e665185b1"
         },
         {
           "bytes": 533,
