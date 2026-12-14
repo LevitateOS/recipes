@@ -4,12 +4,13 @@ const RECIPE_API = 1;
 // a share of the packages the OS images shipped burned in until now: the same
 // builds, pinned to the base and desktop locks of each OS.
 //
-// Hand-written: ABOUT, the seeds per C library, the accounts and the groups it
-// needs (deps). Generated: network.pins beside this file (the pinned packages
-// and the group's version), written by `cargo xtask base groups levitate`
-// (glibc: Fedora RPMs) and `cargo xtask base groups acorn` (musl: Alpine APKs)
-// from the seeds below. A package more than one group needs belongs to
-// desktop-libs.
+// Hand-written: ABOUT, the seeds per C library and per OS, the accounts and
+// the groups it needs (deps). Generated: network.pins beside this file (the
+// pinned packages and the group's version), written by
+// `cargo xtask base groups levitate` (glibc: Fedora RPMs),
+// `cargo xtask base groups acorn` (musl: Alpine APKs) and
+// `cargo xtask base groups ember` (emberos: Rocky Linux RPMs) from the seeds
+// below. A package more than one group needs belongs to desktop-libs.
 //
 // Recipe downloads the pins for this system, unpacks them into one system tree
 // without running their scripts (var/ only as state seeds), calls configure,
@@ -28,7 +29,7 @@ const ABOUT = #{
     category: "utilities",
     libc: ["glibc", "musl"],
     systems: ["levitateos", "acornos", "emberos"],
-    details: "NetworkManager and its WiFi support over wpa_supplicant, which bring wired and wireless networks up and keep them up; nmcli comes with it.",
+    details: "NetworkManager, which brings wired networks up and keeps them up; nmcli comes with it. On LevitateOS and AcornOS it also carries WiFi support over wpa_supplicant for wireless networks. On EmberOS (headless server) it is wired-only: no WiFi, no wpa_supplicant.",
     homepage: "https://networkmanager.dev",
     license: "GPL-2.0-or-later AND LGPL-2.1-or-later AND BSD-3-Clause",
     steps: #{
@@ -38,10 +39,11 @@ const ABOUT = #{
     keeps: [],
 };
 
-const PACKAGE = #{ name: "network", description: "NetworkManager, with WiFi" };   // version: network.pins
+const PACKAGE = #{ name: "network", description: "NetworkManager (WiFi on desktop variants, wired-only on EmberOS)" };   // version: network.pins
 
 // What this group installs, by name; the generator adds what they need.
-// glibc: LevitateOS (Fedora 45). musl: AcornOS (Alpine 3.24).
+// glibc: LevitateOS (Fedora 45). musl: AcornOS (Alpine 3.25). emberos:
+// EmberOS (Rocky Linux 10, wired-only: NetworkManager without WiFi).
 const PACKAGES = #{
     glibc: ["NetworkManager", "NetworkManager-wifi", "wpa_supplicant"],
     musl:  ["networkmanager", "networkmanager-cli", "networkmanager-wifi", "wpa_supplicant"],

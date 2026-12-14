@@ -4,11 +4,13 @@ const RECIPE_API = 1;
 // a share of the packages the OS images shipped burned in until now: the same
 // builds, pinned to the base and desktop locks of each OS.
 //
-// Hand-written: ABOUT, the seeds per C library, the accounts and the groups it
-// needs (deps). Generated: filesystems.pins beside this file (the pinned packages and
-// the group's version), written by `cargo xtask base groups levitate` (glibc:
-// Fedora RPMs) and `cargo xtask base groups acorn` (musl: Alpine APKs) from the
-// seeds below. A package more than one group needs belongs to desktop-libs.
+// Hand-written: ABOUT, the seeds per C library and per OS, the accounts and
+// the groups it needs (deps). Generated: filesystems.pins beside this file
+// (the pinned packages and the group's version), written by
+// `cargo xtask base groups levitate` (glibc: Fedora RPMs),
+// `cargo xtask base groups acorn` (musl: Alpine APKs) and
+// `cargo xtask base groups ember` (emberos: Rocky Linux RPMs) from the seeds
+// below. A package more than one group needs belongs to desktop-libs.
 const NEEDS = #{
     outputs: #{ system: "directory" },
     network: ["dl.fedoraproject.org:443", "kojipkgs.fedoraproject.org:443", "dl-cdn.alpinelinux.org:443", "dl.rockylinux.org:443"],
@@ -32,10 +34,10 @@ const ABOUT = #{
     keeps: [],
 };
 
-const PACKAGE = #{ name: "filesystems", description: "exFAT and NTFS drives" };   // version: filesystems.pins
+const PACKAGE = #{ name: "filesystems", description: "Filesystem tools (exFAT and NTFS on desktops; exFAT, XFS, LVM, mdadm and parted on EmberOS)" };   // version: filesystems.pins
 
 // What this group installs, by name; the generator adds what they need.
-// glibc: LevitateOS (Fedora 45). musl: AcornOS (Alpine 3.24). emberos:
+// glibc: LevitateOS (Fedora 45). musl: AcornOS (Alpine 3.25). emberos:
 // EmberOS (Rocky Linux 10.2: no ntfs-3g in BaseOS/AppStream/CRB, so the
 // server tools instead — XFS, LVM2, mdadm and parted join exfatprogs).
 const PACKAGES = #{

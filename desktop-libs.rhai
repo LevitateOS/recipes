@@ -4,11 +4,13 @@ const RECIPE_API = 1;
 // a share of the packages the OS images shipped burned in until now: the same
 // builds, pinned to the base and desktop locks of each OS.
 //
-// Hand-written: ABOUT, the seeds per C library, the accounts and the groups it
-// needs (deps). Generated: desktop-libs.pins beside this file (the pinned packages and
-// the group's version), written by `cargo xtask base groups levitate` (glibc:
-// Fedora RPMs) and `cargo xtask base groups acorn` (musl: Alpine APKs) from the
-// seeds below. A package more than one group needs belongs to desktop-libs.
+// Hand-written: ABOUT, the seeds per C library and per OS, the accounts and
+// the groups it needs (deps). Generated: desktop-libs.pins beside this file
+// (the pinned packages and the group's version), written by
+// `cargo xtask base groups levitate` (glibc: Fedora RPMs),
+// `cargo xtask base groups acorn` (musl: Alpine APKs) and
+// `cargo xtask base groups ember` (emberos: Rocky Linux RPMs) from the seeds
+// below. A package more than one group needs belongs to desktop-libs.
 //
 // Its seeds are empty on purpose: the generator gives it every package two or
 // more groups' closures need.
@@ -25,7 +27,7 @@ const ABOUT = #{
     kind: "library",
     libc: ["glibc", "musl"],
     systems: ["levitateos", "acornos", "emberos"],
-    details: "What two or more of the desktop groups need, kept in one place so each group can be removed without taking another's libraries with it: Qt, the KDE Frameworks on LevitateOS, GTK, Mesa's libraries, codecs and the like. Its packages are chosen by the generator, not named by hand: every package more than one group's closure needs.",
+    details: "What two or more of the system groups need, kept in one place so each group can be removed without taking another's libraries with it: Qt, the KDE Frameworks on LevitateOS, GTK, Mesa's libraries, codecs and the like on the desktop variants; the shared C-library packages on EmberOS. Its packages are chosen by the generator, not named by hand: every package more than one group's closure needs.",
     homepage: "https://levitateos.org",
     license: "LGPL-2.1-or-later AND LGPL-3.0-only AND GPL-2.0-or-later AND MIT AND BSD-3-Clause",
     steps: #{
@@ -35,11 +37,12 @@ const ABOUT = #{
     keeps: [],
 };
 
-const PACKAGE = #{ name: "desktop-libs", description: "Libraries more than one desktop group needs" };   // version: desktop-libs.pins
+const PACKAGE = #{ name: "desktop-libs", description: "Libraries more than one system group needs" };   // version: desktop-libs.pins
 
 // What this group installs, by name; the generator adds what they need.
-// glibc: LevitateOS (Fedora 45). musl: AcornOS (Alpine 3.24).
-const PACKAGES = #{ glibc: [], musl: [] };
+// glibc: LevitateOS (Fedora 45). musl: AcornOS (Alpine 3.25). emberos:
+// EmberOS (Rocky Linux 10, empty by hand like the others: shared closure only).
+const PACKAGES = #{ glibc: [], musl: [], emberos: [] };
 
 // Accounts the packages' files or daemons need that their own
 // usr/lib/sysusers.d does not make (sysusers.d `g`/`u` lines). Fedora packages
