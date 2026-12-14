@@ -1,6 +1,6 @@
 # firewall.pins: written by `cargo xtask base groups`; do not edit.
 # glibc: Fedora 45, locked 2026-12-13. musl: Alpine v3.25, locked 2026-12-07.
-version 2026.12.13
+version 2026.12.14
 
 [glibc rpm]
 firewalld a214f928b56fb678ccba8c328e976d02ef5684a4915ec216ca4ea86df473b541 560763 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/f/firewalld-2.5.2-1.fc45.noarch.rpm GPL-2.0-or-later
@@ -29,17 +29,17 @@ py3-nftables 8f57fb1ec11a3c0d650e6e02fccee2c0f137d2388f8e365219df89e3678e22d0 70
 py3-nftables-pyc 660f7638e8dee52dd4dc04b297cba30e8d7f1088a6bbd4718ef240e786b5ec87 9731 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/py3-nftables-pyc-1.1.7-r1.apk GPL-2.0-or-later
 
 [emberos glibc rpm]
-firewalld d01d481f5c4a8fd1feabd1207b4600594af86718c07f529b8d42621fa6ce420a 482634 - https://dl.rockylinux.org/vault/rocky/10.2/BaseOS/x86_64/os/Packages/f/firewalld-2.4.3-4.el10_2.noarch.rpm GPL-2.0-or-later
-firewalld-filesystem 945914a43232c9b9b78c3c893d69494d2d29f42a0dbd61727ab8f4fdc8c37db5 7901 - https://dl.rockylinux.org/vault/rocky/10.2/BaseOS/x86_64/os/Packages/f/firewalld-filesystem-2.4.3-4.el10_2.noarch.rpm GPL-2.0-or-later
-gobject-introspection 21f9e767c373380feb4d6c6d553be0b1c31dc7b2c07cc577a06e8ba626b65492 114055 - https://dl.rockylinux.org/vault/rocky/10.2/BaseOS/x86_64/os/Packages/g/gobject-introspection-1.79.1-6.el10.x86_64.rpm GPL-2.0-or-later AND LGPL-2.0-or-later AND LGPL-2.1-or-later AND BSD-2-Clause
-iptables-libs b2d94196b2adb6fc8e1dd1aa898fa6d8b9eba250000c156cb13f6f846fbe720c 392346 - https://dl.rockylinux.org/vault/rocky/10.2/BaseOS/x86_64/os/Packages/i/iptables-libs-1.8.11-16.el10_2.x86_64.rpm GPL-2.0-only AND Artistic-2.0 AND ISC
-jansson 57f9c81975b42e67632066c0873db7f0ab9c1581ca5f66cdb8eae20aca2491b6 46492 - https://dl.rockylinux.org/vault/rocky/10.2/BaseOS/x86_64/os/Packages/j/jansson-2.14-3.el10.x86_64.rpm MIT AND LicenseRef-Fedora-Public-Domain
-libnetfilter_conntrack 9e140f6d83a04a555aabee619ded1b2f2952f70fd8763b28e8a9367c64e2829d 59742 - https://dl.rockylinux.org/vault/rocky/10.2/BaseOS/x86_64/os/Packages/l/libnetfilter_conntrack-1.0.9-12.el10.x86_64.rpm GPL-2.0-or-later
-libnfnetlink 387ac350c7e6a14accf30e1d8bcb9a71b2804737583cd46fc073766f04c609da 29883 - https://dl.rockylinux.org/vault/rocky/10.2/BaseOS/x86_64/os/Packages/l/libnfnetlink-1.0.2-3.el10.x86_64.rpm GPL-2.0-or-later
-libnftnl 92c24cc6b58ef3850ba28c55626e46e2a500d4c9c4cafdff24a6495c6fe1f20e 88752 - https://dl.rockylinux.org/vault/rocky/10.2/BaseOS/x86_64/os/Packages/l/libnftnl-1.3.0-3.el10.x86_64.rpm GPL-2.0-or-later
-nftables c5f478d8ae534be12be5c34404dd2dff7209daac6fe132a0feff3e57c7e8088c 457458 - https://dl.rockylinux.org/vault/rocky/10.2/BaseOS/x86_64/os/Packages/n/nftables-1.1.5-6.el10_2.x86_64.rpm GPL-2.0-only
-python3-dbus f8a4d557418b6192a5ffea995bcb730d25cec37f99d9bd8a3ab9c3ba63e0589d 162817 - https://dl.rockylinux.org/vault/rocky/10.2/BaseOS/x86_64/os/Packages/p/python3-dbus-1.3.2-8.el10.x86_64.rpm MIT
-python3-firewall 616471dca5bcab533c8f60d9a00ffbf0de6af1c4c9c1a8b4410310cae59fccf4 489360 - https://dl.rockylinux.org/vault/rocky/10.2/BaseOS/x86_64/os/Packages/p/python3-firewall-2.4.3-4.el10_2.noarch.rpm GPL-2.0-or-later
-python3-gobject-base d662f65f66a5cee4268d912da7c615784ed269d887d641ec35be844c763f77c6 205533 - https://dl.rockylinux.org/vault/rocky/10.2/BaseOS/x86_64/os/Packages/p/python3-gobject-base-3.46.0-7.el10.x86_64.rpm LGPL-2.1-or-later
-python3-gobject-base-noarch d0f5fd8bb0c8259f1ec1ffba85ec58dcfef33ea42f8c7957f6cb19f6128e0244 197696 - https://dl.rockylinux.org/vault/rocky/10.2/BaseOS/x86_64/os/Packages/p/python3-gobject-base-noarch-3.46.0-7.el10.noarch.rpm LGPL-2.1-or-later
-python3-nftables 5ea4624c3f67607d8cdc9047fe4e1ff5caebe1a4e3ad7b1d793f52649d4767ee 25932 - https://dl.rockylinux.org/vault/rocky/10.2/BaseOS/x86_64/os/Packages/p/python3-nftables-1.1.5-6.el10_2.x86_64.rpm GPL-2.0-only
+firewalld d01d481f5c4a8fd1feabd1207b4600594af86718c07f529b8d42621fa6ce420a 482634 - https://dl.rockylinux.org/pub/rocky/10.3/BaseOS/x86_64/os/Packages/f/firewalld-2.4.3-4.el10_2.noarch.rpm GPL-2.0-or-later
+firewalld-filesystem 945914a43232c9b9b78c3c893d69494d2d29f42a0dbd61727ab8f4fdc8c37db5 7901 - https://dl.rockylinux.org/pub/rocky/10.3/BaseOS/x86_64/os/Packages/f/firewalld-filesystem-2.4.3-4.el10_2.noarch.rpm GPL-2.0-or-later
+gobject-introspection 7cc2a937446e842ce1be52e6b937908b8782fcade5fde6d339358c0ee1f0d12d 107647 - https://dl.rockylinux.org/pub/rocky/10.3/BaseOS/x86_64/os/Packages/g/gobject-introspection-1.79.1-7.el10.x86_64.rpm GPL-2.0-or-later AND LGPL-2.0-or-later AND LGPL-2.1-or-later AND BSD-2-Clause
+iptables-libs b2d94196b2adb6fc8e1dd1aa898fa6d8b9eba250000c156cb13f6f846fbe720c 392346 - https://dl.rockylinux.org/pub/rocky/10.3/BaseOS/x86_64/os/Packages/i/iptables-libs-1.8.11-16.el10_2.x86_64.rpm GPL-2.0-only AND Artistic-2.0 AND ISC
+jansson 57f9c81975b42e67632066c0873db7f0ab9c1581ca5f66cdb8eae20aca2491b6 46492 - https://dl.rockylinux.org/pub/rocky/10.3/BaseOS/x86_64/os/Packages/j/jansson-2.14-3.el10.x86_64.rpm MIT AND LicenseRef-Fedora-Public-Domain
+libnetfilter_conntrack 9e140f6d83a04a555aabee619ded1b2f2952f70fd8763b28e8a9367c64e2829d 59742 - https://dl.rockylinux.org/pub/rocky/10.3/BaseOS/x86_64/os/Packages/l/libnetfilter_conntrack-1.0.9-12.el10.x86_64.rpm GPL-2.0-or-later
+libnfnetlink 387ac350c7e6a14accf30e1d8bcb9a71b2804737583cd46fc073766f04c609da 29883 - https://dl.rockylinux.org/pub/rocky/10.3/BaseOS/x86_64/os/Packages/l/libnfnetlink-1.0.2-3.el10.x86_64.rpm GPL-2.0-or-later
+libnftnl 92c24cc6b58ef3850ba28c55626e46e2a500d4c9c4cafdff24a6495c6fe1f20e 88752 - https://dl.rockylinux.org/pub/rocky/10.3/BaseOS/x86_64/os/Packages/l/libnftnl-1.3.0-3.el10.x86_64.rpm GPL-2.0-or-later
+nftables c5f478d8ae534be12be5c34404dd2dff7209daac6fe132a0feff3e57c7e8088c 457458 - https://dl.rockylinux.org/pub/rocky/10.3/BaseOS/x86_64/os/Packages/n/nftables-1.1.5-6.el10_2.x86_64.rpm GPL-2.0-only
+python3-dbus f8a4d557418b6192a5ffea995bcb730d25cec37f99d9bd8a3ab9c3ba63e0589d 162817 - https://dl.rockylinux.org/pub/rocky/10.3/BaseOS/x86_64/os/Packages/p/python3-dbus-1.3.2-8.el10.x86_64.rpm MIT
+python3-firewall 616471dca5bcab533c8f60d9a00ffbf0de6af1c4c9c1a8b4410310cae59fccf4 489360 - https://dl.rockylinux.org/pub/rocky/10.3/BaseOS/x86_64/os/Packages/p/python3-firewall-2.4.3-4.el10_2.noarch.rpm GPL-2.0-or-later
+python3-gobject-base d662f65f66a5cee4268d912da7c615784ed269d887d641ec35be844c763f77c6 205533 - https://dl.rockylinux.org/pub/rocky/10.3/BaseOS/x86_64/os/Packages/p/python3-gobject-base-3.46.0-7.el10.x86_64.rpm LGPL-2.1-or-later
+python3-gobject-base-noarch d0f5fd8bb0c8259f1ec1ffba85ec58dcfef33ea42f8c7957f6cb19f6128e0244 197696 - https://dl.rockylinux.org/pub/rocky/10.3/BaseOS/x86_64/os/Packages/p/python3-gobject-base-noarch-3.46.0-7.el10.noarch.rpm LGPL-2.1-or-later
+python3-nftables 5ea4624c3f67607d8cdc9047fe4e1ff5caebe1a4e3ad7b1d793f52649d4767ee 25932 - https://dl.rockylinux.org/pub/rocky/10.3/BaseOS/x86_64/os/Packages/p/python3-nftables-1.1.5-6.el10_2.x86_64.rpm GPL-2.0-only

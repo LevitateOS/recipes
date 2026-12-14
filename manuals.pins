@@ -1,6 +1,6 @@
 # manuals.pins: written by `cargo xtask base groups`; do not edit.
 # glibc: Fedora 45, locked 2026-12-13. musl: Alpine v3.25, locked 2026-12-07.
-version 2026.12.13
+version 2026.12.14
 
 [glibc rpm]
 groff-base 17993c1509f0a525cae73c824d3b2507c6df58e7701a9629e61340711e6774bd 1286768 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/g/groff-base-1.24.1-2.fc45.x86_64.rpm GPL-3.0-or-later AND GFDL-1.3-or-later AND BSD-4-Clause-UC AND MIT AND X11 AND LicenseRef-Fedora-Public-Domain
@@ -12,6 +12,6 @@ man-pages d0a1a49730ad7ca2817194f2252bd7e8ee116c53cce4c5954f469e1d41c3ebfb 32376
 mandoc 41cc41634a8e3105d5b450bf1505abd3f0f6f1a72ee1f2e247f2e57a1fd59379 186007 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/mandoc-1.14.6-r17.apk ISC
 
 [emberos glibc rpm]
-groff-base 6241f259c15393be50e6114f8a9068b8df4d8d75d9b3ef7f99e0e5ba48afefe6 1169250 - https://dl.rockylinux.org/vault/rocky/10.2/BaseOS/x86_64/os/Packages/g/groff-base-1.23.0-10.el10.x86_64.rpm GPL-3.0-or-later AND GFDL-1.3-or-later AND BSD-4-Clause-UC AND MIT AND X11 AND LicenseRef-Fedora-Public-Domain
-libpipeline 6c048779776b1c65e3accd24c2d62f149784790dc0620f6f5c10d62a4429fc18 52925 - https://dl.rockylinux.org/vault/rocky/10.2/BaseOS/x86_64/os/Packages/l/libpipeline-1.5.7-7.el10.x86_64.rpm GPL-3.0-or-later
-man-db 59b162de7461cda6a59e62ecb04c1c6a693c0ee43f0ac61cf2e8fb097386a97b 1376566 - https://dl.rockylinux.org/vault/rocky/10.2/BaseOS/x86_64/os/Packages/m/man-db-2.12.0-10.el10.x86_64.rpm GPL-2.0-or-later AND GPL-3.0-or-later
+groff-base 6241f259c15393be50e6114f8a9068b8df4d8d75d9b3ef7f99e0e5ba48afefe6 1169250 - https://dl.rockylinux.org/pub/rocky/10.3/BaseOS/x86_64/os/Packages/g/groff-base-1.23.0-10.el10.x86_64.rpm GPL-3.0-or-later AND GFDL-1.3-or-later AND BSD-4-Clause-UC AND MIT AND X11 AND LicenseRef-Fedora-Public-Domain
+libpipeline 6c048779776b1c65e3accd24c2d62f149784790dc0620f6f5c10d62a4429fc18 52925 - https://dl.rockylinux.org/pub/rocky/10.3/BaseOS/x86_64/os/Packages/l/libpipeline-1.5.7-7.el10.x86_64.rpm GPL-3.0-or-later
+man-db 59b162de7461cda6a59e62ecb04c1c6a693c0ee43f0ac61cf2e8fb097386a97b 1376566 - https://dl.rockylinux.org/pub/rocky/10.3/BaseOS/x86_64/os/Packages/m/man-db-2.12.0-10.el10.x86_64.rpm GPL-2.0-or-later AND GPL-3.0-or-later
