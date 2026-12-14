@@ -1,5 +1,5 @@
 {
-  "commit": "9609ed741fca338df850e4df74f5b908d624ff2f",
+  "commit": "645fbc00b3310aae5208f5b3cb8f8d832437d890",
   "recipes": [
     {
       "about": {
@@ -104,7 +104,7 @@
         {
           "bytes": 1965,
           "path": "ark.rhai",
-          "sha256": "ff3108af1f3e789771fc89f721c291257cadda0fc929502d196230357133618e"
+          "sha256": "7f3094fb2737a5529eb84264c742628056555a19d90c6628f2cae9137f3c43c9"
         },
         {
           "bytes": 1561,
@@ -169,7 +169,7 @@
         {
           "bytes": 3149,
           "path": "audio.rhai",
-          "sha256": "c0c8ef35be35bcf6f4e0e6d1ac8a11d05fd82f8919b3d8d53b9dd7b186d977ce"
+          "sha256": "0197315077f89e9715a37639d451f0305b5f17abd407cbc4a9110293694b1f41"
         },
         {
           "bytes": 6288,
@@ -239,9 +239,9 @@
       "description": "Versioned, encrypted file backups with restic",
       "files": [
         {
-          "bytes": 5494,
+          "bytes": 5793,
           "path": "backup.rhai",
-          "sha256": "07004e6f7bd23f16ca720e31475c94cc6c98ec31ebba9e6780ff65e00ea3f611"
+          "sha256": "953b9f7ee17d5f12cc2ba633d73398de6ef9afe8da638d04ef21e26150283d9c"
         }
       ],
       "functions": [
@@ -257,7 +257,7 @@
           "dl.fedoraproject.org:443",
           "raw.githubusercontent.com:443"
         ],
-        "network_max_bytes": 16777216,
+        "network_max_bytes": 18874368,
         "outputs": {
           "system": "directory"
         },
@@ -272,7 +272,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.09"
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -364,7 +364,7 @@
         {
           "bytes": 2458,
           "path": "bluetooth.rhai",
-          "sha256": "41b877a6f6c0caab8175af0e7fe0c7ee4c38774965beab64b29a496bd4b5cd9d"
+          "sha256": "010a5719e32cbebbf293294422b6c9f0ffebdcbbfd57c7b5618b883608d64256"
         },
         {
           "bytes": 2301,
@@ -753,7 +753,7 @@
     },
     {
       "about": {
-        "details": "What two or more of the desktop groups need, kept in one place so each group can be removed without taking another's libraries with it: Qt, the KDE Frameworks on LevitateOS, GTK, Mesa's libraries, codecs and the like. Its packages are chosen by the generator, not named by hand: every package more than one group's closure needs.",
+        "details": "What two or more of the system groups need, kept in one place so each group can be removed without taking another's libraries with it: Qt, the KDE Frameworks on LevitateOS, GTK, Mesa's libraries, codecs and the like on the desktop variants; the shared C-library packages on EmberOS. Its packages are chosen by the generator, not named by hand: every package more than one group's closure needs.",
         "homepage": "https://levitateos.org",
         "keeps": [],
         "kind": "library",
@@ -774,12 +774,12 @@
       },
       "build_deps": [],
       "deps": [],
-      "description": "Libraries more than one desktop group needs",
+      "description": "Libraries more than one system group needs",
       "files": [
         {
-          "bytes": 4010,
+          "bytes": 4255,
           "path": "desktop-libs.rhai",
-          "sha256": "51f475c2670b493d431ad0861d07f19d80b1d6e283a7273bb81ce6442ac7661c"
+          "sha256": "6d3adafa3ec39b09c2eed7947bf13a3beb826a04694f6399c3e579107d4f4756"
         },
         {
           "bytes": 157285,
@@ -916,7 +916,7 @@
         {
           "bytes": 1955,
           "path": "dolphin.rhai",
-          "sha256": "3f0aab3046ec6ada3d2f04b11b9394a0073cfae320a9fc3c0f5ca459c0556ca2"
+          "sha256": "7b219c6159677bd0d5de98d38bbafa4380c7cab3990a92ba543866481a18f4d9"
         },
         {
           "bytes": 1312,
@@ -987,7 +987,7 @@
         {
           "bytes": 2040,
           "path": "drkonqi.rhai",
-          "sha256": "0cf41dfb9402601fee58bd8f3743b01eefafc5d070ba985986eaf3b77c5002c1"
+          "sha256": "9f8e61c0a1216c0ad52ffa6d48da6d35029490af1cb3263a99d2a5f43a7cb5a9"
         },
         {
           "bytes": 3072,
@@ -1163,12 +1163,12 @@
       },
       "build_deps": [],
       "deps": [],
-      "description": "exFAT and NTFS drives",
+      "description": "Filesystem tools (exFAT and NTFS on desktops; exFAT, XFS, LVM, mdadm and parted on EmberOS)",
       "files": [
         {
-          "bytes": 2427,
+          "bytes": 2575,
           "path": "filesystems.rhai",
-          "sha256": "70d4d6e2d7b40db689a4180c840b86a0aa1238ef7985bd27f485f562ef9f9760"
+          "sha256": "43c5007adc6a937c5281ae01b0252c4c65f36bb669bbcc788edb910c1da23e79"
         },
         {
           "bytes": 4625,
@@ -1242,12 +1242,12 @@
         {
           "bytes": 4543,
           "path": "firefox.rhai",
-          "sha256": "5b15aee82891d4ba3e4e51a7b7aa60530f25d77e072cb03493596218f98ef1c3"
+          "sha256": "a225fd5c435592cf6dac371f8135f617e59e079263b2147072e38e0971736446"
         },
         {
-          "bytes": 4578,
+          "bytes": 4719,
           "path": "os-facts.rhai",
-          "sha256": "69a0c4bd0e80ea2f1a3e7df5ceb699f177ebfee7cc11e2e698d20c8e665185b1"
+          "sha256": "9b448406d3b0304884688cd4cb6bb36942377b9b3485932036105bd2d4c367bc"
         },
         {
           "bytes": 1138,
@@ -1287,7 +1287,7 @@
     {
       "about": {
         "category": "utilities",
-        "details": "firewalld and its graphical settings (Plasma's firewall page on LevitateOS, firewall-config on AcornOS).",
+        "details": "The firewalld firewall, with its settings. On LevitateOS it also carries Plasma's firewall page, on AcornOS firewall-config; on EmberOS (headless server) it is firewalld alone with no graphical settings, and its public zone also opens TCP 9090 for the web console (recipe web-console).",
         "homepage": "https://firewalld.org",
         "keeps": [],
         "kind": "system",
@@ -1313,9 +1313,9 @@
       "description": "The firewalld firewall, with its settings",
       "files": [
         {
-          "bytes": 2855,
+          "bytes": 3796,
           "path": "firewall.rhai",
-          "sha256": "deb1ebf92f5b9a6c38475120654b2697f8b24e4d4699d099fc634de51aa816fd"
+          "sha256": "ca157dcd7a5d27c77a79e0e110aa43d1194f0a48573363d772c87e765f02e10f"
         },
         {
           "bytes": 8413,
@@ -1381,7 +1381,7 @@
         {
           "bytes": 2300,
           "path": "firmware-updates.rhai",
-          "sha256": "6a00741ca1437a5ee7b21fc643ec9deeb06b0ef1fd1b5e013de689cd75057173"
+          "sha256": "eb166a71b9b221cbbd690af2e586bc417ce1e85f64cba48654feb8636e60a3e9"
         },
         {
           "bytes": 2768,
@@ -1445,7 +1445,7 @@
         {
           "bytes": 1961,
           "path": "fonts-cjk.rhai",
-          "sha256": "349ced7e0c5cef86feaa204ff5f45593cb4ca07364f673ce93d3079b63f60d52"
+          "sha256": "00ffd569b79d4d8c065a70d930162be792297273b2f77f1dd3ee5e6d543b0afd"
         },
         {
           "bytes": 638,
@@ -1509,7 +1509,7 @@
         {
           "bytes": 2130,
           "path": "fonts-office.rhai",
-          "sha256": "e0261ded79a349e5ddac702161faa2e7d3c81d8e29cc3d25e3037f347375b974"
+          "sha256": "b4df8ca585f4a82370a9cf47b5ff98195c83db05b1379bfec3567e2190399e3a"
         },
         {
           "bytes": 1364,
@@ -1573,7 +1573,7 @@
         {
           "bytes": 2030,
           "path": "fonts.rhai",
-          "sha256": "32c4a352d3d68116809b60bf7c47da19c136d78bffd2f243f2561e8985ec28c9"
+          "sha256": "f16768532b574e85fe5d218dd80ddf8cfe3333a5bb453f92272337d7de1c3ddb"
         },
         {
           "bytes": 1729,
@@ -1810,7 +1810,7 @@
         {
           "bytes": 2194,
           "path": "graphics-drivers.rhai",
-          "sha256": "883441bc971081e098231ac88a5f21d63edd82e05a23eb7f42e2652bc1607882"
+          "sha256": "616706a62af94d38d53b231ae36f137ef96c1cc7b5170c0fc840f70c0507b26b"
         },
         {
           "bytes": 2372,
@@ -1992,7 +1992,7 @@
         {
           "bytes": 1918,
           "path": "kcalc.rhai",
-          "sha256": "2fb4da862b9c5d780b97bfa0ae4ff30fd94ab6adac4aa9c74cfe94ef88b6cb90"
+          "sha256": "b19997be9a4b858029a35ea7fbc424fdc0d3ca282f0edf06bef462f159cc34f9"
         },
         {
           "bytes": 602,
@@ -2063,7 +2063,7 @@
         {
           "bytes": 2926,
           "path": "konsole.rhai",
-          "sha256": "c4b205c702bf2ab0095da998d6d16ff28612d0cdc1e58227b17eb459d8e3a181"
+          "sha256": "2d1f45ba0205346be4e8c207bdebdb999b834af19f4497fb7ac68f3e3d52ea47"
         },
         {
           "bytes": 11310,
@@ -2071,9 +2071,9 @@
           "sha256": "ebf3ac2e450a2a5fd5968613942f2257c5b8bf4b89f59b70ca511c4f3eb33e2f"
         },
         {
-          "bytes": 4578,
+          "bytes": 4719,
           "path": "os-facts.rhai",
-          "sha256": "69a0c4bd0e80ea2f1a3e7df5ceb699f177ebfee7cc11e2e698d20c8e665185b1"
+          "sha256": "9b448406d3b0304884688cd4cb6bb36942377b9b3485932036105bd2d4c367bc"
         },
         {
           "bytes": 1556,
@@ -2146,7 +2146,7 @@
         {
           "bytes": 1958,
           "path": "kwrite.rhai",
-          "sha256": "b0bc34b8bbaca24ffe84e2b8ed83f804c1f76d9ad16bb7f5a23aeda639bc58dc"
+          "sha256": "fcdbfc565f78234c225d0c0b609de7693b21706ef13b9be8d8508914f03052c0"
         },
         {
           "bytes": 645,
@@ -2346,7 +2346,7 @@
         {
           "bytes": 1951,
           "path": "lximage-qt.rhai",
-          "sha256": "41f4c6c7bc1d43b857abc0961a50d609332c4cb8245baab99d5a876a944bbb9d"
+          "sha256": "f412ca1da70ddebb0b77db581353b203d0f670a15cd9086f149bf3fed635438b"
         },
         {
           "bytes": 346,
@@ -2416,7 +2416,7 @@
         {
           "bytes": 2041,
           "path": "lxqt-archiver.rhai",
-          "sha256": "83aefc4df755bd1f49d6dfb8870154e9f8cf9c939b662bc2ae7c761884efa189"
+          "sha256": "52a9eca6def6b31e2a9368438cf548de75b1facc79305a8271760360e651f464"
         },
         {
           "bytes": 683,
@@ -2482,7 +2482,7 @@
         {
           "bytes": 8551,
           "path": "lxqt.rhai",
-          "sha256": "d8cc1d09c9718ab1f24afdbf4ad1bf1d99916550d3f5a4cca06f84726a86e9f5"
+          "sha256": "c55682b4cd2d265c773e8569a618e64d0eff99809dbc2c111aebffc5f5c2d76b"
         },
         {
           "bytes": 11310,
@@ -2490,9 +2490,9 @@
           "sha256": "ebf3ac2e450a2a5fd5968613942f2257c5b8bf4b89f59b70ca511c4f3eb33e2f"
         },
         {
-          "bytes": 4578,
+          "bytes": 4719,
           "path": "os-facts.rhai",
-          "sha256": "69a0c4bd0e80ea2f1a3e7df5ceb699f177ebfee7cc11e2e698d20c8e665185b1"
+          "sha256": "9b448406d3b0304884688cd4cb6bb36942377b9b3485932036105bd2d4c367bc"
         },
         {
           "bytes": 23490,
@@ -2531,7 +2531,7 @@
     {
       "about": {
         "category": "utilities",
-        "details": "The man command (man-db on LevitateOS, mandoc with the Linux man-pages on AcornOS).",
+        "details": "The man command (man-db on LevitateOS and EmberOS, mandoc with the Linux man-pages on AcornOS).",
         "homepage": "https://man-db.gitlab.io/man-db/",
         "keeps": [],
         "kind": "system",
@@ -2555,9 +2555,9 @@
       "description": "Manual pages",
       "files": [
         {
-          "bytes": 2704,
+          "bytes": 2971,
           "path": "manuals.rhai",
-          "sha256": "af7d1c65a92f1995f25cf67792eeb3e97b96ea3cb4fbb8ec3fe244ea18df3a83"
+          "sha256": "1a92e913f32b69f201fd6c3f14714fcc365d20ab9d664f5135ff0f81b3e62b6b"
         },
         {
           "bytes": 2084,
@@ -2689,7 +2689,7 @@
         {
           "bytes": 1933,
           "path": "mousepad.rhai",
-          "sha256": "0f87d39cef5c84d963764277c8d633b9fc9bf2c545521ec7155de2c549a66450"
+          "sha256": "4901eb9f800c0a38638fc3a1bab3cf22a979cd80c7e3e87790cb86f904d08826"
         },
         {
           "bytes": 2238,
@@ -2808,7 +2808,7 @@
         {
           "bytes": 2184,
           "path": "network-ui.rhai",
-          "sha256": "1df6cb88b49ccfcdbc82f20a00122b2cba607420c31a98167029055378dc84b0"
+          "sha256": "32d523cae107fe903ce11264431a3fccc75dfd3418b4b657ac4383cce220665a"
         },
         {
           "bytes": 4100,
@@ -2846,7 +2846,7 @@
     {
       "about": {
         "category": "utilities",
-        "details": "NetworkManager and its WiFi support over wpa_supplicant, which bring wired and wireless networks up and keep them up; nmcli comes with it.",
+        "details": "NetworkManager, which brings wired networks up and keeps them up; nmcli comes with it. On LevitateOS and AcornOS it also carries WiFi support over wpa_supplicant for wireless networks. On EmberOS (headless server) it is wired-only: no WiFi, no wpa_supplicant.",
         "homepage": "https://networkmanager.dev",
         "keeps": [],
         "kind": "system",
@@ -2869,12 +2869,12 @@
       "deps": [
         "desktop-libs"
       ],
-      "description": "NetworkManager, with WiFi",
+      "description": "NetworkManager (WiFi on desktop variants, wired-only on EmberOS)",
       "files": [
         {
-          "bytes": 3062,
+          "bytes": 3376,
           "path": "network.rhai",
-          "sha256": "6bdb4d8c6f62a1c6ca84e5736b26f0347f05b3fe5d5d9d68394c41c23841b913"
+          "sha256": "f9338d3244c17bd6aaab9fbbd9c21a6048db7deca6ab277f09ea4346fa46bfd9"
         },
         {
           "bytes": 4934,
@@ -3064,7 +3064,7 @@
         {
           "bytes": 2038,
           "path": "pavucontrol-qt.rhai",
-          "sha256": "e8e6331b0636d3c5a9c501e688a988719f426a9f3f143b344962776766d61735"
+          "sha256": "dd8483719720bd9a1a3d22e1d996de650fca5eaf2cbcbec64055f361abbab144"
         },
         {
           "bytes": 567,
@@ -3134,7 +3134,7 @@
         {
           "bytes": 3425,
           "path": "pcmanfm-qt.rhai",
-          "sha256": "9c196325f12086475e301579f47895cc4a6539bf0d118c04c866dee0d518230a"
+          "sha256": "c557db1759aa7a1dd23a6337a3fc9371c64536b122344f9e00da40b388eccd4a"
         },
         {
           "bytes": 11310,
@@ -3142,9 +3142,9 @@
           "sha256": "ebf3ac2e450a2a5fd5968613942f2257c5b8bf4b89f59b70ca511c4f3eb33e2f"
         },
         {
-          "bytes": 4578,
+          "bytes": 4719,
           "path": "os-facts.rhai",
-          "sha256": "69a0c4bd0e80ea2f1a3e7df5ceb699f177ebfee7cc11e2e698d20c8e665185b1"
+          "sha256": "9b448406d3b0304884688cd4cb6bb36942377b9b3485932036105bd2d4c367bc"
         },
         {
           "bytes": 346,
@@ -3282,7 +3282,7 @@
         {
           "bytes": 2105,
           "path": "plasma-systemmonitor.rhai",
-          "sha256": "60c78ce739a3225d3ddc99106e0342be718887bc78c2d26a62befc6cd1e0d180"
+          "sha256": "c1c118fbcd0127541265dcf85ecef195c537dd2b37e4eac13febeeed15a7843c"
         },
         {
           "bytes": 623,
@@ -3348,7 +3348,7 @@
         {
           "bytes": 11687,
           "path": "plasma.rhai",
-          "sha256": "dfc48851e7370321d509e940f13b7ddca508342c3b8d4d55f146c138dbbcc57d"
+          "sha256": "6dfe8b8180fb736c36fa8455343db92614941960e3295a6dbb41c71807fd6d49"
         },
         {
           "bytes": 11310,
@@ -3356,9 +3356,9 @@
           "sha256": "ebf3ac2e450a2a5fd5968613942f2257c5b8bf4b89f59b70ca511c4f3eb33e2f"
         },
         {
-          "bytes": 4578,
+          "bytes": 4719,
           "path": "os-facts.rhai",
-          "sha256": "69a0c4bd0e80ea2f1a3e7df5ceb699f177ebfee7cc11e2e698d20c8e665185b1"
+          "sha256": "9b448406d3b0304884688cd4cb6bb36942377b9b3485932036105bd2d4c367bc"
         },
         {
           "bytes": 50396,
@@ -3429,7 +3429,7 @@
         {
           "bytes": 2097,
           "path": "print-manager.rhai",
-          "sha256": "054cdc821161d950a938d3cb92ade918b0445b27ba074cc72ba4828adf30e038"
+          "sha256": "a425513166dc50fccb9bd3c54501ff0233a1e446b9b0c7dc49e77d6b94931771"
         },
         {
           "bytes": 1439,
@@ -3494,7 +3494,7 @@
         {
           "bytes": 5225,
           "path": "printing.rhai",
-          "sha256": "dd9b7450a56acbbde76e7d48dfaa315f0011b52d15b290aca375d51f3ba95271"
+          "sha256": "b2e87d06c2586653b87c93c7d9e795936d092748662d16739508bb5c4ef65dcf"
         },
         {
           "bytes": 15940,
@@ -3620,7 +3620,7 @@
         {
           "bytes": 1966,
           "path": "qalculate-qt.rhai",
-          "sha256": "f11d922ada212b17189fd6e918dbf064b72b2dd8fb4a16c0d81536ef8d4c9b7b"
+          "sha256": "7a7b8931548ae819cce0d7703b3a234e3beaf8f3c1ae5f29f8a0b03ff6285859"
         },
         {
           "bytes": 1546,
@@ -3690,7 +3690,7 @@
         {
           "bytes": 1897,
           "path": "qps.rhai",
-          "sha256": "17e2aaff949f2c87f70da9012e8c50c15e6a4a450a2ec0e43e13b5edfdbc6b80"
+          "sha256": "780e9f759c513cce6f85706e9d64ab6b999c9a7fc8d4a950f7d901603bdf7cda"
         },
         {
           "bytes": 326,
@@ -3760,7 +3760,7 @@
         {
           "bytes": 2748,
           "path": "qterminal.rhai",
-          "sha256": "b0008ad77b0d5ddda331d4e72ad3581b8fa6300e0effa0598ce3456a2f6f9c8b"
+          "sha256": "a7471fd39c709314dc36e2775f8e122ba65a001cea92fb6750b44968ee8a0527"
         },
         {
           "bytes": 11310,
@@ -3768,9 +3768,9 @@
           "sha256": "ebf3ac2e450a2a5fd5968613942f2257c5b8bf4b89f59b70ca511c4f3eb33e2f"
         },
         {
-          "bytes": 4578,
+          "bytes": 4719,
           "path": "os-facts.rhai",
-          "sha256": "69a0c4bd0e80ea2f1a3e7df5ceb699f177ebfee7cc11e2e698d20c8e665185b1"
+          "sha256": "9b448406d3b0304884688cd4cb6bb36942377b9b3485932036105bd2d4c367bc"
         },
         {
           "bytes": 533,
@@ -4015,7 +4015,7 @@
         {
           "bytes": 2807,
           "path": "screen-reader.rhai",
-          "sha256": "50863cdc85df02ad2f1398e68362db60c9d4a4b0acfffab16e6fd2c4c92c9add"
+          "sha256": "5c1e5e21684a622f46549f5d43748f3036a3a0ceb71bd23d4a60d22a77ee96ac"
         },
         {
           "bytes": 10568,
@@ -4088,7 +4088,7 @@
         {
           "bytes": 1967,
           "path": "screengrab.rhai",
-          "sha256": "fa88ff4ec0349bb19d8173515d377c1197df8a013a0d9d932e614cb5c31f0a67"
+          "sha256": "651a9be62e88e58239adb4c4fade7bfd3d1e425248a2c81aeee4da9ff481c44d"
         },
         {
           "bytes": 345,
@@ -4158,7 +4158,7 @@
         {
           "bytes": 2485,
           "path": "simple-scan.rhai",
-          "sha256": "d4e9c1f25933d92fa1b1b11b2c7191965281978e2af913819ab3d3de058c6b2b"
+          "sha256": "4cb88e77ebe9a27d1f5a1058bee155a90988e5f562c287fa54f07e01d2b04028"
         },
         {
           "bytes": 25844,
@@ -4228,7 +4228,7 @@
         {
           "bytes": 2092,
           "path": "skanlite.rhai",
-          "sha256": "9056c027010b7cc4762a39af1a6851e4239a8c130cca41371d6377fbee905b18"
+          "sha256": "dbad800b4c0e36d5e896d372517fd7c60b2ae34ea220e623694169eade3b6c41"
         },
         {
           "bytes": 2895,
@@ -4299,7 +4299,7 @@
         {
           "bytes": 2019,
           "path": "spectacle.rhai",
-          "sha256": "7db6f6991b3f130e88fe7cd846016a25589002c183cebee937222f5ce301a1e4"
+          "sha256": "25868d4599941744e7bb1b166d0bf1c71793c71e8fbbc065264caeee02f38327"
         },
         {
           "bytes": 1290,
@@ -4362,7 +4362,7 @@
         {
           "bytes": 1999,
           "path": "spelling.rhai",
-          "sha256": "105f0cc19d27c0bf65795d57aea654a9f3e4fef18c56cc8bdf05959ede7e3a29"
+          "sha256": "28940cebcf67d55e9422e9f5f493f920a76d6dfd0ba0fa63cbd00a9c6d0a8968"
         },
         {
           "bytes": 5653,
@@ -4502,7 +4502,7 @@
         {
           "bytes": 2006,
           "path": "thumbnailers.rhai",
-          "sha256": "3e8f250c90e93d1cf15e456c5a3aee21f3460fdc92b969bf90be517d473a7904"
+          "sha256": "c2ff03d9226d16a031b2aa1aa9c520d31f3f7e0c529526ed3869b8a71f2dcbae"
         },
         {
           "bytes": 5066,
@@ -4567,7 +4567,7 @@
         {
           "bytes": 2051,
           "path": "thunderbolt.rhai",
-          "sha256": "bf64359e2b6d212e8c911184e74ac4ca36bcd0263fca9c0b1e3bdf1900602ce0"
+          "sha256": "49b98876cc12501112d4f717190b6326524feb7caa0107706e2c84c5a4edb75d"
         },
         {
           "bytes": 1110,
@@ -4691,7 +4691,7 @@
         {
           "bytes": 2647,
           "path": "vm-guest.rhai",
-          "sha256": "f4a14d959c6d594654e12b1f7f903e3102f400bce251d0e55c4bea889d9cb771"
+          "sha256": "bad3b5a02bf380e50fba9126aeb422bf5e3b6d0aaa81e4f17e46bac98d9a50f0"
         },
         {
           "bytes": 822,
@@ -4729,6 +4729,66 @@
     },
     {
       "about": {
+        "category": "utilities",
+        "details": "recweb, the web console of EmberOS: software, the two roots, releases, services, logs, disks, network and a terminal, in a browser on port 9090. It is started by its socket on the first connection and stops again when idle, and runs as its own account recweb. Removing it leaves the system as it is without a web console.",
+        "homepage": "https://github.com/LevitateOS/recweb",
+        "keeps": [],
+        "kind": "system",
+        "libc": [
+          "glibc"
+        ],
+        "license": "(MIT OR Apache-2.0) AND OFL-1.1 AND MIT",
+        "steps": {
+          "build": "Unpacks it and keeps the program, its service and socket units, its account, its firewalld service definition and the licences.",
+          "download": "Downloads the pinned prebuilt archive and checks its SHA-256.",
+          "install": "Publishes the system tree for Recipe to write into the system root, with a receipt, and enables the socket at boot."
+        },
+        "systems": [
+          "emberos"
+        ]
+      },
+      "build_deps": [],
+      "deps": [],
+      "description": "recweb, the web console",
+      "files": [
+        {
+          "bytes": 5731,
+          "path": "web-console.rhai",
+          "sha256": "9bd07a27460f6f33f3fdf43ce29208148f656250545e23b292fe59fbc6822ee2"
+        }
+      ],
+      "functions": [
+        "build"
+      ],
+      "name": "web-console",
+      "needs": {
+        "defines": {},
+        "inputs": {},
+        "memory_mib": 2048,
+        "network": [
+          "github.com:443",
+          "objects.githubusercontent.com:443",
+          "release-assets.githubusercontent.com:443"
+        ],
+        "network_max_bytes": 16777216,
+        "outputs": {
+          "system": "directory"
+        },
+        "storage_max_bytes": null,
+        "storage_max_objects": 16384,
+        "timeout_secs": 1800
+      },
+      "steps": [
+        "download",
+        "build",
+        "install",
+        "cleanup"
+      ],
+      "upstream": null,
+      "version": "2026.12.14"
+    },
+    {
+      "about": {
         "category": "drivers-codecs",
         "details": "The XLibre X server, its libinput driver and what they load at run time: the keymap compiler and keymaps, the cursor and fixed fonts, Mesa's EGL and GBM for glamor and the libraries the server links. The server itself, with its setuid wrapper, /usr/bin/X and the modesetting and libinput drivers, is the OS builder's pinned prebuilt tree, compiled from pinned XLibre source.",
         "homepage": "https://github.com/X11Libre",
@@ -4755,7 +4815,7 @@
         {
           "bytes": 7367,
           "path": "xlibre.rhai",
-          "sha256": "43734d39fbd612947ecd0088c97ac32e62ae36b22b11f4f17c9cb8c829ddabe0"
+          "sha256": "04081e28090800a6dd131cf5b494265931542d7f9a3db550a9a1457ea34c0240"
         },
         {
           "bytes": 1375,
