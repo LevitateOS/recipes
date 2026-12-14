@@ -35,8 +35,8 @@ const SOURCES = #{
 
 // One source: its top folder micro-2.0.15/ is left out, so paths start inside it.
 const FILES = [
-    ["release/micro",                 "bin/micro", 0o755],
-    ["release/micro.1",               "share/man/man1/micro.1"],
-    ["release/LICENSE",               "share/licenses/micro/LICENSE"],
-    ["release/LICENSE-THIRD-PARTY",   "share/licenses/micro/LICENSE-THIRD-PARTY"],
+    ["micro",                 "bin/micro", 0o755],
+    ["micro.1",               "share/man/man1/micro.1"],
+    ["LICENSE",               "share/licenses/micro/LICENSE"],
+    ["LICENSE-THIRD-PARTY",   "share/licenses/micro/LICENSE-THIRD-PARTY"],
 ];
