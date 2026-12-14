@@ -49,7 +49,73 @@ const ACCOUNTS = #{ musl: ["g pipewire -"] };
 
 let deps = ["desktop-libs"];
 
+// The per-session sound starter (AcornOS only, above): pipewire first, then
+// wireplumber and pipewire-pulse once its socket exists, then watch the three
+// and stop them all when one dies, so the session restarts the set together.
+// Busybox sh only. One instance per user: a second one for the same user
+// exits (a stale lock from a killed launcher is cleared through its pid).
+const REC_AUDIO_SESSION = `#!/bin/sh
+set -u
+RUNTIME=$(printenv XDG_RUNTIME_DIR)
+if [ -z "$RUNTIME" ]; then RUNTIME="/run/user/$(id -u)"; fi
+LOCK="$RUNTIME/rec-audio-session.lock"
+take() {
+    (set -o noclobber; echo "$$" >"$LOCK") 2>/dev/null
+}
+if ! take; then
+    OLD=$(cat "$LOCK" 2>/dev/null)
+    case "$OLD" in ''|*[!0-9]*) OLD="";; esac
+    if [ -n "$OLD" ] && kill -0 "$OLD" 2>/dev/null; then exit 0; fi
+    rm -f "$LOCK" 2>/dev/null
+    take || exit 0
+fi
+P1=""
+P2=""
+P3=""
+stop() {
+    [ -n "$P1" ] && kill "$P1" 2>/dev/null
+    [ -n "$P2" ] && kill "$P2" 2>/dev/null
+    [ -n "$P3" ] && kill "$P3" 2>/dev/null
+    rm -f "$LOCK" 2>/dev/null
+}
+trap 'stop; exit 0' TERM INT HUP
+/usr/bin/pipewire & P1="$!"
+i=0
+while [ ! -S "$RUNTIME/pipewire-0" ] && [ "$i" -lt 100 ]; do sleep 0.1; i=$((i + 1)); done
+if ! kill -0 "$P1" 2>/dev/null; then stop; exit 1; fi
+/usr/bin/wireplumber & P2="$!"
+/usr/bin/pipewire-pulse & P3="$!"
+while kill -0 "$P1" 2>/dev/null && kill -0 "$P2" 2>/dev/null && kill -0 "$P3" 2>/dev/null; do sleep 1; done
+stop
+exit 1
+`;
+
+// What the session starts: the launcher above, supervised as an LXQt module.
+const REC_AUDIO_DESKTOP = `[Desktop Entry]
+Type=Application
+Name=Sound
+Comment=Starts PipeWire sound for this session
+TryExec=/usr/libexec/rec-audio-session
+Exec=/usr/libexec/rec-audio-session
+OnlyShowIn=LXQt;
+X-LXQt-Module=true
+`;
+
 fn configure(tree) {
+    if PACKAGE_FORMAT == "apk" {
+        // Alpine ships PipeWire only as OpenRC user services
+        // (etc/user/init.d/...) that nothing enables, and OpenRC user
+        // services do not run in an LXQt session on their own. An autostart
+        // entry with X-LXQt-Module=true makes lxqt-session supervise the
+        // launcher: start it in every LXQt session (the guest's included),
+        // restart it when it dies (until it crashes too often), and stop it
+        // at logout (this, and the panel and the shortcut daemon, are the
+        // packaged autostart files that carry the key). OnlyShowIn keeps it
+        // in LXQt, whose session management it relies on.
+        put(tree, "usr/libexec/rec-audio-session", REC_AUDIO_SESSION, 0o755);
+        put(tree, "etc/xdg/autostart/rec-audio-session.desktop", REC_AUDIO_DESKTOP, 0o644);
+        return;
+    }
     if PACKAGE_FORMAT != "rpm" { return; }
     let units = "/usr/lib/systemd/user/";
     for unit in ["pipewire.socket", "pipewire-pulse.socket", "wireplumber.service"] { tree_text(tree, units.sub_string(1) + unit); }

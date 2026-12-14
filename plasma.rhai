@@ -13,6 +13,7 @@ const RECIPE_API = 1;
 // desktop-libs.
 import "os-facts.rhai" as os_facts;
 import "look.rhai" as look;
+import "lockscreen.rhai" as lockscreen;
 
 const NEEDS = #{
     outputs: #{ system: "directory" },
@@ -73,12 +74,17 @@ fn configure(tree) {
     let os = os_facts::of(PACKAGE_FORMAT);
     let mode = os.appearance;
     enable_service(tree, "power-profiles-daemon.service", "");
+    // Documents, Pictures and the other user folders are made at login by this
+    // unit: Plasma started by systemd skips the package's autostart entry, and
+    // Fedora's presets enable the unit instead.
+    tree_text(tree, "usr/lib/systemd/user/xdg-user-dirs.service");
+    put_link(tree, "etc/systemd/user/graphical-session-pre.target.wants/xdg-user-dirs.service", "/usr/lib/systemd/user/xdg-user-dirs.service");
     // Nothing provides the Unity GTK module its user unit starts.
     put_link(tree, "etc/systemd/user/unity-gtk-module.service", "/dev/null");
 
     // The default application for each kind of file.
     let apps = #{ browser: "org.mozilla.firefox.desktop", files: "org.kde.dolphin.desktop", text: "org.kde.kwrite.desktop",
-                  image: "org.mozilla.firefox.desktop", pdf: "org.mozilla.firefox.desktop", archive: "org.kde.ark.desktop" };
+                  image: "org.kde.gwenview.desktop;org.mozilla.firefox.desktop", pdf: "org.mozilla.firefox.desktop", archive: "org.kde.ark.desktop" };
     put(tree, "etc/xdg/mimeapps.list", look::mimeapps(apps), 0o644);
 
     // Recipe in Discover's place on the panel and in the menu's favourites,
@@ -142,6 +148,11 @@ fn configure(tree) {
 
     // The OS's wallpaper is also what /usr/share/wallpapers/Default names.
     put_link(tree, "usr/share/wallpapers/Default", os.name);
+
+    // The lock screen reads as the login screen (same wallpaper through the
+    // packaged wallpaper handling, the login's header and button): only
+    // presentation, never the authentication logic.
+    lockscreen::apply(tree, os, mode);
 
     // What Fedora's kde-settings set for every user, as the defaults of
     // /etc/xdg: a start with an empty session (Plasma restores the previous

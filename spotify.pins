@@ -1,0 +1,10 @@
+# spotify.pins: written by `cargo xtask base groups`; do not edit.
+# glibc: Fedora 45, locked 2026-12-14. No musl build.
+version 2026.12.14
+
+[glibc rpm]
+libayatana-appindicator-gtk3 b1d10c538ecdeca3af56b2a4507d9809b0dab955c815adf4976036783176feb7 56344 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/libayatana-appindicator-gtk3-0.6.0-1.fc45.x86_64.rpm GPL-3.0-only AND LGPL-3.0-only AND (LGPL-3.0-only OR LGPL-2.1-only)
+libayatana-ido-gtk3 18e3520abd44a37efc77b72a2771cefc2e44693c687ca7aa6904171f734123a2 89765 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/libayatana-ido-gtk3-0.10.4-8.fc45.x86_64.rpm LGPL-2.0-or-later AND GPL-3.0-only AND (LGPL-3.0-only OR LGPL-2.1-only)
+libayatana-indicator-gtk3 becc10cf6e5a738d6affdfe6850f3ac5d3fe9062489ce2e0c9f04505f1c6cb12 52994 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/libayatana-indicator-gtk3-0.9.5-1.fc45.x86_64.rpm GPL-3.0-only
+libdbusmenu 53a5856835e3da24812420b2849632a291a6b102362e5aa91f750af75d96a382 136220 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/libdbusmenu-16.04.0-32.fc45.x86_64.rpm (LGPL-3.0-only OR LGPL-2.1-only) AND GPL-3.0-only
+libdbusmenu-gtk3 fcaf227fbc3c212f1c1b203d504a6fe585eb65740d16f25a0c4087f67b0d0eba 38966 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/libdbusmenu-gtk3-16.04.0-32.fc45.x86_64.rpm (LGPL-3.0-only OR LGPL-2.1-only) AND GPL-3.0-only

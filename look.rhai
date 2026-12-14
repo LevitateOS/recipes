@@ -208,3 +208,25 @@ fn desktop_polkit_rules() {
     rules
 }
 
+// One `*name: value` line of an X app-defaults file (`text`) set to `value`:
+// the line replaced whole, so formatting never drifts. Throws when the file
+// has no such line (a changed package) or more than one.
+fn xresource_set(text, name, value) {
+    if text.ends_with("\n") { text = text.sub_string(0, text.len() - 1); }
+    let prefix = "*" + name + ":";
+    let out = "";
+    let found = 0;
+    for line in text.split("\n") {
+        let t = trim(line);
+        if t == prefix || t.starts_with(prefix + " ") || t.starts_with(prefix + "\t") {
+            out += prefix + " " + value + "\n";
+            found += 1;
+        } else {
+            out += line + "\n";
+        }
+    }
+    if found == 0 { throw "the app-defaults file has no '*" + name + ":' line"; }
+    if found > 1 { throw "the app-defaults file has several '*" + name + ":' lines"; }
+    out
+}
+

@@ -41,4 +41,4 @@ const PACKAGES = #{
     musl:  ["hunspell", "hunspell-en"],
 };
 
-let deps = [];
+let deps = ["desktop-libs"];   // libhunspell is shared with libreoffice (AcornOS)

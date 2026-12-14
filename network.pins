@@ -1,5 +1,5 @@
 # network.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-13. musl: Alpine v3.25, locked 2026-12-07.
+# glibc: Fedora 45, locked 2026-12-14. musl: Alpine v3.25, locked 2026-12-14.
 version 2026.12.14
 
 [glibc rpm]
@@ -22,8 +22,8 @@ networkmanager-openrc e572bbb4a975a31232ef17a6ab9d74e52670c88c66369d47b1830cd6f7
 networkmanager-wifi a0ea7c5a41d04ef1b90a309d35c033db2808f4452742c0222d2defea4fbee11d 108955 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/networkmanager-wifi-1.58.1-r1.apk GPL-2.0-or-later
 networkmanager-wwan b9e3baace0dad849ea78ce39c569e09b9358b593f0c18aba9cb218b06011ee1a 57825 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/networkmanager-wwan-1.58.1-r1.apk GPL-2.0-or-later
 pcsc-lite-libs a87e7e7db13d8327f90ede1a4607b10a843636c3e2eb9f12ac0dc97e9be2431c 23301 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/pcsc-lite-libs-2.5.2-r0.apk BSD-3-Clause AND BSD-2-Clause AND ISC
-wpa_supplicant d9960e223caa0ef5ab3f953a7d324206e359f08277713627050d15c8f54c5404 2021157 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/wpa_supplicant-2.12.1-r0.apk BSD-3-Clause
-wpa_supplicant-openrc 1e91df2bcf7e1133bf73e38b864f603cfc4788e00cea9eca6722f5f814c319c6 3263 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/wpa_supplicant-openrc-2.12.1-r0.apk BSD-3-Clause
+wpa_supplicant 956b8cfcef39faa40a0615fa77711456d3e60d703e0d8469f2467799f8dbb5e4 2022095 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/wpa_supplicant-2.12.2-r0.apk BSD-3-Clause
+wpa_supplicant-openrc 2e75ce3b0f1c3555e90b9cd52b62e0a0f73721daf77a9acb8044844112e8df2d 3259 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/wpa_supplicant-openrc-2.12.2-r0.apk BSD-3-Clause
 
 [emberos glibc rpm]
 NetworkManager 8dc57ea32a29c7513c7e451be2d44915f51720b6edf85ecec3177d1782272a4e 2404801 var https://dl.rockylinux.org/pub/rocky/10.3/BaseOS/x86_64/os/Packages/n/NetworkManager-1.58.0-4.el10_3.x86_64.rpm GPL-2.0-or-later AND LGPL-2.1-or-later

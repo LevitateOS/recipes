@@ -57,4 +57,12 @@ fn configure(tree) {
         if !exists(join_path(tree, dirname(pair[0]) + "/" + pair[1])) { throw "manuals: the packages no longer ship /" + dirname(pair[0]) + "/" + pair[1]; }
         put_link(tree, pair[0], pair[1]);
     }
+    // `apropos` and `man -k` search a database that Fedora's file trigger
+    // refreshes by starting man-db-cache-update.service. No trigger runs here,
+    // so a timer starts that service once after each boot, when the computer
+    // has settled; with nothing new it takes a moment.
+    tree_text(tree, "usr/lib/systemd/system/man-db-cache-update.service");
+    put(tree, "usr/lib/systemd/system/man-db-cache-update.timer",
+        "[Unit]\nDescription=Refresh the manual pages' search database\n\n[Timer]\nOnBootSec=10min\n\n[Install]\nWantedBy=timers.target\n", 0o644);
+    put_link(tree, "etc/systemd/system/timers.target.wants/man-db-cache-update.timer", "/usr/lib/systemd/system/man-db-cache-update.timer");
 }

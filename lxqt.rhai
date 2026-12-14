@@ -13,6 +13,7 @@ const RECIPE_API = 1;
 // desktop-libs.
 import "os-facts.rhai" as os_facts;
 import "look.rhai" as look;
+import "lockscreen.rhai" as lockscreen;
 
 const NEEDS = #{
     outputs: #{ system: "directory" },
@@ -52,6 +53,103 @@ const PACKAGES = #{
 
 let deps = ["desktop-libs", "xlibre", "qterminal", "pcmanfm-qt", "lxqt-archiver"];
 
+// The keyboard-backlight shortcuts (configure() writes this beside the
+// packaged defaults, which stay as shipped): XF86 keys, one entry each for
+// brighter, dimmer and on/off.
+const KBD_SHORTCUTS = `# The keyboard backlight (see lxqt.rhai): read with the packaged
+# usr/share/lxqt/globalkeyshortcuts.conf, which keeps the other defaults.
+[XF86KbdBrightnessUp.32]
+Comment=Keyboard backlight up
+Enabled=true
+Exec=/usr/libexec/rec-kbd-backlight, up
+
+[XF86KbdBrightnessDown.33]
+Comment=Keyboard backlight down
+Enabled=true
+Exec=/usr/libexec/rec-kbd-backlight, down
+
+[XF86KbdLightOnOff.34]
+Comment=Keyboard backlight on/off
+Enabled=true
+Exec=/usr/libexec/rec-kbd-backlight, toggle
+`;
+
+// What the shortcuts above run. Busybox sh only.
+const REC_KBD_BACKLIGHT = `#!/bin/sh
+set -u
+BUS=org.freedesktop.UPower
+OBJ=/org/freedesktop/UPower/KbdBacklight
+IFACE=org.freedesktop.UPower.KbdBacklight
+get() {
+    dbus-send --system --print-reply --dest="$BUS" "$OBJ" "$IFACE.$1" 2>/dev/null | awk '/int32/ {print $2; exit}'
+}
+MAX=$(get GetMaxBrightness)
+CUR=$(get GetBrightness)
+case "$MAX" in ''|*[!0-9]*) exit 0;; esac
+case "$CUR" in ''|*[!0-9]*) exit 0;; esac
+if [ "$MAX" -le 0 ]; then exit 0; fi
+if [ $# -eq 0 ]; then exit 0; fi
+STEP=$((MAX / 10 + 1))
+case "$1" in
+    up) NEW=$((CUR + STEP)); [ "$NEW" -gt "$MAX" ] && NEW=$MAX;;
+    down) NEW=$((CUR - STEP)); [ "$NEW" -lt 0 ] && NEW=0;;
+    toggle) if [ "$CUR" -gt 0 ]; then NEW=0; else NEW=$MAX; fi;;
+    *) exit 0;;
+esac
+dbus-send --system --dest="$BUS" "$OBJ" "$IFACE.SetBrightness" "int32:$NEW" >/dev/null 2>&1
+exit 0
+`;
+
+// XScreenSaver's packaged defaults (usr/lib/X11/app-defaults/XScreenSaver)
+// with the desktop's behaviour and the login page's look: lock on, no grace
+// time, blank after 10 idle minutes, the screen off 5 minutes later (DPMS on,
+// all three stages at 15 minutes: X wants standby <= suspend <= off), no
+// animation (the hacks are separate Alpine packages none of which is
+// installed here, so random would show nothing: mode blank), no splash and no
+// news feed (textMode file with an empty textFile fetches nothing), and the
+// password dialog in the OS's dark palette with Noto (what the fonts group
+// installs: the login page's serif headings and sans body). The unlock button
+// is the login page's button (lockscreen.rhai's button_fill/button_text), not
+// the desktop accent. The heading and
+// "Password:" texts stay as shipped: both are compiled into xscreensaver-auth
+// (see its strings), with no resource to set them.
+fn xscreensaver_defaults(tree, os, p) {
+    let f = "usr/lib/X11/app-defaults/XScreenSaver";
+    let t = tree_text(tree, f);
+    t = look::xresource_set(t, "mode", "blank");
+    t = look::xresource_set(t, "timeout", "0:10:00");
+    t = look::xresource_set(t, "lock", "True");
+    t = look::xresource_set(t, "lockTimeout", "0:00:00");
+    t = look::xresource_set(t, "dpmsEnabled", "True");
+    t = look::xresource_set(t, "dpmsStandby", "0:15:00");
+    t = look::xresource_set(t, "dpmsSuspend", "0:15:00");
+    t = look::xresource_set(t, "dpmsOff", "0:15:00");
+    t = look::xresource_set(t, "splash", "False");
+    t = look::xresource_set(t, "textMode", "file");
+    t = look::xresource_set(t, "Dialog.headingFont", "Noto Serif bold 16");
+    t = look::xresource_set(t, "Dialog.bodyFont", "Noto Sans 14");
+    t = look::xresource_set(t, "Dialog.errorFont", "Noto Sans bold 14");
+    t = look::xresource_set(t, "Dialog.labelFont", "Noto Sans 12");
+    t = look::xresource_set(t, "Dialog.unameFont", "Noto Serif 12");
+    t = look::xresource_set(t, "Dialog.buttonFont", "Noto Sans bold 14");
+    t = look::xresource_set(t, "Dialog.dateFont", "Noto Sans 9");
+    t = look::xresource_set(t, "default.Dialog.foreground", p.text);
+    t = look::xresource_set(t, "default.Dialog.background", p.surface);
+    t = look::xresource_set(t, "default.Dialog.button.foreground", lockscreen::button_text(os));
+    t = look::xresource_set(t, "default.Dialog.button.background", lockscreen::button_fill(os));
+    t = look::xresource_set(t, "default.Dialog.text.foreground", p.text);
+    t = look::xresource_set(t, "default.Dialog.text.background", p.surface_sunken);
+    t = look::xresource_set(t, "default.Dialog.error.foreground", p.bad);
+    t = look::xresource_set(t, "default.Dialog.logo.background", p.surface_raised);
+    t = look::xresource_set(t, "default.Dialog.topShadowColor", p.surface_raised);
+    t = look::xresource_set(t, "default.Dialog.bottomShadowColor", p.surface_sunken);
+    t = look::xresource_set(t, "default.Dialog.thermometer.foreground", p.accent);
+    t = look::xresource_set(t, "default.Dialog.thermometer.background", p.surface_sunken);
+    t = look::xresource_set(t, "default.Dialog.borderColor", p.rule);
+    t = look::xresource_set(t, "default.Dialog.borderWidth", "1");
+    put(tree, f, t, 0o644);
+}
+
 // What the OS builder's desktop policy did for LXQt, moved here so it goes
 // with LXQt: the default applications, the look (LXQt's theme of the
 // starting mode with the OS's palette, Breeze icons, Fusion widgets, GTK in
@@ -83,6 +181,11 @@ fn configure(tree) {
                  ["tooltip_base_color", p.surface_raised], ["tooltip_text_color", p.text]] {
         conf = look::ini_set(conf, "Palette", pair[0], pair[1]);
     }
+    // Lock on suspend (docs/production-readiness-designs/18-hardware-
+    // enablement.md): name the locker directly, so xdg-screensaver's probing
+    // is out of the path. liblxqt's default would also reach XScreenSaver,
+    // but through xdg-screensaver.
+    conf = look::ini_set(conf, "Screensaver", "lock_command", "xscreensaver-command -lock");
     put(tree, "etc/xdg/lxqt/lxqt.conf", conf, 0o644);
     let gtk = "[Settings]\ngtk-theme-name=Adwaita\ngtk-icon-theme-name=" + look::icon_theme(mode) + "\ngtk-cursor-theme-name=" + cursor + "\ngtk-font-name=Sans 11\n";
     gtk += "gtk-application-prefer-dark-theme=" + (if mode == "dark" { "true" } else { "false" }) + "\n";
@@ -103,7 +206,19 @@ fn configure(tree) {
     let panel = "etc/xdg/lxqt/panel.conf";
     let text = tree_text(tree, panel);
     if !text.contains("[fancymenu]\n") { throw "lxqt: the panel's settings have no fancymenu button"; }
-    put(tree, panel, text.replace("[fancymenu]\n", "[fancymenu]\nownIcon=true\nicon=/" + icon + "\n"), 0o644);
+    text = text.replace("[fancymenu]\n", "[fancymenu]\nownIcon=true\nicon=/" + icon + "\n");
+    // One small CPU meter and one memory meter on the default panel, with the
+    // tray indicators: cpuload draws a bare bar (showText=false, the default,
+    // made explicit), sysstat a memory graph (data/type and data/source are
+    // its real setting names; Memory/memory are its real values for the
+    // memory graph). The plug-ins' other settings keep their defaults.
+    let plugins = "plugins=fancymenu,desktopswitch,quicklaunch,taskbar,statusnotifier,tray,mount,volume,worldclock,showdesktop";
+    if !text.contains(plugins) { throw "lxqt: the panel's settings list other plug-ins"; }
+    text = text.replace(plugins, "plugins=fancymenu,desktopswitch,quicklaunch,taskbar,statusnotifier,tray,mount,volume,cpuload,sysstat,worldclock,showdesktop");
+    if !text.ends_with("\n") { text += "\n"; }
+    text += "\n[cpuload]\nalignment=Right\ntype=cpuload\nshowText=false\nbarWidth=12\n";
+    text += "\n[sysstat]\nalignment=Right\ntype=sysstat\ndata\\type=Memory\ndata\\source=memory\n";
+    put(tree, panel, text, 0o644);
 
     for name in ["lxqt-hibernate.desktop", "xscreensaver.desktop"] {
         let path = "usr/share/applications/" + name;
@@ -115,6 +230,40 @@ fn configure(tree) {
         "Section \"InputClass\"\n    Identifier \"touchpad defaults\"\n    MatchIsTouchpad \"on\"\n    Driver \"libinput\"\n    Option \"Tapping\" \"on\"\n    Option \"NaturalScrolling\" \"true\"\nEndSection\n",
         0o644);
     put(tree, "usr/share/polkit-1/rules.d/50-" + os.id + "-desktop.rules", look::desktop_polkit_rules(), 0o644);
+
+    // Lock on suspend, continued: hold logind's delay inhibitor until a
+    // second after XScreenSaver has acknowledged the lock, so the screen is
+    // blank before the machine sleeps (elogind's InhibitDelayMaxSec is 5 s).
+    // Copied whole from the packaged usr/share defaults, which /etc/xdg
+    // shadows per key under the session's XDG_CONFIG_DIRS, so every packaged
+    // default stays in force.
+    let session = tree_text(tree, "usr/share/lxqt/session.conf");
+    session = look::ini_set(session, "General", "lock_screen_before_power_actions", "true");
+    session = look::ini_set(session, "General", "power_actions_after_lock_delay", "1000");
+    put(tree, "etc/xdg/lxqt/session.conf", session, 0o644);
+
+    // The unlock helper stays setuid root the way Alpine ships it: a plain
+    // unpack drops the bit, and without it the screen locks and never
+    // unlocks. Throws when the file is missing, like the checks above.
+    if !exists(join_path(tree, "usr/libexec/xscreensaver/xscreensaver-auth")) { throw "lxqt: the packages lack usr/libexec/xscreensaver/xscreensaver-auth"; }
+    target_mode(tree, "usr/libexec/xscreensaver/xscreensaver-auth", 0o4755);
+
+    xscreensaver_defaults(tree, os, p);
+
+    // The keyboard-backlight keys have no shortcut: the packaged defaults
+    // (usr/share/lxqt/globalkeyshortcuts.conf) stop at the monitor keys.
+    // The daemon reads every lxqt/globalkeyshortcuts.conf on its config
+    // path, including /usr/share under the session, and merges their actions
+    // (skipping a file's actions only once the user has their own), so this
+    // file holds only the three additions and the packaged ones stay as
+    // shipped. Numbered 32-34, past the packaged 1-8 and 30-31, the way
+    // upstream numbers late additions.
+    put(tree, "etc/xdg/lxqt/globalkeyshortcuts.conf", KBD_SHORTCUTS, 0o644);
+    // The keys run this, which steps the keyboard backlight through UPower's
+    // KbdBacklight interface: the installed bus policy lets any local user
+    // call it, so no password and no polkit check. dbus-send is the base
+    // dbus package's; upower itself is this group's.
+    put(tree, "usr/libexec/rec-kbd-backlight", REC_KBD_BACKLIGHT, 0o755);
 
     // Guest defaults (docs/reclogin-guest.md): the login screen copies
     // /usr/share/reclogin/guest-home/ into the guest's new home at every

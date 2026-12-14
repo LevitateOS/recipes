@@ -67,4 +67,15 @@ fn configure(tree) {
     zone += "  <forward/>\n</zone>\n";
     put(tree, "etc/firewalld/zones/public.xml", zone, 0o644);
     enable_service(tree, "firewalld.service", "firewalld");
+    // What Fedora's install script chooses for a system that is none of its
+    // editions (Alpine's package carries the same choices as files): the
+    // standard settings, and the polkit rules under which an administrator's
+    // password allows a change: without that file polkit does not know the
+    // actions firewalld asks it about.
+    for pair in [["etc/firewalld/firewalld.conf", "firewalld-standard.conf"],
+                 ["usr/share/polkit-1/actions/org.fedoraproject.FirewallD1.policy", "org.fedoraproject.FirewallD1.server.policy.choice"]] {
+        if exists(join_path(tree, pair[0])) { continue; }
+        tree_text(tree, dirname(pair[0]) + "/" + pair[1]);
+        put_link(tree, pair[0], pair[1]);
+    }
 }

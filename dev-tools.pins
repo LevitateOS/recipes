@@ -1,0 +1,64 @@
+# dev-tools.pins: written by `cargo xtask base groups`; do not edit.
+# glibc: Fedora 45, locked 2026-12-14. musl: Alpine v3.25, locked 2026-12-14.
+version 2026.12.14
+
+[glibc rpm]
+bind-libs c4579bbc2aa2ca40c54bf1ec821e65d2556d2d271f5a89fa76898443c90b153c 1396518 - https://kojipkgs.fedoraproject.org/packages/bind/9.18.51^git20261102.973d8646/43.fc45/data/signed/f577861e/x86_64/bind-libs-9.18.51^git20261102.973d8646-43.fc45.x86_64.rpm MPL-2.0 AND ISC AND MIT AND BSD-3-Clause AND BSD-2-Clause
+bind-utils 0edbcb55dc752afb6230134031ff2b2fab9ca02905780005242969284272f9f7 238882 - https://kojipkgs.fedoraproject.org/packages/bind/9.18.51^git20261102.973d8646/43.fc45/data/signed/f577861e/x86_64/bind-utils-9.18.51^git20261102.973d8646-43.fc45.x86_64.rpm MPL-2.0 AND ISC AND MIT AND BSD-3-Clause AND BSD-2-Clause
+dns-root-data ce616e5fa0075b4ee6150b96f35532ef87fce6bead6a170cffdae5ad5e4b9b7f 16675 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/d/dns-root-data-2026260100-5.fc45.noarch.rpm BSD-2-Clause and CC0-1.0
+ed a33c67c16da14405655743a1b79590de82748b6710d8511ad169ed6762e8a079 87679 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/e/ed-1.22.6-1.fc45.x86_64.rpm GPL-2.0-only AND GFDL-1.3-no-invariants-or-later
+file 5acf10f9d7244f5e07b31eb0aeeaa3e8fe9037e5bfb510c6424ca6d2b4c55d90 51866 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/f/file-5.48-3.fc45.x86_64.rpm BSD-2-Clause-Darwin AND BSD-2-Clause
+file-libs 1778d0f344f62e006c5b537813868b8c3848f13da7ffdc94e6fc11635d61419c 906283 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/f/file-libs-5.48-3.fc45.x86_64.rpm BSD-2-Clause-Darwin AND BSD-2-Clause
+fstrm c2f341e3cbbbe2731114845d21651c972db69ac2083a1e51b19a72ef4265ef48 29960 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/f/fstrm-0.6.1-15.fc45.x86_64.rpm MIT AND NTP
+git-credential-libsecret 06952147c10340b52ba815c70517eebd780347e7246b122d8b399b3009f1fba3 16707 - https://kojipkgs.fedoraproject.org/packages/git/2.56.1/1.fc45/data/signed/f577861e/x86_64/git-credential-libsecret-2.56.1-1.fc45.x86_64.rpm BSD-3-Clause AND GPL-2.0-only AND GPL-2.0-or-later AND LGPL-2.1-or-later AND MIT
+gnutls-dane fccda8b809182c7aa6d7f004426b5f0b0b395e11900cc109ae8b7788a3f1d0d5 56740 - https://kojipkgs.fedoraproject.org/packages/gnutls/3.8.14/1.fc45/data/signed/f577861e/x86_64/gnutls-dane-3.8.14-1.fc45.x86_64.rpm GPL-3.0-or-later AND LGPL-2.1-or-later
+hiredis 0666727f351fd479c700bc23259feecdfb9631b04abbdbe2ca7c12a119e0e464 53428 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/h/hiredis-1.2.0-10.fc45.x86_64.rpm LicenseRef-Callaway-BSD
+libmaxminddb 8ec61abac1922816181e62f4e3aa191d3ffb6808b4ebbd514a5660e97283f0ba 47164 - https://kojipkgs.fedoraproject.org/packages/libmaxminddb/1.14.1/1.fc45/data/signed/f577861e/x86_64/libmaxminddb-1.14.1-1.fc45.x86_64.rpm Apache-2.0 AND BSD-3-Clause
+lsof 8ed13de92d418a335ec83da7b7d69a7720e3781ffc9578624df7df039e54822c 234323 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/lsof-4.99.6-2.fc45.x86_64.rpm lsof
+make 0396ed3a5009d229aa3f341fa28acdf943d5f2945601328aeeaa03914c44d630 602439 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/m/make-4.4.1-13.fc45.x86_64.rpm GPL-3.0-or-later AND LGPL-2.1-or-later AND GFDL-1.3-or-later AND FSFULLR
+nmap-ncat 1c6754e73b59a56e6ae765bdd415d89808268929d81d9f29bb3064aa338e3dfd 236372 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/n/nmap-ncat-7.92-12.fc45.x86_64.rpm LicenseRef-Nmap
+openssl c3113f9875acea5e8468655672e21d71bb741563d8ea26057e6fdfc37eaebaab 1411044 - https://kojipkgs.fedoraproject.org/packages/openssl/4.0.4/1.fc45/data/signed/f577861e/x86_64/openssl-4.0.4-1.fc45.x86_64.rpm Apache-2.0
+patch 9c05f126a991154e452ccb01009287e14a7745004d75d718d12dc5075bb5c9c6 117391 - https://kojipkgs.fedoraproject.org/packages/patch/2.8.1/1.fc45/data/signed/f577861e/x86_64/patch-2.8.1-1.fc45.x86_64.rpm GPL-3.0-or-later
+protobuf-c d5c3e241879995ef1c3435bc53a81715081013ae1e68d08b3a2fb1bcb75ea57a 34518 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/p/protobuf-c-1.5.2-5.fc45.x86_64.rpm BSD-2-Clause
+rsync a6d4a2a41073554984447a7a82becdefe7f9e59efc675d098bd24d31af48a88b 504942 - https://kojipkgs.fedoraproject.org/packages/rsync/3.5.2/2.fc45/data/signed/f577861e/x86_64/rsync-3.5.2-2.fc45.x86_64.rpm GPL-3.0-or-later
+strace 3d2c314b2989e9825003d703ef826fefbf00b7cf8d87af2c521cd0509208b2e1 1650356 - https://kojipkgs.fedoraproject.org/packages/strace/7.3/1.fc45/data/signed/f577861e/x86_64/strace-7.3-1.fc45.x86_64.rpm LGPL-2.1-or-later AND GPL-2.0-or-later AND GPL-3.0-or-later AND BSD-2-Clause AND BSD-3-Clause AND (GPL-1.0-or-later WITH Linux-syscall-note) AND (GPL-2.0-or-later WITH Linux-syscall-note) AND (GPL-2.0-only WITH Linux-syscall-note) AND (LGPL-2.0-or-later WITH Linux-syscall-note) AND (LGPL-2.1-or-later WITH Linux-syscall-note) AND ((GPL-2.0-only WITH Linux-syscall-note) OR Linux-OpenIB) AND ((GPL-2.0-only WITH Linux-syscall-note) OR MIT) AND ((GPL-2.0-or-later WITH Linux-syscall-note) OR BSD-3-Clause) AND ISC AND X11 AND FSFAP AND FSFUL AND FSFULLR AND FSFULLRWD
+tree eae4afd17fd2ead221eb201aa265983c3e7f418c45c978c18813c1be63b9ddaa 67490 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/t/tree-2.3.1-2.fc45.x86_64.rpm GPL-2.0-or-later AND LGPL-2.1-or-later
+unbound-libs 75e1b277d720c795e8960dbbaf0a18106ba7ee2ec7e7dcb8f815535a18a98d15 629711 - https://kojipkgs.fedoraproject.org/packages/unbound/1.26.3/1.fc45/data/signed/f577861e/x86_64/unbound-libs-1.26.3-1.fc45.x86_64.rpm BSD-3-Clause
+wget2 be1df26e7f4735bbcee669e31b7059c354bc49b77585d526c70deda38c7f8e34 311773 - https://kojipkgs.fedoraproject.org/packages/wget2/2.3.0/3.fc45/data/signed/f577861e/x86_64/wget2-2.3.0-3.fc45.x86_64.rpm GPL-3.0-or-later AND LGPL-3.0-or-later AND GFDL-1.3-or-later
+wget2-libs 664df51172edcadc627038c910e1a4022c4a86c84154ddde50ca88bf8b5ff59d 157763 - https://kojipkgs.fedoraproject.org/packages/wget2/2.3.0/3.fc45/data/signed/f577861e/x86_64/wget2-libs-2.3.0-3.fc45.x86_64.rpm GPL-3.0-or-later AND LGPL-3.0-or-later AND GFDL-1.3-or-later
+wget2-wget d18f6f54bb290628c5b02006c30d2adf9aa774076fb078ab2659c506eb447286 9159 - https://kojipkgs.fedoraproject.org/packages/wget2/2.3.0/3.fc45/data/signed/f577861e/x86_64/wget2-wget-2.3.0-3.fc45.x86_64.rpm GPL-3.0-or-later AND LGPL-3.0-or-later AND GFDL-1.3-or-later
+xxhash-libs 50fc4addc953fa4656f1952cc91f401341ab7336cd854a9fae4ca1820b6635f3 42250 - https://kojipkgs.fedoraproject.org/packages/xxhash/0.8.4/2.fc45/data/signed/f577861e/x86_64/xxhash-libs-0.8.4-2.fc45.x86_64.rpm BSD-2-Clause
+xz 47eb91b7b870716aa6fc177ea883fed67e3c091c06bc772c6e2261edbb0f940c 666836 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/x/xz-5.8.3-2.fc45.x86_64.rpm 0BSD AND GPL-2.0-or-later AND LicenseRef-Fedora-Public-Domain
+zip 87285665962d766a6e40515a801646217b2ea746399411cb82a12b43ecc95083 270940 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/z/zip-3.0-46.fc45.x86_64.rpm Info-ZIP
+zstd fdf4180106732a6a4689a47cb3ac6dbedff0234b6641a01336f188cbcd0ccb5d 206212 - https://kojipkgs.fedoraproject.org/packages/zstd/1.6.0/1.fc45/data/signed/f577861e/x86_64/zstd-1.6.0-1.fc45.x86_64.rpm BSD-3-Clause OR GPL-2.0-only
+
+[musl apk]
+bind-libs f722901ec12627465904684d5fd0d33e3015eb575b745e9c659825f6ebdcbf2a 1287100 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/bind-libs-9.20.30-r1.apk MPL-2.0
+bind-tools 38d6d5d1a5dce985a44c557a9dc7ae6849b3b613e8ad5db949da4d821c17d5ed 228274 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/bind-tools-9.20.30-r1.apk MPL-2.0
+bzip2 e7c3a47cf61e5a32e509c17c80b85c30a3fee28f7d9c9e043a2edbfcb13d0e25 143621 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/bzip2-1.0.8-r6.apk bzip2-1.0.6
+fstrm 1b83743da39857ef0c8ff4c6ebd4e1be578cc460050fa0a4250b879f988a6ccf 17022 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/fstrm-0.6.1-r4.apk MIT
+git e67afa2053e54794f80d4cde76f5a1003413f0f6a6bc4f4b8e3f1ea8ba70ed04 3725814 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/git-2.56.1-r0.apk GPL-2.0-only
+git-bash-completion c4d640801293295ede7ab151bc67afd8ea79daf423cb1cfa6be3253b45155577 27721 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/git-bash-completion-2.56.1-r0.apk GPL-2.0-only
+git-credential-libsecret a5103abca4baeb5ac6e78bf47976aef4b1fd669633b90e764020bc94246ed9e8 6179 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/git-credential-libsecret-2.56.1-r0.apk GPL-2.0-only
+git-init-template ac783b918e63820d7dc2fee5596ca4a272cfef63d5dc31952fcf6e0ffdaafe9e 10828 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/git-init-template-2.56.1-r0.apk GPL-2.0-only
+jemalloc 1f981c63f5b5568d27064ca14fe78e90eafb476cff73713c795f8ca06281a994 214077 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/jemalloc-5.3.0-r6.apk BSD-2-Clause
+keyutils-libs 2903e61638a85c603ede1a9941b3b4b9a8f378e8fcc6209a0ec6459e72eeab6c 7641 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/keyutils-libs-1.6.3-r4.apk GPL-2.0-or-later AND LGPL-2.0-or-later
+krb5-conf 26fb32bfc93e7bb335a8048b1b42fadd16eccff985434140c2fc505111ff2975 1749 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/krb5-conf-1.0-r2.apk MIT
+krb5-libs 87e6334b0f63da4508d7b0ddf77afbbef02854a5f761ec6146420cc045942ff3 767202 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/krb5-libs-1.22.3-r0.apk MIT
+libdw d2e45bba8b42e7d34b955c7ce79faf8ced544fe4d0a672ab4794e27a3b481255 235772 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libdw-0.195-r0.apk GPL-3.0-or-later AND ( GPL-2.0-or-later OR LGPL-3.0-or-later )
+libverto 72c6e50bc1885648ae2b3a750454765e7d8e2716d315b10098b8d6beba402e39 9284 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libverto-0.3.2-r2.apk MIT
+libxxhash 0e0e467b193c3f1adc86576db00873b862af1183c40a01672a3056b73ccfdeaf 24333 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libxxhash-0.8.3-r1.apk BSD-2-Clause
+make 34b7947c646fffeb8a1aabe41d223e8b195f64c96cd12fea2bb376d09e2b989c 116284 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/make-4.4.1-r4.apk GPL-3.0-or-later
+netcat-openbsd 1ba21449dff68411704d4ee7055e356a51c9ea78f6470b53a90e26f567988a4f 16836 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/netcat-openbsd-1.234.1-r0.apk BSD-3-Clause
+patch a4e3a6d2c33d4604ac5939f4d993e857cd383b85b91c28861539028d1a2ac3e2 69606 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/patch-2.8.1-r0.apk GPL-3.0-or-later
+protobuf-c 7b77acfe1df20d448d3dabf2c93b96152e50f1516a3b012cdde7b56ab59847b4 13359 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/protobuf-c-1.5.2-r4.apk BSD-2-Clause
+rsync 56068c317dbb2fa189c60569046323f3113fb54d0121aff67b7317a8ac0d6036 238506 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/rsync-3.5.2-r1.apk GPL-3.0-or-later
+rsync-openrc fae0d6176b682847a6a45c0db9fb688cecd7aa616c6496faf1f5becec4ded05a 2048 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/rsync-openrc-3.5.2-r1.apk GPL-3.0-or-later
+strace 0b2b7cc3e57d82383f6743ff6f209a03f51ee58fe13e9efb7ac92def4d09444e 498474 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/strace-7.2-r0.apk BSD-3-Clause
+tree d7298f278c844ccae2518aef3846bd103f1867cbd06b44f5d6a8de6222a21b54 32382 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/tree-2.3.2-r0.apk GPL-2.0-or-later
+unzip 4b12bb973242ed353e3d64f84db5c0ffced8ddaa3bdcc077192d9a3982004e7d 115817 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/unzip-6.0-r16.apk custom
+userspace-rcu 181bc455d7b78b58ec566a01e1fcd689b573ca355345d9c776d39ec037df2916 84868 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/userspace-rcu-0.15.3-r0.apk LGPL-2.1-or-later
+wget 0897b8e451e57cffa7fe169189edb9ece2d77400c39a7ce34fcac0227c6166d9 211673 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/wget-1.25.0-r3.apk GPL-3.0-or-later WITH OpenSSL-Exception
+xz 700aabbf527fd9e0b80fb261c693fdd6eb58c832ec8fe3de3e48fd056544026b 64591 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/xz-5.8.5-r0.apk GPL-2.0-or-later AND 0BSD AND Public-Domain AND LGPL-2.1-or-later
+zip 43ffb158dfdd0cc75239e9a458daa577af861332bcaae221a0db16fc65a42e1b 186559 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/zip-3.0-r13.apk Info-ZIP
+zstd 50dce25a757e87d69696295e18f7f6359579167bee520c52412855f47c3ffc73 134255 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/zstd-1.6.0-r1.apk BSD-3-Clause OR GPL-2.0-or-later

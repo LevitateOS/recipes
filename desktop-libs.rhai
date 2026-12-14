@@ -12,8 +12,9 @@ const RECIPE_API = 1;
 // `cargo xtask base groups ember` (emberos: Rocky Linux RPMs) from the seeds
 // below. A package more than one group needs belongs to desktop-libs.
 //
-// Its seeds are empty on purpose: the generator gives it every package two or
-// more groups' closures need.
+// Its own seeds are the few packages more than one group names itself (PACKAGES
+// below says which); the generator gives it every other package two or more
+// groups' closures need.
 const NEEDS = #{
     outputs: #{ system: "directory" },
     network: ["dl.fedoraproject.org:443", "kojipkgs.fedoraproject.org:443", "dl-cdn.alpinelinux.org:443", "dl.rockylinux.org:443"],
@@ -41,8 +42,18 @@ const PACKAGE = #{ name: "desktop-libs", description: "Libraries more than one s
 
 // What this group installs, by name; the generator adds what they need.
 // glibc: LevitateOS (Fedora 45). musl: AcornOS (Alpine 3.25). emberos:
-// EmberOS (Rocky Linux 10, empty by hand like the others: shared closure only).
-const PACKAGES = #{ glibc: [], musl: [], emberos: [] };
+// EmberOS (Rocky Linux 10; none of its own: shared closure only).
+// libXScrnSaver (25 kB): lib32's 64-bit set and OnlyOffice both need it for
+// presentation blanking, so it lives here rather than in either group.
+// openal-soft: lib32's 64-bit set and Haruna (through mpv-libs) both need it,
+// so it lives here rather than in lib32.
+// musl: file, openssl and pkgconf are needed by dev-tools, dev-c and most desktop
+// groups on AcornOS.
+// libatomic: lib32's 64-bit set, dev-c and dev-node all need it.
+// git-core, bzip2, unzip: dev-tools names them as programs it brings, but
+// plasma, kwrite and ark need them too; they live here so none of those
+// groups has to declare dev-tools (dev-tools declares desktop-libs).
+const PACKAGES = #{ glibc: ["libXScrnSaver", "openal-soft", "libatomic", "git-core", "bzip2", "unzip"], musl: ["file", "openssl", "pkgconf"], emberos: [] };
 
 // Accounts the packages' files or daemons need that their own
 // usr/lib/sysusers.d does not make (sysusers.d `g`/`u` lines). Fedora packages
@@ -65,8 +76,5 @@ fn configure(tree) {
     if is_file(join_path(tree, "etc/fonts/fonts.conf")) {
         put(tree, "etc/fonts/conf.d/00-system-cache.conf",
             "<?xml version=\"1.0\"?>\n<!DOCTYPE fontconfig SYSTEM \"urn:fontconfig:fonts.dtd\">\n<fontconfig>\n\t<!-- The caches the root effects recipe builds, owned by system-effects. -->\n\t<cachedir>/usr/lib/fontconfig/cache</cachedir>\n</fontconfig>\n", 0o644);
-    }
-    if is_file(join_path(tree, "usr/bin/pinentry-curses")) && !exists(join_path(tree, "usr/bin/pinentry")) {
-        put_link(tree, "usr/bin/pinentry", "pinentry-curses");
     }
 }

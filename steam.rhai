@@ -79,11 +79,13 @@ const PACKAGE = #{ name: "steam", description: "Valve's Steam launcher and what 
 
 // What this group installs, by name; the generator adds what they need.
 // LevitateOS (glibc, Fedora 45): what Fedora's steam package requires
-// (Requires: zenity, xz) and no other group installs. AcornOS (musl): Steam
-// does not run there, so there are no musl seeds and no musl build.
-const PACKAGES = #{ glibc: ["zenity", "xz"] };
+// (Requires: zenity, xz) and no other group installs: xz, the launcher's
+// unpacker, comes with `dev-tools` (default set), so it is a dependency, not a
+// seed. AcornOS (musl): Steam does not run there, so there are no musl seeds
+// and no musl build.
+const PACKAGES = #{ glibc: ["zenity"] };
 
-let deps = ["desktop-libs", "lib32", "graphics-drivers"];
+let deps = ["desktop-libs", "lib32", "graphics-drivers", "dev-tools"];
 
 // Valve's launcher tarball 1.0.0.87 (glibc only, like the group).
 const SOURCES = #{

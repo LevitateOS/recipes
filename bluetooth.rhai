@@ -36,9 +36,13 @@ const PACKAGE = #{ name: "bluetooth", description: "Bluetooth" };   // version: 
 
 // What this group installs, by name; the generator adds what they need.
 // glibc: LevitateOS (Fedora 45). musl: AcornOS (Alpine 3.25).
+// pipewire-spa-bluez is PipeWire's BlueZ 5 plug-in: without it PipeWire (the
+// audio group) cannot play through a Bluetooth headset. Alpine splits it out
+// of pipewire; Fedora carries the same plug-in in pipewire-libs, which
+// desktop-libs already installs, so only musl seeds it here.
 const PACKAGES = #{
     glibc: ["bluez", "bluedevil"],
-    musl:  ["bluez", "blueman"],
+    musl:  ["bluez", "blueman", "pipewire-spa-bluez"],
 };
 
 let deps = ["desktop-libs", "audio", "network"];
@@ -50,4 +54,10 @@ fn configure(tree) {
     // ConditionPathIsDirectory=/sys/class/bluetooth keeps it from running
     // without hardware.
     enable_service(tree, "bluetooth.service", "bluetooth");
+    // A headset's or car's buttons and display work with the media player of
+    // the session through this user service, which Fedora's presets enable.
+    if PACKAGE_FORMAT == "rpm" {
+        tree_text(tree, "usr/lib/systemd/user/mpris-proxy.service");
+        put_link(tree, "etc/systemd/user/default.target.wants/mpris-proxy.service", "/usr/lib/systemd/user/mpris-proxy.service");
+    }
 }

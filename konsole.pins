@@ -1,6 +1,6 @@
 # konsole.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-13. No musl build.
-version 2026.12.13
+# glibc: Fedora 45, locked 2026-12-14. No musl build.
+version 2026.12.14
 
 [glibc rpm]
 keditbookmarks 6ae182f1ef799eebec8b9bced87548c3596b15f74a76d92257d23867f8f6913f 455892 - https://kojipkgs.fedoraproject.org/packages/keditbookmarks/26.12.0/1.fc45/data/signed/f577861e/x86_64/keditbookmarks-26.12.0-1.fc45.x86_64.rpm GPL-2.0-only AND GPL-3.0-only AND LicenseRef-Callaway-GFDL

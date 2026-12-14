@@ -1,0 +1,11 @@
+# gwenview.pins: written by `cargo xtask base groups`; do not edit.
+# glibc: Fedora 45, locked 2026-12-14. No musl build.
+version 2026.12.14
+
+[glibc rpm]
+cfitsio 9ae90d7c439a4e6d7387a0af6e8b4b6e37b9e124be5de1cd05df7f5cd09b7090 645905 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/c/cfitsio-4.6.4-3.fc45.x86_64.rpm CFITSIO
+gwenview cc228a848462411205a7e56c347f7b07d3452e5a5f1b16882276def1b66daab0 6531333 - https://kojipkgs.fedoraproject.org/packages/gwenview/26.12.0/1.fc45/data/signed/f577861e/x86_64/gwenview-26.12.0-1.fc45.x86_64.rpm GPL-2.0-or-later AND IJG AND LGPL-2.1-or-later AND MIT AND (GPL-2.0-only OR GPL-3.0-only)
+gwenview-libs ff509e1138b3be0c1856cca704cbccc3809ab0fd5d31970dbacf212ab4c2d29b 636550 - https://kojipkgs.fedoraproject.org/packages/gwenview/26.12.0/1.fc45/data/signed/f577861e/x86_64/gwenview-libs-26.12.0-1.fc45.x86_64.rpm IJG AND MIT AND LGPL-2.1-or-later AND (GPL-2.0-only OR GPL-3.0-only)
+kcolorpicker-qt6 37ae8c3d6e0b8018a03f311f83a40c59fbe155555b17086dd824cca573eb6bea 35093 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/k/kcolorpicker-qt6-0.3.0-8.fc45.x86_64.rpm LGPL-3.0-or-later
+kimageannotator-common 995cea7d816b8d499d80f5f9d7c8eae357c4b2268a14b3db1084cbf5164112e2 55719 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/k/kimageannotator-common-0.7.0-9.fc45.x86_64.rpm LGPL-3.0-or-later
+kimageannotator-qt6 1518aa27a837781e44e5807d7463e6af2cf269608a59ee22382a0a4170bba0c9 409415 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/k/kimageannotator-qt6-0.7.0-9.fc45.x86_64.rpm LGPL-3.0-or-later

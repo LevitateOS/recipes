@@ -1,5 +1,5 @@
 # manuals.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-13. musl: Alpine v3.25, locked 2026-12-07.
+# glibc: Fedora 45, locked 2026-12-14. musl: Alpine v3.25, locked 2026-12-14.
 version 2026.12.14
 
 [glibc rpm]

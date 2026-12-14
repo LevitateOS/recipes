@@ -1,0 +1,21 @@
+# dev-rust.pins: written by `cargo xtask base groups`; do not edit.
+# glibc: Fedora 45, locked 2026-12-14. musl: Alpine v3.25, locked 2026-12-14.
+version 2026.12.14
+
+[glibc rpm]
+cargo 89296225457b5e5b080a3b5785e13582d94aff29af5d7111bc55cf1e0efa3d56 8258381 - https://kojipkgs.fedoraproject.org/packages/rust/1.100.0/1.fc45/data/signed/f577861e/x86_64/cargo-1.100.0-1.fc45.x86_64.rpm (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0)
+clippy 3d24a8b417e8c7d486cd4a6dfd4edd67c47a1afebec8629170609d3d9780dea3 3548458 - https://kojipkgs.fedoraproject.org/packages/rust/1.100.0/1.fc45/data/signed/f577861e/x86_64/clippy-1.100.0-1.fc45.x86_64.rpm (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0)
+libgit2_1.9 b751bc432c027f110d505993e3123e4150510c18298b28c595a786b37c066290 626727 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/libgit2_1.9-1.9.7-3.fc45.x86_64.rpm GPL-2.0-only WITH GCC-exception-2.0 AND MIT AND LicenseRef-Fedora-Public-Domain AND Apache-2.0 AND SSLeay-standalone AND BSD-2-Clause AND NCSA AND Unlicense
+libssh2 3c991b398068bf2a069919b95720e4d959f5610a8a2e4df4b23a29c9766345ed 152487 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/libssh2-1.11.1-10.fc45.x86_64.rpm BSD-3-Clause
+llhttp 5c225c5e94d2febdbd76a54e8786614dd44ec66c24a0ed96b9190dd5abc11f43 39451 - https://kojipkgs.fedoraproject.org/packages/llhttp/9.4.4/1.fc45/data/signed/f577861e/x86_64/llhttp-9.4.4-1.fc45.x86_64.rpm MIT
+rust 6bb4cd8cd465247798db605268c191fb274c103e316dc06c7a4728a94b1485e3 33422393 - https://kojipkgs.fedoraproject.org/packages/rust/1.100.0/1.fc45/data/signed/f577861e/x86_64/rust-1.100.0-1.fc45.x86_64.rpm (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0)
+rust-std-static 35f58252e68cedeefffc3e6833195dcf18e70b28c54c3f490a3cf51d528eeb34 42951665 - https://kojipkgs.fedoraproject.org/packages/rust/1.100.0/1.fc45/data/signed/f577861e/x86_64/rust-std-static-1.100.0-1.fc45.x86_64.rpm (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0)
+rustfmt e3a75d3d20ef030677e0b4a83a97308c08cf68e8de0a431c490e61bceae0d62d 2025123 - https://kojipkgs.fedoraproject.org/packages/rust/1.100.0/1.fc45/data/signed/f577861e/x86_64/rustfmt-1.100.0-1.fc45.x86_64.rpm (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0)
+
+[musl apk]
+cargo eaa1dfd15ab820b2667e6744417e0b06857b9d11c5825b09c60996e4be6933f4 9896019 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/cargo-1.100.1-r0.apk (Apache-2.0 OR MIT) AND UNLICENSE
+cargo-bash-completions ec22b2ee2116da9834d3f03b8efd21274049a476b6379993b3c76d2398989c32 4839 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/cargo-bash-completions-1.100.1-r0.apk Apache-2.0 OR MIT
+libssh2 32a42b4982ba21fef531ed9cc53d5cd1c06078435f7fa118f1ad1f63345c12e1 112935 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libssh2-1.11.1-r4.apk BSD-3-Clause
+rust 68f683fd97896b3f3133d9b7fcb87cdedeaf82270c5b641d204c1c3ef922ab94 77972345 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/rust-1.100.1-r0.apk Apache-2.0 OR MIT
+rust-clippy b78ce0a56cf11ddd870b0dffedd941990bec37b6ad05cd72ae5571f03dea7e0d 4326212 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/rust-clippy-1.100.1-r0.apk MIT or Apache-2.0
+rustfmt f0fbb417332361bef9781480bd77d6eb7492b546e1c15ba7e1749cbacc5a1f44 2272698 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/rustfmt-1.100.1-r0.apk Apache-2.0 OR MIT

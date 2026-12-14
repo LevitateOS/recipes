@@ -1,6 +1,6 @@
 # firefox.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-13. musl: Alpine v3.25, locked 2026-12-07.
-version 2026.12.13
+# glibc: Fedora 45, locked 2026-12-14. musl: Alpine v3.25, locked 2026-12-14.
+version 2026.12.14
 
 [glibc rpm]
 firefox 46074fccab000fcff9e6f781705798526ad5853182f107e093c156e91b8ee486 98103743 - https://kojipkgs.fedoraproject.org/packages/firefox/162.0/1.fc45/data/signed/f577861e/x86_64/firefox-162.0-1.fc45.x86_64.rpm LicenseRef-Callaway-MPLv1.1 OR GPL-2.0-or-later OR LicenseRef-Callaway-LGPLv2+
@@ -8,4 +8,3 @@ mozilla-filesystem eaaab6e3c57b4eed0028232e853189ef97e6be8d8097b03a5d8330d3a952e
 
 [musl apk]
 firefox 25606a1b75dcb9d554302d098aea31f6da52a1265f3eb6c02d79be0b9954cc17 103001655 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/firefox-161.0.1-r0.apk GPL-3.0-only AND LGPL-2.1-only AND LGPL-3.0-only AND MPL-2.0
-scudo-malloc bb0e1acf36a6c59c8247dc76c99b7f810ef71628fcc21c0be6bea5cf7dad50fc 43207 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/scudo-malloc-23.1.6-r0.apk Apache-2.0 WITH LLVM-exception

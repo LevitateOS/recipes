@@ -1,6 +1,6 @@
 # spelling.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-13. musl: Alpine v3.25, locked 2026-12-07.
-version 2026.12.13
+# glibc: Fedora 45, locked 2026-12-14. musl: Alpine v3.25, locked 2026-12-14.
+version 2026.12.14
 
 [glibc rpm]
 hunspell d0aef462490b0f533872e1c4906b108c026e5b6d8443a38f39272f110a324972 475372 - https://kojipkgs.fedoraproject.org/packages/hunspell/1.7.6/1.fc45/data/signed/f577861e/x86_64/hunspell-1.7.6-1.fc45.x86_64.rpm LGPL-2.1-or-later OR GPL-2.0-or-later OR MPL-1.1
@@ -32,4 +32,3 @@ hunspell-en-tt e22dbca8ec5ddf5998c593f5fca92308e92e5956b6041497154417c6d3a919e6 
 hunspell-en-us 61f305dee3db28671f04ede8be8add2e29188eb86fd0bcb158020dfc4b1a0534 193922 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/hunspell-en-us-2020.12.07-r4.apk custom
 hunspell-en-za a31cf03c2a99f7f0e05a1e7a21ddcc2f974a7e7d059ddaa6a5dd01824ff957f1 1680 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/hunspell-en-za-2020.12.07-r4.apk custom
 hunspell-en-zw eb238cff8492df52d3f17839dcbad02f35e4e3d99e2332cca6bd6d9f7d5ba9d1 1680 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/hunspell-en-zw-2020.12.07-r4.apk custom
-libhunspell e20698fbcee5754a0e68c15f125ef9b16063a1d1745078375a176702da6f9e07 352618 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libhunspell-1.7.3-r0.apk GPL-2.0-or-later OR LGPL-2.1-or-later OR MPL-1.1

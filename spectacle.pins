@@ -1,9 +1,7 @@
 # spectacle.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-13. No musl build.
-version 2026.12.13
+# glibc: Fedora 45, locked 2026-12-14. No musl build.
+version 2026.12.14
 
 [glibc rpm]
-accounts-qml-module-qt6 8d013b57c8237a0f51a48722a490234c7d3e2cda32d8ffd93e1d7c38efd3f568 91067 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/a/accounts-qml-module-qt6-0.7^20231216.05e79eb-9.fc45.x86_64.rpm LGPL-2.1-only
-kf6-purpose b08b61c2f02c2d9c88e8eb0ea1d8b0fe27e7280de5c46c1ff550e2431e3d29b4 820698 - https://kojipkgs.fedoraproject.org/packages/kf6-purpose/6.33.0/2.fc45/data/signed/f577861e/x86_64/kf6-purpose-6.33.0-2.fc45.x86_64.rpm CC0-1.0 AND GPL-2.0-or-later AND LGPL-2.0-or-later AND LGPL-2.1-or-later
 kquickimageeditor-qt6 04f8ca35c25882fa263eacc2cad62f31a14ed91a0365bb7e8bb87a96a6cf7461 596817 - https://kojipkgs.fedoraproject.org/packages/kquickimageeditor/0.7.0/3.fc45/data/signed/f577861e/x86_64/kquickimageeditor-qt6-0.7.0-3.fc45.x86_64.rpm BSD-2-Clause AND CC0-1.0 AND LGPL-2.0-or-later AND LGPL-2.1-only AND LGPL-2.1-or-later AND LGPL-3.0-only
 spectacle 0fdc285c7186e98dfd9fffa11c0ff5c67d1ec101b085724b98470c42114cb681 2466578 - https://kojipkgs.fedoraproject.org/packages/spectacle/6.8.4/2.fc45/data/signed/f577861e/x86_64/spectacle-6.8.4-2.fc45.x86_64.rpm GPL-2.0-only

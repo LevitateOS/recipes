@@ -62,4 +62,14 @@ let deps = ["desktop-libs"];
 // is installed into and in the live overlay.
 fn configure(tree) {
     enable_service(tree, "NetworkManager.service", "networkmanager");
+    if PACKAGE_FORMAT != "rpm" { return; }
+    // The two units NetworkManager.service names in its Also= lines. The
+    // dispatcher runs the scripts of dispatcher.d when a connection changes
+    // (chrony's among them) and D-Bus starts it by this alias. wait-online is
+    // what network-online.target waits for; nothing runs it unless a unit
+    // wants that target.
+    let units = "/usr/lib/systemd/system/";
+    for unit in ["NetworkManager-dispatcher.service", "NetworkManager-wait-online.service"] { tree_text(tree, units.sub_string(1) + unit); }
+    put_link(tree, "etc/systemd/system/dbus-org.freedesktop.nm-dispatcher.service", units + "NetworkManager-dispatcher.service");
+    put_link(tree, "etc/systemd/system/network-online.target.wants/NetworkManager-wait-online.service", units + "NetworkManager-wait-online.service");
 }

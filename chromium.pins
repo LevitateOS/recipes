@@ -1,0 +1,16 @@
+# chromium.pins: written by `cargo xtask base groups`; do not edit.
+# glibc: Fedora 45, locked 2026-12-14. musl: Alpine v3.25, locked 2026-12-14.
+version 2026.12.14
+
+[glibc rpm]
+chromium b589cbb3f645a7d0af4add6ba2b566431a87927527058bac2afbcaa0fbb6a324 147543042 - https://kojipkgs.fedoraproject.org/packages/chromium/159.0.8154.58/1.fc45/data/signed/f577861e/x86_64/chromium-159.0.8154.58-1.fc45.x86_64.rpm BSD-3-Clause AND LGPL-2.1-or-later AND Apache-2.0 AND IJG AND MIT AND GPL-2.0-or-later AND ISC AND OpenSSL AND (MPL-1.1 OR GPL-2.0-only OR LGPL-2.0-only)
+chromium-common b6ac4c06c57e1c702bc7e825a92fb7a6d50e1c0bacab3087b42d91852498c87d 14827049 - https://kojipkgs.fedoraproject.org/packages/chromium/159.0.8154.58/1.fc45/data/signed/f577861e/x86_64/chromium-common-159.0.8154.58-1.fc45.x86_64.rpm BSD-3-Clause AND LGPL-2.1-or-later AND Apache-2.0 AND IJG AND MIT AND GPL-2.0-or-later AND ISC AND OpenSSL AND (MPL-1.1 OR GPL-2.0-only OR LGPL-2.0-only)
+google-crc32c 33484bf4abe77d0398a5ee0dc468c9f0b61d745a3920d7618c379859ad6736f7 22833 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/g/google-crc32c-1.1.2-15.fc45.x86_64.rpm BSD-3-Clause
+
+[musl apk]
+chromium 77be5c4aacbfd7f5284f749ea81754c81c38fedda1e346e44882066c210695b8 156594606 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/chromium-159.0.8154.58-r0.apk BSD-3-Clause
+chromium-angle 1f471652b776b395a01a17e4d025c835aeeeec4b51c56ce52dafbd18904f2be7 427105 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/chromium-angle-159.0.8154.58-r0.apk BSD-3-Clause
+chromium-common 1a7cb381910cd0ea193453304a0f3fa89b9a2bc86ca5a308795e1a2a495a6c22 395246 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/chromium-common-159.0.8154.58-r0.apk BSD-3-Clause
+crc32c ecada211f5d3765997bcd82918b9bee2093d05273a4ea54ed0cca908f8ca28b2 12301 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/crc32c-1.1.2-r3.apk BSD-3-Clause
+font-opensans 721942080d8be9d785e3217676ba9b7ec4ac5e0573b7652c0d2743507f631365 1722593 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/font-opensans-0_git20210927-r1.apk Apache-2.0
+minizip 98e3058e9c2d05fab62c71f258891ab4f505d831eb1f7434d375f188db96008a 20189 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/minizip-1.4-r0.apk Zlib

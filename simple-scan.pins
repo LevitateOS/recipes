@@ -1,6 +1,6 @@
 # simple-scan.pins: written by `cargo xtask base groups`; do not edit.
-# No glibc build. musl: Alpine v3.25, locked 2026-12-07.
-version 2026.12.07
+# No glibc build. musl: Alpine v3.25, locked 2026-12-14.
+version 2026.12.14
 
 [musl apk]
 hplip-libs 08dd67bd18cc21b070784b802ba85c8b0eb468320c00fe4c7a6dbed9329be207 120672 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/hplip-libs-3.26.6-r0.apk GPL-2.0-only AND BSD-3-Clause AND MIT
@@ -105,4 +105,3 @@ sane-saned 283fec44332a2b3482a1ee863d993dac3154438c6215ce3aa0d70cc30821eaaf 2587
 sane-udev e7f2e83ab0a658b53413b31603c24c1ec0aefee902f2d8dadbebee6f6ef50bc0 19801 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/sane-udev-1.4.0-r4.apk GPL-2.0-or-later GPL-2.0-or-later-with-sane-exception Public-Domain
 sane-utils 348b120799d07abdef0c35130e37ce4b62ce194f7175274d1a0f8d188357538b 75940 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/sane-utils-1.4.0-r4.apk GPL-2.0-or-later GPL-2.0-or-later-with-sane-exception Public-Domain
 simple-scan 8cbdb41a03b9d8c61c0a9bbbb2bb80a357d0fb22b7f429a8a082af6854448538 172466 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/simple-scan-50.0-r0.apk GPL-3.0-or-later
-v4l-utils-libs ce74a07ebcd36ecf3d68bb6709fe2a9c938c7c4b2a4b762781cca63558fffe23 200080 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/v4l-utils-libs-1.32.0-r1.apk LGPL-2.0-or-later

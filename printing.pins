@@ -1,6 +1,6 @@
 # printing.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-13. musl: Alpine v3.25, locked 2026-12-07.
-version 2026.12.13
+# glibc: Fedora 45, locked 2026-12-14. musl: Alpine v3.25, locked 2026-12-14.
+version 2026.12.14
 
 [glibc rpm]
 acl 48e25a76cd159e18665ddabdc768e426ddaa76115fa733926a5936bd359717b5 78378 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/a/acl-2.4.0-2.fc45.x86_64.rpm GPL-2.0-or-later AND LGPL-2.1-or-later
@@ -19,7 +19,7 @@ ghostscript-tools-printing 1a7f0e844e4835145374ba8157ee471e509211d7b0886d57c0e9b
 google-droid-sans-fonts 6c7b755a5bf2c4e461cb42c9cfd447f247b06b269e14e035663e9bc17824973c 2833190 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/g/google-droid-sans-fonts-20200215-25.fc45.noarch.rpm Apache-2.0
 ipp-usb 61580294f440b7900dffabc1afbf3fa0169d5d05219e8b7a35166d11bce533b0 2680073 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/i/ipp-usb-0.9.34-3.fc45.x86_64.rpm BSD-2-Clause
 jbig2dec-libs 6dfc9479439530b19fde74d01394722bd2aa92bf2c9d196c9072828a0196f62d 77430 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/j/jbig2dec-libs-0.20-9.fc45.x86_64.rpm AGPL-3.0-or-later
-libcupsfilters 07827825f3cccf22355805288a4939d0bd5ae467f069d62816c5b2c9101a7cfa 563452 - https://kojipkgs.fedoraproject.org/packages/libcupsfilters/2.2.1^20261125.c13d9e8/2.fc45/data/signed/f577861e/x86_64/libcupsfilters-2.2.1^20261125.c13d9e8-2.fc45.x86_64.rpm Apache-2.0 WITH LLVM-exception
+libcupsfilters ceed994e7908c2742cc59df1830589e5347921541f7c00717ec69ce56381f471 564001 - https://kojipkgs.fedoraproject.org/packages/libcupsfilters/2.2.1^20261125.c13d9e8/3.fc45/data/signed/f577861e/x86_64/libcupsfilters-2.2.1^20261125.c13d9e8-3.fc45.x86_64.rpm Apache-2.0 WITH LLVM-exception
 libdaemon e23b749246ac851b05d7c64f45bb46aaa05658438cef9358eca79ef23ad6a2ff 32709 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/libdaemon-0.14-34.fc45.x86_64.rpm LGPL-2.1-or-later
 libexif d488b5dc285621cf0ca7a52de8d777ed3ef6be70aae8f7ea2ad555cc8def5f48 526325 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/libexif-0.6.26-2.fc45.x86_64.rpm LGPL-2.1-or-later
 libgs 2036913428ce69d4cebb9235a8fbb14278ebe5353b3e370203116db953bce583 4096598 - https://kojipkgs.fedoraproject.org/packages/ghostscript/10.07.1/5.fc45/data/signed/f577861e/x86_64/libgs-10.07.1-5.fc45.x86_64.rpm AGPL-3.0-or-later
@@ -45,18 +45,17 @@ urw-base35-z003-fonts b65621701fa6b2eb7193e672a8f48a71b67ff5d7118913df3b4ccd799e
 avahi d103e5123e359e03d45a061835dd2020e1f5a9b14891e153b966d154d5bbe1b3 154567 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/avahi-0.9_rc5-r1.apk LGPL-2.1-or-later
 avahi-glib b60fa1adeb100cb80da54e8eebc10296d3c119d978367d1a81c485865be72b6f 19933 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/avahi-glib-0.9_rc5-r1.apk LGPL-2.1-or-later
 avahi-openrc b8f960a4cbc5074e61adbd0960ad5e637303025e47fc742f2f21257c869de7c1 1937 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/avahi-openrc-0.9_rc5-r1.apk LGPL-2.1-or-later
-cups b8fe56efc1fdeae74ad515f6aa4a111ed5839d8c9f30a5a94b17cbc6bcf94bd1 811100 var https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/cups-2.4.20-r1.apk Apache-2.0
-cups-client 9e92211873dcb09ae5d5cff91e7214c600369575087564fef2ddb4a6960d636f 279613 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/cups-client-2.4.20-r1.apk Apache-2.0
+cups a60f194b95a869fa143dae97f54210f4c30e8d893a4a8e9fa1a5d91a1d8389a0 813016 var https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/cups-2.4.21-r0.apk Apache-2.0
+cups-client f7484f9d9016f01bfce594ba719185b4dc5d90b38d2ba74695ff8a65ae2112fb 279821 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/cups-client-2.4.21-r0.apk Apache-2.0
 cups-filters 5805eb13baf3504bf3d86e10c159222caa814e20443c15b24ea60babb0c99e8f 719292 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/cups-filters-1.28.17-r9.apk GPL-2.0-or-later LGPL-2.1-or-later MIT
 cups-filters-libs dc09ef87a4b80cfc58055e250732eae295f462bfc5d35d7e901147e0a2b47ee9 110133 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/cups-filters-libs-1.28.17-r9.apk GPL-2.0-or-later LGPL-2.1-or-later MIT
-cups-openrc f1964406c415ec43022ccefc37ff6fd3f4172729b9217ca507244679b10e85e5 2000 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/cups-openrc-2.4.20-r1.apk Apache-2.0
+cups-openrc 49ec85f228168255ae1e4424849d69c74c2138dde135561c08865c62a708d713 2007 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/cups-openrc-2.4.21-r0.apk Apache-2.0
 font-freefont 294210f9ec8b723ec0862ad5bd9105cbfb5685d03d947c66fb5df12fc3f413c3 4305166 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/font-freefont-20120503-r4.apk GPL-3.0-or-later
 ghostscript 06c7c22579ac40907a23303737393fd15e71a947237fa0f768e221029cc67487 17171589 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/ghostscript-10.08.0-r0.apk AGPL-3.0-or-later
 jbig2dec e8ec77689821cd462c6ea6d92f7068707611b5e909055066bab3433db48264b9 55221 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/jbig2dec-0.20-r0.apk AGPL-3.0-or-later
 libdaemon 59a1e4d7bdd04c6548267d645cec5109ccd3e4850135dd34fc992dd77db483d6 10803 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libdaemon-0.14-r6.apk MIT
 libnotify 4aed63d79627dcf204287e5c8fe3e9807dc119dd8aa47926375c4047702a0a48 26953 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libnotify-0.8.9-r0.apk LGPL-2.1-or-later
 libpaper ffcc14e62eecaba6ce3603aaad46a955be81bf0a117587f883ec5519fdbc75c6 29791 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libpaper-2.2.8-r0.apk LGPL-2.1-or-later OR MIT
-openssl 40819d892e70710bf458c42c9d53acefd942c2a1dd72bd413cd9a328c0599c03 340475 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/openssl-3.5.10-r0.apk Apache-2.0
 poppler-utils 8517f4b71ede45484e5d3da7223c46629561e92fcf16586eff7726f9728b9db5 211519 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/poppler-utils-25.12.0-r1.apk GPL-2.0-or-later
 py3-certifi 018236feb0012ccb4f2f4ef40a392fd2c9f5b578c913249f2880d6e119764363 5896 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/py3-certifi-2026.11.20-r0.apk MPL-2.0
 py3-certifi-pyc 7996bf44060e117f0e35ca80b716059f41a97672d45a38fec6e470afb19ded84 4868 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/py3-certifi-pyc-2026.11.20-r0.apk MPL-2.0

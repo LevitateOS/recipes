@@ -46,4 +46,4 @@ const PACKAGES = #{
     emberos: ["exfatprogs", "xfsprogs", "lvm2", "mdadm", "parted"],
 };
 
-let deps = [];
+let deps = ["desktop-libs"];

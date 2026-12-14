@@ -21,9 +21,11 @@ const RECIPE_API = 1;
 const NEEDS = #{
     outputs: #{ system: "directory" },
     network: ["github.com:443", "release-assets.githubusercontent.com:443", "objects.githubusercontent.com:443"],
-    // Two stripped programs, the fonts, the background and the licences: the
-    // larger archive (glibc, 5581242 bytes), rounded up.
-    network_max_bytes: 6291456,
+    // Two stripped programs, the fonts, the three background pictures and the
+    // licences: the larger archive (LevitateOS, glibc: the 5581242 bytes of the
+    // published one with its single 1017899-byte background, plus the three
+    // pictures of 7169812 bytes, about 11.7 MB), rounded up.
+    network_max_bytes: 12582912,
     timeout_secs: 1800,
 };
 
@@ -101,7 +103,6 @@ const PLACED = [
     ["etc/reclogin.conf", 0o644],
     ["usr/lib/sysusers.d/reclogin.conf", 0o644],
     ["usr/share/reclogin/brand.json", 0o644],
-    ["usr/share/reclogin/background.png", 0o644],
     ["usr/share/licenses/reclogin/LICENSE-MIT", 0o644],
     ["usr/share/licenses/reclogin/LICENSE-APACHE", 0o644],
     ["usr/share/licenses/reclogin/THIRD-PARTY-LICENSES.txt", 0o644],
@@ -124,10 +125,18 @@ const PLACED = [
 ];
 // systemd (LevitateOS, glibc) and OpenRC (AcornOS, musl).
 const PLACED_SYSTEMD = [
+    // LevitateOS's background pictures (brand.json's "backgrounds").
+    ["usr/share/reclogin/backgrounds/tree.png", 0o644],
+    ["usr/share/reclogin/backgrounds/balloon.png", 0o644],
+    ["usr/share/reclogin/backgrounds/greenhouse.png", 0o644],
     ["usr/lib/systemd/system/reclogin.service", 0o644],
     ["usr/lib/systemd/system/user@60600.service.d/50-reclogin-guest.conf", 0o644],
 ];
 const PLACED_OPENRC = [
+    // AcornOS's background pictures (brand.json's "backgrounds").
+    ["usr/share/reclogin/backgrounds/sprout.png", 0o644],
+    ["usr/share/reclogin/backgrounds/squirrel.png", 0o644],
+    ["usr/share/reclogin/backgrounds/window.png", 0o644],
     ["etc/init.d/reclogin", 0o755],
     ["usr/libexec/reclogin/reclogind-run", 0o755],
 ];

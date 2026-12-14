@@ -22,7 +22,7 @@ const ABOUT = #{
     category: "utilities",
     libc: ["musl"],
     systems: ["acornos"],
-    details: "LXQt Archiver opens, makes and unpacks archives, with unzip and 7-Zip, which this group brings.",
+    details: "LXQt Archiver opens, makes and unpacks archives, with unzip (from dev-tools) and 7-Zip, which this group brings.",
     homepage: "https://github.com/lxqt/lxqt-archiver",
     license: "GPL-2.0-or-later",
     adds: #{ programs: ["lxqt-archiver"], menu: ["LXQt Archiver"] },
@@ -38,7 +38,8 @@ const PACKAGE = #{ name: "lxqt-archiver", description: "LXQt's archive manager" 
 // What this group installs, by name; the generator adds what they need.
 // glibc: LevitateOS (Fedora 45). musl: AcornOS (Alpine 3.25).
 const PACKAGES = #{
-    musl:  ["lxqt-archiver", "unzip", "7zip"],
+    // unzip comes with dev-tools (default set), so it is a dependency, not a seed.
+    musl:  ["lxqt-archiver", "7zip"],
 };
 
-let deps = ["desktop-libs"];
+let deps = ["desktop-libs", "dev-tools"];

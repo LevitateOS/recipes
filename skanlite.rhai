@@ -42,3 +42,16 @@ const PACKAGES = #{
 };
 
 let deps = ["desktop-libs"];
+
+// What sane-backends' install script does: the Epson driver does not search
+// the network for scanners each time a scanning program starts. One with a
+// network scanner names it (`net <address>`) in this file.
+fn configure(tree) {
+    let file = "etc/sane.d/epsonds.conf";
+    let text = "";
+    for line in tree_text(tree, file).split("\n") {
+        if trim(line) == "net autodiscovery" { line = "#net autodiscovery"; }
+        text += line + "\n";
+    }
+    put(tree, file, text.sub_string(0, text.len() - 1), 0o644);
+}

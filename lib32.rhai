@@ -67,7 +67,7 @@ const PACKAGE = #{ name: "lib32", description: "32-bit libraries for 32-bit prog
 // the version of its locked x86_64 build. Letters are the sources above.
 // musl: none; AcornOS has no 32-bit glibc.
 const PACKAGES = #{
-    glibc: ["libatomic", "libnsl", "openal-soft", "libXScrnSaver"],
+    glibc: ["libnsl"],
     glibc_i686: [
         // C library and loader, compiler runtimes (F glibc libatomic libnsl; V libc6 libgcc-s1 libstdc++6 libcrypt1)
         "glibc", "libgcc", "libstdc++", "libatomic", "libxcrypt", "libnsl",
