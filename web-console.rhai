@@ -22,17 +22,12 @@ const RECIPE_API = 1;
 // with the program, the notice or any of those files; when it does, a new
 // archive is published and the SOURCES below must be moved to its key and
 // SHA-256 by hand: nothing generates them.
-//
-// The key and SHA-256 below are placeholders: the archive is not published yet.
-// `cargo xtask prebuilt publish tools recweb` publishes it; the real key (the
-// release tag is `tools-<key16>`) and the archive's SHA-256 are then written
-// into SOURCES.
 const NEEDS = #{
     outputs: #{ system: "directory" },
     network: ["github.com:443", "release-assets.githubusercontent.com:443", "objects.githubusercontent.com:443"],
     // One stripped static program with a TLS stack, the notice and five small
-    // files; rounded up generously because the archive is not measured yet.
-    network_max_bytes: 16777216,
+    // files: the archive is 2484536 bytes; 4 MiB leaves room for redirects.
+    network_max_bytes: 4194304,
     timeout_secs: 1800,
 };
 
@@ -61,8 +56,8 @@ let deps = [];
 // The archive is the tools family's: files directly at its root, nothing to strip.
 const SOURCES = #{
     glibc: #{
-        url: "https://github.com/LevitateOS/prebuilt/releases/download/tools-0000000000000000/tools-recweb.tar.gz",
-        sha256: "0000000000000000000000000000000000000000000000000000000000000000",
+        url: "https://github.com/LevitateOS/prebuilt/releases/download/tools-708aea83cc3e6874/tools-recweb.tar.gz",
+        sha256: "18af906ab7f632d95256f00b1ac9849606e12ae6470869de35e8756d82246930",
         strip: false,
         libc: "glibc",
     },
