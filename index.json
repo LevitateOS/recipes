@@ -1,5 +1,5 @@
 {
-  "commit": "850697d17370b08f38c9ac81b2be8327339246e3",
+  "commit": "a5cb08db88435b7035e98a0d35c0cf06c26ad120",
   "recipes": [
     {
       "about": {
@@ -108,9 +108,9 @@
           "sha256": "7f3094fb2737a5529eb84264c742628056555a19d90c6628f2cae9137f3c43c9"
         },
         {
-          "bytes": 1561,
+          "bytes": 1140,
           "path": "ark.pins",
-          "sha256": "382110564b4a6c936c094d8245107f496d2f10b7929949e2316196680820d238"
+          "sha256": "859a53d1487d8b1e3a0cd6821ddb4bbcd2b1efe6810de1cdb05abfdd11297a79"
         }
       ],
       "functions": [],
@@ -139,7 +139,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.13"
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -169,14 +169,14 @@
       "description": "Sound: PipeWire and WirePlumber",
       "files": [
         {
-          "bytes": 3149,
+          "bytes": 5765,
           "path": "audio.rhai",
-          "sha256": "0197315077f89e9715a37639d451f0305b5f17abd407cbc4a9110293694b1f41"
+          "sha256": "329c9b4b2b5e257745273c35dbad0b70842c3173be9ed10276c74602181cdc14"
         },
         {
           "bytes": 6288,
           "path": "audio.pins",
-          "sha256": "964592f8d63d7425cc1330699b1e9b5ee14876711ce71440946576e0f97268c9"
+          "sha256": "3f39d0f94897cb8aa2f0c32e7127e1e847da05b1355cf09dfc138821230cf38c"
         }
       ],
       "functions": [
@@ -207,7 +207,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.13"
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -367,14 +367,14 @@
       "description": "Bluetooth",
       "files": [
         {
-          "bytes": 2458,
+          "bytes": 3163,
           "path": "bluetooth.rhai",
-          "sha256": "010a5719e32cbebbf293294422b6c9f0ffebdcbbfd57c7b5618b883608d64256"
+          "sha256": "220d5f3082a30d6b238f01dfc97ef1258651b53630ed510061f39b1c93c8b484"
         },
         {
-          "bytes": 2301,
+          "bytes": 2664,
           "path": "bluetooth.pins",
-          "sha256": "36291628145fb6743029297426495a030036092cdf3a0d13c41925b0655d0594"
+          "sha256": "da9bf089d80c7dc65fe2751c1051a41c4deeffba6414afecdc5af1939c323031"
         }
       ],
       "functions": [
@@ -405,7 +405,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.13"
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -465,6 +465,152 @@
         "prefix": "v"
       },
       "version": "1.4.8"
+    },
+    {
+      "about": {
+        "adds": {
+          "menu": [
+            "Google Chrome"
+          ],
+          "programs": [
+            "google-chrome",
+            "google-chrome-stable"
+          ]
+        },
+        "category": "web",
+        "details": "Google Chrome, Google's web browser. Unlike Chromium (the chromium recipe) it carries Widevine, so Netflix and the Spotify web player play in it. Fetched from Google and not redistributed by LevitateOS; proprietary software under Google Chrome's terms. Recipe updates it; its own updater (the cron job and repository) is not installed and the component updater is turned off. Built for glibc and LevitateOS; AcornOS (musl) cannot run it.",
+        "homepage": "https://www.google.com/chrome/",
+        "keeps": [],
+        "kind": "app",
+        "libc": [
+          "glibc"
+        ],
+        "license": "proprietary (Google Chrome Terms; bundles Widevine CDM)",
+        "steps": {
+          "download": "Downloads Google's pinned Chrome RPM from dl.google.com and checks its SHA-256 against Google's signed yum metadata.",
+          "install": "Unpacks the RPM natively into one system tree, without running its scripts, places the program, menu entries, icons and Widevine licence, links the commands and turns off the component updater, and writes the tree into the system root with a receipt."
+        },
+        "systems": [
+          "levitateos"
+        ]
+      },
+      "build_deps": [],
+      "deps": [
+        "desktop-libs",
+        "fonts"
+      ],
+      "description": "Google Chrome web browser",
+      "files": [
+        {
+          "bytes": 7980,
+          "path": "chrome.rhai",
+          "sha256": "8d5ad87346ae75f89f2488feed59a704092994ece605e6599ea9a072de3b85f7"
+        }
+      ],
+      "functions": [
+        "build"
+      ],
+      "name": "chrome",
+      "needs": {
+        "defines": {},
+        "inputs": {},
+        "memory_mib": 4096,
+        "network": [
+          "dl.google.com:443"
+        ],
+        "network_max_bytes": 167772160,
+        "outputs": {
+          "system": "directory"
+        },
+        "storage_max_bytes": null,
+        "storage_max_objects": 262144,
+        "timeout_secs": 7200
+      },
+      "runs_in": "host",
+      "steps": [
+        "download",
+        "build",
+        "install",
+        "cleanup"
+      ],
+      "upstream": null,
+      "version": "159.0.8154.58-1"
+    },
+    {
+      "about": {
+        "adds": {
+          "menu": [
+            "Chromium Web Browser"
+          ],
+          "programs": [
+            "chromium-browser",
+            "chromium"
+          ]
+        },
+        "category": "web",
+        "details": "Chromium, the open-source web browser, as the distribution builds it: Fedora's build on LevitateOS, Alpine's on AcornOS. It ships no Widevine, so Netflix and the Spotify web player do not play in it; Google Chrome (the chrome recipe) is the build that carries Widevine.",
+        "homepage": "https://www.chromium.org/Home",
+        "keeps": [],
+        "kind": "app",
+        "libc": [
+          "glibc",
+          "musl"
+        ],
+        "license": "BSD-3-Clause AND LGPL-2.1-or-later AND Apache-2.0 AND IJG AND MIT AND GPL-2.0-or-later AND ISC AND OpenSSL AND (MPL-1.1 OR GPL-2.0-only OR LGPL-2.0-only)",
+        "steps": {
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
+          "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
+        },
+        "systems": [
+          "levitateos",
+          "acornos"
+        ]
+      },
+      "build_deps": [],
+      "deps": [
+        "desktop-libs",
+        "graphics-drivers"
+      ],
+      "description": "The Chromium web browser",
+      "files": [
+        {
+          "bytes": 3305,
+          "path": "chromium.rhai",
+          "sha256": "fbe0fb3ec96dc365edfcd0af69e83ac0f260a15be487ad8ce4203eeca5bd0ebb"
+        },
+        {
+          "bytes": 2324,
+          "path": "chromium.pins",
+          "sha256": "36d85ed1f843b65e9629ba6fb0619cddfa91b918b9a6f32507c5e1a6bc195c6f"
+        }
+      ],
+      "functions": [],
+      "name": "chromium",
+      "needs": {
+        "defines": {},
+        "inputs": {},
+        "memory_mib": 4096,
+        "network": [
+          "dl-cdn.alpinelinux.org:443",
+          "dl.fedoraproject.org:443",
+          "kojipkgs.fedoraproject.org:443"
+        ],
+        "network_max_bytes": 0,
+        "outputs": {
+          "system": "directory"
+        },
+        "storage_max_bytes": null,
+        "storage_max_objects": 262144,
+        "timeout_secs": 7200
+      },
+      "runs_in": "host",
+      "steps": [
+        "download",
+        "install",
+        "cleanup"
+      ],
+      "upstream": null,
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -789,14 +935,14 @@
       "description": "Libraries more than one system group needs",
       "files": [
         {
-          "bytes": 4255,
+          "bytes": 4897,
           "path": "desktop-libs.rhai",
-          "sha256": "6d3adafa3ec39b09c2eed7947bf13a3beb826a04694f6399c3e579107d4f4756"
+          "sha256": "e6fe20c1acabccd13fb6e09bffc9a07302da6536481dc85e95838babfa36712b"
         },
         {
-          "bytes": 157283,
+          "bytes": 168724,
           "path": "desktop-libs.pins",
-          "sha256": "4a516b8cf8ce10b66133f32a01e1616cacc757ecaeb93d494565566960ce3bac"
+          "sha256": "5eab75a9d0583a559815fff4e114865b755cb4a72332780451aee7735fb030c9"
         }
       ],
       "functions": [
@@ -897,6 +1043,330 @@
     {
       "about": {
         "adds": {
+          "menu": [],
+          "programs": [
+            "gcc",
+            "g++",
+            "cc",
+            "c++",
+            "ld",
+            "as",
+            "ar",
+            "pkg-config",
+            "gdb"
+          ]
+        },
+        "category": "development",
+        "details": "A C and C++ toolchain on the system PATH: gcc and g++ (cc, c++), the GNU linker and assembler, the C library headers, pkg-config and the GDB debugger. make comes with dev-tools.",
+        "homepage": "https://gcc.gnu.org",
+        "keeps": [],
+        "kind": "system",
+        "libc": [
+          "glibc",
+          "musl"
+        ],
+        "license": "GPL-3.0-or-later AND LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND GCC-exception-3.1",
+        "steps": {
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
+          "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
+        },
+        "systems": [
+          "levitateos",
+          "acornos"
+        ]
+      },
+      "build_deps": [],
+      "deps": [
+        "dev-tools",
+        "desktop-libs"
+      ],
+      "description": "C and C++ compilers, linker and libc headers",
+      "files": [
+        {
+          "bytes": 3250,
+          "path": "dev-c.rhai",
+          "sha256": "480ae56353f344f5d69f60e404ec3d2cd575f70ad1a4dbb196f4b87d2c9e65e1"
+        },
+        {
+          "bytes": 11681,
+          "path": "dev-c.pins",
+          "sha256": "8bd35ead9bc8d1d349d7b1acb66c17f9a93b182f498a4a8ee8ee960a1acf4f20"
+        }
+      ],
+      "functions": [],
+      "name": "dev-c",
+      "needs": {
+        "defines": {},
+        "inputs": {},
+        "memory_mib": 4096,
+        "network": [
+          "dl-cdn.alpinelinux.org:443",
+          "dl.fedoraproject.org:443",
+          "kojipkgs.fedoraproject.org:443"
+        ],
+        "network_max_bytes": 0,
+        "outputs": {
+          "system": "directory"
+        },
+        "storage_max_bytes": null,
+        "storage_max_objects": 262144,
+        "timeout_secs": 7200
+      },
+      "runs_in": "host",
+      "steps": [
+        "download",
+        "install",
+        "cleanup"
+      ],
+      "upstream": null,
+      "version": "2026.12.14"
+    },
+    {
+      "about": {
+        "adds": {
+          "menu": [],
+          "programs": [
+            "node",
+            "npm",
+            "npx"
+          ]
+        },
+        "category": "development",
+        "details": "Node.js, the newest major the system's repositories carry (26), with node, npm and npx on the PATH. Packages npm installs that compile native addons need the dev-c group.",
+        "homepage": "https://nodejs.org",
+        "keeps": [],
+        "kind": "system",
+        "libc": [
+          "glibc",
+          "musl"
+        ],
+        "license": "MIT AND ISC AND Artistic-2.0 AND BSD-3-Clause AND Apache-2.0 AND Unicode-3.0",
+        "steps": {
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
+          "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
+        },
+        "systems": [
+          "levitateos",
+          "acornos"
+        ]
+      },
+      "build_deps": [],
+      "deps": [
+        "desktop-libs"
+      ],
+      "description": "Node.js with npm and npx",
+      "files": [
+        {
+          "bytes": 2962,
+          "path": "dev-node.rhai",
+          "sha256": "24d96a90fbccefd31a1aa036ad16bf3b86406134d58ead3f91204e6c087aa85c"
+        },
+        {
+          "bytes": 3575,
+          "path": "dev-node.pins",
+          "sha256": "f9586e9ffaf8333dfa23fa0b73057941796d1df3264062ead070184dde0bef40"
+        }
+      ],
+      "functions": [],
+      "name": "dev-node",
+      "needs": {
+        "defines": {},
+        "inputs": {},
+        "memory_mib": 4096,
+        "network": [
+          "dl-cdn.alpinelinux.org:443",
+          "dl.fedoraproject.org:443",
+          "kojipkgs.fedoraproject.org:443"
+        ],
+        "network_max_bytes": 0,
+        "outputs": {
+          "system": "directory"
+        },
+        "storage_max_bytes": null,
+        "storage_max_objects": 262144,
+        "timeout_secs": 7200
+      },
+      "runs_in": "host",
+      "steps": [
+        "download",
+        "install",
+        "cleanup"
+      ],
+      "upstream": null,
+      "version": "2026.12.14"
+    },
+    {
+      "about": {
+        "adds": {
+          "menu": [],
+          "programs": [
+            "rustc",
+            "cargo",
+            "rustfmt",
+            "cargo-fmt",
+            "cargo-clippy",
+            "clippy-driver",
+            "rustdoc"
+          ]
+        },
+        "category": "development",
+        "details": "The Rust toolchain on the system PATH: rustc, cargo, rustfmt and clippy. It brings the C toolchain from dev-c, which rustc links through.",
+        "homepage": "https://www.rust-lang.org",
+        "keeps": [],
+        "kind": "system",
+        "libc": [
+          "glibc",
+          "musl"
+        ],
+        "license": "MIT OR Apache-2.0",
+        "steps": {
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
+          "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
+        },
+        "systems": [
+          "levitateos",
+          "acornos"
+        ]
+      },
+      "build_deps": [],
+      "deps": [
+        "dev-c",
+        "desktop-libs"
+      ],
+      "description": "Rust compiler, cargo, rustfmt and clippy",
+      "files": [
+        {
+          "bytes": 2708,
+          "path": "dev-rust.rhai",
+          "sha256": "ba96f46fbc233e6ea3fb07e71dee696b5dfe4762f7396aaa6370ff5941cb113f"
+        },
+        {
+          "bytes": 3651,
+          "path": "dev-rust.pins",
+          "sha256": "bbeaf0f93ea5989c62ddfbec1101d20b937fc991546b418c59e585bb4df5beec"
+        }
+      ],
+      "functions": [],
+      "name": "dev-rust",
+      "needs": {
+        "defines": {},
+        "inputs": {},
+        "memory_mib": 4096,
+        "network": [
+          "dl-cdn.alpinelinux.org:443",
+          "dl.fedoraproject.org:443",
+          "kojipkgs.fedoraproject.org:443"
+        ],
+        "network_max_bytes": 0,
+        "outputs": {
+          "system": "directory"
+        },
+        "storage_max_bytes": null,
+        "storage_max_objects": 262144,
+        "timeout_secs": 7200
+      },
+      "runs_in": "host",
+      "steps": [
+        "download",
+        "install",
+        "cleanup"
+      ],
+      "upstream": null,
+      "version": "2026.12.14"
+    },
+    {
+      "about": {
+        "adds": {
+          "menu": [],
+          "programs": [
+            "git",
+            "patch",
+            "file",
+            "rsync",
+            "tree",
+            "wget",
+            "strace",
+            "make",
+            "zip",
+            "unzip",
+            "xz",
+            "zstd",
+            "bzip2",
+            "lsof",
+            "openssl",
+            "dig",
+            "nc"
+          ]
+        },
+        "category": "utilities",
+        "details": "The everyday command-line tools for developing and for coding agents: git with its credential helpers, patch, file, rsync, tree, wget, strace, make, zip and unzip, xz, zstd and bzip2, lsof, the openssl command, dig and nc. Compilers and language runtimes are the optional dev-c, dev-rust and dev-node groups.",
+        "homepage": "https://git-scm.com",
+        "keeps": [],
+        "kind": "system",
+        "libc": [
+          "glibc",
+          "musl"
+        ],
+        "license": "GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-or-later AND BSD-3-Clause AND Info-ZIP AND OpenSSL AND MPL-2.0 AND ISC",
+        "steps": {
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
+          "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
+        },
+        "systems": [
+          "levitateos",
+          "acornos"
+        ]
+      },
+      "build_deps": [],
+      "deps": [
+        "desktop-libs"
+      ],
+      "description": "Command-line tools for developers and coding agents",
+      "files": [
+        {
+          "bytes": 4801,
+          "path": "dev-tools.rhai",
+          "sha256": "9ed55cb8de162ce8cd8596bf08e69c68ca5d8c8549262383b2ced3469817ca33"
+        },
+        {
+          "bytes": 12784,
+          "path": "dev-tools.pins",
+          "sha256": "faff40cbe458b0d29dba8188e532afd98e6575ccf169eb474d02bdeb094f139d"
+        }
+      ],
+      "functions": [
+        "configure"
+      ],
+      "name": "dev-tools",
+      "needs": {
+        "defines": {},
+        "inputs": {},
+        "memory_mib": 4096,
+        "network": [
+          "dl-cdn.alpinelinux.org:443",
+          "dl.fedoraproject.org:443",
+          "kojipkgs.fedoraproject.org:443"
+        ],
+        "network_max_bytes": 0,
+        "outputs": {
+          "system": "directory"
+        },
+        "storage_max_bytes": null,
+        "storage_max_objects": 262144,
+        "timeout_secs": 7200
+      },
+      "runs_in": "host",
+      "steps": [
+        "download",
+        "install",
+        "cleanup"
+      ],
+      "upstream": null,
+      "version": "2026.12.14"
+    },
+    {
+      "about": {
+        "adds": {
           "menu": [
             "Dolphin"
           ],
@@ -935,7 +1405,7 @@
         {
           "bytes": 1312,
           "path": "dolphin.pins",
-          "sha256": "9f3c9e1678f08b5523d02137ba4d3469699edf4cbe88d489c812ea249207259f"
+          "sha256": "72f571bc80875b600579f949edf8e277899ae7e147b33cd32a05157c8ef55b77"
         }
       ],
       "functions": [],
@@ -964,7 +1434,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.13"
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -1005,9 +1475,9 @@
           "sha256": "9f8e61c0a1216c0ad52ffa6d48da6d35029490af1cb3263a99d2a5f43a7cb5a9"
         },
         {
-          "bytes": 3072,
+          "bytes": 2508,
           "path": "drkonqi.pins",
-          "sha256": "edfc5838e82ad345d5d6cc2565584d3ce4d22ef038b86579d89d36c54e3fbb2a"
+          "sha256": "5949dd32eae7c73e2d65057e6ff5d2e243c5d09c7d7aada1ac034e1d4e8ee9bc"
         }
       ],
       "functions": [],
@@ -1036,7 +1506,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.13"
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -1180,18 +1650,20 @@
         ]
       },
       "build_deps": [],
-      "deps": [],
+      "deps": [
+        "desktop-libs"
+      ],
       "description": "Filesystem tools (exFAT and NTFS on desktops; exFAT, XFS, LVM, mdadm and parted on EmberOS)",
       "files": [
         {
-          "bytes": 2575,
+          "bytes": 2589,
           "path": "filesystems.rhai",
-          "sha256": "43c5007adc6a937c5281ae01b0252c4c65f36bb669bbcc788edb910c1da23e79"
+          "sha256": "ed5e1bb426ee70532d2121ace579b4c59e9e130ee6666a155b0c6ef6c4d3e52a"
         },
         {
-          "bytes": 4597,
+          "bytes": 4425,
           "path": "filesystems.pins",
-          "sha256": "e7999246a551df37cfa13ca66bf0dd2fd07209ec0d77a603dd343e87daeae0e2"
+          "sha256": "48c537c18e4c0421e8e3b0405ba01dede03773feba542f02a2af15b512c3f074"
         }
       ],
       "functions": [],
@@ -1269,9 +1741,9 @@
           "sha256": "9b448406d3b0304884688cd4cb6bb36942377b9b3485932036105bd2d4c367bc"
         },
         {
-          "bytes": 1138,
+          "bytes": 938,
           "path": "firefox.pins",
-          "sha256": "7884ef4cb1941d55adddf4379482e3efb9f844edb3affc8bc53b315c7b51e26d"
+          "sha256": "fe4a51eb8a0aea94da15b6327747506b7ac58620c07303c71dd2cb904f82923c"
         }
       ],
       "functions": [
@@ -1302,7 +1774,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.13"
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -1333,14 +1805,14 @@
       "description": "The firewalld firewall, with its settings",
       "files": [
         {
-          "bytes": 3796,
+          "bytes": 4524,
           "path": "firewall.rhai",
-          "sha256": "ca157dcd7a5d27c77a79e0e110aa43d1194f0a48573363d772c87e765f02e10f"
+          "sha256": "57c619c93a0ecbbb2af16f851818e4dcaf0044385c4345dd2be763c2b697c0a3"
         },
         {
           "bytes": 8385,
           "path": "firewall.pins",
-          "sha256": "1b554045a2a77c50f7e0c4e3459c1fae26e60cdd714eae91b1f3f0c411c2e2ed"
+          "sha256": "69c214353aa5059d6db4943a1ec34bc20e1a1679139392f56faa725f6d8ba1ca"
         }
       ],
       "functions": [
@@ -1407,7 +1879,7 @@
         {
           "bytes": 2768,
           "path": "firmware-updates.pins",
-          "sha256": "b98b4a95395a7de05eecda168d2b3036b771b6f99d36ee4313a916d27ae47414"
+          "sha256": "f884ce142467ba9f51b7be6be755e405cdf9ee31003bc98d98b00868fe55b0d1"
         }
       ],
       "functions": [],
@@ -1435,7 +1907,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.07"
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -1472,7 +1944,7 @@
         {
           "bytes": 638,
           "path": "fonts-cjk.pins",
-          "sha256": "766bad9e98b1203d15e02910017d9dc899cbc1699ecf51b5763049964438f11c"
+          "sha256": "a8985d47d1ab6d9047587ab40c541a5f154e4209542c7bee3f21b9ffb07254a9"
         }
       ],
       "functions": [],
@@ -1500,7 +1972,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.13"
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -1537,7 +2009,7 @@
         {
           "bytes": 1364,
           "path": "fonts-office.pins",
-          "sha256": "907e8b80ff4e201f550ef23117ac13b2489f9b66ca5f47ba74b38fbda544519a"
+          "sha256": "43e40f11acd8b0de06a6c1644671de622062bffe5d0c3359efa4c89549f22fd7"
         }
       ],
       "functions": [],
@@ -1565,7 +2037,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.13"
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -1602,7 +2074,7 @@
         {
           "bytes": 1729,
           "path": "fonts.pins",
-          "sha256": "21d43e24124853efb3bc99e419bba35d36eccd0f8496a63f42455e6d17db9425"
+          "sha256": "49be8b93ecbcc2f02f51c5f744762dc8f2fd0e6a5545e16552d3bd040d4abbd5"
         }
       ],
       "functions": [],
@@ -1630,7 +2102,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.13"
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -1841,9 +2313,9 @@
           "sha256": "616706a62af94d38d53b231ae36f137ef96c1cc7b5170c0fc840f70c0507b26b"
         },
         {
-          "bytes": 2372,
+          "bytes": 2194,
           "path": "graphics-drivers.pins",
-          "sha256": "9b25570064db7ab0e452286fd3be6b060f4718226c69619ec3098f526fd95a4e"
+          "sha256": "9ea619a24af5343dcc3873cfe0f6239fc84334421caebb71ac06de316abb6503"
         }
       ],
       "functions": [],
@@ -1872,7 +2344,79 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.13"
+      "version": "2026.12.14"
+    },
+    {
+      "about": {
+        "adds": {
+          "menu": [
+            "Gwenview"
+          ],
+          "programs": [
+            "gwenview",
+            "gwenview_importer"
+          ]
+        },
+        "category": "graphics",
+        "details": "Gwenview, KDE's image viewer.",
+        "homepage": "https://apps.kde.org/gwenview/",
+        "keeps": [],
+        "kind": "app",
+        "libc": [
+          "glibc"
+        ],
+        "license": "GPL-2.0-or-later AND IJG AND LGPL-2.1-or-later AND MIT AND (GPL-2.0-only OR GPL-3.0-only)",
+        "steps": {
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
+          "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
+        },
+        "systems": [
+          "levitateos"
+        ]
+      },
+      "build_deps": [],
+      "deps": [
+        "desktop-libs"
+      ],
+      "description": "KDE's image viewer",
+      "files": [
+        {
+          "bytes": 2452,
+          "path": "gwenview.rhai",
+          "sha256": "092896b07acddf44f43e7433871bf7b32a9840254564214f76cc0c3c6e5fd24a"
+        },
+        {
+          "bytes": 1700,
+          "path": "gwenview.pins",
+          "sha256": "025da813cb448b13ceb341ce0d89eec3bf48ccd1dfd6c92da5c983945ca5fba2"
+        }
+      ],
+      "functions": [],
+      "name": "gwenview",
+      "needs": {
+        "defines": {},
+        "inputs": {},
+        "memory_mib": 4096,
+        "network": [
+          "dl.fedoraproject.org:443",
+          "kojipkgs.fedoraproject.org:443"
+        ],
+        "network_max_bytes": 0,
+        "outputs": {
+          "system": "directory"
+        },
+        "storage_max_bytes": null,
+        "storage_max_objects": 262144,
+        "timeout_secs": 7200
+      },
+      "runs_in": "host",
+      "steps": [
+        "download",
+        "install",
+        "cleanup"
+      ],
+      "upstream": null,
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -1927,6 +2471,77 @@
       ],
       "upstream": null,
       "version": "14.3.1-4.4.el10"
+    },
+    {
+      "about": {
+        "adds": {
+          "menu": [
+            "Haruna"
+          ],
+          "programs": [
+            "haruna"
+          ]
+        },
+        "category": "media",
+        "details": "Haruna, a Qt/QML video player built on libmpv. H.264/HEVC files need the `codecs` recipe: this uses the system's FFmpeg, whose cut-down build leaves those formats out.",
+        "homepage": "https://invent.kde.org/multimedia/haruna/",
+        "keeps": [],
+        "kind": "app",
+        "libc": [
+          "glibc"
+        ],
+        "license": "BSD-3-Clause AND CC-BY-4.0 AND CC-BY-SA-4.0 AND GPL-2.0-or-later AND GPL-3.0-or-later AND MIT",
+        "steps": {
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
+          "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
+        },
+        "systems": [
+          "levitateos"
+        ]
+      },
+      "build_deps": [],
+      "deps": [
+        "desktop-libs"
+      ],
+      "description": "Haruna video player",
+      "files": [
+        {
+          "bytes": 2661,
+          "path": "haruna.rhai",
+          "sha256": "cddc612495d04fe643ec6d90602d097961dab1690288f9947b5fd98c691c03d4"
+        },
+        {
+          "bytes": 7169,
+          "path": "haruna.pins",
+          "sha256": "1b27a46ecb9dea2ef22bee31fc8c3699846d0d36e553dd78105543165334c264"
+        }
+      ],
+      "functions": [],
+      "name": "haruna",
+      "needs": {
+        "defines": {},
+        "inputs": {},
+        "memory_mib": 4096,
+        "network": [
+          "dl.fedoraproject.org:443",
+          "kojipkgs.fedoraproject.org:443"
+        ],
+        "network_max_bytes": 0,
+        "outputs": {
+          "system": "directory"
+        },
+        "storage_max_bytes": null,
+        "storage_max_objects": 262144,
+        "timeout_secs": 7200
+      },
+      "runs_in": "host",
+      "steps": [
+        "download",
+        "install",
+        "cleanup"
+      ],
+      "upstream": null,
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -2026,9 +2641,9 @@
           "sha256": "b19997be9a4b858029a35ea7fbc424fdc0d3ca282f0edf06bef462f159cc34f9"
         },
         {
-          "bytes": 602,
+          "bytes": 373,
           "path": "kcalc.pins",
-          "sha256": "a6a0c9bf5215ec321168a81ac08c34f88c883e013f70a854b024e9adfd9ff547"
+          "sha256": "16c9951e889427887c6be52d461c713f250e921d167908c3c79bfd0f0d0a344b"
         }
       ],
       "functions": [],
@@ -2057,7 +2672,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.13"
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -2098,9 +2713,9 @@
           "sha256": "2d1f45ba0205346be4e8c207bdebdb999b834af19f4497fb7ac68f3e3d52ea47"
         },
         {
-          "bytes": 11310,
+          "bytes": 12176,
           "path": "look.rhai",
-          "sha256": "ebf3ac2e450a2a5fd5968613942f2257c5b8bf4b89f59b70ca511c4f3eb33e2f"
+          "sha256": "328dbe364104ea405663c509ec8e59fd519fa73e0167142290ab88ac8f5f78da"
         },
         {
           "bytes": 4719,
@@ -2110,7 +2725,7 @@
         {
           "bytes": 1556,
           "path": "konsole.pins",
-          "sha256": "b38879a45a21a5a238a8a4504c20d6570ab39bef51e498c1b9767e7d25a6b15f"
+          "sha256": "9335b5975f7abdd92e5a0a90c2f38a59ddaaf7a014e847374454e1be14e71fa7"
         }
       ],
       "functions": [
@@ -2141,7 +2756,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.13"
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -2184,7 +2799,7 @@
         {
           "bytes": 645,
           "path": "kwrite.pins",
-          "sha256": "4393878a1cb763cc05bd804c06d2da91b5916235e60133dd1191237f77f8efa4"
+          "sha256": "8ba48e3fbc9f8bbd7f4a5c58e36b8c917ddb85dcb2c3242310125ba50f11b831"
         }
       ],
       "functions": [],
@@ -2213,7 +2828,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.13"
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -2241,14 +2856,14 @@
       "description": "32-bit libraries for 32-bit programs and Steam",
       "files": [
         {
-          "bytes": 9362,
+          "bytes": 9317,
           "path": "lib32.rhai",
-          "sha256": "13f8b3c53ce324c540f9c472b5854efcc32fd9d3a38edf889f50f5af7fa43b5c"
+          "sha256": "2f915b0c6385c491ff197bb3fb83f9de04e6a26641c584a0dbdad92f309826d2"
         },
         {
-          "bytes": 35742,
+          "bytes": 33962,
           "path": "lib32.pins",
-          "sha256": "ce782c2ba6db7f71064c6d4872819b9a61a4aea615d54ffaf05345d257cf5737"
+          "sha256": "e4abdc5c3d2fe14295e17ce6a13ab60e722f94b325a6505ff918bb6acd6d2c5b"
         }
       ],
       "functions": [
@@ -2279,7 +2894,89 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.13"
+      "version": "2026.12.14"
+    },
+    {
+      "about": {
+        "adds": {
+          "menu": [
+            "LibreOffice Writer",
+            "LibreOffice Calc",
+            "LibreOffice Impress",
+            "LibreOffice Draw",
+            "LibreOffice Math",
+            "LibreOffice"
+          ],
+          "programs": [
+            "libreoffice",
+            "lowriter",
+            "localc",
+            "loimpress",
+            "lodraw",
+            "lomath"
+          ]
+        },
+        "category": "office",
+        "details": "LibreOffice, the office suite: Writer, Calc, Impress, Draw and Math with the Qt 6 front end for the LXQt desktop. The database frontend is left out (its embedded databases need a Java runtime), as is the PostgreSQL connector (it needs the PostgreSQL client library). English interface; spell checking and document fonts come from the spelling and fonts-office groups.",
+        "homepage": "https://www.libreoffice.org/",
+        "keeps": [],
+        "kind": "app",
+        "libc": [
+          "musl"
+        ],
+        "license": "MPL-2.0",
+        "steps": {
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
+          "install": "Unpacks the packages natively into one system tree, without running their scripts, pins the Qt 6 front end on the menu entries, and writes the tree into the system root with a receipt."
+        },
+        "systems": [
+          "acornos"
+        ]
+      },
+      "build_deps": [],
+      "deps": [
+        "desktop-libs"
+      ],
+      "description": "LibreOffice office suite",
+      "files": [
+        {
+          "bytes": 6808,
+          "path": "libreoffice.rhai",
+          "sha256": "e606b8677285555e0d980fa973346d2a9ffa09efaa595049ced70b5977b16b27"
+        },
+        {
+          "bytes": 12810,
+          "path": "libreoffice.pins",
+          "sha256": "1d866660450eefbf1c1f54230867079f2ef01927134a190a38abc03c3c114317"
+        }
+      ],
+      "functions": [
+        "configure"
+      ],
+      "name": "libreoffice",
+      "needs": {
+        "defines": {},
+        "inputs": {},
+        "memory_mib": 4096,
+        "network": [
+          "dl-cdn.alpinelinux.org:443"
+        ],
+        "network_max_bytes": 0,
+        "outputs": {
+          "system": "directory"
+        },
+        "storage_max_bytes": null,
+        "storage_max_objects": 262144,
+        "timeout_secs": 7200
+      },
+      "runs_in": "host",
+      "steps": [
+        "download",
+        "install",
+        "cleanup"
+      ],
+      "upstream": null,
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -2310,9 +3007,9 @@
       "description": "reclogin, the login screen",
       "files": [
         {
-          "bytes": 8491,
+          "bytes": 9095,
           "path": "login-screen.rhai",
-          "sha256": "6b20704e4c31d5f4b1109f7ac914a1a61f271c450623cb8e47ff912d30ea5c20"
+          "sha256": "d6a57f7bec58e382350faaf1e261ae1bb643b290f6ae308f6b3abb23420c7507"
         }
       ],
       "functions": [
@@ -2328,7 +3025,7 @@
           "objects.githubusercontent.com:443",
           "release-assets.githubusercontent.com:443"
         ],
-        "network_max_bytes": 6291456,
+        "network_max_bytes": 12582912,
         "outputs": {
           "system": "directory"
         },
@@ -2387,7 +3084,7 @@
         {
           "bytes": 346,
           "path": "lximage-qt.pins",
-          "sha256": "18241a1df4718f46fc291820c49d6cbf84263ba0ee6a7ae8bb420f04af2c3e81"
+          "sha256": "e2d66a3ad42cf020790d8e89bf6b9968fe6ea53959a3f940e519ec5f3a6be488"
         }
       ],
       "functions": [],
@@ -2415,7 +3112,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.07"
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -2428,7 +3125,7 @@
           ]
         },
         "category": "utilities",
-        "details": "LXQt Archiver opens, makes and unpacks archives, with unzip and 7-Zip, which this group brings.",
+        "details": "LXQt Archiver opens, makes and unpacks archives, with unzip (from dev-tools) and 7-Zip, which this group brings.",
         "homepage": "https://github.com/lxqt/lxqt-archiver",
         "keeps": [],
         "kind": "app",
@@ -2446,19 +3143,20 @@
       },
       "build_deps": [],
       "deps": [
-        "desktop-libs"
+        "desktop-libs",
+        "dev-tools"
       ],
       "description": "LXQt's archive manager",
       "files": [
         {
-          "bytes": 2041,
+          "bytes": 2146,
           "path": "lxqt-archiver.rhai",
-          "sha256": "52a9eca6def6b31e2a9368438cf548de75b1facc79305a8271760360e651f464"
+          "sha256": "2a8579b7f7c6bf41f4c2d98456e5f5e2e56c3d4f2c0f5571777fa49978724aac"
         },
         {
-          "bytes": 683,
+          "bytes": 522,
           "path": "lxqt-archiver.pins",
-          "sha256": "2002598975b7dfac6552956209212c5e441f7d02a37fffc7328b7c6374e0a763"
+          "sha256": "e32a51481716d42ba0447deb82cad9398effa73dd3bf29bd656e3f85665dac60"
         }
       ],
       "functions": [],
@@ -2486,7 +3184,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.07"
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -2518,14 +3216,19 @@
       "description": "The LXQt desktop on X11",
       "files": [
         {
-          "bytes": 8551,
+          "bytes": 16995,
           "path": "lxqt.rhai",
-          "sha256": "c55682b4cd2d265c773e8569a618e64d0eff99809dbc2c111aebffc5f5c2d76b"
+          "sha256": "8808a263ba0ead22eca972d834196081c4dce3dbb8751b77c7816f0e8aa94b13"
         },
         {
-          "bytes": 11310,
+          "bytes": 18000,
+          "path": "lockscreen.rhai",
+          "sha256": "bb899f02950c4785bed664c818c8e5ffc8ce1f989e86620fd897bb8cdefd77be"
+        },
+        {
+          "bytes": 12176,
           "path": "look.rhai",
-          "sha256": "ebf3ac2e450a2a5fd5968613942f2257c5b8bf4b89f59b70ca511c4f3eb33e2f"
+          "sha256": "328dbe364104ea405663c509ec8e59fd519fa73e0167142290ab88ac8f5f78da"
         },
         {
           "bytes": 4719,
@@ -2533,9 +3236,9 @@
           "sha256": "9b448406d3b0304884688cd4cb6bb36942377b9b3485932036105bd2d4c367bc"
         },
         {
-          "bytes": 23490,
+          "bytes": 21215,
           "path": "lxqt.pins",
-          "sha256": "0b0f40701fa489b007fc1ed44822ffec5681da6043259a06aca40e817d8e6d10"
+          "sha256": "51c797b2d28bc95aa814929e2110c304ef95043b6189237eb10bc04b2abe75fd"
         }
       ],
       "functions": [
@@ -2565,7 +3268,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.07"
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -2594,14 +3297,14 @@
       "description": "Manual pages",
       "files": [
         {
-          "bytes": 2971,
+          "bytes": 3690,
           "path": "manuals.rhai",
-          "sha256": "1a92e913f32b69f201fd6c3f14714fcc365d20ab9d664f5135ff0f81b3e62b6b"
+          "sha256": "47d499292a45a9a90e7b97db88b2af3dc43a46cf017957fbb3542b8b27c458d6"
         },
         {
           "bytes": 2078,
           "path": "manuals.pins",
-          "sha256": "28933282b2868e6b06c1bed412c0f05bdbbfa0eee878c7ea8d7efd362f20cdbb"
+          "sha256": "7d2d804292c84f9196efd2ecb9dc04bf8a99c76146e1081e7ac4a40a8c963f20"
         }
       ],
       "functions": [
@@ -2735,7 +3438,7 @@
         {
           "bytes": 2238,
           "path": "mousepad.pins",
-          "sha256": "701c7682459d87df20c7b497a6cb542c896f7c1a54391d532c7fdbe51e489a71"
+          "sha256": "d9600542d2b25382b1d5203d1e1b9246ca27fada673e928f1d56f557b394729d"
         }
       ],
       "functions": [],
@@ -2763,7 +3466,77 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.07"
+      "version": "2026.12.14"
+    },
+    {
+      "about": {
+        "adds": {
+          "menu": [
+            "mpv Media Player"
+          ],
+          "programs": [
+            "mpv"
+          ]
+        },
+        "category": "media",
+        "details": "mpv, a video player. The menu entry, icons and on-screen controls come with the base package; yt-dlp is not installed with it.",
+        "homepage": "https://mpv.io/",
+        "keeps": [],
+        "kind": "app",
+        "libc": [
+          "musl"
+        ],
+        "license": "GPL-2.0-or-later",
+        "steps": {
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
+          "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
+        },
+        "systems": [
+          "acornos"
+        ]
+      },
+      "build_deps": [],
+      "deps": [
+        "desktop-libs"
+      ],
+      "description": "mpv video player",
+      "files": [
+        {
+          "bytes": 2583,
+          "path": "mpv.rhai",
+          "sha256": "d893d36931c310c85ebda53e4b3c034e3e0ac8f60e8987cdb0a62e4869ed86f4"
+        },
+        {
+          "bytes": 3372,
+          "path": "mpv.pins",
+          "sha256": "dbbbed10b2f9cc64cc3b4c15634310f8883069e6e8e2de9e218e33925f7dceb3"
+        }
+      ],
+      "functions": [],
+      "name": "mpv",
+      "needs": {
+        "defines": {},
+        "inputs": {},
+        "memory_mib": 4096,
+        "network": [
+          "dl-cdn.alpinelinux.org:443"
+        ],
+        "network_max_bytes": 0,
+        "outputs": {
+          "system": "directory"
+        },
+        "storage_max_bytes": null,
+        "storage_max_objects": 262144,
+        "timeout_secs": 7200
+      },
+      "runs_in": "host",
+      "steps": [
+        "download",
+        "install",
+        "cleanup"
+      ],
+      "upstream": null,
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -2856,7 +3629,7 @@
         {
           "bytes": 4100,
           "path": "network-ui.pins",
-          "sha256": "dafe4c15f6821cd15348f4ab18719a446575e2cca3adc14f7c8560ba58799c10"
+          "sha256": "b8c47197470b0bfc883075b88c47726c8d93965a5509934a4569e086111182fb"
         }
       ],
       "functions": [],
@@ -2885,7 +3658,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.13"
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -2916,14 +3689,14 @@
       "description": "NetworkManager (WiFi on desktop variants, wired-only on EmberOS)",
       "files": [
         {
-          "bytes": 3376,
+          "bytes": 4216,
           "path": "network.rhai",
-          "sha256": "f9338d3244c17bd6aaab9fbbd9c21a6048db7deca6ab277f09ea4346fa46bfd9"
+          "sha256": "7dc5bbb5bdcb47f8231df8f5fd781e9570cf0898ab7195051d6722bb7c6172db"
         },
         {
           "bytes": 4928,
           "path": "network.pins",
-          "sha256": "9e3a28d4cb83b0577b6900587f1238ad2fa58e150455fba87729158f009f7fa6"
+          "sha256": "7e736f37b801a5b3d8dd9f7ce3763fcc9297144fcf14190c74cff5cfeb01dda6"
         }
       ],
       "functions": [
@@ -3010,6 +3783,84 @@
         "prefix": "v"
       },
       "version": "1.13.2"
+    },
+    {
+      "about": {
+        "adds": {
+          "menu": [
+            "ONLYOFFICE"
+          ],
+          "programs": [
+            "onlyoffice-desktopeditors",
+            "desktopeditors"
+          ]
+        },
+        "category": "office",
+        "details": "ONLYOFFICE Desktop Editors, the office suite for documents, spreadsheets and presentations. Fetched from ONLYOFFICE and not redistributed by LevitateOS. Recipe updates it; it has no update repository or service on Linux to turn off. Built for glibc and LevitateOS; AcornOS (musl) cannot run it.",
+        "homepage": "https://www.onlyoffice.com/desktop.aspx",
+        "keeps": [],
+        "kind": "app",
+        "libc": [
+          "glibc"
+        ],
+        "license": "AGPL-3.0-only AND LGPL-3.0-only AND CC-BY-SA-4.0 AND MIT AND BSD-3-Clause AND Apache-2.0",
+        "steps": {
+          "download": "Downloads ONLYOFFICE's pinned RPM from GitHub and checks its SHA-256 against the asset digest GitHub publishes, and takes each pinned Fedora package by its SHA-256.",
+          "install": "Unpacks the RPM natively into one system tree, without running its scripts, places the program, launchers, menu entry, icons and licences, and writes the tree into the system root with a receipt."
+        },
+        "systems": [
+          "levitateos"
+        ]
+      },
+      "build_deps": [],
+      "deps": [
+        "desktop-libs",
+        "fonts"
+      ],
+      "description": "ONLYOFFICE Desktop Editors office suite",
+      "files": [
+        {
+          "bytes": 7217,
+          "path": "onlyoffice.rhai",
+          "sha256": "9530a45b262159e0018ab2d80c67a4efe20be744cb7f0a560be5aa96b3609deb"
+        },
+        {
+          "bytes": 660,
+          "path": "onlyoffice.pins",
+          "sha256": "175e33997a9a7f18278309beb7952720dbf7e27cc3401d553c27f04897bd27bf"
+        }
+      ],
+      "functions": [
+        "configure"
+      ],
+      "name": "onlyoffice",
+      "needs": {
+        "defines": {},
+        "inputs": {},
+        "memory_mib": 4096,
+        "network": [
+          "dl.fedoraproject.org:443",
+          "github.com:443",
+          "kojipkgs.fedoraproject.org:443",
+          "objects.githubusercontent.com:443",
+          "release-assets.githubusercontent.com:443"
+        ],
+        "network_max_bytes": 314572800,
+        "outputs": {
+          "system": "directory"
+        },
+        "storage_max_bytes": null,
+        "storage_max_objects": 262144,
+        "timeout_secs": 7200
+      },
+      "runs_in": "host",
+      "steps": [
+        "download",
+        "install",
+        "cleanup"
+      ],
+      "upstream": null,
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -3116,7 +3967,7 @@
         {
           "bytes": 567,
           "path": "pavucontrol-qt.pins",
-          "sha256": "a489469c961213b9c9a48e7e883276236f4b5e1e9d0b9c022aca92625ffd01b1"
+          "sha256": "abf196fffde66af017b079fbb4747ef7868a105f3bdbe8dc5951c2dc82aa6fff"
         }
       ],
       "functions": [],
@@ -3144,7 +3995,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.07"
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -3185,9 +4036,9 @@
           "sha256": "c557db1759aa7a1dd23a6337a3fc9371c64536b122344f9e00da40b388eccd4a"
         },
         {
-          "bytes": 11310,
+          "bytes": 12176,
           "path": "look.rhai",
-          "sha256": "ebf3ac2e450a2a5fd5968613942f2257c5b8bf4b89f59b70ca511c4f3eb33e2f"
+          "sha256": "328dbe364104ea405663c509ec8e59fd519fa73e0167142290ab88ac8f5f78da"
         },
         {
           "bytes": 4719,
@@ -3197,7 +4048,7 @@
         {
           "bytes": 346,
           "path": "pcmanfm-qt.pins",
-          "sha256": "6c292e012199fbe83dae571b32fdaffb4197b17575fce4e680938fd3e7a7c061"
+          "sha256": "9394f7e05995a34473efd97d1757255de3777a20faa006e1882ba8227d0554e2"
         }
       ],
       "functions": [
@@ -3227,7 +4078,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.07"
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -3337,7 +4188,7 @@
         {
           "bytes": 623,
           "path": "plasma-systemmonitor.pins",
-          "sha256": "0aee78b5c18f94fe53411ec1ad565226b8fa06cf9befc9f6047fa4fe0f604a73"
+          "sha256": "4a25abbc6549f6614095e66879ce9202d09d0e55e81739a10b59e5a41f8c6fc3"
         }
       ],
       "functions": [],
@@ -3366,7 +4217,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.13"
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -3397,14 +4248,19 @@
       "description": "The KDE Plasma desktop on Wayland",
       "files": [
         {
-          "bytes": 11687,
+          "bytes": 12415,
           "path": "plasma.rhai",
-          "sha256": "6dfe8b8180fb736c36fa8455343db92614941960e3295a6dbb41c71807fd6d49"
+          "sha256": "e30af0c1d03b18be2825e85114afedb99868abc41acdf830e04fedf5fe29ec80"
         },
         {
-          "bytes": 11310,
+          "bytes": 18000,
+          "path": "lockscreen.rhai",
+          "sha256": "bb899f02950c4785bed664c818c8e5ffc8ce1f989e86620fd897bb8cdefd77be"
+        },
+        {
+          "bytes": 12176,
           "path": "look.rhai",
-          "sha256": "ebf3ac2e450a2a5fd5968613942f2257c5b8bf4b89f59b70ca511c4f3eb33e2f"
+          "sha256": "328dbe364104ea405663c509ec8e59fd519fa73e0167142290ab88ac8f5f78da"
         },
         {
           "bytes": 4719,
@@ -3412,9 +4268,9 @@
           "sha256": "9b448406d3b0304884688cd4cb6bb36942377b9b3485932036105bd2d4c367bc"
         },
         {
-          "bytes": 50396,
+          "bytes": 49152,
           "path": "plasma.pins",
-          "sha256": "40c1b789f79b57028097f3f4453c29e9fa5077d2d524537a4b0eea51e3e1c2b6"
+          "sha256": "cc0b269d0e9f3c1158a26c619fbbd3cc810fab6b861c1c6ccfd249bde2f02d03"
         }
       ],
       "functions": [
@@ -3445,7 +4301,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.13"
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -3486,7 +4342,7 @@
         {
           "bytes": 1439,
           "path": "print-manager.pins",
-          "sha256": "46e2d0fd37fd8b536849a7bf54258c3f70ea5088592f8fe183dd7c754d437c2e"
+          "sha256": "35a2ea7f3145f7c9c94de320da6f6721b54a7625861df37779863908aa42b98b"
         }
       ],
       "functions": [],
@@ -3515,7 +4371,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.13"
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -3550,9 +4406,9 @@
           "sha256": "b2e87d06c2586653b87c93c7d9e795936d092748662d16739508bb5c4ef65dcf"
         },
         {
-          "bytes": 15940,
+          "bytes": 15769,
           "path": "printing.pins",
-          "sha256": "3987d36d2c69244ff8a9f5ff34b08a19c8151628f31cb66ea6ac581d7b294757"
+          "sha256": "9887038c57a95df4babf15add973cac177b48b5657be6eff16461e80e9913f51"
         }
       ],
       "functions": [
@@ -3583,7 +4439,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.13"
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -3680,7 +4536,7 @@
         {
           "bytes": 1546,
           "path": "qalculate-qt.pins",
-          "sha256": "8fbf50ddc22eb35b6e1a50ac50f6ef1a605f5d2e5ea49ea41bba2559f3672426"
+          "sha256": "bca463dc221db1181cb71bb9dd34acb6ad373d2f1185458ec901150559ff47a9"
         }
       ],
       "functions": [],
@@ -3708,7 +4564,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.07"
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -3751,7 +4607,7 @@
         {
           "bytes": 326,
           "path": "qps.pins",
-          "sha256": "5e5bac82048374bad9d452f1870819d0b2063ce6db3e9c9670316d359f0921c8"
+          "sha256": "df7df902c233548f4c3f70d9e8880e7ce7a7b122e61a8aa0bf25e2b14c83eac7"
         }
       ],
       "functions": [],
@@ -3779,7 +4635,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.07"
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -3820,9 +4676,9 @@
           "sha256": "a7471fd39c709314dc36e2775f8e122ba65a001cea92fb6750b44968ee8a0527"
         },
         {
-          "bytes": 11310,
+          "bytes": 12176,
           "path": "look.rhai",
-          "sha256": "ebf3ac2e450a2a5fd5968613942f2257c5b8bf4b89f59b70ca511c4f3eb33e2f"
+          "sha256": "328dbe364104ea405663c509ec8e59fd519fa73e0167142290ab88ac8f5f78da"
         },
         {
           "bytes": 4719,
@@ -3832,7 +4688,7 @@
         {
           "bytes": 533,
           "path": "qterminal.pins",
-          "sha256": "8ee2688f18f29509aeb20d9ca6817f0b5df0b519478b75e51663952286aaef4f"
+          "sha256": "7be7dfb14c9139037c3d70c2f83fbc326d6a002810f5d8113e0b92b487f54395"
         }
       ],
       "functions": [
@@ -3862,7 +4718,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.07"
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -3989,6 +4845,77 @@
     {
       "about": {
         "adds": {
+          "menu": [
+            "Resources"
+          ],
+          "programs": [
+            "resources"
+          ]
+        },
+        "category": "utilities",
+        "details": "Resources shows CPU, memory, GPU, disk and network use, and ends processes.",
+        "homepage": "https://gitlab.gnome.org/GNOME/Incubator/resources",
+        "keeps": [],
+        "kind": "app",
+        "libc": [
+          "musl"
+        ],
+        "license": "GPL-2.0-or-later",
+        "steps": {
+          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
+          "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
+        },
+        "systems": [
+          "acornos"
+        ]
+      },
+      "build_deps": [],
+      "deps": [
+        "desktop-libs"
+      ],
+      "description": "A system monitor",
+      "files": [
+        {
+          "bytes": 2135,
+          "path": "resources.rhai",
+          "sha256": "70d0fe0b472ff61ece734a6a9b63ceb780b9b7c9a2c0d971806ace7d63c9b4c7"
+        },
+        {
+          "bytes": 342,
+          "path": "resources.pins",
+          "sha256": "7b66cea5c1aa65f13baeaa63ac0febd7836f8c758e91df5660107246974adb56"
+        }
+      ],
+      "functions": [],
+      "name": "resources",
+      "needs": {
+        "defines": {},
+        "inputs": {},
+        "memory_mib": 4096,
+        "network": [
+          "dl-cdn.alpinelinux.org:443",
+          "dl.fedoraproject.org:443"
+        ],
+        "network_max_bytes": 0,
+        "outputs": {
+          "system": "directory"
+        },
+        "storage_max_bytes": null,
+        "storage_max_objects": 262144,
+        "timeout_secs": 7200
+      },
+      "runs_in": "host",
+      "steps": [
+        "download",
+        "install",
+        "cleanup"
+      ],
+      "upstream": null,
+      "version": "2026.12.14"
+    },
+    {
+      "about": {
+        "adds": {
           "menu": [],
           "programs": [
             "rg"
@@ -4081,7 +5008,7 @@
         {
           "bytes": 10568,
           "path": "screen-reader.pins",
-          "sha256": "ff44bd451bd4733de3d105c9de82aac988e836b25dec21fe36ddbccf1e9afd62"
+          "sha256": "e54024b7b612a8f1dcc40f792c482c202b7b3a15380d67f3c27546a45bb2a31b"
         }
       ],
       "functions": [
@@ -4112,7 +5039,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.13"
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -4155,7 +5082,7 @@
         {
           "bytes": 345,
           "path": "screengrab.pins",
-          "sha256": "a7f1977820cf3d3f11efd5a2ddb679ebeb470c23b68a27f5bd193d787547d2d6"
+          "sha256": "cdaa933b9d2d2fe4836a32a35673e3e9458029d6b7d8297851378b1518215572"
         }
       ],
       "functions": [],
@@ -4183,7 +5110,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.07"
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -4224,9 +5151,9 @@
           "sha256": "4cb88e77ebe9a27d1f5a1058bee155a90988e5f562c287fa54f07e01d2b04028"
         },
         {
-          "bytes": 25844,
+          "bytes": 25647,
           "path": "simple-scan.pins",
-          "sha256": "b6f02c6baeecf61ea96f9b1dd6d0f2cd1e8a578dcdafc450523b4e1ac5baae24"
+          "sha256": "ad7a0bfba75436776ee8a4984f501c416a3502e6cfe88e77c2abf760b0332325"
         }
       ],
       "functions": [],
@@ -4254,7 +5181,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.07"
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -4290,17 +5217,19 @@
       "description": "KDE's scanning program, with the scanner drivers",
       "files": [
         {
-          "bytes": 2092,
+          "bytes": 2619,
           "path": "skanlite.rhai",
-          "sha256": "dbad800b4c0e36d5e896d372517fd7c60b2ae34ea220e623694169eade3b6c41"
+          "sha256": "154e72b8363cc64cd4ef769b399b61719aafa5b8722414513740244be192d3a3"
         },
         {
           "bytes": 2895,
           "path": "skanlite.pins",
-          "sha256": "4c523ffebd9432ba0156d48b638e0f827ae90c328b3b75d3d805335beac2af93"
+          "sha256": "d50c6d217c5208ad1ed03778ee910b30da6be097683f8774ec56c7ad373d45e6"
         }
       ],
-      "functions": [],
+      "functions": [
+        "configure"
+      ],
       "name": "skanlite",
       "needs": {
         "defines": {},
@@ -4326,7 +5255,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.13"
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -4367,9 +5296,9 @@
           "sha256": "25868d4599941744e7bb1b166d0bf1c71793c71e8fbbc065264caeee02f38327"
         },
         {
-          "bytes": 1290,
+          "bytes": 732,
           "path": "spectacle.pins",
-          "sha256": "6689333ad2ef541697ce277a84aa481016aac7a4d9df4c155de78e786dd05242"
+          "sha256": "04c46bac7fc6639c8ba934f43db083983083cd9aa6f103a04f33df8b8033b1e0"
         }
       ],
       "functions": [],
@@ -4398,7 +5327,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.13"
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -4422,18 +5351,20 @@
         ]
       },
       "build_deps": [],
-      "deps": [],
+      "deps": [
+        "desktop-libs"
+      ],
       "description": "English spelling dictionaries",
       "files": [
         {
-          "bytes": 1999,
+          "bytes": 2067,
           "path": "spelling.rhai",
-          "sha256": "28940cebcf67d55e9422e9f5f493f920a76d6dfd0ba0fa63cbd00a9c6d0a8968"
+          "sha256": "b8d9695b6e20f2102c66e644e480d7d2a6fbf496082aa93c2d8245f85f29b241"
         },
         {
-          "bytes": 5653,
+          "bytes": 5437,
           "path": "spelling.pins",
-          "sha256": "7ed506b2a05ab79a230f3fff2becb2fbae80e5db545b4233d493c6afa219e6d5"
+          "sha256": "846c8c3e77ec8942f36af08c49bf726e62b0eef4a68497483906ef18f8bc941e"
         }
       ],
       "functions": [],
@@ -4462,7 +5393,82 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.13"
+      "version": "2026.12.14"
+    },
+    {
+      "about": {
+        "adds": {
+          "menu": [
+            "Spotify"
+          ],
+          "programs": [
+            "spotify"
+          ]
+        },
+        "category": "media",
+        "details": "Spotify, the music streaming client. Needs a Spotify account and network access to Spotify. Fetched from Spotify and not redistributed by LevitateOS; proprietary software under Spotify's end-user agreement. Recipe updates it; the apt repository and keys that would update it itself are not installed. Built for glibc and LevitateOS; AcornOS (musl) cannot run it.",
+        "homepage": "https://www.spotify.com",
+        "keeps": [],
+        "kind": "app",
+        "libc": [
+          "glibc"
+        ],
+        "license": "proprietary (Spotify end-user agreement; bundles CEF and third-party parts)",
+        "steps": {
+          "download": "Downloads Spotify's pinned .deb from repository.spotify.com and checks its SHA-256 against Spotify's signed apt Packages, and takes each pinned Fedora package by its SHA-256.",
+          "install": "Unpacks the .deb natively into one system tree, without running its scripts, places the program, menu entry, icons and licences, and writes the tree into the system root with a receipt."
+        },
+        "systems": [
+          "levitateos"
+        ]
+      },
+      "build_deps": [],
+      "deps": [
+        "desktop-libs",
+        "fonts"
+      ],
+      "description": "Spotify music streaming client",
+      "files": [
+        {
+          "bytes": 7261,
+          "path": "spotify.rhai",
+          "sha256": "5e3e8a34664f671ebccb9a379f2e51ae9968bc979296cef1731e0c235f2016a9"
+        },
+        {
+          "bytes": 1557,
+          "path": "spotify.pins",
+          "sha256": "97fb73335dc55ae4bd22f0ee5a65c7485ad73bb49a634e3f6c478cf1c0ad9ebf"
+        }
+      ],
+      "functions": [
+        "configure"
+      ],
+      "name": "spotify",
+      "needs": {
+        "defines": {},
+        "inputs": {},
+        "memory_mib": 4096,
+        "network": [
+          "dl.fedoraproject.org:443",
+          "kojipkgs.fedoraproject.org:443",
+          "repository.spotify.com:443"
+        ],
+        "network_max_bytes": 201326592,
+        "outputs": {
+          "system": "directory"
+        },
+        "storage_max_bytes": null,
+        "storage_max_objects": 262144,
+        "timeout_secs": 7200
+      },
+      "runs_in": "host",
+      "steps": [
+        "download",
+        "install",
+        "cleanup"
+      ],
+      "upstream": null,
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -4495,19 +5501,20 @@
       "deps": [
         "desktop-libs",
         "lib32",
-        "graphics-drivers"
+        "graphics-drivers",
+        "dev-tools"
       ],
       "description": "Valve's Steam launcher and what it needs",
       "files": [
         {
-          "bytes": 10620,
+          "bytes": 10735,
           "path": "steam.rhai",
-          "sha256": "ed965a75e8e70ad18b2027ec02c10cb84361d274c74b59c46799e0a73d12f3f8"
+          "sha256": "3f7e6b696489b18d2f692d7ed03a3a253149f91046a822ab59ba270045fa2d65"
         },
         {
-          "bytes": 1267,
+          "bytes": 640,
           "path": "steam.pins",
-          "sha256": "0a72b20032421cf5f5c6ce49ea99ba4f7dde2481e8d1375cedb37a88b23a6534"
+          "sha256": "ae9924e87bf870e75fab1136a800b0d4640f1d91629175428fa26b2992b97854"
         }
       ],
       "functions": [
@@ -4538,7 +5545,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.13"
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -4573,9 +5580,9 @@
           "sha256": "c2ff03d9226d16a031b2aa1aa9c520d31f3f7e0c529526ed3869b8a71f2dcbae"
         },
         {
-          "bytes": 5066,
+          "bytes": 914,
           "path": "thumbnailers.pins",
-          "sha256": "cb9154a742a221c8f3d09d32ee5c23c92eb021627f3a19c1c7e3aeea28561517"
+          "sha256": "d935d9428aa04db3c301fbdd5f33703c28f761ac9f03c1f6610be571e3066e45"
         }
       ],
       "functions": [],
@@ -4604,7 +5611,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.13"
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -4641,7 +5648,7 @@
         {
           "bytes": 1110,
           "path": "thunderbolt.pins",
-          "sha256": "be129bbf730cfacf90fc590efe3d9a443ad863e036c465f71fe285dd2e7b0b68"
+          "sha256": "d38a8f58b3e31036a8cf9fb9a2544a09da18b5544c936a02a60ab2ccb471031c"
         }
       ],
       "functions": [],
@@ -4670,7 +5677,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.13"
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -4767,7 +5774,7 @@
         {
           "bytes": 822,
           "path": "vm-guest.pins",
-          "sha256": "30c6d40126b48dae45d359047f0ac40bc57d5e779ff7b21cf2f8ed5020f6088a"
+          "sha256": "1c489e71bb6c8e8791b583d1ecc8fd71cd4ff17f55c898faaec19b145a0b8460"
         }
       ],
       "functions": [
@@ -4797,7 +5804,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.13"
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -4893,7 +5900,7 @@
         {
           "bytes": 1375,
           "path": "xlibre.pins",
-          "sha256": "8bf5f0a6c4d833dbd417a916e86da4fcb5011795cf9aec38387a3218d30496ad"
+          "sha256": "57b3933d89b07fd6da5a839ed580a4cb9e4f824d78ec10268a5555b2555893eb"
         }
       ],
       "functions": [
@@ -4926,7 +5933,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.07"
+      "version": "2026.12.14"
     },
     {
       "about": {
