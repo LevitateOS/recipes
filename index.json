@@ -1,5 +1,5 @@
 {
-  "commit": "645fbc00b3310aae5208f5b3cb8f8d832437d890",
+  "commit": "51d8beb2abe84648822d80c2d49238d63577ac81",
   "recipes": [
     {
       "about": {
@@ -782,9 +782,9 @@
           "sha256": "6d3adafa3ec39b09c2eed7947bf13a3beb826a04694f6399c3e579107d4f4756"
         },
         {
-          "bytes": 157285,
+          "bytes": 157283,
           "path": "desktop-libs.pins",
-          "sha256": "eb8dbf0d366c12c4f7b5330b3a5f07c1bc55ed175ddd1d0b5e2f9db8afc2e2c4"
+          "sha256": "4a516b8cf8ce10b66133f32a01e1616cacc757ecaeb93d494565566960ce3bac"
         }
       ],
       "functions": [
@@ -816,7 +816,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.13"
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -1171,9 +1171,9 @@
           "sha256": "43c5007adc6a937c5281ae01b0252c4c65f36bb669bbcc788edb910c1da23e79"
         },
         {
-          "bytes": 4625,
+          "bytes": 4597,
           "path": "filesystems.pins",
-          "sha256": "72898f9648d20578a4d0a46b16165bcdde0d54bb596951982f6796510d435cac"
+          "sha256": "e7999246a551df37cfa13ca66bf0dd2fd07209ec0d77a603dd343e87daeae0e2"
         }
       ],
       "functions": [],
@@ -1202,7 +1202,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.13"
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -1318,9 +1318,9 @@
           "sha256": "ca157dcd7a5d27c77a79e0e110aa43d1194f0a48573363d772c87e765f02e10f"
         },
         {
-          "bytes": 8413,
+          "bytes": 8385,
           "path": "firewall.pins",
-          "sha256": "836b83c3cfef25ac22ee7ef20ad71df4be064bc2cf5afe2a917d19479a863d3b"
+          "sha256": "1b554045a2a77c50f7e0c4e3459c1fae26e60cdd714eae91b1f3f0c411c2e2ed"
         }
       ],
       "functions": [
@@ -1351,7 +1351,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.13"
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -2560,9 +2560,9 @@
           "sha256": "1a92e913f32b69f201fd6c3f14714fcc365d20ab9d664f5135ff0f81b3e62b6b"
         },
         {
-          "bytes": 2084,
+          "bytes": 2078,
           "path": "manuals.pins",
-          "sha256": "230e32684527f1b15fa4b8e076548aa63ae16dac8b7fb1e2ea51c0a1ecaf713f"
+          "sha256": "28933282b2868e6b06c1bed412c0f05bdbbfa0eee878c7ea8d7efd362f20cdbb"
         }
       ],
       "functions": [
@@ -2592,7 +2592,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.13"
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -2877,9 +2877,9 @@
           "sha256": "f9338d3244c17bd6aaab9fbbd9c21a6048db7deca6ab277f09ea4346fa46bfd9"
         },
         {
-          "bytes": 4934,
+          "bytes": 4928,
           "path": "network.pins",
-          "sha256": "92e2aa2975465c235fc2442e0b7b4f7c6db206da759f130d193f3c51dcd7b28f"
+          "sha256": "9e3a28d4cb83b0577b6900587f1238ad2fa58e150455fba87729158f009f7fa6"
         }
       ],
       "functions": [
@@ -2911,7 +2911,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.13"
+      "version": "2026.12.14"
     },
     {
       "about": {
@@ -4752,9 +4752,9 @@
       "description": "recweb, the web console",
       "files": [
         {
-          "bytes": 5731,
+          "bytes": 5472,
           "path": "web-console.rhai",
-          "sha256": "9bd07a27460f6f33f3fdf43ce29208148f656250545e23b292fe59fbc6822ee2"
+          "sha256": "a55cde9bdcc480990681b32a962d60a506fdecb15d4150c347b97d632669ced0"
         }
       ],
       "functions": [
@@ -4770,7 +4770,7 @@
           "objects.githubusercontent.com:443",
           "release-assets.githubusercontent.com:443"
         ],
-        "network_max_bytes": 16777216,
+        "network_max_bytes": 4194304,
         "outputs": {
           "system": "directory"
         },
