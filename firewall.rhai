@@ -11,6 +11,10 @@ const RECIPE_API = 1;
 // `cargo xtask base groups acorn` (musl: Alpine APKs) and
 // `cargo xtask base groups ember` (emberos: Rocky Linux RPMs) from the seeds
 // below. A package more than one group needs belongs to desktop-libs.
+//
+// On EmberOS (HOST_OS_ID "emberos") the public zone also opens TCP 9090, the
+// port of the web-console group's recweb.socket; the other systems' zone is
+// unchanged.
 const NEEDS = #{
     outputs: #{ system: "directory" },
     network: ["dl.fedoraproject.org:443", "kojipkgs.fedoraproject.org:443", "dl-cdn.alpinelinux.org:443", "dl.rockylinux.org:443"],
@@ -24,7 +28,7 @@ const ABOUT = #{
     category: "utilities",
     libc: ["glibc", "musl"],
     systems: ["levitateos", "acornos", "emberos"],
-    details: "The firewalld firewall, with its settings. On LevitateOS it also carries Plasma's firewall page, on AcornOS firewall-config; on EmberOS (headless server) it is firewalld alone with no graphical settings.",
+    details: "The firewalld firewall, with its settings. On LevitateOS it also carries Plasma's firewall page, on AcornOS firewall-config; on EmberOS (headless server) it is firewalld alone with no graphical settings, and its public zone also opens TCP 9090 for the web console (recipe web-console).",
     homepage: "https://firewalld.org",
     license: "GPL-2.0-or-later",
     steps: #{
@@ -52,8 +56,15 @@ fn configure(tree) {
     let zone = "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<zone>\n  <short>Public</short>\n";
     // mdns stays: printers answer discovery by multicast to UDP 5353, which
     // conntrack does not count as a reply (avahi, recipes/printing.rhai).
-    zone += "  <description>Incoming connections are refused, except replies, ssh, DHCPv6 and mDNS.</description>\n";
-    zone += "  <service name=\"ssh\"/>\n  <service name=\"dhcpv6-client\"/>\n  <service name=\"mdns\"/>\n  <forward/>\n</zone>\n";
+    // EmberOS only: TCP 9090 is open for the web console (recipes/web-console.rhai).
+    // It is a port, not the `recweb` service: that definition goes away with
+    // web-console, and firewalld rejects a zone naming an unknown service.
+    let ember = HOST_OS_ID == "emberos";
+    zone += "  <description>Incoming connections are refused, except replies, ssh, DHCPv6 and mDNS"
+        + (if ember { " and the web console on TCP 9090" } else { "" }) + ".</description>\n";
+    zone += "  <service name=\"ssh\"/>\n  <service name=\"dhcpv6-client\"/>\n  <service name=\"mdns\"/>\n";
+    if ember { zone += "  <port protocol=\"tcp\" port=\"9090\"/>\n"; }
+    zone += "  <forward/>\n</zone>\n";
     put(tree, "etc/firewalld/zones/public.xml", zone, 0o644);
     enable_service(tree, "firewalld.service", "firewalld");
 }
