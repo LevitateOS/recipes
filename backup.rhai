@@ -19,14 +19,19 @@ const RECIPE_API = 1;
 //   frozen releases/45 tree. Its binary needs only libc and libresolv, which
 //   the base ships. The package also carries the man pages, shell completions
 //   and the licence texts, which this recipe keeps whole.
-// - AcornOS (musl): Alpine 3.24's restic-0.18.1-r9.apk, linked against musl.
+// - AcornOS (musl): Alpine 3.25's restic-0.20.0-r0.apk (AcornOS is on Alpine
+//   3.25), linked against musl. Checked 2026-12-14: the package is signed by
+//   the Alpine release key AcornOS trusts (distro/variants/acorn/keys), and
+//   the signed community index lists it as the only, current restic build.
 //   The package holds only the program; the licence text comes from restic's
-//   own v0.18.1 tag (byte-identical to v0.19.1's, same BSD-2-Clause). There are
-//   no man pages on AcornOS; `restic --help` and the generated docs stay
-//   correct where the packaged pages would name the other version.
-// The two builds write the same restic repository format, so a disk written on
-// one OS reads on the other; when either distro's tree moves, pin the matching
-// build here (version, URL and SHA-256 together).
+//   own v0.20.0 tag (byte-identical to the v0.18.1 and v0.19.1 texts, same
+//   BSD-2-Clause). There are no man pages on AcornOS; `restic --help` and the
+//   generated docs stay correct where the packaged pages would name the other
+//   version.
+// The two builds write the same restic repository format (0.19.1 and 0.20.0
+// both write format 2), so a disk written on one OS reads on the other; when
+// either distro's tree moves, pin the matching build here (version, URL and
+// SHA-256 together).
 //
 // No UPSTREAM and no latest(): the version is not free to move. Each side
 // follows its distro's frozen tree, and the recipe moves only by hand.
@@ -35,8 +40,8 @@ const RECIPE_API = 1;
 const NEEDS = #{
     outputs: #{ system: "directory" },
     network: ["dl.fedoraproject.org:443", "dl-cdn.alpinelinux.org:443", "raw.githubusercontent.com:443"],
-    // The larger package (Alpine, 14887711 bytes), rounded up.
-    network_max_bytes: 16777216,
+    // The larger package (Alpine, 17333012 bytes), rounded up.
+    network_max_bytes: 18874368,
     // The unpacked Fedora package holds some 250 files (man pages and the
     // vendor licence tree).
     storage_max_objects: 4096,
@@ -60,7 +65,7 @@ const ABOUT = #{
     keeps: [],
 };
 
-const PACKAGE = #{ name: "backup", version: "2026.12.09", description: "Versioned, encrypted file backups with restic" };
+const PACKAGE = #{ name: "backup", version: "2026.12.14", description: "Versioned, encrypted file backups with restic" };
 
 let deps = [];
 
@@ -75,14 +80,14 @@ const SOURCES = #{
         libc: "glibc",
     },
     musl: #{
-        url: "https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/restic-0.18.1-r9.apk",
-        sha256: "fc60035f282e2bd25e25745bf153b907492c9f88312a956c7e1d88972e25931f",
+        url: "https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/restic-0.20.0-r0.apk",
+        sha256: "760fade14033413f826ddeb73bade7f98ca4956c2111f2d054f60bc58ea73a2e",
         libc: "musl",
     },
     // Alpine's package carries no licence text; Fedora's carries its own, so
     // this fills the musl side only.
     licence: #{
-        url: "https://raw.githubusercontent.com/restic/restic/v0.18.1/LICENSE",
+        url: "https://raw.githubusercontent.com/restic/restic/v0.20.0/LICENSE",
         sha256: "6f08a01a9fab5b24e139a09f15cc24a73087c7bc09e3bacf099fdf2d767bf897",
         libc: "musl",
     },
