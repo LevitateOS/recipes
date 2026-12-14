@@ -41,7 +41,7 @@ const ABOUT = #{
 const PACKAGE = #{ name: "pcmanfm-qt", description: "LXQt's file manager and desktop" };   // version: pcmanfm-qt.pins
 
 // What this group installs, by name; the generator adds what they need.
-// glibc: LevitateOS (Fedora 45). musl: AcornOS (Alpine 3.24).
+// glibc: LevitateOS (Fedora 45). musl: AcornOS (Alpine 3.25).
 const PACKAGES = #{
     musl: ["pcmanfm-qt"],
 };

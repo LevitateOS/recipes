@@ -35,7 +35,7 @@ const ABOUT = #{
 const PACKAGE = #{ name: "graphics-drivers", description: "Mesa's OpenGL, Vulkan and video decoding drivers" };   // version: graphics-drivers.pins
 
 // What this group installs, by name; the generator adds what they need.
-// glibc: LevitateOS (Fedora 45). musl: AcornOS (Alpine 3.24).
+// glibc: LevitateOS (Fedora 45). musl: AcornOS (Alpine 3.25).
 const PACKAGES = #{
     glibc: ["mesa-vulkan-drivers", "libva-intel-media-driver"],
     musl:  ["mesa-dri-gallium", "mesa-va-gallium", "intel-media-driver", "mesa-vulkan-intel", "mesa-vulkan-ati"],

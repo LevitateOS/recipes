@@ -35,7 +35,7 @@ const ABOUT = #{
 const PACKAGE = #{ name: "fonts-cjk", description: "Fonts for Chinese, Japanese and Korean" };   // version: fonts-cjk.pins
 
 // What this group installs, by name; the generator adds what they need.
-// glibc: LevitateOS (Fedora 45). musl: AcornOS (Alpine 3.24).
+// glibc: LevitateOS (Fedora 45). musl: AcornOS (Alpine 3.25).
 const PACKAGES = #{
     glibc: ["google-noto-sans-cjk-fonts"],
     musl:  ["font-noto-cjk"],

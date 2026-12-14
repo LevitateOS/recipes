@@ -51,7 +51,7 @@ const PACKAGE = #{ name: "xlibre", description: "The XLibre display server and i
 
 // What this group installs, by name; the generator adds what they need.
 // LevitateOS (glibc, Fedora 45): none, so there is no glibc build.
-// AcornOS (musl, Alpine 3.24): the seeds below.
+// AcornOS (musl, Alpine 3.25): the seeds below.
 const PACKAGES = #{
     musl: ["xkbcomp", "font-cursor-misc", "font-misc-misc", "libxfont2", "libxcvt"],
 };

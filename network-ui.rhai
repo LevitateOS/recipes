@@ -35,7 +35,7 @@ const ABOUT = #{
 const PACKAGE = #{ name: "network-ui", description: "Network settings in the desktop, with OpenVPN" };   // version: network-ui.pins
 
 // What this group installs, by name; the generator adds what they need.
-// glibc: LevitateOS (Fedora 45). musl: AcornOS (Alpine 3.24).
+// glibc: LevitateOS (Fedora 45). musl: AcornOS (Alpine 3.25).
 const PACKAGES = #{
     glibc: ["plasma-nm", "NetworkManager-openvpn", "plasma-nm-openvpn"],
     musl:  ["network-manager-applet", "networkmanager-openvpn"],

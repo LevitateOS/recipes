@@ -35,7 +35,7 @@ const ABOUT = #{
 const PACKAGE = #{ name: "thunderbolt", description: "Thunderbolt device authorisation" };   // version: thunderbolt.pins
 
 // What this group installs, by name; the generator adds what they need.
-// glibc: LevitateOS (Fedora 45). musl: AcornOS (Alpine 3.24).
+// glibc: LevitateOS (Fedora 45). musl: AcornOS (Alpine 3.25).
 const PACKAGES = #{
     glibc: ["bolt", "plasma-thunderbolt"],
     musl:  ["bolt"],

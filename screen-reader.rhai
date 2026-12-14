@@ -35,7 +35,7 @@ const ABOUT = #{
 const PACKAGE = #{ name: "screen-reader", description: "The Orca screen reader, with speech" };   // version: screen-reader.pins
 
 // What this group installs, by name; the generator adds what they need.
-// glibc: LevitateOS (Fedora 45). musl: AcornOS (Alpine 3.24).
+// glibc: LevitateOS (Fedora 45). musl: AcornOS (Alpine 3.25).
 const PACKAGES = #{
     glibc: ["orca", "speech-dispatcher", "speech-dispatcher-espeak-ng", "espeak-ng"],
     musl:  ["orca", "speech-dispatcher", "espeak-ng", "onboard"],

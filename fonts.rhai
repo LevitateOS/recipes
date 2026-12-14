@@ -35,7 +35,7 @@ const ABOUT = #{
 const PACKAGE = #{ name: "fonts", description: "The Noto fonts the desktop uses" };   // version: fonts.pins
 
 // What this group installs, by name; the generator adds what they need.
-// glibc: LevitateOS (Fedora 45). musl: AcornOS (Alpine 3.24).
+// glibc: LevitateOS (Fedora 45). musl: AcornOS (Alpine 3.25).
 const PACKAGES = #{
     glibc: ["google-noto-sans-fonts", "google-noto-sans-mono-fonts", "google-noto-color-emoji-fonts"],
     musl:  ["font-noto"],
