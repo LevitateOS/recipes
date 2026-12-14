@@ -2,7 +2,9 @@
 // What a recipe needs to know about the system it is installed into (its name,
 // website, desktop and palettes), from each variant's distro.toml (identity,
 // profile, look). `of_os(os_id)` looks up any variant by its os-release ID;
-// `of(format)` takes PACKAGE_FORMAT (`rpm` or `apk`) for desktop recipes.
+// `of(format)` takes PACKAGE_FORMAT (`rpm` or `apk`) for desktop recipes
+// only (`rpm` is LevitateOS, `apk` is AcornOS): headless variants share
+// the `rpm` format, so EmberOS callers must use `of_os("emberos")`.
 
 fn of_os(os_id) {
     // AcornOS: distro/variants/acorn/distro.toml
