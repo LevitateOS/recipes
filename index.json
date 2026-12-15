@@ -1,5 +1,5 @@
 {
-  "commit": "b99b7a7d2f14c899e65a92a495822a9ff92cf98e",
+  "commit": "0275b29a72f84f11d1f313b1e01817c65d53fda9",
   "recipes": [
     {
       "about": {
@@ -4408,9 +4408,9 @@
       "description": "Printing: CUPS with driverless printers",
       "files": [
         {
-          "bytes": 5225,
+          "bytes": 5512,
           "path": "printing.rhai",
-          "sha256": "b2e87d06c2586653b87c93c7d9e795936d092748662d16739508bb5c4ef65dcf"
+          "sha256": "6f6831847644e1c37a135bc2b1fdda6886cb03b32b23be0a01784c9affd54303"
         },
         {
           "bytes": 15769,
