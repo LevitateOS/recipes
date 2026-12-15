@@ -22,9 +22,8 @@ const NEEDS = #{
     outputs: #{ system: "directory" },
     network: ["github.com:443", "release-assets.githubusercontent.com:443", "objects.githubusercontent.com:443"],
     // Two stripped programs, the fonts, the three background pictures and the
-    // licences: the larger archive (LevitateOS, glibc: the 5581242 bytes of the
-    // published one with its single 1017899-byte background, plus the three
-    // pictures of 7169812 bytes, about 11.7 MB), rounded up.
+    // licences: the larger archive (LevitateOS, glibc: 11745696 bytes),
+    // rounded up.
     network_max_bytes: 12582912,
     timeout_secs: 1800,
 };
@@ -45,7 +44,7 @@ const ABOUT = #{
     keeps: [],
 };
 
-const PACKAGE = #{ name: "login-screen", version: "2026.12.14", description: "reclogin, the login screen" };
+const PACKAGE = #{ name: "login-screen", version: "2026.12.15", description: "reclogin, the login screen" };
 
 let deps = ["desktop-libs"];
 
@@ -56,14 +55,14 @@ let deps = ["desktop-libs"];
 // so nothing is left out when it is unpacked (strip: false).
 const SOURCES = #{
     glibc: #{
-        url: "https://github.com/LevitateOS/prebuilt/releases/download/login-screen-ed1768dc3c8ac538/login-screen-levitate.tar.gz",
-        sha256: "637a1014c568ae637970cd8b9af10c9cf4d2ca3b7d4bc7b2e7e57237439453a3",
+        url: "https://github.com/LevitateOS/prebuilt/releases/download/login-screen-ca7c4212980c44c4/login-screen-levitate.tar.gz",
+        sha256: "8529c9b2d03790eb11aeaf4df99ce60b08677024930653562d445e1fd525594f",
         strip: false,
         libc: "glibc",
     },
     musl: #{
-        url: "https://github.com/LevitateOS/prebuilt/releases/download/login-screen-05cde5edaae3a677/login-screen-acorn.tar.gz",
-        sha256: "f00af253e89d40e25a2d18d39560bc9c9e9cf67e1fb29d6e9475832cb451cb2e",
+        url: "https://github.com/LevitateOS/prebuilt/releases/download/login-screen-404545c1f1dcf64e/login-screen-acorn.tar.gz",
+        sha256: "16536e0067f7579d40d238a19e2fe6ffcfffc72554bc0b0e702cefa920ff4dcf",
         strip: false,
         libc: "musl",
     },

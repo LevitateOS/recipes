@@ -65,8 +65,8 @@ let deps = ["desktop-libs"];
 // top folder is kept (strip: false).
 const SOURCES = #{
     prebuilt: #{
-        url: "https://github.com/LevitateOS/prebuilt/releases/download/display-server-56df0167e337c893/display-server-acorn.tar.gz",
-        sha256: "76374e35feae26a044e4f5e5bd1045403473d6f0bf85454025dccf177008bfe5",
+        url: "https://github.com/LevitateOS/prebuilt/releases/download/display-server-00a774a387ebf90e/display-server-acorn.tar.gz",
+        sha256: "4c10a8e2ae1975f9d22195fe1983a63344ccb2b03bb421c8714c470215b4f03a",
         strip: false,
         libc: "musl",
     },
