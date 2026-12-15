@@ -1,5 +1,5 @@
 {
-  "commit": "c64a29cfd67f353a75ac63b7b03833a1c4972bac",
+  "commit": "b99b7a7d2f14c899e65a92a495822a9ff92cf98e",
   "recipes": [
     {
       "about": {
@@ -3014,9 +3014,9 @@
       "description": "reclogin, the login screen",
       "files": [
         {
-          "bytes": 9095,
+          "bytes": 8967,
           "path": "login-screen.rhai",
-          "sha256": "d6a57f7bec58e382350faaf1e261ae1bb643b290f6ae308f6b3abb23420c7507"
+          "sha256": "666676286ee3a5dc46c59904a50d051dbb3b2e35174cb9fbee7212d6c261ab50"
         }
       ],
       "functions": [
@@ -3048,7 +3048,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.14"
+      "version": "2026.12.15"
     },
     {
       "about": {
@@ -4818,7 +4818,7 @@
         {
           "bytes": 6518,
           "path": "rec-apps.rhai",
-          "sha256": "4586a3d4a2f399c2f2b2111386c39d92f79efdc2da10e122cc08989765adf949"
+          "sha256": "da0f21b2a8c83a82e5606a4a532acbef057d1a575fd222cc1deb8b3e641782b9"
         }
       ],
       "functions": [],
@@ -4847,7 +4847,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.14"
+      "version": "2026.12.15"
     },
     {
       "about": {
@@ -5840,7 +5840,7 @@
         {
           "bytes": 5472,
           "path": "web-console.rhai",
-          "sha256": "a55cde9bdcc480990681b32a962d60a506fdecb15d4150c347b97d632669ced0"
+          "sha256": "69a1929cf11f97eaed79334c221d10bee91097ce5fb1e0dd34fcd13da3f37ac7"
         }
       ],
       "functions": [
@@ -5902,7 +5902,7 @@
         {
           "bytes": 7367,
           "path": "xlibre.rhai",
-          "sha256": "04081e28090800a6dd131cf5b494265931542d7f9a3db550a9a1457ea34c0240"
+          "sha256": "29d2c0b84d5ef8407433693b1368741fd4cf6b515934a877d74ad2e94e1ac88b"
         },
         {
           "bytes": 1375,
