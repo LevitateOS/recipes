@@ -85,8 +85,13 @@ fn configure(tree) {
     } else {
         enable_service(tree, "", "cupsd");
         enable_service(tree, "", "avahi-daemon");
+        // Alpine 3.25's cups no longer installs the CUPS web-page menu entry.
+        // When the package ships it, hide it (the printer settings program
+        // does the job); when it does not, there is nothing to hide.
         let entry = "usr/share/applications/cups.desktop";
-        let text = tree_text(tree, entry);
-        if !text.contains("\nNoDisplay=") { put(tree, entry, text.replace("[Desktop Entry]\n", "[Desktop Entry]\nNoDisplay=true\n"), 0o644); }
+        if exists(join_path(tree, entry)) {
+            let text = tree_text(tree, entry);
+            if !text.contains("\nNoDisplay=") { put(tree, entry, text.replace("[Desktop Entry]\n", "[Desktop Entry]\nNoDisplay=true\n"), 0o644); }
+        }
     }
 }
