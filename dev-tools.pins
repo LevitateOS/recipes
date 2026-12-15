@@ -1,10 +1,12 @@
 # dev-tools.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-14. musl: Alpine v3.25, locked 2026-12-14.
-version 2026.12.14
+# glibc: Fedora 45, locked 2026-12-15. musl: Alpine v3.25, locked 2026-12-15.
+version 2026.12.15
 
 [glibc rpm]
 bind-libs c4579bbc2aa2ca40c54bf1ec821e65d2556d2d271f5a89fa76898443c90b153c 1396518 - https://kojipkgs.fedoraproject.org/packages/bind/9.18.51^git20261102.973d8646/43.fc45/data/signed/f577861e/x86_64/bind-libs-9.18.51^git20261102.973d8646-43.fc45.x86_64.rpm MPL-2.0 AND ISC AND MIT AND BSD-3-Clause AND BSD-2-Clause
 bind-utils 0edbcb55dc752afb6230134031ff2b2fab9ca02905780005242969284272f9f7 238882 - https://kojipkgs.fedoraproject.org/packages/bind/9.18.51^git20261102.973d8646/43.fc45/data/signed/f577861e/x86_64/bind-utils-9.18.51^git20261102.973d8646-43.fc45.x86_64.rpm MPL-2.0 AND ISC AND MIT AND BSD-3-Clause AND BSD-2-Clause
+cmake 062773590bba065fb4443cb4377b9339b3c60b3d06d6e24528416cf43cf7cfdf 15109160 - https://kojipkgs.fedoraproject.org/packages/cmake/4.3.0/7.fc45/data/signed/f577861e/x86_64/cmake-4.3.0-7.fc45.x86_64.rpm BSD-3-Clause AND MIT-open-group AND Zlib AND Apache-2.0
+cmake-data 7cfd8f3cd9496fcd7f1475eb92e39fdb432d50205a11af51aa3c2e960c486020 2810569 - https://kojipkgs.fedoraproject.org/packages/cmake/4.3.0/7.fc45/data/signed/f577861e/noarch/cmake-data-4.3.0-7.fc45.noarch.rpm BSD-3-Clause AND MIT-open-group AND Zlib AND Apache-2.0
 dns-root-data ce616e5fa0075b4ee6150b96f35532ef87fce6bead6a170cffdae5ad5e4b9b7f 16675 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/d/dns-root-data-2026260100-5.fc45.noarch.rpm BSD-2-Clause and CC0-1.0
 ed a33c67c16da14405655743a1b79590de82748b6710d8511ad169ed6762e8a079 87679 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/e/ed-1.22.6-1.fc45.x86_64.rpm GPL-2.0-only AND GFDL-1.3-no-invariants-or-later
 file 5acf10f9d7244f5e07b31eb0aeeaa3e8fe9037e5bfb510c6424ca6d2b4c55d90 51866 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/f/file-5.48-3.fc45.x86_64.rpm BSD-2-Clause-Darwin AND BSD-2-Clause
@@ -20,6 +22,7 @@ nmap-ncat 1c6754e73b59a56e6ae765bdd415d89808268929d81d9f29bb3064aa338e3dfd 23637
 openssl c3113f9875acea5e8468655672e21d71bb741563d8ea26057e6fdfc37eaebaab 1411044 - https://kojipkgs.fedoraproject.org/packages/openssl/4.0.4/1.fc45/data/signed/f577861e/x86_64/openssl-4.0.4-1.fc45.x86_64.rpm Apache-2.0
 patch 9c05f126a991154e452ccb01009287e14a7745004d75d718d12dc5075bb5c9c6 117391 - https://kojipkgs.fedoraproject.org/packages/patch/2.8.1/1.fc45/data/signed/f577861e/x86_64/patch-2.8.1-1.fc45.x86_64.rpm GPL-3.0-or-later
 protobuf-c d5c3e241879995ef1c3435bc53a81715081013ae1e68d08b3a2fb1bcb75ea57a 34518 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/p/protobuf-c-1.5.2-5.fc45.x86_64.rpm BSD-2-Clause
+rhash b5af3f599abc526ec82ded9534985d608b89ae9be744c46029ed36f51325740f 206495 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/r/rhash-1.4.5-5.fc45.x86_64.rpm MIT
 rsync a6d4a2a41073554984447a7a82becdefe7f9e59efc675d098bd24d31af48a88b 504942 - https://kojipkgs.fedoraproject.org/packages/rsync/3.5.2/2.fc45/data/signed/f577861e/x86_64/rsync-3.5.2-2.fc45.x86_64.rpm GPL-3.0-or-later
 strace 3d2c314b2989e9825003d703ef826fefbf00b7cf8d87af2c521cd0509208b2e1 1650356 - https://kojipkgs.fedoraproject.org/packages/strace/7.3/1.fc45/data/signed/f577861e/x86_64/strace-7.3-1.fc45.x86_64.rpm LGPL-2.1-or-later AND GPL-2.0-or-later AND GPL-3.0-or-later AND BSD-2-Clause AND BSD-3-Clause AND (GPL-1.0-or-later WITH Linux-syscall-note) AND (GPL-2.0-or-later WITH Linux-syscall-note) AND (GPL-2.0-only WITH Linux-syscall-note) AND (LGPL-2.0-or-later WITH Linux-syscall-note) AND (LGPL-2.1-or-later WITH Linux-syscall-note) AND ((GPL-2.0-only WITH Linux-syscall-note) OR Linux-OpenIB) AND ((GPL-2.0-only WITH Linux-syscall-note) OR MIT) AND ((GPL-2.0-or-later WITH Linux-syscall-note) OR BSD-3-Clause) AND ISC AND X11 AND FSFAP AND FSFUL AND FSFULLR AND FSFULLRWD
 tree eae4afd17fd2ead221eb201aa265983c3e7f418c45c978c18813c1be63b9ddaa 67490 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/t/tree-2.3.1-2.fc45.x86_64.rpm GPL-2.0-or-later AND LGPL-2.1-or-later
@@ -36,6 +39,8 @@ zstd fdf4180106732a6a4689a47cb3ac6dbedff0234b6641a01336f188cbcd0ccb5d 206212 - h
 bind-libs f722901ec12627465904684d5fd0d33e3015eb575b745e9c659825f6ebdcbf2a 1287100 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/bind-libs-9.20.30-r1.apk MPL-2.0
 bind-tools 38d6d5d1a5dce985a44c557a9dc7ae6849b3b613e8ad5db949da4d821c17d5ed 228274 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/bind-tools-9.20.30-r1.apk MPL-2.0
 bzip2 e7c3a47cf61e5a32e509c17c80b85c30a3fee28f7d9c9e043a2edbfcb13d0e25 143621 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/bzip2-1.0.8-r6.apk bzip2-1.0.6
+cmake 3561d1fe41c2c20e47fff35c162fb21cb80c5df6ff40d97001d0c24d952a6787 24718951 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/cmake-4.3.4-r0.apk BSD-3-Clause
+cmake-bash-completion b546a57e17db8b8cb46a147eeec7188018cbd2ee108bc8277a48c1160d2dc669 4540 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/cmake-bash-completion-4.3.4-r0.apk BSD-3-Clause
 fstrm 1b83743da39857ef0c8ff4c6ebd4e1be578cc460050fa0a4250b879f988a6ccf 17022 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/fstrm-0.6.1-r4.apk MIT
 git e67afa2053e54794f80d4cde76f5a1003413f0f6a6bc4f4b8e3f1ea8ba70ed04 3725814 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/git-2.56.1-r0.apk GPL-2.0-only
 git-bash-completion c4d640801293295ede7ab151bc67afd8ea79daf423cb1cfa6be3253b45155577 27721 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/git-bash-completion-2.56.1-r0.apk GPL-2.0-only
@@ -52,6 +57,7 @@ make 34b7947c646fffeb8a1aabe41d223e8b195f64c96cd12fea2bb376d09e2b989c 116284 - h
 netcat-openbsd 1ba21449dff68411704d4ee7055e356a51c9ea78f6470b53a90e26f567988a4f 16836 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/netcat-openbsd-1.234.1-r0.apk BSD-3-Clause
 patch a4e3a6d2c33d4604ac5939f4d993e857cd383b85b91c28861539028d1a2ac3e2 69606 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/patch-2.8.1-r0.apk GPL-3.0-or-later
 protobuf-c 7b77acfe1df20d448d3dabf2c93b96152e50f1516a3b012cdde7b56ab59847b4 13359 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/protobuf-c-1.5.2-r4.apk BSD-2-Clause
+rhash-libs a69782237f878cd7f967a5cffc40d2b8e5e46f03a9c98c0add29cccc803d05f7 143468 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/rhash-libs-1.4.6-r1.apk 0BSD
 rsync 56068c317dbb2fa189c60569046323f3113fb54d0121aff67b7317a8ac0d6036 238506 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/rsync-3.5.2-r1.apk GPL-3.0-or-later
 rsync-openrc fae0d6176b682847a6a45c0db9fb688cecd7aa616c6496faf1f5becec4ded05a 2048 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/rsync-openrc-3.5.2-r1.apk GPL-3.0-or-later
 strace 0b2b7cc3e57d82383f6743ff6f209a03f51ee58fe13e9efb7ac92def4d09444e 498474 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/strace-7.2-r0.apk BSD-3-Clause

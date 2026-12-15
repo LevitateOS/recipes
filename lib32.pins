@@ -1,6 +1,6 @@
 # lib32.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-14. No musl build.
-version 2026.12.14
+# glibc: Fedora 45, locked 2026-12-15. No musl build.
+version 2026.12.15
 
 [glibc rpm]
 NetworkManager-libnm.i686 84e1f27617e01bb56894cb46b9c2fa0143c612b9f400983c8410d7ed1d7ee608 2320688 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/n/NetworkManager-libnm-1.58.1-3.fc45.i686.rpm LGPL-2.1-or-later
@@ -59,7 +59,7 @@ libidn2.i686 b898e295cccb3405eaa0a2f97c53c82c3dea18f7c5ccdf2f8f308420562a0a05 18
 libjpeg-turbo.i686 2f5b427e121577b882e1c9a705ced36f75a7e05e0a8f24c6fd050aea17ec82a4 280427 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/libjpeg-turbo-3.1.4.1-2.fc45.i686.rpm Zlib AND BSD-3-Clause AND MIT AND IJG
 liblc3.i686 531e1ad3269cee16ae34d7b7c0a4724e7526aeaf862c09c2657bb3eac9c94302 109695 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/liblc3-1.1.3-9.fc45.i686.rpm Apache-2.0
 libldac.i686 b2b2cfe51d442ebec9a5da3d95bb3511d3bdbc18f466cee5cc34dc501e0b7e29 44825 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/libldac-2.0.2.6-1.fc45.i686.rpm Apache-2.0
-liblerc.i686 5dc93b3e1e300aad0d53144f01d9c61a82ecaa08c05f672128b1e77ae226fd7b 248070 - https://kojipkgs.fedoraproject.org/packages/liblerc/4.3.0/1.fc45/data/signed/f577861e/i686/liblerc-4.3.0-1.fc45.i686.rpm Apache-2.0
+liblerc.i686 eb8cdb974f40a0fb9289420c30335e0c7e847b29902298a8e47372b21732e113 248337 - https://kojipkgs.fedoraproject.org/packages/liblerc/4.3.1/1.fc45/data/signed/f577861e/i686/liblerc-4.3.1-1.fc45.i686.rpm Apache-2.0
 libmount.i686 a3b8479cdc814c3cf2503020ede4fd946bd37d6d23c83f4b285a56be193a05b6 192188 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/libmount-2.42.4-1.fc45.i686.rpm LGPL-2.1-or-later
 libnsl a9ef7bda818dee2c519f6d4ab85924a2c86ff4854b6da83b5472f38d7f748528 170965 - https://kojipkgs.fedoraproject.org/packages/glibc/2.44/2.fc45/data/signed/f577861e/x86_64/libnsl-2.44-2.fc45.x86_64.rpm LGPL-2.1-or-later AND SunPro AND LGPL-2.1-or-later WITH GCC-exception-2.0 AND BSD-3-Clause AND GPL-2.0-or-later AND LGPL-2.1-or-later WITH GNU-compiler-exception AND GPL-2.0-only AND ISC AND LicenseRef-Fedora-Public-Domain AND HPND AND CMU-Mach AND LGPL-2.0-or-later AND Unicode-3.0 AND GFDL-1.1-or-later AND GPL-1.0-or-later AND FSFUL AND MIT AND Inner-Net-2.0 AND X11 AND GPL-2.0-or-later WITH GCC-exception-2.0 AND GFDL-1.3-only AND GFDL-1.1-only AND GPL-3.0-or-later AND GPL-3.0-or-later WITH Autoconf-exception-generic-3.0 AND GPL-3.0-or-later WITH Texinfo-exception
 libnsl.i686 570981be2e213639d3415ae18b47416569e3bc2f60df8d9082aed35a5424c5cf 173929 - https://kojipkgs.fedoraproject.org/packages/glibc/2.44/2.fc45/data/signed/f577861e/i686/libnsl-2.44-2.fc45.i686.rpm LGPL-2.1-or-later AND SunPro AND LGPL-2.1-or-later WITH GCC-exception-2.0 AND BSD-3-Clause AND GPL-2.0-or-later AND LGPL-2.1-or-later WITH GNU-compiler-exception AND GPL-2.0-only AND ISC AND LicenseRef-Fedora-Public-Domain AND HPND AND CMU-Mach AND LGPL-2.0-or-later AND Unicode-3.0 AND GFDL-1.1-or-later AND GPL-1.0-or-later AND FSFUL AND MIT AND Inner-Net-2.0 AND X11 AND GPL-2.0-or-later WITH GCC-exception-2.0 AND GFDL-1.3-only AND GFDL-1.1-only AND GPL-3.0-or-later AND GPL-3.0-or-later WITH Autoconf-exception-generic-3.0 AND GPL-3.0-or-later WITH Texinfo-exception

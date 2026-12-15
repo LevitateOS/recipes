@@ -1,6 +1,6 @@
 # pcmanfm-qt.pins: written by `cargo xtask base groups`; do not edit.
-# No glibc build. musl: Alpine v3.25, locked 2026-12-14.
-version 2026.12.14
+# No glibc build. musl: Alpine v3.25, locked 2026-12-15.
+version 2026.12.15
 
 [musl apk]
 pcmanfm-qt 1b255e2548d18a178c763e94d4e96b6280587d65f934ae6f5539b045b01be6d3 331893 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/pcmanfm-qt-2.4.0-r0.apk LGPL-2.0-or-later

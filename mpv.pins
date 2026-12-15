@@ -1,12 +1,11 @@
 # mpv.pins: written by `cargo xtask base groups`; do not edit.
-# No glibc build. musl: Alpine v3.25, locked 2026-12-14.
-version 2026.12.14
+# No glibc build. musl: Alpine v3.25, locked 2026-12-15.
+version 2026.12.15
 
 [musl apk]
 ffmpeg-libavdevice bd154ccf423c4b8ee4234ed3303b41ce9fcb9313be611721bf2ad1067839c27e 49115 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/ffmpeg-libavdevice-9.1-r0.apk GPL-2.0-or-later AND LGPL-2.1-or-later
 fftw-double-libs 38f2cb72d12a88d820d8aaeb6970fbe94ca9b25da5f363c814ec8d5e1d6e64c7 852781 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/fftw-double-libs-3.3.11-r0.apk GPL-2.0-or-later
 jack cccd764ee579134f3182075a98b395e9f5efbae7353f2bf95f4b579e004b6c58 476885 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/jack-1.9.22-r4.apk GPL-2.0-or-later
-libarchive 5659b26c4df0f2236dd4a69a10838164e4ac082a6bc32742d1f924dc6dd64e5d 325524 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libarchive-3.8.11-r1.apk BSD-2-Clause AND BSD-3-Clause AND Public-Domain
 libcaca 5566c52ae6f3348ac81b67af6cc0427dbfe80b9550de34adb292dca1159d8be2 232983 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libcaca-0.99_beta20-r5.apk WTFPL
 libcdio ebf6f5c43c63f0ae115f0d2dfbc7202d4ff7d3af0b1bcdd94accd3802bd05bc2 86425 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libcdio-2.3.0-r0.apk GPL-3.0-or-later
 libcdio-paranoia 21aeed92adcff5c771df0eae0c5566127d6f5963111c6ecd4ecbb524167b15f1 52320 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libcdio-paranoia-10.2.2.0.2_git20260227-r0.apk GPL-2.0-or-later AND LGPL-2.0-or-later

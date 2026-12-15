@@ -1,6 +1,6 @@
 # mousepad.pins: written by `cargo xtask base groups`; do not edit.
-# No glibc build. musl: Alpine v3.25, locked 2026-12-14.
-version 2026.12.14
+# No glibc build. musl: Alpine v3.25, locked 2026-12-15.
+version 2026.12.15
 
 [musl apk]
 enchant2-data 7a246a30f582430b56d903796093a2e91abe54b0a48d742f5cf1e9cd15c881e0 1692 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/enchant2-data-2.8.15-r0.apk LGPL-2.1-or-later

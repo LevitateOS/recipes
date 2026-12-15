@@ -1,6 +1,6 @@
 # plasma.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-14. No musl build.
-version 2026.12.14
+# glibc: Fedora 45, locked 2026-12-15. No musl build.
+version 2026.12.15
 
 [glibc rpm]
 accountsservice 759425bb99b5408edde1d64642bf356ac04933f3ff26999d45dd964a8d19972d 149203 var https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/a/accountsservice-26.27.3-2.fc45.x86_64.rpm GPL-3.0-or-later
@@ -23,7 +23,6 @@ ddcutil 466d47b1d35da33b75c3063acfe08d4e4129f45f73dab45214b795e31ea1f1e1 635981 
 desktop-file-utils 392abd20ca4b7ff8b6149afa240f8337ba1ec4de37cdde15af958375ef7dc98d 72010 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/d/desktop-file-utils-0.28-8.fc45.x86_64.rpm GPL-2.0-or-later
 dmidecode 4d22640486be9e005a09ef3b5c5398757b5546672df5dc33a654bb74e9bb3e58 104419 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/d/dmidecode-3.7-2.fc45.x86_64.rpm GPL-2.0-or-later
 egl-utils 38eeb0385fa3103637ac417b646b796b3eab1810bb89d76e4d314136dbe5c104 103968 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/e/egl-utils-9.0.0-12.fc45.x86_64.rpm MIT
-emacs-filesystem 3ce63114f9a5aef2ff054abc750cb484df0d3debbef7c97a34b05a976a96ce60 8292 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/e/emacs-filesystem-30.2-3.fc45.x86_64.rpm CC0-1.0
 flatpak-libs 4b5586af01a06262be29b1e98da9dd67e748fb87c0def5f77716e17c91473095 470437 - https://kojipkgs.fedoraproject.org/packages/flatpak/1.19.0^really1.18.6/1.fc45/data/signed/f577861e/x86_64/flatpak-libs-1.19.0^really1.18.6-1.fc45.x86_64.rpm LGPL-2.1-or-later
 fwupd 37c8fd5f720b0920a03ee4e39e9cae6b676e874f62d04312725af369553328f4 3344130 var https://kojipkgs.fedoraproject.org/packages/fwupd/2.1.10/1.fc45/data/signed/f577861e/x86_64/fwupd-2.1.10-1.fc45.x86_64.rpm LGPL-2.1-or-later
 gobject-introspection e47eb1b6312e5b9413b73b157bc042e54877fdb382802862f4f4c19adea8f82a 125940 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/g/gobject-introspection-1.86.0-11.fc45.x86_64.rpm GPL-2.0-or-later AND LGPL-2.0-or-later AND LGPL-2.1-or-later AND BSD-2-Clause

@@ -1,6 +1,6 @@
 # steam.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-14. No musl build: Steam does not run on AcornOS.
-version 2026.12.14
+# glibc: Fedora 45, locked 2026-12-15. No musl build: Steam does not run on AcornOS.
+version 2026.12.15
 
 [glibc rpm]
 libadwaita 4ce2349fb1809450ec6c22686c6b63cf571c3079db36fa9fed1f26db0a22dde2 805146 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/libadwaita-1.10.0-2.fc45.x86_64.rpm LGPL-2.1-or-later AND MIT

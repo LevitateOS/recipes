@@ -1,6 +1,6 @@
 # filesystems.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-14. musl: Alpine v3.25, locked 2026-12-14.
-version 2026.12.14
+# glibc: Fedora 45, locked 2026-12-15. musl: Alpine v3.25, locked 2026-12-15.
+version 2026.12.15
 
 [glibc rpm]
 exfatprogs 3a8f2199c74ebd25ca69da8467e50c51a24d7f712f7a4eba04c5dfa55fe498a4 157138 - https://kojipkgs.fedoraproject.org/packages/exfatprogs/1.4.5/1.fc45/data/signed/f577861e/x86_64/exfatprogs-1.4.5-1.fc45.x86_64.rpm GPL-2.0-only

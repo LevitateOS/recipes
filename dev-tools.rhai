@@ -12,11 +12,13 @@ const RECIPE_API = 1;
 //
 // The everyday command-line tools developers and coding agents reach for, in the
 // default set of both systems: git, patch, file, rsync, tree, wget, strace, make,
-// zip and unzip, xz, zstd and bzip2, lsof, the openssl command, dig and nc. Not
-// a compiler: `dev-c`, `dev-rust` and `dev-node` (optional groups) bring the
+// zip and unzip, xz, zstd and bzip2, lsof, the openssl command, dig, nc and cmake.
+// Not a compiler: `dev-c`, `dev-rust` and `dev-node` (optional groups) bring the
 // toolchains. The `gxx`, `go`, `python`, `cmake` and `ninja` recipes are another
 // thing again: build-only toolchains that other recipes name under build_deps;
-// they put nothing on the system PATH.
+// they put nothing on the system PATH. dev-tools is the one that puts the cmake
+// program on the PATH, from the distribution's own package (Fedora `cmake`, Alpine
+// `cmake`), for people who build projects with it.
 // - LevitateOS takes `git-core` (the git program, its helpers and the built-in
 //   credential-cache and credential-store helpers) and
 //   `git-credential-libsecret`, not Fedora's `git` meta package, which adds the
@@ -44,10 +46,10 @@ const ABOUT = #{
     category: "utilities",
     libc: ["glibc", "musl"],
     systems: ["levitateos", "acornos"],
-    details: "The everyday command-line tools for developing and for coding agents: git with its credential helpers, patch, file, rsync, tree, wget, strace, make, zip and unzip, xz, zstd and bzip2, lsof, the openssl command, dig and nc. Compilers and language runtimes are the optional dev-c, dev-rust and dev-node groups.",
+    details: "The everyday command-line tools for developing and for coding agents: git with its credential helpers, patch, file, rsync, tree, wget, strace, make, zip and unzip, xz, zstd and bzip2, lsof, the openssl command, dig, nc and cmake. Compilers and language runtimes are the optional dev-c, dev-rust and dev-node groups.",
     homepage: "https://git-scm.com",
     license: "GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-or-later AND BSD-3-Clause AND Info-ZIP AND OpenSSL AND MPL-2.0 AND ISC",
-    adds: #{ programs: ["git", "patch", "file", "rsync", "tree", "wget", "strace", "make", "zip", "unzip", "xz", "zstd", "bzip2", "lsof", "openssl", "dig", "nc"], menu: [] },
+    adds: #{ programs: ["git", "patch", "file", "rsync", "tree", "wget", "strace", "make", "zip", "unzip", "xz", "zstd", "bzip2", "lsof", "openssl", "dig", "nc", "cmake"], menu: [] },
     steps: #{
         download: "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
         install: "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt.",
@@ -60,8 +62,8 @@ const PACKAGE = #{ name: "dev-tools", description: "Command-line tools for devel
 // What this group installs, by name; the generator adds what they need.
 // glibc: LevitateOS (Fedora 45). musl: AcornOS (Alpine v3.25).
 const PACKAGES = #{
-    glibc: ["git-credential-libsecret", "patch", "file", "rsync", "tree", "wget2-wget", "strace", "make", "zip", "xz", "zstd", "lsof", "openssl", "bind-utils", "nmap-ncat"],
-    musl:  ["git", "git-credential-libsecret", "patch", "rsync", "tree", "wget", "strace", "make", "zip", "unzip", "xz", "zstd", "bzip2", "bind-tools", "netcat-openbsd"],
+    glibc: ["git-credential-libsecret", "patch", "file", "rsync", "tree", "wget2-wget", "strace", "make", "zip", "xz", "zstd", "lsof", "openssl", "bind-utils", "nmap-ncat", "cmake"],
+    musl:  ["git", "git-credential-libsecret", "patch", "rsync", "tree", "wget", "strace", "make", "zip", "unzip", "xz", "zstd", "bzip2", "bind-tools", "netcat-openbsd", "cmake"],
 };
 
 let deps = ["desktop-libs"];

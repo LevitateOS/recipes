@@ -56,3 +56,13 @@ const PACKAGES = #{
 };
 
 let deps = ["dev-tools", "desktop-libs"];
+
+// Fedora's binutils package ships /usr/bin/ld as the deprecated gold linker
+// and its script makes it an alternatives link to ld.bfd; Recipe does not run
+// scripts, and rustc warns about gold (it has known bugs with Rust). Name the
+// default linker ld.bfd as the distribution's alternatives setting does.
+fn configure(tree) {
+    if is_file(join_path(tree, "usr/bin/ld.bfd")) {
+        put_link(tree, "usr/bin/ld", "ld.bfd");
+    }
+}

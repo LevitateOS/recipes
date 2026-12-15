@@ -1,6 +1,6 @@
 # print-manager.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-14. No musl build.
-version 2026.12.14
+# glibc: Fedora 45, locked 2026-12-15. No musl build.
+version 2026.12.15
 
 [glibc rpm]
 plasma-print-manager dcefb7d1c6ba524a9aeaa94508264376526b17f50c69b9225b6d889a22287235 553413 - https://kojipkgs.fedoraproject.org/packages/plasma-print-manager/6.8.4/3.fc45/data/signed/f577861e/x86_64/plasma-print-manager-6.8.4-3.fc45.x86_64.rpm BSD-3-Clause AND GPL-2.0-or-later AND LGPL-2.0-or-later AND LGPL-2.1-only AND LGPL-3.0-only AND (LGPL-2.1-only OR LGPL-3.0-only)
