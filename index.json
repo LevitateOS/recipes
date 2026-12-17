@@ -1,5 +1,5 @@
 {
-  "commit": "0275b29a72f84f11d1f313b1e01817c65d53fda9",
+  "commit": "be4c1d10d5f60eb899a3125b3a3fd1c5fb993661",
   "recipes": [
     {
       "about": {
@@ -23,7 +23,7 @@
         "license": "proprietary (Google terms; bundles Electron MIT, Chromium and Apache-2.0 parts)",
         "steps": {
           "build": "Puts the application under lib/antigravity without its setuid helper, adds the desktop runtime's data, rewrites the program and its libraries to the carried C library and libraries, and adds a starter, a menu entry and an icon; nothing is compiled.",
-          "download": "Downloads the pinned Antigravity tarball from Google's storage and checks its SHA-256. Google publishes no checksum; the digest is from our own download on 2026-11-13.",
+          "download": "Downloads the pinned Antigravity tarball from Google's storage and checks its SHA-256. Google publishes no checksum; the digest is from our own download on 2026-12-17.",
           "install": "Activates the package in the profile."
         }
       },
@@ -34,9 +34,9 @@
       "description": "Antigravity agent-first desktop application",
       "files": [
         {
-          "bytes": 10156,
+          "bytes": 10067,
           "path": "antigravity.rhai",
-          "sha256": "30f6d7aa9084b2e8da76ac0198a79ef415e6ef3ff2b73a0c954e98602cc34e35"
+          "sha256": "fe53b6b858930a53c162bb0895ffb0701e8ccf0cf385ed0c553690695bff34c9"
         }
       ],
       "functions": [
@@ -51,7 +51,7 @@
         "network": [
           "storage.googleapis.com:443"
         ],
-        "network_max_bytes": 201326592,
+        "network_max_bytes": 268435456,
         "outputs": {
           "package": "directory"
         },
@@ -67,7 +67,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2.31.2"
+      "version": "2.41.2"
     },
     {
       "about": {
@@ -304,7 +304,7 @@
         {
           "bytes": 2135,
           "path": "bat.rhai",
-          "sha256": "e666cf84a86f8bb5982d3dcab0ab0a1057508a56abf3ad204f379c7c56a7335b"
+          "sha256": "42df455b109764239ed48f2b254ad3d333b8ce4d164c794c3268f5fc58f1d0bf"
         }
       ],
       "functions": [],
@@ -335,7 +335,7 @@
         "github": "sharkdp/bat",
         "prefix": "v"
       },
-      "version": "0.26.1"
+      "version": "0.27.0"
     },
     {
       "about": {
@@ -502,9 +502,9 @@
       "description": "Google Chrome web browser",
       "files": [
         {
-          "bytes": 7980,
+          "bytes": 7984,
           "path": "chrome.rhai",
-          "sha256": "8d5ad87346ae75f89f2488feed59a704092994ece605e6599ea9a072de3b85f7"
+          "sha256": "19060edacb14d6651245f20982fdb338114873de4487a0efd2c7e75c13d90abe"
         }
       ],
       "functions": [
@@ -534,7 +534,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "159.0.8154.58-1"
+      "version": "159.0.8154.107-1"
     },
     {
       "about": {
@@ -643,7 +643,7 @@
         {
           "bytes": 4189,
           "path": "claude-code.rhai",
-          "sha256": "f3229ea7eae9da131556fe25bce4eca739d96e47f74b790016b13cede0e0e092"
+          "sha256": "4f4553251b7686f91ea6ef629a4221b6a7ae27d7b4d7186a111b39966f449b8d"
         }
       ],
       "functions": [
@@ -673,7 +673,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2.1.323"
+      "version": "2.1.351"
     },
     {
       "about": {
@@ -694,7 +694,7 @@
         {
           "bytes": 1897,
           "path": "cmake.rhai",
-          "sha256": "55ec2d3b22cf845f6642242834e46a755f4d5861ef3b236373c6fc990135b540"
+          "sha256": "502ee1985eff601ecb31e4cd203adeaa0af6f1555a8791bd909981fd714cf596"
         }
       ],
       "functions": [
@@ -727,7 +727,7 @@
         "github": "Kitware/CMake",
         "prefix": "v"
       },
-      "version": "4.4.5"
+      "version": "4.5.1"
     },
     {
       "about": {
@@ -817,7 +817,7 @@
         {
           "bytes": 2845,
           "path": "codex.rhai",
-          "sha256": "cf00decbe9939c605d9872fb6614ecee649edbaefd3b89f0fc7a02c2da874e4b"
+          "sha256": "e29dfbe20dfb6f1551448e3eb7eb42b5c3d6f34511be6560602e603e43850c52"
         }
       ],
       "functions": [],
@@ -849,7 +849,7 @@
         "github": "openai/codex",
         "prefix": "rust-v"
       },
-      "version": "0.167.2-1"
+      "version": "0.178.0-1"
     },
     {
       "about": {
@@ -875,9 +875,9 @@
       "description": "Syntax-highlighted pager for diffs",
       "files": [
         {
-          "bytes": 1579,
+          "bytes": 1580,
           "path": "delta.rhai",
-          "sha256": "15ca5c50c7a40ce901db9cc55021af2ba1238803c0b97372385283fc23aeba47"
+          "sha256": "67ba269eb43a55c5b86d58b591ce3341b4f37ddf6bd66d245de5932bf39d5180"
         }
       ],
       "functions": [],
@@ -890,7 +890,7 @@
           "github.com:443",
           "release-assets.githubusercontent.com:443"
         ],
-        "network_max_bytes": 4063232,
+        "network_max_bytes": 10485760,
         "outputs": {
           "package": "directory"
         },
@@ -907,7 +907,7 @@
       "upstream": {
         "github": "dandavison/delta"
       },
-      "version": "0.20.1"
+      "version": "0.24.0"
     },
     {
       "about": {
@@ -2137,7 +2137,7 @@
         {
           "bytes": 1835,
           "path": "fzf.rhai",
-          "sha256": "fd96175dfed153ac8d78f384bc0c9b15e84e85701bf83df62a10a1d1003db0dc"
+          "sha256": "a5d16a12747335da097e4e70360bdff2f18e38d3ee9e9f171273c48ae49bd554"
         }
       ],
       "functions": [],
@@ -2169,7 +2169,7 @@
         "github": "junegunn/fzf",
         "prefix": "v"
       },
-      "version": "0.75.0"
+      "version": "0.76.0"
     },
     {
       "about": {
@@ -2197,7 +2197,7 @@
         {
           "bytes": 1673,
           "path": "gh.rhai",
-          "sha256": "d1fef85554850c39786eb35c4c2c912d60a21476d69633bf8610ec50be99d561"
+          "sha256": "3089cbff297105e6281da9da92164f5b777c54e6c8e76da45342f1da4374e146"
         }
       ],
       "functions": [],
@@ -2228,7 +2228,7 @@
         "github": "cli/cli",
         "prefix": "v"
       },
-      "version": "2.103.3"
+      "version": "2.108.0"
     },
     {
       "about": {
@@ -2250,7 +2250,7 @@
         {
           "bytes": 3179,
           "path": "go.rhai",
-          "sha256": "75d35f2e9131ac2595ad47057711b9ff7032fb8c028528da9ccc49be8b288539"
+          "sha256": "4d5c077d4f21de26be47752151f904e1cd297d18bec1d0f51aba1429c743dbac"
         }
       ],
       "functions": [
@@ -2285,7 +2285,7 @@
       "upstream": {
         "latest": true
       },
-      "version": "1.27.4"
+      "version": "1.27.5"
     },
     {
       "about": {
@@ -3571,7 +3571,7 @@
         {
           "bytes": 2312,
           "path": "muse.rhai",
-          "sha256": "e3709267c4609bda611ede3cfb6f30f13842509cdef017de25bfce2b37704325"
+          "sha256": "c7b5883f84f8a32b3d4351d9cdaee2fd5a9a13c3929fe954f7ee67894d515400"
         }
       ],
       "functions": [],
@@ -3598,7 +3598,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "1.4.18-R8587.1"
+      "version": "1.5.0-R11039.1"
     },
     {
       "about": {
@@ -3897,9 +3897,9 @@
       "description": "opencode terminal coding agent",
       "files": [
         {
-          "bytes": 3105,
+          "bytes": 3122,
           "path": "opencode.rhai",
-          "sha256": "504facd6e4fcf898e3095052873df70c79d0863d1cc7db4d8d014bc87a9496e6"
+          "sha256": "6ea645ae5b1797974b47beb5f57a6406e08df0f3221f2005c9a9424d0dac73b6"
         }
       ],
       "functions": [],
@@ -3913,7 +3913,7 @@
           "raw.githubusercontent.com:443",
           "release-assets.githubusercontent.com:443"
         ],
-        "network_max_bytes": 83886080,
+        "network_max_bytes": 157286400,
         "outputs": {
           "package": "directory"
         },
@@ -3931,7 +3931,7 @@
         "github": "anomalyco/opencode",
         "prefix": "v"
       },
-      "version": "1.19.5-1"
+      "version": "2.6.0-1"
     },
     {
       "about": {
@@ -4115,9 +4115,9 @@
       "description": "pi terminal coding agent",
       "files": [
         {
-          "bytes": 3420,
+          "bytes": 3423,
           "path": "pi.rhai",
-          "sha256": "67a005825b7c515c9f0ec00a484740a2e68b6c263466b361f99f8cffc6ffe24d"
+          "sha256": "eda70a274202dd0b5e512355b2eff860a2016305ef8d8cc8a5e2d7a4e8989686"
         }
       ],
       "functions": [
@@ -4152,7 +4152,7 @@
         "github": "earendil-works/pi",
         "prefix": "v"
       },
-      "version": "1.5.2-1"
+      "version": "1.10.0-1"
     },
     {
       "about": {
@@ -4467,7 +4467,7 @@
         {
           "bytes": 3287,
           "path": "python.rhai",
-          "sha256": "767f2d50f51479d437a98c14abfae366f691c5114011cfad0d0455e7ef8a96a4"
+          "sha256": "e06224a4e2206956b83f59409fbb69b33f996bf8716a4edf5a6b12f8ba8d64fb"
         }
       ],
       "functions": [
@@ -4500,7 +4500,7 @@
       "upstream": {
         "latest": true
       },
-      "version": "3.14.10+20261026"
+      "version": "3.14.11+20261215"
     },
     {
       "about": {
@@ -4753,7 +4753,7 @@
         {
           "bytes": 1977,
           "path": "rclone.rhai",
-          "sha256": "94602a1453f216a00892975340569259da8eea68a216050a4030217b348f4e27"
+          "sha256": "0485ca0b89a9b3b2946be586c6ad3d533ccecd14bf7016ce13275e88466364a3"
         }
       ],
       "functions": [],
@@ -4785,7 +4785,7 @@
         "github": "rclone/rclone",
         "prefix": "v"
       },
-      "version": "1.76.0"
+      "version": "1.76.1"
     },
     {
       "about": {
@@ -4946,7 +4946,7 @@
         {
           "bytes": 1838,
           "path": "ripgrep.rhai",
-          "sha256": "4236c30dab7324e362295daa8744bedd3aa8b716455617cdb8e5d9e9d61d0ac2"
+          "sha256": "940f306804cd004f45340d05d94fb449c170843d4dd89a966177f7fef9f7fd13"
         }
       ],
       "functions": [],
@@ -4976,7 +4976,7 @@
       "upstream": {
         "github": "BurntSushi/ripgrep"
       },
-      "version": "15.2.0"
+      "version": "16.0.0"
     },
     {
       "about": {
@@ -5711,9 +5711,9 @@
       "description": "Python project and package manager",
       "files": [
         {
-          "bytes": 2261,
+          "bytes": 2265,
           "path": "uv.rhai",
-          "sha256": "88d0e09180cd13e8765c27d64d471aaa049278eb05de1a9ca051cb832d0d06ec"
+          "sha256": "f4cf533be005eda611e9cbedbdf2305c4a6b7ba45cfbd0c4aa467e023de2d9e8"
         }
       ],
       "functions": [],
@@ -5744,7 +5744,7 @@
       "upstream": {
         "github": "astral-sh/uv"
       },
-      "version": "0.13.7"
+      "version": "0.13.17"
     },
     {
       "about": {
@@ -5968,7 +5968,7 @@
         {
           "bytes": 2514,
           "path": "zoxide.rhai",
-          "sha256": "f740295b2811102092457c8e508d9e98b89e5cee69fc10e96c500a89c4139027"
+          "sha256": "49b5807a4186918d422059a50aed26343fbb344c308e75fa3b600f27158a75d4"
         }
       ],
       "functions": [],
@@ -5999,7 +5999,7 @@
         "github": "ajeetdsouza/zoxide",
         "prefix": "v"
       },
-      "version": "0.10.0"
+      "version": "0.11.0"
     }
   ],
   "schema_version": 1,
