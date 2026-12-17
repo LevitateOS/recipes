@@ -1,5 +1,5 @@
 {
-  "commit": "f3ca7147d028010dcbf8cb46245b9836441b3b45",
+  "commit": "c02bbe8b9305c13f2414e1371c447cf6979e9252",
   "recipes": [
     {
       "about": {
@@ -817,7 +817,7 @@
         {
           "bytes": 2845,
           "path": "codex.rhai",
-          "sha256": "e29dfbe20dfb6f1551448e3eb7eb42b5c3d6f34511be6560602e603e43850c52"
+          "sha256": "9307cee60f716104b22777aa7225844b57af74e8490ccf9400fd97f181827933"
         }
       ],
       "functions": [],
@@ -849,7 +849,7 @@
         "github": "openai/codex",
         "prefix": "rust-v"
       },
-      "version": "0.178.0-1"
+      "version": "0.179.0-1"
     },
     {
       "about": {
@@ -5711,9 +5711,9 @@
       "description": "Python project and package manager",
       "files": [
         {
-          "bytes": 2265,
+          "bytes": 2261,
           "path": "uv.rhai",
-          "sha256": "f4cf533be005eda611e9cbedbdf2305c4a6b7ba45cfbd0c4aa467e023de2d9e8"
+          "sha256": "ae5df7c40b144e09f01cdd589a8aca42d677bbe752bcab1e4fb11cabf87fbc33"
         }
       ],
       "functions": [],
@@ -5744,7 +5744,7 @@
       "upstream": {
         "github": "astral-sh/uv"
       },
-      "version": "0.13.17"
+      "version": "0.14.0"
     },
     {
       "about": {
