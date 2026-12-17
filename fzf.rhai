@@ -1,7 +1,7 @@
 const RECIPE_API = 1;
 // Upstream static x86_64 Linux release: file and readelf -d checked before authoring.
-// Release SHA-256: upstream fzf_0.75.0_checksums.txt at the pinned release below.
-// Missing licence texts come from the same pinned upstream tag; their SHA-256 values were computed on 2026-11-11.
+// Release SHA-256: upstream fzf_0.76.0_checksums.txt at the pinned release below.
+// Missing licence texts come from the same pinned upstream tag; their SHA-256 values were computed on 2026-12-17.
 // Nothing is compiled.
 const NEEDS = #{
     outputs: #{ "package": "directory" },
@@ -24,16 +24,16 @@ const ABOUT = #{
     keeps: [],
 };
 
-const PACKAGE = #{ name: "fzf", version: "0.75.0", description: "Interactive fuzzy finder" };
+const PACKAGE = #{ name: "fzf", version: "0.76.0", description: "Interactive fuzzy finder" };
 const UPSTREAM = #{ github: "junegunn/fzf", prefix: "v" };
 
 const SOURCES = #{
     release: #{
-        url: "https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-linux_amd64.tar.gz",
-        sha256: "0d6640f83582d991cf429754baad64b07e3a4e439a6019670f4b91da1314141c",
+        url: "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_amd64.tar.gz",
+        sha256: "7eb7b8db41cd3d996979cc816e79221613aa841ab895943b4156fca44177d4a5",
     },
     licence: #{
-        url: "https://raw.githubusercontent.com/junegunn/fzf/v0.75.0/LICENSE",
+        url: "https://raw.githubusercontent.com/junegunn/fzf/v0.76.0/LICENSE",
         sha256: "a296f423c0d30ce3581435e78e7e36c5fe73984a882d8720c72e713b4593588b",
     },
 };

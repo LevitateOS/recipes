@@ -1,5 +1,5 @@
 const RECIPE_API = 1;
-// Archive SHA-256: upstream SHA256SUMS for standalone Python release 20261026.
+// Archive SHA-256: upstream SHA256SUMS for standalone Python release 20261215.
 // The complete relocatable distribution, including extension libraries, is retained.
 // The archive's checksum covers its contents; Recipe records each placed file's checksum.
 const NEEDS = #{
@@ -24,13 +24,13 @@ const ABOUT = #{
     },
 };
 
-const PACKAGE = #{ name: "python", version: "3.14.10+20261026", description: "Self-contained Python interpreter and standard library" };
+const PACKAGE = #{ name: "python", version: "3.14.11+20261215", description: "Self-contained Python interpreter and standard library" };
 
 const SOURCES = #{
     release: #{
-        url: "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.14.10%2B20261026-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz",
-        sha256: "4d3c16c59ed0802a3d1d34d8bce504b15ceeaff39d62dadecc6a9fa803412aed",
-        file: "cpython-3.14.10+20261026-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz",
+        url: "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.14.11%2B20261215-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz",
+        sha256: "af8720bd1e0d71d84f3da6cbf0d8ac93fc1bc381e868f173c880a3f134bd0b19",
+        file: "cpython-3.14.11+20261215-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz",
     },
 };
 

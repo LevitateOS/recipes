@@ -1,6 +1,6 @@
 const RECIPE_API = 1;
 // Upstream static x86_64 Linux release: file and readelf -d checked before authoring.
-// Release SHA-256: upstream gh_2.103.3_checksums.txt at the pinned release below.
+// Release SHA-256: upstream gh_2.108.0_checksums.txt at the pinned release below.
 // Nothing is compiled.
 const NEEDS = #{
     outputs: #{ "package": "directory" },
@@ -23,17 +23,17 @@ const ABOUT = #{
     keeps: [],
 };
 
-const PACKAGE = #{ name: "gh", version: "2.103.3", description: "GitHub command-line client" };
+const PACKAGE = #{ name: "gh", version: "2.108.0", description: "GitHub command-line client" };
 const UPSTREAM = #{ github: "cli/cli", prefix: "v" };
 
 const SOURCES = #{
     release: #{
-        url: "https://github.com/cli/cli/releases/download/v2.103.3/gh_2.103.3_linux_amd64.tar.gz",
-        sha256: "4c806978ffce1cec70853302a56d70ac6da4f19bae7adca4e1a8ab00633dd91d",
+        url: "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_linux_amd64.tar.gz",
+        sha256: "09e70fd99387e52be0194131aafbac111d3404970ccc0a936f77654bba5f691e",
     },
 };
 
-// One source: its single top folder (gh_2.103.3_linux_amd64/) is left out. The program
+// One source: its single top folder (gh_2.108.0_linux_amd64/) is left out. The program
 // needs its mode; the manual pages go whole.
 const FILES = [
     ["bin/gh",              "bin/gh", 0o755],

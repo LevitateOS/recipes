@@ -1,5 +1,5 @@
 const RECIPE_API = 1;
-// Archive SHA-256: https://go.dev/dl/?mode=json, for the exact go1.27.4 Linux amd64 release.
+// Archive SHA-256: https://go.dev/dl/?mode=json, for the exact go1.27.5 Linux amd64 release.
 // go.sh selects the bundled GOROOT without a caller define; GOTOOLCHAIN=local prevents hidden downloads.
 // The archive's checksum covers its contents; Recipe records each placed file's checksum.
 const GO_LAUNCHER = `#!/bin/sh
@@ -32,19 +32,19 @@ const ABOUT = #{
     },
 };
 
-const PACKAGE = #{ name: "go", version: "1.27.4", description: "Go compiler and standard library" };
+const PACKAGE = #{ name: "go", version: "1.27.5", description: "Go compiler and standard library" };
 
 const SOURCES = #{
     release: #{
-        url: "https://go.dev/dl/go1.27.4.linux-amd64.tar.gz",
-        sha256: "7226736c2339719cda28fbf3a54d71aa63bcefe376e98cef00034268dab24840",
+        url: "https://go.dev/dl/go1.27.5.linux-amd64.tar.gz",
+        sha256: "174b28eaedab04ef98bf14ee72d24122d14f66fcde618c76028b61d9f88fff91",
     },
 };
 
 // Everything in the release (its top folder go/ is left out) under lib/go.
 const FILES = [["", "lib/go/"]];
 
-// go.dev says the current version on its first line ("go1.27.4").
+// go.dev says the current version on its first line ("go1.27.5").
 fn latest() {
     http_get("https://go.dev/VERSION?m=text").split("\n")[0].sub_string(2)
 }

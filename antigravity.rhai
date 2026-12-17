@@ -1,12 +1,12 @@
 const RECIPE_API = 1;
-// Antigravity (Google's agent-first desktop application, "Antigravity App" 2.31.2), x86_64 Linux tarball: an Electron
+// Antigravity (Google's agent-first desktop application, "Antigravity App" 2.41.2), x86_64 Linux tarball: an Electron
 // 44.9.1 program (glibc, RPATH $ORIGIN) that carries its own Chromium libraries (libffmpeg.so, libvulkan.so.1,
 // SwiftShader) but links GTK, NSS, X11, GLib and the C library from the host. This recipe is the first trial of
 // "Programs somebody else linked" (docs/recipe-self-contained-packages.md): it builds on the desktop-runtime recipe,
 // and carry_libraries rewrites the program and its bundled libraries to the runtime's loader and libraries, so it
 // runs on LevitateOS without the host providing any of them.
 // Archive SHA-256: computed from our own download. Google publishes no checksum for this tarball, so the pin below is
-// trust on first use of the bytes the pinned URL served on 2026-11-13 (size 189909829). The archive's checksum covers
+// trust on first use of the bytes the pinned URL served on 2026-12-17 (size 228465527). The archive's checksum covers
 // every file in it; nothing is compiled. Google's signed package repositories (us-central1-apt.pkg.dev and
 // us-central1-yum.pkg.dev, project antigravity-auto-updater-dev) carry only the older Antigravity IDE, 1.x up to 1.23.2,
 // and not this App build (checked 2026-12-07), so there is no signed chain to check; ABOUT says so.
@@ -55,7 +55,7 @@ StartupWMClass=antigravity
 const NEEDS = #{
     outputs: #{ "package": "directory" },
     network: ["storage.googleapis.com:443"],
-    network_max_bytes: 201326592,
+    network_max_bytes: 268435456,
     memory_mib: 4096,
     storage_max_objects: 131072,
     timeout_secs: 3600,
@@ -71,21 +71,21 @@ const ABOUT = #{
     license: "proprietary (Google terms; bundles Electron MIT, Chromium and Apache-2.0 parts)",
     adds: #{ programs: ["antigravity"], menu: ["Antigravity"] },
     steps: #{
-        download: "Downloads the pinned Antigravity tarball from Google's storage and checks its SHA-256. Google publishes no checksum; the digest is from our own download on 2026-11-13.",
+        download: "Downloads the pinned Antigravity tarball from Google's storage and checks its SHA-256. Google publishes no checksum; the digest is from our own download on 2026-12-17.",
         build: "Puts the application under lib/antigravity without its setuid helper, adds the desktop runtime's data, rewrites the program and its libraries to the carried C library and libraries, and adds a starter, a menu entry and an icon; nothing is compiled.",
         install: "Activates the package in the profile.",
     },
     keeps: [],
 };
 
-const PACKAGE = #{ name: "antigravity", version: "2.31.2", description: "Antigravity agent-first desktop application" };
+const PACKAGE = #{ name: "antigravity", version: "2.41.2", description: "Antigravity agent-first desktop application" };
 
 let build_deps = ["desktop-runtime"];
 
 const SOURCES = #{
     release: #{
-        url: "https://storage.googleapis.com/antigravity-public/antigravity-hub/2.31.2-6470801290035200/linux-x64/Antigravity.tar.gz",
-        sha256: "20be3cab21a2aeba9dca3eee9a212f0308cf34b22fb4a8a98b0dedf18ee63413",
+        url: "https://storage.googleapis.com/antigravity-public/antigravity-hub/2.41.2-6477684595884032/linux-x64/Antigravity.tar.gz",
+        sha256: "bc92064975789aae9fed305cc466351fc94b77a037eab8d7fd87d1111d75dd8e",
     },
 };
 
@@ -101,13 +101,12 @@ const FILES = [
     ["resources/app.asar.unpacked/node_modules/chrome-devtools-mcp/build/src/bin/chrome-devtools-mcp.js", "lib/antigravity/resources/app.asar.unpacked/node_modules/chrome-devtools-mcp/build/src/bin/chrome-devtools-mcp.js", 0o755],
     ["resources/app.asar.unpacked/node_modules/chrome-devtools-mcp/build/src/bin/chrome-devtools.js", "lib/antigravity/resources/app.asar.unpacked/node_modules/chrome-devtools-mcp/build/src/bin/chrome-devtools.js", 0o755],
     ["resources/bin/language_server", "lib/antigravity/resources/bin/language_server", 0o755],
-    ["resources/bin/webm_encoder", "lib/antigravity/resources/bin/webm_encoder", 0o755],
 ];
 
-// app.asar is an uncompressed archive: 8 bytes, the header pickle (294840 bytes), then the files; icon.png sits at
-// 8 + 294840 + 4929891, and the asar header records the digest below.
+// app.asar is an uncompressed archive: 8 bytes, the header pickle (316292 bytes), then the files; icon.png sits at
+// 8 + 316292 + 7309241, and the asar header records the digest below.
 const ICON = #{
-    offset: 5224739,
+    offset: 7625541,
     size: 48633,
     sha256: "b27f0e4a6f14f491ba31bb24533a1f43c677362b12a0744a53fdd09d7c785317",
 };

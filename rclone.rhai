@@ -1,7 +1,7 @@
 const RECIPE_API = 1;
 // Upstream static x86_64 Linux release: file and readelf -d checked before authoring.
 // Release SHA-256: upstream SHA256SUMS at the pinned release below.
-// Missing licence texts come from the same pinned upstream tag; their SHA-256 values were computed on 2026-11-11.
+// Missing licence texts come from the same pinned upstream tag; their SHA-256 values were computed on 2026-12-17.
 // Nothing is compiled.
 const NEEDS = #{
     outputs: #{ "package": "directory" },
@@ -24,21 +24,21 @@ const ABOUT = #{
     keeps: [],
 };
 
-const PACKAGE = #{ name: "rclone", version: "1.76.0", description: "File synchronisation for cloud storage" };
+const PACKAGE = #{ name: "rclone", version: "1.76.1", description: "File synchronisation for cloud storage" };
 const UPSTREAM = #{ github: "rclone/rclone", prefix: "v" };
 
 const SOURCES = #{
     release: #{
-        url: "https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-linux-amd64.zip",
-        sha256: "b00f00b3266c3764413afe599d3ec316f6f43b3e0ea8a0bc1d186d2133e46df7",
+        url: "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-amd64.zip",
+        sha256: "76e009a1d5d9325eeec3f9e0f6140c48f7b06a8cc66cec4d8ce8f1024ffa6c31",
     },
     licence: #{
-        url: "https://raw.githubusercontent.com/rclone/rclone/v1.76.0/COPYING",
+        url: "https://raw.githubusercontent.com/rclone/rclone/v1.76.1/COPYING",
         sha256: "8cd2e9e750b90a04b7d82dbbca3930c696ae0309d7c10464f90a44f45754cd04",
     },
 };
 
-// release: its top folder rclone-v1.76.0-linux-amd64/ is left out.
+// release: its top folder rclone-v1.76.1-linux-amd64/ is left out.
 const FILES = [
     ["release/rclone",   "bin/rclone", 0o755],
     ["release/rclone.1", "share/man/man1/rclone.1"],

@@ -24,13 +24,13 @@ const ABOUT = #{
     keeps: [],
 };
 
-const PACKAGE = #{ name: "ripgrep", version: "15.2.0", description: "Fast recursive text search with rg" };
+const PACKAGE = #{ name: "ripgrep", version: "16.0.0", description: "Fast recursive text search with rg" };
 const UPSTREAM = #{ github: "BurntSushi/ripgrep" };
 
 const SOURCES = #{
     release: #{
-        url: "https://github.com/BurntSushi/ripgrep/releases/download/15.2.0/ripgrep-15.2.0-x86_64-unknown-linux-musl.tar.gz",
-        sha256: "33e15bcf1624b25cdd2a55813a47a2f95dbe126268203e76aa6a585d1e7b149c",
+        url: "https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep-16.0.0-x86_64-unknown-linux-musl.tar.gz",
+        sha256: "54268ab4643c00a290a29b0086066d64b3f56236dd805ec64629a86f9bd29fd0",
     },
 };
 

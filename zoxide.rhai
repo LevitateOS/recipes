@@ -1,6 +1,6 @@
 const RECIPE_API = 1;
 // Upstream static x86_64 Linux release: file and readelf -d checked before authoring.
-// Upstream publishes no checksum file; archive SHA-256 computed from the download on 2026-11-11.
+// Upstream publishes no checksum file; archive SHA-256 computed from the download on 2026-12-17.
 // The archive's digest covers every file in it; nothing is compiled.
 const NEEDS = #{
     outputs: #{ "package": "directory" },
@@ -23,13 +23,13 @@ const ABOUT = #{
     keeps: [],
 };
 
-const PACKAGE = #{ name: "zoxide", version: "0.10.0", description: "Directory jumping based on usage" };
+const PACKAGE = #{ name: "zoxide", version: "0.11.0", description: "Directory jumping based on usage" };
 const UPSTREAM = #{ github: "ajeetdsouza/zoxide", prefix: "v" };
 
 const SOURCES = #{
     release: #{
-        url: "https://github.com/ajeetdsouza/zoxide/releases/download/v0.10.0/zoxide-0.10.0-x86_64-unknown-linux-musl.tar.gz",
-        sha256: "2d93385b99f3e82cf2701609a1bffcad863fbeb75aa3fe7eb6be4d29be68b1ae",
+        url: "https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-x86_64-unknown-linux-musl.tar.gz",
+        sha256: "566b8401ac2bf1bb8e3c7f823fc7061624b86ad330862ba99bcebd478dce19b0",
     },
 };
 

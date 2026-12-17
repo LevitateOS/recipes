@@ -1,11 +1,11 @@
 const RECIPE_API = 1;
-// Claude Code 2.1.323, Bun-compiled x86_64 Linux CLI, glibc variant (dynamic, glibc <= 2.26). A single file, not an archive.
-// SHA-256: Anthropic's GPG-signed manifest.json for 2.1.323 (https://downloads.claude.ai/claude-code-releases/2.1.323/manifest.json),
+// Claude Code 2.1.351, Bun-compiled x86_64 Linux CLI, glibc variant (dynamic, glibc <= 2.26). A single file, not an archive.
+// SHA-256: Anthropic's GPG-signed manifest.json for 2.1.351 (https://downloads.claude.ai/claude-code-releases/2.1.351/manifest.json),
 // verified against our own download; the installed file is that same file, so one digest serves as both.
 // Proprietary: (c) Anthropic PBC, all rights reserved, subject to Anthropic's Commercial Terms. The recipe fetches the
 // file from Anthropic at install time; nothing is redistributed.
 // libc: one source per C library (SOURCES, by libc); Recipe fetches only this system's. The musl build is
-// .../2.1.323/linux-x64-musl/claude, sha256 8ba3c07a4531a04843048d1ecd4abad2c41fd9a5a52476789a23280ed227d399.
+// .../2.1.351/linux-x64-musl/claude, sha256 604c19fa82ee07567e65b79e59395a23555572baaad9938d10554c53b58045f3.
 // Updater: the real program is placed at lib/claude-code/claude and bin/claude is a small launcher that exports
 // DISABLE_AUTOUPDATER=1 (stops the background update check) and DISABLE_UPDATES=1 (also blocks `claude update` and
 // `claude install`, so Recipe is the only way the program changes), then execs it. Both variables are documented at
@@ -35,18 +35,18 @@ const ABOUT = #{
     keeps: [],
 };
 
-const PACKAGE = #{ name: "claude-code", version: "2.1.323", description: "Claude Code terminal coding agent" };
+const PACKAGE = #{ name: "claude-code", version: "2.1.351", description: "Claude Code terminal coding agent" };
 // No UPSTREAM: the release is not on GitHub, and no latest() is written for it.
 
 const SOURCES = #{
     glibc: #{
-        url: "https://downloads.claude.ai/claude-code-releases/2.1.323/linux-x64/claude",
-        sha256: "604d29a6869409106b6a1110bdadcc8b72e8654a5a865d23258f938a696e348e",
+        url: "https://downloads.claude.ai/claude-code-releases/2.1.351/linux-x64/claude",
+        sha256: "cfd667c3c11e5d8678bc2230a69553bd3941332fb163b201dca7187584440850",
         libc: "glibc",
     },
     musl: #{
-        url: "https://downloads.claude.ai/claude-code-releases/2.1.323/linux-x64-musl/claude",
-        sha256: "8ba3c07a4531a04843048d1ecd4abad2c41fd9a5a52476789a23280ed227d399",
+        url: "https://downloads.claude.ai/claude-code-releases/2.1.351/linux-x64-musl/claude",
+        sha256: "604c19fa82ee07567e65b79e59395a23555572baaad9938d10554c53b58045f3",
         libc: "musl",
     },
 };

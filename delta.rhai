@@ -1,11 +1,11 @@
 const RECIPE_API = 1;
 // Upstream static x86_64 Linux release: file and readelf -d checked before authoring.
-// Upstream publishes no checksum file; archive SHA-256 computed from the download on 2026-11-11.
+// Upstream publishes no checksum file; archive SHA-256 computed from the download on 2026-12-17.
 // Nothing is compiled.
 const NEEDS = #{
     outputs: #{ "package": "directory" },
     network: ["github.com:443", "release-assets.githubusercontent.com:443"],
-    network_max_bytes: 4063232,
+    network_max_bytes: 10485760,
     timeout_secs: 300,
 };
 
@@ -23,13 +23,13 @@ const ABOUT = #{
     keeps: [],
 };
 
-const PACKAGE = #{ name: "delta", version: "0.20.1", description: "Syntax-highlighted pager for diffs" };
+const PACKAGE = #{ name: "delta", version: "0.24.0", description: "Syntax-highlighted pager for diffs" };
 const UPSTREAM = #{ github: "dandavison/delta" };
 
 const SOURCES = #{
     release: #{
-        url: "https://github.com/dandavison/delta/releases/download/0.20.1/delta-0.20.1-x86_64-unknown-linux-musl.tar.gz",
-        sha256: "69dcb4043f55c29118f408c6efd30115e0a4e0a6709253343b8c8fa814ab4a31",
+        url: "https://github.com/dandavison/delta/releases/download/0.24.0/delta-0.24.0-x86_64-unknown-linux-musl.tar.gz",
+        sha256: "8f5ad5abdb78a5989ec57c3bfe242df13215815944ccdc43e71a0be3655a5b58",
     },
 };
 

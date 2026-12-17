@@ -1,6 +1,6 @@
 const RECIPE_API = 1;
 // Upstream static x86_64 Linux release: file and readelf -d checked before authoring.
-// Upstream publishes no checksum file; archive SHA-256 computed from the download on 2026-11-11.
+// Upstream publishes no checksum file; archive SHA-256 computed from the download on 2026-12-17.
 // Nothing is compiled.
 const NEEDS = #{
     outputs: #{ "package": "directory" },
@@ -23,13 +23,13 @@ const ABOUT = #{
     keeps: [],
 };
 
-const PACKAGE = #{ name: "bat", version: "0.26.1", description: "File viewer with syntax highlighting" };
+const PACKAGE = #{ name: "bat", version: "0.27.0", description: "File viewer with syntax highlighting" };
 const UPSTREAM = #{ github: "sharkdp/bat", prefix: "v" };
 
 const SOURCES = #{
     release: #{
-        url: "https://github.com/sharkdp/bat/releases/download/v0.26.1/bat-v0.26.1-x86_64-unknown-linux-musl.tar.gz",
-        sha256: "0dcd8ac79732c0d5b136f11f4ee00e581440e16a44eab5b3105b611bbf2cf191",
+        url: "https://github.com/sharkdp/bat/releases/download/v0.27.0/bat-v0.27.0-x86_64-unknown-linux-musl.tar.gz",
+        sha256: "350b244087c555d316f82c3c2ee45e3273b4dac2530890be892452eb8aa3d22c",
     },
 };
 

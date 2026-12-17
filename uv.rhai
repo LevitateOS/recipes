@@ -1,7 +1,7 @@
 const RECIPE_API = 1;
 // Upstream static x86_64 Linux release: file and readelf -d checked before authoring.
 // Release SHA-256: upstream uv-x86_64-unknown-linux-musl.tar.gz.sha256 at the pinned release below.
-// Missing licence texts come from the same pinned upstream tag; their SHA-256 values were computed on 2026-11-11.
+// Missing licence texts come from the same pinned upstream tag; their SHA-256 values were computed on 2026-12-17.
 // Nothing is compiled.
 const NEEDS = #{
     outputs: #{ "package": "directory" },
@@ -24,21 +24,21 @@ const ABOUT = #{
     keeps: [],
 };
 
-const PACKAGE = #{ name: "uv", version: "0.13.7", description: "Python project and package manager" };
+const PACKAGE = #{ name: "uv", version: "0.13.17", description: "Python project and package manager" };
 const UPSTREAM = #{ github: "astral-sh/uv" };
 
 const SOURCES = #{
     release: #{
-        url: "https://github.com/astral-sh/uv/releases/download/0.13.7/uv-x86_64-unknown-linux-musl.tar.gz",
-        sha256: "287491da03f2a785c70fa75b13e1f849918c2f2b5415fe84876b8214eeb792f9",
+        url: "https://github.com/astral-sh/uv/releases/download/0.13.17/uv-x86_64-unknown-linux-musl.tar.gz",
+        sha256: "fc144c577172cbfa374cba6d7c5495007e9d176cc8eea57b028797e8cce817d5",
     },
     licence_apache: #{
-        url: "https://raw.githubusercontent.com/astral-sh/uv/0.13.7/LICENSE-APACHE",
+        url: "https://raw.githubusercontent.com/astral-sh/uv/0.13.17/LICENSE-APACHE",
         sha256: "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
     },
     licence_mit: #{
-        url: "https://raw.githubusercontent.com/astral-sh/uv/0.13.7/LICENSE-MIT",
-        sha256: "860e3d7a86b84e6a7012c7a635fc64df475cebc6cce34dfeb73a5982ec58176c",
+        url: "https://raw.githubusercontent.com/astral-sh/uv/0.13.17/LICENSE-MIT",
+        sha256: "1cc45f0d9906624c92d834f7890c75f1f6fc6e5216743a8a26cb089dd0ca72b3",
     },
 };
 

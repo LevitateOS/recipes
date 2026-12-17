@@ -1,13 +1,13 @@
 const RECIPE_API = 1;
-// pi v1.5.2 (earendil-works/pi, Mario Zechner's coding agent), x86_64 Linux release: a dynamic glibc Bun binary (glibc <= 2.17)
-// with the files it reads at run time next to it (package.json, docs, themes, export-html, photon_rs_bg.wasm and
+// pi v1.10.0 (earendil-works/pi, Mario Zechner's coding agent), x86_64 Linux release: a dynamic glibc Bun binary (glibc <= 2.17)
+// with the files it reads at run time next to it (package.json, docs, theme, export-html, photon_rs_bg.wasm and
 // native/linux/prebuilds/linux-x64/linux-platform-x11.node). Upstream publishes a glibc build only.
 // Archive SHA-256: upstream SHA256SUMS at the pinned release, verified against our own download; nothing is compiled.
 // Packages may not hold symlinks, so the tree lives whole under lib/pi/ and bin/pi is a small launcher, the same
 // pattern go.rhai uses, but following its own symlink first (the profile's bin/pi links into the package): it sets
 // PI_PACKAGE_DIR (documented upstream) and execs lib/pi/pi, whose real path keeps the binary beside its assets.
 // The archive carries no licence file, so LICENSE (MIT) comes from the same pinned upstream tag; its SHA-256 was
-// computed from a download on 2026-12-07.
+// computed from a download on 2026-12-17.
 const NEEDS = #{
     outputs: #{ "package": "directory" },
     network: ["github.com:443", "release-assets.githubusercontent.com:443", "raw.githubusercontent.com:443"],
@@ -31,17 +31,17 @@ const ABOUT = #{
     keeps: [],
 };
 
-const PACKAGE = #{ name: "pi", version: "1.5.2-1", description: "pi terminal coding agent" };
+const PACKAGE = #{ name: "pi", version: "1.10.0-1", description: "pi terminal coding agent" };
 const UPSTREAM = #{ github: "earendil-works/pi", prefix: "v" };
 
 const SOURCES = #{
     release: #{
-        url: "https://github.com/earendil-works/pi/releases/download/v1.5.2/pi-linux-x64.tar.gz",
-        sha256: "811c6f2c9e7aaee252b5404252e556fb713aa209c1f7f924226aa77d4ef70cb5",
+        url: "https://github.com/earendil-works/pi/releases/download/v1.10.0/pi-linux-x64.tar.gz",
+        sha256: "9d3ab63c88f9974b74526b206592f50b2ef6e5858a5016d174a0234b28a6bd82",
     },
     licence: #{
-        url: "https://raw.githubusercontent.com/earendil-works/pi/v1.5.2/LICENSE",
-        sha256: "0457f5bcec3b3b211605dfb5d1a49042fd638f3686a410fe099c24a25af13c48",
+        url: "https://raw.githubusercontent.com/earendil-works/pi/v1.10.0/LICENSE",
+        sha256: "4780a6e9d4b2213784027092b8f305d49059728495fab1ddb93f3c6fb8b283c7",
     },
 };
 

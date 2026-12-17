@@ -1,6 +1,6 @@
 const RECIPE_API = 1;
 // Upstream's Linux x86_64 release, published whole as a private tools
-// directory. Archive SHA-256: upstream cmake-4.4.5-SHA-256.txt; it covers
+// directory. Archive SHA-256: upstream cmake-4.5.1-SHA-256.txt; it covers
 // every file in the archive, and Recipe records each placed file's checksum.
 const NEEDS = #{
     outputs: #{ tools: "directory" },
@@ -24,17 +24,17 @@ const ABOUT = #{
     },
 };
 
-const PACKAGE = #{ name: "cmake", version: "4.4.5", description: "CMake build configuration tools" };
+const PACKAGE = #{ name: "cmake", version: "4.5.1", description: "CMake build configuration tools" };
 const UPSTREAM = #{ github: "Kitware/CMake", prefix: "v" };
 
 const SOURCES = #{
     release: #{
-        url: "https://github.com/Kitware/CMake/releases/download/v4.4.5/cmake-4.4.5-linux-x86_64.tar.gz",
-        sha256: "ed85135c5a5135b45e50423cb406dea04ca3338da0b8ef3c9ede963559680be0",
+        url: "https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-x86_64.tar.gz",
+        sha256: "83b71181fb62b4fe8f26067a9321448572e7a43bd04ff6c7f54a24c33698f16d",
     },
 };
 
-// Everything in the release (its top folder cmake-4.4.5-linux-x86_64/ is
+// Everything in the release (its top folder cmake-4.5.1-linux-x86_64/ is
 // left out), at the top of the tools directory.
 const FILES = [["", ""]];
 
