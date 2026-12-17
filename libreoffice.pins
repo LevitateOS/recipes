@@ -1,6 +1,6 @@
 # libreoffice.pins: written by `cargo xtask base groups`; do not edit.
-# No glibc build. musl: Alpine v3.25, locked 2026-12-15.
-version 2026.12.15
+# No glibc build. musl: Alpine v3.25, locked 2026-12-17.
+version 2026.12.17
 
 [musl apk]
 abseil-cpp-throw-delegate 8efd0bbf32299e85ad4cedf489dae9e2933d5195ae2eef6d51e0d24b5456f511 5179 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/abseil-cpp-throw-delegate-20260817.0-r0.apk Apache-2.0

@@ -1,6 +1,6 @@
 # lxqt.pins: written by `cargo xtask base groups`; do not edit.
-# No glibc build. musl: Alpine v3.25, locked 2026-12-15.
-version 2026.12.15
+# No glibc build. musl: Alpine v3.25, locked 2026-12-17.
+version 2026.12.17
 
 [musl apk]
 adwaita-icon-theme a1bcff955ff4536f610ed387b47bf719831da7b29917ad9dfc9fd178ad03ec6a 1880889 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/adwaita-icon-theme-51.0-r0.apk LGPL-3.0-or-later OR CC-BY-SA-3.0

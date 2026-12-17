@@ -1,5 +1,5 @@
 # desktop-libs.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-17. musl: Alpine v3.25, locked 2026-12-15.
+# glibc: Fedora 45, locked 2026-12-17. musl: Alpine v3.25, locked 2026-12-17.
 version 2026.12.17
 
 [glibc rpm]
@@ -578,7 +578,7 @@ libsoup3 6bf06d12112fa46fdb76bda301ce079fa19e269af3dd6b583bfad4a27a23762c 239677
 libsrt 952038ad5c56632ccca1ebe19c54ec328e737b895419b51c883de6f4712b5e7a 435104 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libsrt-1.5.5-r0.apk MPL-2.0
 libsrtp d0354a4e05fb22a7503d5c64fa52c9d67202f3f3a308effd415f9ef3dcfe75a2 32483 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libsrtp-2.8.0-r0.apk BSD-3-Clause
 libssh e2451fa84c42822ccd66956777f1cd2e05d29c9e9714f67bea4ede57d360da8c 206152 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libssh-0.12.2-r0.apk LGPL-2.1-or-later BSD-2-Clause
-libtasn1 91c8e08dc5deb7f8b5134d48be1d2d0c63d75e0e3986307013c3cad28f2eb725 33220 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libtasn1-4.21.0-r0.apk LGPL-2.1-or-later
+libtasn1 79cd7384a0cb528865f03f7a34d411f44fa588e7da5533fe22a3fedbb303726f 33222 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libtasn1-4.21.0-r1.apk LGPL-2.1-or-later
 libtheora c4313dcce32f5ac49ea7550ebeeccf9f7cae545af30461a4d10f8cf7fdfbeb94 371057 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libtheora-1.2.0-r1.apk BSD-3-Clause
 libudfread c568387951927a8bb2d6dda0e324b7c8fc8e55b3777a90396de3a9d91e91f88b 13581 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libudfread-1.2.0-r1.apk LGPL-2.1-or-later
 libunibreak e3e1c913fdef33c23da78474d177f79b0060325d2a0dffa61e99030e536605a8 27983 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libunibreak-6.1-r0.apk Zlib
@@ -643,10 +643,10 @@ nspr bfa3fd28fa10e9063c7c1065384d5d651c6f49ffb5757623989620f75ee4a567 126926 - h
 nss 6647c2c1688313062c60d82cadc26c8185ee5fa15d0a92a9f6685033d6af6fa1 1761736 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/nss-3.134-r0.apk MPL-2.0
 numactl 536b7c707f0651a376ca0e9cca798d75c7f4f62c1b2cdd49023affa72b59281e 20033 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/numactl-2.0.19-r0.apk LGPL-2.1-only
 openal-soft-libs fbc0bfc40a8018cfd41af5ffe71c6bff439553a48f6abb42f479b128c9500cf8 698311 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/openal-soft-libs-1.25.2-r2.apk LGPL-2.0-or-later
-openexr-libiex 2ab54b4f9790f6b916c25d6995d9b52d1fc5e932c9934d0a09ce7456bfb00230 110804 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/openexr-libiex-3.4.15-r0.apk BSD-3-Clause
-openexr-libilmthread 9eb80698e27f4dbc2d60552103d8c33c327e324bb540cd00801cd97644f7e4d4 14549 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/openexr-libilmthread-3.4.15-r0.apk BSD-3-Clause
-openexr-libopenexr 7e07e7ad267908c9025ec1bda7d78a920225876f317aa01cc727fb0d56e73add 453434 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/openexr-libopenexr-3.4.15-r0.apk BSD-3-Clause
-openexr-libopenexrcore 4dd5666e617fcb1b7a397213afac007e44bdfe9185b2e6ca93ab42ed0a0bf00c 320883 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/openexr-libopenexrcore-3.4.15-r0.apk BSD-3-Clause
+openexr-libiex 5d33e156a4f75aaa1396162767226022e1d7cefb99d2be882665098d8496ce57 110801 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/openexr-libiex-3.4.19-r0.apk BSD-3-Clause
+openexr-libilmthread b2c4da85950d88a951b767cc012cc240a1b80db25cdd8b74efd15cdaf70052b2 14538 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/openexr-libilmthread-3.4.19-r0.apk BSD-3-Clause
+openexr-libopenexr 61116d49c7fc68a71223af3c4dd399eeba327fd6fbba60ec389725acffaf7a4d 454310 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/openexr-libopenexr-3.4.19-r0.apk BSD-3-Clause
+openexr-libopenexrcore 230c84187a6c137bd21eb4db4410798af4762533c75df05cfe139688ba174afc 320850 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/openexr-libopenexrcore-3.4.19-r0.apk BSD-3-Clause
 openh264 2bc1233ec83095cb26d31e5bca6d07e7ed765dcd837308ca3853d20199af2e58 627768 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/openh264-2.6.0-r0.apk BSD-2-Clause
 openjpeg 4e2874e7fa578ab9ad58038c1894df2a6e0df540adad81a92f085c526e70074d 135573 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/openjpeg-2.5.4-r2.apk BSD-2-Clause
 openssl 40819d892e70710bf458c42c9d53acefd942c2a1dd72bd413cd9a328c0599c03 340475 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/openssl-3.5.10-r0.apk Apache-2.0
@@ -689,7 +689,7 @@ soxr be1342f21714a4a236a2fdddd68cd56e4408b39a0717fa13a32911cdd5329a1e 74086 - ht
 spandsp 3dc82698585afb961ba9469a3bfcfb59cd284a146eb61dee93bfbc259c3cacfd 287616 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/spandsp-0.0.6-r5.apk LGPL-2.1-only
 speexdsp 8488551d1eb2c6438443591e8f966bcb944bf0fa476cc3e9e481406f63100804 34806 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/speexdsp-1.2.1-r2.apk BSD-3-Clause
 spirv-tools d907a6a2ffdb29b5cc145d6712e5e0a2f0a1b7ec0ec950a269ba245f158e6a58 1962111 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/spirv-tools-1.4.357.0-r0.apk Apache-2.0
-sqlite-libs 5dfd76936e795efd988d6bad4949b8d20c410d6dc9dd256da884111f668f3915 891646 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/sqlite-libs-3.54.1-r0.apk blessing
+sqlite-libs 043c7afb6f3397f4d21f11cb5ddcd00de36a9b2d82477c73dee37b46b9bad236 891637 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/sqlite-libs-3.54.1-r1.apk blessing
 sratom 1f5db77757fd6c9e7729cdc174f4a8e807f2f6df65595ab25fa4ca9c708f8866 12410 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/sratom-0.6.22-r0.apk ISC
 startup-notification dafecb62d76cef59023355de96f4d2ccf7ed2592792d5c7456856c1dc9a42b86 15102 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/startup-notification-0.12-r8.apk LGPL-2.0-or-later
 tdb-libs 223f83a0a6630edaee7ace3c0be08f640dc34f7c9eb9cb23e589d0e6e9981bd1 41562 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/tdb-libs-1.4.15-r1.apk LGPL-3.0-or-later

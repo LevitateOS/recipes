@@ -1,6 +1,6 @@
 # pavucontrol-qt.pins: written by `cargo xtask base groups`; do not edit.
-# No glibc build. musl: Alpine v3.25, locked 2026-12-15.
-version 2026.12.15
+# No glibc build. musl: Alpine v3.25, locked 2026-12-17.
+version 2026.12.17
 
 [musl apk]
 libpulse-mainloop-glib 11c3e34e3188a86a6f2ae56d15a0255290b2a91c1924523acb4c9401661dbb66 7152 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libpulse-mainloop-glib-17.0-r10.apk LGPL-2.1-or-later

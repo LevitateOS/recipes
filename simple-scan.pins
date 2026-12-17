@@ -1,6 +1,6 @@
 # simple-scan.pins: written by `cargo xtask base groups`; do not edit.
-# No glibc build. musl: Alpine v3.25, locked 2026-12-15.
-version 2026.12.15
+# No glibc build. musl: Alpine v3.25, locked 2026-12-17.
+version 2026.12.17
 
 [musl apk]
 hplip-libs 08dd67bd18cc21b070784b802ba85c8b0eb468320c00fe4c7a6dbed9329be207 120672 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/hplip-libs-3.26.6-r0.apk GPL-2.0-only AND BSD-3-Clause AND MIT

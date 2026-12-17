@@ -1,6 +1,6 @@
 # qterminal.pins: written by `cargo xtask base groups`; do not edit.
-# No glibc build. musl: Alpine v3.25, locked 2026-12-15.
-version 2026.12.15
+# No glibc build. musl: Alpine v3.25, locked 2026-12-17.
+version 2026.12.17
 
 [musl apk]
 qterminal b1926b6ecd64376a30e63662fb4a1967f0f9c2828d994a5ee41ca9b581b0991d 215269 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/qterminal-2.4.0-r0.apk LGPL-2.0-or-later
