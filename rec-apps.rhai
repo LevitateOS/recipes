@@ -20,7 +20,7 @@ const RECIPE_API = 1;
 // root against the Qt that desktop-libs ships: one archive per C library
 // (SOURCES, by libc; Recipe fetches only this system's). The pins follow the
 // newest published key (2026-12-17: glibc desktop-apps-f6add49d7cc96b90,
-// 1151018 bytes; musl desktop-apps-ecdbd5eda00fc574, 1194567 bytes; both builds
+// 1151018 bytes; musl desktop-apps-1cb1de6c6d2ca3aa, 1194567 bytes; both builds
 // are stripped and built without the story code); when the apps or the Qt they
 // are built against change, a new key is published and these pins must be moved
 // to it (by hand today: nothing generates them).
@@ -60,7 +60,7 @@ const SOURCES = #{
         libc: "glibc",
     },
     musl: #{
-        url: "https://github.com/LevitateOS/prebuilt/releases/download/desktop-apps-ecdbd5eda00fc574/desktop-apps-acorn.tar.gz",
+        url: "https://github.com/LevitateOS/prebuilt/releases/download/desktop-apps-1cb1de6c6d2ca3aa/desktop-apps-acorn.tar.gz",
         sha256: "d3c0ca0f3f13c6e18761cd57b81bf7cedadc49e66d9c482946ca44cd5eb4511f",
         strip: false,
         libc: "musl",
