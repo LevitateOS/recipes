@@ -24,20 +24,20 @@ const ABOUT = #{
     keeps: [],
 };
 
-const PACKAGE = #{ name: "uv", version: "0.13.17", description: "Python project and package manager" };
+const PACKAGE = #{ name: "uv", version: "0.14.0", description: "Python project and package manager" };
 const UPSTREAM = #{ github: "astral-sh/uv" };
 
 const SOURCES = #{
     release: #{
-        url: "https://github.com/astral-sh/uv/releases/download/0.13.17/uv-x86_64-unknown-linux-musl.tar.gz",
-        sha256: "fc144c577172cbfa374cba6d7c5495007e9d176cc8eea57b028797e8cce817d5",
+        url: "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-x86_64-unknown-linux-musl.tar.gz",
+        sha256: "faea6f7a44be208b108a0356a889cad02491e558920276c8622cf8c9d2caca08",
     },
     licence_apache: #{
-        url: "https://raw.githubusercontent.com/astral-sh/uv/0.13.17/LICENSE-APACHE",
+        url: "https://raw.githubusercontent.com/astral-sh/uv/0.14.0/LICENSE-APACHE",
         sha256: "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
     },
     licence_mit: #{
-        url: "https://raw.githubusercontent.com/astral-sh/uv/0.13.17/LICENSE-MIT",
+        url: "https://raw.githubusercontent.com/astral-sh/uv/0.14.0/LICENSE-MIT",
         sha256: "1cc45f0d9906624c92d834f7890c75f1f6fc6e5216743a8a26cb089dd0ca72b3",
     },
 };

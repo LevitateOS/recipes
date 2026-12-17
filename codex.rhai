@@ -1,5 +1,5 @@
 const RECIPE_API = 1;
-// OpenAI Codex CLI rust-v0.178.0, static-pie musl x86_64 release: runs on both the glibc and musl OS variants.
+// OpenAI Codex CLI rust-v0.179.0, static-pie musl x86_64 release: runs on both the glibc and musl OS variants.
 // Archive SHA-256: the digest GitHub publishes for the release asset (verified against our own download).
 // The tarball holds one file, codex-x86_64-unknown-linux-musl; its digest below was computed from the verified archive.
 // file(1) checked: ELF 64-bit PIE, static-pie linked. Nothing is compiled.
@@ -26,20 +26,20 @@ const ABOUT = #{
     keeps: [],
 };
 
-const PACKAGE = #{ name: "codex", version: "0.178.0-1", description: "OpenAI Codex terminal coding agent" };
+const PACKAGE = #{ name: "codex", version: "0.179.0-1", description: "OpenAI Codex terminal coding agent" };
 const UPSTREAM = #{ github: "openai/codex", prefix: "rust-v" };
 
 const SOURCES = #{
     release: #{
-        url: "https://github.com/openai/codex/releases/download/rust-v0.178.0/codex-x86_64-unknown-linux-musl.tar.gz",
-        sha256: "0509630fd2a65c6dd96b3bb6fdd7e3922c78899b324be86748f6fc3535b8705f",
+        url: "https://github.com/openai/codex/releases/download/rust-v0.179.0/codex-x86_64-unknown-linux-musl.tar.gz",
+        sha256: "8b465d21c85547983e2b4c789f5c05075b746fcff7cd67455b65481c78c93e74",
     },
     licence: #{
-        url: "https://raw.githubusercontent.com/openai/codex/rust-v0.178.0/LICENSE",
+        url: "https://raw.githubusercontent.com/openai/codex/rust-v0.179.0/LICENSE",
         sha256: "d17f227e4df5da1600391338865ce0f3055211760a36688f816941d58232d8dc",
     },
     notice: #{
-        url: "https://raw.githubusercontent.com/openai/codex/rust-v0.178.0/NOTICE",
+        url: "https://raw.githubusercontent.com/openai/codex/rust-v0.179.0/NOTICE",
         sha256: "9d71575ecfd9a843fc1677b0efb08053c6ba9fd686a0de1a6f5382fd3c220915",
     },
 };
