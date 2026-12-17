@@ -1,5 +1,5 @@
 {
-  "commit": "13a637776c9ea776dedf232c9eaa4a95f1780733",
+  "commit": "7005acc730ebb4df444898b28f7c281ffc9caffb",
   "recipes": [
     {
       "about": {
@@ -643,7 +643,7 @@
         {
           "bytes": 4189,
           "path": "claude-code.rhai",
-          "sha256": "4f4553251b7686f91ea6ef629a4221b6a7ae27d7b4d7186a111b39966f449b8d"
+          "sha256": "4e9a755f06bc9607d621161ba487893277b2ea429d3558136bcf6004894dc2af"
         }
       ],
       "functions": [
@@ -673,7 +673,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2.1.351"
+      "version": "2.1.352"
     },
     {
       "about": {
