@@ -1,6 +1,6 @@
 # onlyoffice.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-15. No musl build.
-version 2026.12.15
+# glibc: Fedora 45, locked 2026-12-17. No musl build.
+version 2026.12.17
 
 [glibc rpm]
 boost-atomic e1fdab12c9fb31b1071d7e2b71d33aea04ad4be0fbddadafe2cf4652af6b6119 19525 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/b/boost-atomic-1.90.0-13.fc45.x86_64.rpm BSL-1.0 AND MIT AND Python-2.0.1

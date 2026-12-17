@@ -1,6 +1,6 @@
 # haruna.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-15. No musl build.
-version 2026.12.15
+# glibc: Fedora 45, locked 2026-12-17. No musl build.
+version 2026.12.17
 
 [glibc rpm]
 compat-lua-libs 7bc3ca2d79044fe690866c05b0d16b2436b3f2c215bf63d8a590288345e65932 171355 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/c/compat-lua-libs-5.1.5-32.fc45.x86_64.rpm MIT
@@ -13,7 +13,7 @@ libXpresent fbfcde5e3d6f35a943712dca4a101df5005d89369979ac15e93d7dd09fcdaa38 174
 libavc1394 6e1857d719652cd31b2c7c9fcb549816fec69a89b71d88748c923e42c7a655af 56776 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/libavc1394-0.5.4-28.fc45.x86_64.rpm GPL-2.0-or-later AND LGPL-2.0-or-later
 libavdevice-free 680612b3c25ea24661feaf2fe7404a981106165d77f6992ed4932933cd79e53b 107664 - https://kojipkgs.fedoraproject.org/packages/ffmpeg/9.0.3/1.fc45/data/signed/f577861e/x86_64/libavdevice-free-9.0.3-1.fc45.x86_64.rpm GPL-3.0-or-later
 libcaca 639099b629c520bb44156a3320e69baa84089c35a8539fda901a1b2c55ee6fab 232373 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/libcaca-0.99-0.86.beta20.fc45.x86_64.rpm WTFPL
-libcdio 3b5d380b81f2f330406a4e338cbe759687cb7de8f2f4c9d587e1edbd7db4dde1 262865 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/libcdio-2.3.0-2.fc45.x86_64.rpm GPL-3.0-or-later AND BSD-2-Clause AND LGPL-2.1-or-later
+libcdio e53683987e8fd018d32d58e1cf470c9bca493de61d31386105d11ce586440da2 262831 - https://kojipkgs.fedoraproject.org/packages/libcdio/2.3.0/3.fc45/data/signed/f577861e/x86_64/libcdio-2.3.0-3.fc45.x86_64.rpm GPL-3.0-or-later AND BSD-2-Clause AND LGPL-2.1-or-later
 libcdio-paranoia 80f1fc35ff89a6f0882464ceb6360733c5d1ef7928a0fb10e2b62e16f03a3b7a 90603 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/libcdio-paranoia-10.2+2.0.2-8.fc45.x86_64.rpm GPL-3.0-or-later
 libconfig f0d9f233ac3073bc892dd1d9f0861583235093e61e621e0adfbaa200c3ac41a7 78351 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/libconfig-1.8.2-3.fc45.x86_64.rpm LGPL-2.1-or-later AND GPL-3.0-or-later WITH Bison-exception-2.2
 libdb a5abcf5d84bd7949ccd2bdada8d8ed4ecfb1d6dceb4acb6dd78285b445c9af78 819144 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/libdb-5.3.28-68.fc45.x86_64.rpm BSD-3-Clause AND LGPL-2.1-only AND Sleepycat

@@ -1,6 +1,6 @@
 # spotify.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-15. No musl build.
-version 2026.12.15
+# glibc: Fedora 45, locked 2026-12-17. No musl build.
+version 2026.12.17
 
 [glibc rpm]
 libayatana-appindicator-gtk3 b1d10c538ecdeca3af56b2a4507d9809b0dab955c815adf4976036783176feb7 56344 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/libayatana-appindicator-gtk3-0.6.0-1.fc45.x86_64.rpm GPL-3.0-only AND LGPL-3.0-only AND (LGPL-3.0-only OR LGPL-2.1-only)

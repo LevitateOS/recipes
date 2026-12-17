@@ -1,6 +1,6 @@
 # audio.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-15. musl: Alpine v3.25, locked 2026-12-15.
-version 2026.12.15
+# glibc: Fedora 45, locked 2026-12-17. musl: Alpine v3.25, locked 2026-12-15.
+version 2026.12.17
 
 [glibc rpm]
 pipewire c4fc2802ec64c033ee49d82276ef64d116c59b0f1bcf664aa89e7336289849a4 145793 - https://kojipkgs.fedoraproject.org/packages/pipewire/1.6.12/1.fc45/data/signed/f577861e/x86_64/pipewire-1.6.12-1.fc45.x86_64.rpm MIT

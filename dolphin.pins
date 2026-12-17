@@ -1,6 +1,6 @@
 # dolphin.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-15. No musl build.
-version 2026.12.15
+# glibc: Fedora 45, locked 2026-12-17. No musl build.
+version 2026.12.17
 
 [glibc rpm]
 baloo-widgets 9fed9f568981a72b3008c32369a938c79a6fad8d2d6ca9146b86b38139ec948b 212914 - https://kojipkgs.fedoraproject.org/packages/baloo-widgets/26.12.0/1.fc45/data/signed/f577861e/x86_64/baloo-widgets-26.12.0-1.fc45.x86_64.rpm LGPL-2.0-only OR LGPL-3.0-only
