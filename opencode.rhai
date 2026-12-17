@@ -1,10 +1,10 @@
 const RECIPE_API = 1;
-// opencode v2.6.1 (anomalyco/opencode), Bun-compiled x86_64 Linux CLI, glibc variant (dynamic, glibc <= 2.17).
+// opencode v2.6.3 (anomalyco/opencode), Bun-compiled x86_64 Linux CLI, glibc variant (dynamic, glibc <= 2.17).
 // Archive SHA-256: the digest GitHub publishes for the release asset (verified against our own download).
-// Each tarball holds one file, opencode; inner opencode sha256: glibc 25c545e46011ddbed9db0bd66c6fd5da406548572e51c74e4b918ed1f02761e6,
-// musl d6b7a63315ff18f7cb530244d6862066dae060f5cb9d5058536ca1c29cb46985.
+// Each tarball holds one file, opencode; inner opencode sha256: glibc ad17f7241abb4b8d564e5fd8e494568262d9dc4690054047b572019dae4f302d,
+// musl da8df0f15b341f13762a692d19c031893391ee7e635f33b9e84d1d6d5d0d4508.
 // libc: one source per C library (SOURCES, by libc); Recipe fetches only this system's. The musl build is
-// opencode-linux-x64-musl.tar.gz, sha256 8315ef2c4f5d62812ad2238b6b82162fb0055fe02e052b46bbc616fa1973c431.
+// opencode-linux-x64-musl.tar.gz, sha256 eb871953468255dec1ea0af15ea03a1f99d23aa0692504a3b1a4d44de66663bb.
 // Nothing is compiled. The archive carries no licence file, so LICENSE (MIT) comes from the same pinned upstream tag;
 // its SHA-256 was computed from a download on 2026-12-17.
 const NEEDS = #{
@@ -29,22 +29,22 @@ const ABOUT = #{
     keeps: [],
 };
 
-const PACKAGE = #{ name: "opencode", version: "2.6.1-1", description: "opencode terminal coding agent" };
+const PACKAGE = #{ name: "opencode", version: "2.6.3-1", description: "opencode terminal coding agent" };
 const UPSTREAM = #{ github: "anomalyco/opencode", prefix: "v" };
 
 const SOURCES = #{
     glibc: #{
-        url: "https://github.com/anomalyco/opencode/releases/download/v2.6.1/opencode-linux-x64.tar.gz",
-        sha256: "90802c57ae6c1aab322744314812c9ca4c9aee5ea994d3f79d55d48036e5ea02",
+        url: "https://github.com/anomalyco/opencode/releases/download/v2.6.3/opencode-linux-x64.tar.gz",
+        sha256: "26959fd66d96c5d9241d308725a98abfdece1937174198f5a400418b2f4a7d30",
         libc: "glibc",
     },
     musl: #{
-        url: "https://github.com/anomalyco/opencode/releases/download/v2.6.1/opencode-linux-x64-musl.tar.gz",
-        sha256: "8315ef2c4f5d62812ad2238b6b82162fb0055fe02e052b46bbc616fa1973c431",
+        url: "https://github.com/anomalyco/opencode/releases/download/v2.6.3/opencode-linux-x64-musl.tar.gz",
+        sha256: "eb871953468255dec1ea0af15ea03a1f99d23aa0692504a3b1a4d44de66663bb",
         libc: "musl",
     },
     licence: #{
-        url: "https://raw.githubusercontent.com/anomalyco/opencode/v2.6.1/LICENSE",
+        url: "https://raw.githubusercontent.com/anomalyco/opencode/v2.6.3/LICENSE",
         sha256: "625f0f619133f89bbbb2abe37369613dfa1885eba1e50d02170deb62bb42cb6b",
     },
 };

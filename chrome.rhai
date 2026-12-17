@@ -5,9 +5,9 @@ const RECIPE_API = 1;
 // (ABOUT.libc and ABOUT.systems say so); see docs/product-handoff.md section 2.5.
 //
 // What it installs, and where each part comes from (2026-12-17):
-// - Google Chrome stable 159.0.8154.107-1 for x86_64, the versioned RPM
-//   https://dl.google.com/linux/chrome/rpm/stable/x86_64/google-chrome-stable-159.0.8154.107-1.x86_64.rpm
-//   154294073 bytes. SHA-256 of our own download of 2026-12-17, compared with
+// - Google Chrome stable 159.0.8154.112-1 for x86_64, the versioned RPM
+//   https://dl.google.com/linux/chrome/rpm/stable/x86_64/google-chrome-stable-159.0.8154.112-1.x86_64.rpm
+//   154918749 bytes. SHA-256 of our own download of 2026-12-17, compared with
 //   the SHA-256 Google publishes in its signed yum primary metadata
 //   (https://dl.google.com/linux/chrome/rpm/stable/x86_64/repodata/primary.xml.gz,
 //   repomd.xml.asc signed by Google's Linux Packages key): the metadata lists
@@ -73,15 +73,15 @@ const ABOUT = #{
     keeps: [],
 };
 
-const PACKAGE = #{ name: "chrome", version: "159.0.8154.107-1", description: "Google Chrome web browser" };
+const PACKAGE = #{ name: "chrome", version: "159.0.8154.112-1", description: "Google Chrome web browser" };
 
 let deps = ["desktop-libs", "fonts"];
 
 // Google's RPM (glibc only, like the group).
 const SOURCES = #{
     chrome: #{
-        url: "https://dl.google.com/linux/chrome/rpm/stable/x86_64/google-chrome-stable-159.0.8154.107-1.x86_64.rpm",
-        sha256: "31117563c1b24aef18bd27bc1b274d416927c58dc6e8527a902ff5861c95753b",
+        url: "https://dl.google.com/linux/chrome/rpm/stable/x86_64/google-chrome-stable-159.0.8154.112-1.x86_64.rpm",
+        sha256: "0bcf3999f80ae2a4760ee0e8f520522256e1a9be1f64954609771d77b7e53acb",
         format: "rpm",
         strip: false,
         libc: "glibc",
