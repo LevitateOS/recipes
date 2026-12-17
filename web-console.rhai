@@ -26,7 +26,7 @@ const NEEDS = #{
     outputs: #{ system: "directory" },
     network: ["github.com:443", "release-assets.githubusercontent.com:443", "objects.githubusercontent.com:443"],
     // One stripped static program with a TLS stack, the notice and five small
-    // files: the archive is 2670458 bytes; 4 MiB leaves room for redirects.
+    // files: the archive is 2673455 bytes; 4 MiB leaves room for redirects.
     network_max_bytes: 4194304,
     timeout_secs: 1800,
 };
@@ -56,8 +56,8 @@ let deps = [];
 // The archive is the tools family's: files directly at its root, nothing to strip.
 const SOURCES = #{
     glibc: #{
-        url: "https://github.com/LevitateOS/prebuilt/releases/download/tools-b2961c4d73fb879c/tools-recweb.tar.gz",
-        sha256: "a274f562964d30b275ca90ce1a9176fc598977a5d179f6cce96e17c19d6dc85d",
+        url: "https://github.com/LevitateOS/prebuilt/releases/download/tools-203aadad784865b0/tools-recweb.tar.gz",
+        sha256: "87f96242c62e19874e89db8df46b569f87d346639a5d100f2aa70db49f5bcada",
         strip: false,
         libc: "glibc",
     },
