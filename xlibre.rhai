@@ -21,7 +21,7 @@ const RECIPE_API = 1;
 // display-server prebuilt is published (the XLibre pins or the Alpine build
 // root changed), move it to the newest `display-server-<key16>` release by
 // hand: its asset's URL and the SHA-256 GitHub shows for it, and
-// NEEDS.network_max_bytes to cover its size (1469755 bytes today; Recipe adds
+// NEEDS.network_max_bytes to cover its size (1411486 bytes today; Recipe adds
 // the pins' bytes).
 const NEEDS = #{
     outputs: #{ system: "directory" },
@@ -65,8 +65,8 @@ let deps = ["desktop-libs"];
 // top folder is kept (strip: false).
 const SOURCES = #{
     prebuilt: #{
-        url: "https://github.com/LevitateOS/prebuilt/releases/download/display-server-00a774a387ebf90e/display-server-acorn.tar.gz",
-        sha256: "4c10a8e2ae1975f9d22195fe1983a63344ccb2b03bb421c8714c470215b4f03a",
+        url: "https://github.com/LevitateOS/prebuilt/releases/download/display-server-c4a6e3742ebd1a2e/display-server-acorn.tar.gz",
+        sha256: "adb988fc4f10bccacbcfc3a94f96582bc5275885a397691bce53c41a8b0ec24d",
         strip: false,
         libc: "musl",
     },
