@@ -19,8 +19,8 @@ const RECIPE_API = 1;
 // desktop-apps` makes from tools/gui/), compiled in each OS's own apps-build
 // root against the Qt that desktop-libs ships: one archive per C library
 // (SOURCES, by libc; Recipe fetches only this system's). The pins follow the
-// newest published key (2026-12-18: glibc desktop-apps-6cf5bbcbc32875c4,
-// 1155006 bytes; musl desktop-apps-0842eb0e86288390, 1199477 bytes; both builds
+// newest published key (2026-12-18: glibc desktop-apps-e3b787ebebcc695e,
+// 1154692 bytes; musl desktop-apps-a03394ef3b892dfc, 1199536 bytes; both builds
 // are stripped and built without the story code); when the apps or the Qt they
 // are built against change, a new key is published and these pins must be moved
 // to it (by hand today: nothing generates them).
@@ -54,14 +54,14 @@ let deps = ["desktop-libs", "backup"];
 // Their paths start at usr/, so the top folder is kept (strip: false).
 const SOURCES = #{
     glibc: #{
-        url: "https://github.com/LevitateOS/prebuilt/releases/download/desktop-apps-6cf5bbcbc32875c4/desktop-apps-levitate.tar.gz",
-        sha256: "bee0badde1f8b9d84f4bf4d3629f75f8199a8c243147c9cdf238db0c6f9870c9",
+        url: "https://github.com/LevitateOS/prebuilt/releases/download/desktop-apps-e3b787ebebcc695e/desktop-apps-levitate.tar.gz",
+        sha256: "0e4b901ce13083f8beee13555c277129601f684f78ea26462ede615502dd16a5",
         strip: false,
         libc: "glibc",
     },
     musl: #{
-        url: "https://github.com/LevitateOS/prebuilt/releases/download/desktop-apps-0842eb0e86288390/desktop-apps-acorn.tar.gz",
-        sha256: "1819b2746237adfc5a0e55588f5a94927e77b50991e8d90ccdc401394282f9b6",
+        url: "https://github.com/LevitateOS/prebuilt/releases/download/desktop-apps-a03394ef3b892dfc/desktop-apps-acorn.tar.gz",
+        sha256: "e5af914d3fba7d1b5132e3e3343a7d1256b0a255508489aa2d3a6eb3fe1c22a0",
         strip: false,
         libc: "musl",
     },
