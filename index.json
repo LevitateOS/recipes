@@ -1,5 +1,5 @@
 {
-  "commit": "7449e0312751f2366adc55119901a7bcd148aa8a",
+  "commit": "1949a3cf4006223c8e10be77d0406218d989a0f3",
   "recipes": [
     {
       "about": {
@@ -877,7 +877,7 @@
         {
           "bytes": 1580,
           "path": "delta.rhai",
-          "sha256": "67ba269eb43a55c5b86d58b591ce3341b4f37ddf6bd66d245de5932bf39d5180"
+          "sha256": "ec0309b899932c3b9dd1f8eb503435fcbd87bdb5efab9cf4d365578fb2d07dcb"
         }
       ],
       "functions": [],
@@ -907,7 +907,7 @@
       "upstream": {
         "github": "dandavison/delta"
       },
-      "version": "0.24.0"
+      "version": "0.25.0"
     },
     {
       "about": {
