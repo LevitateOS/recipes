@@ -1,5 +1,5 @@
 const RECIPE_API = 1;
-// Meta Muse code CLI 1.5.0-R11039.1, x86_64 Linux single binary (not an archive).
+// Meta Muse code CLI 1.5.1-R11278.1, x86_64 Linux single binary (not an archive).
 // SHA-256 and size: Meta's release manifest for this version, the one the official launcher checks; verified against our
 // own anonymous download (no login needed). The installed file is that same file, so one digest serves as both.
 // file(1): ELF 64-bit x86-64, statically linked, stripped, so it runs on both OS variants.
@@ -9,7 +9,7 @@ const RECIPE_API = 1;
 const NEEDS = #{
     outputs: #{ "package": "directory" },
     network: ["lookaside.facebook.com:443"],
-    network_max_bytes: 503316480,
+    network_max_bytes: 536870912,
     timeout_secs: 3600,
 };
 
@@ -27,15 +27,15 @@ const ABOUT = #{
     keeps: [],
 };
 
-const PACKAGE = #{ name: "muse", version: "1.5.0-R11039.1", description: "Meta Muse terminal coding agent" };
+const PACKAGE = #{ name: "muse", version: "1.5.1-R11278.1", description: "Meta Muse terminal coding agent" };
 // No UPSTREAM: Meta's channel API names only the current version, and no latest() is written for it.
 
 const SOURCES = #{
     release: #{
-        url: "https://lookaside.facebook.com/lookaside/muse/download/?channel=muse&version=1.5.0-R11039.1&file=muse-x86-linux",
-        sha256: "7dba01d1065a465f30db9a2042cc257cfd754975f34313e26f4ae8ab5240428d",
+        url: "https://lookaside.facebook.com/lookaside/muse/download/?channel=muse&version=1.5.1-R11278.1&file=muse-x86-linux",
+        sha256: "2b1058e2aff3ed9e5d80c07a9e293ba90f27409efae0b1d9dff728c32197fbec",
         // The URL ends in a query, so the saved file's name is given.
-        file: "muse-1.5.0-R11039.1-x86-linux",
+        file: "muse-1.5.1-R11278.1-x86-linux",
     },
 };
 
