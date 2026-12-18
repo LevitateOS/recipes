@@ -69,6 +69,7 @@ if ! take; then
     rm -f "$LOCK" 2>/dev/null
     take || exit 0
 fi
+FIFO="$RUNTIME/rec-audio-session.$$.fifo"
 P1=""
 P2=""
 P3=""
@@ -76,16 +77,18 @@ stop() {
     [ -n "$P1" ] && kill "$P1" 2>/dev/null
     [ -n "$P2" ] && kill "$P2" 2>/dev/null
     [ -n "$P3" ] && kill "$P3" 2>/dev/null
-    rm -f "$LOCK" 2>/dev/null
+    rm -f "$FIFO" "$LOCK" 2>/dev/null
 }
 trap 'stop; exit 0' TERM INT HUP
-/usr/bin/pipewire & P1="$!"
+rm -f "$FIFO"
+mkfifo "$FIFO" || { stop; exit 1; }
+( /usr/bin/pipewire; printf '\n' > "$FIFO" ) & P1="$!"
 i=0
 while [ ! -S "$RUNTIME/pipewire-0" ] && [ "$i" -lt 100 ]; do sleep 0.1; i=$((i + 1)); done
 if ! kill -0 "$P1" 2>/dev/null; then stop; exit 1; fi
-/usr/bin/wireplumber & P2="$!"
-/usr/bin/pipewire-pulse & P3="$!"
-while kill -0 "$P1" 2>/dev/null && kill -0 "$P2" 2>/dev/null && kill -0 "$P3" 2>/dev/null; do sleep 1; done
+( /usr/bin/wireplumber; printf '\n' > "$FIFO" ) & P2="$!"
+( /usr/bin/pipewire-pulse; printf '\n' > "$FIFO" ) & P3="$!"
+read -r _ < "$FIFO"
 stop
 exit 1
 `;
