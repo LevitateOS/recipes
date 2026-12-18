@@ -1,5 +1,5 @@
 {
-  "commit": "1949a3cf4006223c8e10be77d0406218d989a0f3",
+  "commit": "8a05a7b906f5ec24d92afbdba316107bc847437a",
   "recipes": [
     {
       "about": {
@@ -643,7 +643,7 @@
         {
           "bytes": 4189,
           "path": "claude-code.rhai",
-          "sha256": "4e9a755f06bc9607d621161ba487893277b2ea429d3558136bcf6004894dc2af"
+          "sha256": "65edc72d77873198ebbc261c43e075fc540eea48bf249f588658edf70ad4e82f"
         }
       ],
       "functions": [
@@ -673,7 +673,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2.1.352"
+      "version": "2.1.353"
     },
     {
       "about": {
@@ -694,7 +694,7 @@
         {
           "bytes": 1897,
           "path": "cmake.rhai",
-          "sha256": "502ee1985eff601ecb31e4cd203adeaa0af6f1555a8791bd909981fd714cf596"
+          "sha256": "a3db56d4b298ea9ce4c69063fd81f7456ddf2caae67a570bab2aa6c033578b4f"
         }
       ],
       "functions": [
@@ -727,7 +727,7 @@
         "github": "Kitware/CMake",
         "prefix": "v"
       },
-      "version": "4.5.1"
+      "version": "4.5.2"
     },
     {
       "about": {
@@ -3571,7 +3571,7 @@
         {
           "bytes": 2312,
           "path": "muse.rhai",
-          "sha256": "c7b5883f84f8a32b3d4351d9cdaee2fd5a9a13c3929fe954f7ee67894d515400"
+          "sha256": "f0b733f98a4e309a65bd9f8f19c4bab18b202664bdf6e88a071dfb5b99764981"
         }
       ],
       "functions": [],
@@ -3583,7 +3583,7 @@
         "network": [
           "lookaside.facebook.com:443"
         ],
-        "network_max_bytes": 503316480,
+        "network_max_bytes": 536870912,
         "outputs": {
           "package": "directory"
         },
@@ -3598,7 +3598,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "1.5.0-R11039.1"
+      "version": "1.5.1-R11278.1"
     },
     {
       "about": {
