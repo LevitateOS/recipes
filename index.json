@@ -1,5 +1,5 @@
 {
-  "commit": "c02bbe8b9305c13f2414e1371c447cf6979e9252",
+  "commit": "0177fd7792c683be6a21abc6a35305b9cdefaad4",
   "recipes": [
     {
       "about": {
@@ -23,7 +23,7 @@
         "license": "proprietary (Google terms; bundles Electron MIT, Chromium and Apache-2.0 parts)",
         "steps": {
           "build": "Puts the application under lib/antigravity without its setuid helper, adds the desktop runtime's data, rewrites the program and its libraries to the carried C library and libraries, and adds a starter, a menu entry and an icon; nothing is compiled.",
-          "download": "Downloads the pinned Antigravity tarball from Google's storage and checks its SHA-256. Google publishes no checksum; the digest is from our own download on 2026-12-17.",
+          "download": "Downloads the pinned Antigravity tarball from Google's storage and checks its SHA-256. Google publishes no checksum; the digest is from our own download on 2026-12-18.",
           "install": "Activates the package in the profile."
         }
       },
@@ -34,9 +34,9 @@
       "description": "Antigravity agent-first desktop application",
       "files": [
         {
-          "bytes": 10067,
+          "bytes": 10071,
           "path": "antigravity.rhai",
-          "sha256": "fe53b6b858930a53c162bb0895ffb0701e8ccf0cf385ed0c553690695bff34c9"
+          "sha256": "67ad100d2be7e864d3fe56875ee05ab86561ade11ebda8e162a512ea797d4a0f"
         }
       ],
       "functions": [
@@ -67,7 +67,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2.41.2"
+      "version": "2.42.0"
     },
     {
       "about": {
