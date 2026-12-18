@@ -49,11 +49,14 @@ let deps = ["desktop-libs", "audio", "network"];
 
 fn configure(tree) {
     // org.bluez.service names SystemdService=dbus-org.bluez.service, which
-    // exists only as the Alias in bluetooth.service's [Install]; enabling the
-    // unit links it, so D-Bus can start bluetoothd. The unit's own
-    // ConditionPathIsDirectory=/sys/class/bluetooth keeps it from running
-    // without hardware.
-    enable_service(tree, "bluetooth.service", "bluetooth");
+    // exists only as the Alias in bluetooth.service's [Install]. Install only
+    // the D-Bus alias on systemd so bluetoothd activates on demand rather than
+    // eagerly on every boot; keep the OpenRC service on AcornOS.
+    if PACKAGE_FORMAT == "rpm" {
+        enable_dbus_alias(tree, "bluetooth.service");
+    } else {
+        enable_service(tree, "", "bluetooth");
+    }
     // A headset's or car's buttons and display work with the media player of
     // the session through this user service, which Fedora's presets enable.
     if PACKAGE_FORMAT == "rpm" {

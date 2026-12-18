@@ -66,13 +66,18 @@ let deps = ["desktop-libs"];
 // directory the owner and mode desktop-libs states.
 fn configure(tree) {
     if PACKAGE_FORMAT == "rpm" {
-        // cups.service is enabled so jobs left in the queue are printed after
-        // a restart; a socket alone starts it only when something connects.
-        enable_service(tree, "cups.service", "");
-        // dbus-org.freedesktop.Avahi.service is the Alias in avahi-daemon.service's
-        // [Install]; enabling the unit links it, so D-Bus can start Avahi for
-        // printer discovery.
-        enable_service(tree, "avahi-daemon.service", "");
+        // Activate CUPS on demand via cups.socket (client connections) and
+        // cups.path (queued jobs surviving a restart) instead of starting
+        // cupsd eagerly on every boot.
+        tree_text(tree, "usr/lib/systemd/system/cups.socket");
+        put_link(tree, "etc/systemd/system/sockets.target.wants/cups.socket", "/usr/lib/systemd/system/cups.socket");
+        tree_text(tree, "usr/lib/systemd/system/cups.path");
+        put_link(tree, "etc/systemd/system/multi-user.target.wants/cups.path", "/usr/lib/systemd/system/cups.path");
+        // Activate Avahi on demand via avahi-daemon.socket and its D-Bus
+        // alias (dbus-org.freedesktop.Avahi.service) instead of eagerly at boot.
+        tree_text(tree, "usr/lib/systemd/system/avahi-daemon.socket");
+        put_link(tree, "etc/systemd/system/sockets.target.wants/avahi-daemon.socket", "/usr/lib/systemd/system/avahi-daemon.socket");
+        enable_dbus_alias(tree, "avahi-daemon.service");
         for pair in [["usr/bin/lpr", "lpr.cups"], ["usr/bin/lp", "lp.cups"], ["usr/bin/lpq", "lpq.cups"], ["usr/bin/lprm", "lprm.cups"],
                      ["usr/bin/lpstat", "lpstat.cups"], ["usr/bin/cancel", "cancel.cups"], ["usr/bin/lpc", "lpc.cups"],
                      ["usr/share/man/man1/cancel.1.gz", "cancel-cups.1.gz"], ["usr/share/man/man1/lp.1.gz", "lp-cups.1.gz"],
