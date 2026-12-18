@@ -77,18 +77,20 @@ stop() {
     [ -n "$P1" ] && kill "$P1" 2>/dev/null
     [ -n "$P2" ] && kill "$P2" 2>/dev/null
     [ -n "$P3" ] && kill "$P3" 2>/dev/null
+    exec 3>&- 2>/dev/null || true
     rm -f "$FIFO" "$LOCK" 2>/dev/null
 }
 trap 'stop; exit 0' TERM INT HUP
 rm -f "$FIFO"
 mkfifo "$FIFO" || { stop; exit 1; }
-( /usr/bin/pipewire; printf '\n' > "$FIFO" ) & P1="$!"
+exec 3<>"$FIFO"
+( trap 'kill "$C" 2>/dev/null' TERM INT; /usr/bin/pipewire & C="$!"; wait "$C"; printf '\n' >&3 ) & P1="$!"
 i=0
 while [ ! -S "$RUNTIME/pipewire-0" ] && [ "$i" -lt 100 ]; do sleep 0.1; i=$((i + 1)); done
 if ! kill -0 "$P1" 2>/dev/null; then stop; exit 1; fi
-( /usr/bin/wireplumber; printf '\n' > "$FIFO" ) & P2="$!"
-( /usr/bin/pipewire-pulse; printf '\n' > "$FIFO" ) & P3="$!"
-read -r _ < "$FIFO"
+( trap 'kill "$C" 2>/dev/null' TERM INT; /usr/bin/wireplumber & C="$!"; wait "$C"; printf '\n' >&3 ) & P2="$!"
+( trap 'kill "$C" 2>/dev/null' TERM INT; /usr/bin/pipewire-pulse & C="$!"; wait "$C"; printf '\n' >&3 ) & P3="$!"
+read -r _ <&3
 stop
 exit 1
 `;
