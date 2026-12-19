@@ -1,6 +1,6 @@
 # dev-c.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-17. musl: Alpine v3.25, locked 2026-12-17.
-version 2026.12.17
+# glibc: Fedora 45, locked 2026-12-17. musl: Alpine v3.25, locked 2026-12-19.
+version 2026.12.19
 
 [glibc rpm]
 binutils 9a3060e6686dd00a239a86e95140816968fa68a782cb385613dea620676c1dfb 6545927 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/b/binutils-2.47-1.fc45.x86_64.rpm GPL-3.0-or-later AND (GPL-3.0-or-later WITH Bison-exception-2.2) AND (LGPL-2.0-or-later WITH GCC-exception-2.0) AND BSD-3-Clause AND GFDL-1.3-or-later AND GPL-2.0-or-later AND LGPL-2.1-or-later AND LGPL-2.0-or-later

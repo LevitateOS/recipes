@@ -1,6 +1,6 @@
 # qalculate-qt.pins: written by `cargo xtask base groups`; do not edit.
-# No glibc build. musl: Alpine v3.25, locked 2026-12-17.
-version 2026.12.17
+# No glibc build. musl: Alpine v3.25, locked 2026-12-19.
+version 2026.12.19
 
 [musl apk]
 gnuplot 6415b632a69bb9f99d7ef085b223a1fbada511575044bb3d1287e4c796ffb1f4 1075037 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/gnuplot-6.0.6-r0.apk MIT

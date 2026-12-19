@@ -1,6 +1,6 @@
 # mpv.pins: written by `cargo xtask base groups`; do not edit.
-# No glibc build. musl: Alpine v3.25, locked 2026-12-17.
-version 2026.12.17
+# No glibc build. musl: Alpine v3.25, locked 2026-12-19.
+version 2026.12.19
 
 [musl apk]
 ffmpeg-libavdevice bd154ccf423c4b8ee4234ed3303b41ce9fcb9313be611721bf2ad1067839c27e 49115 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/ffmpeg-libavdevice-9.1-r0.apk GPL-2.0-or-later AND LGPL-2.1-or-later

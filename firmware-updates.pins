@@ -1,6 +1,6 @@
 # firmware-updates.pins: written by `cargo xtask base groups`; do not edit.
-# No glibc build. musl: Alpine v3.25, locked 2026-12-17.
-version 2026.12.17
+# No glibc build. musl: Alpine v3.25, locked 2026-12-19.
+version 2026.12.19
 
 [musl apk]
 fwupd f0798689264eb3d1817a0406a8521f09ae12737217f9bc80c53536369926c1c3 8141203 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/fwupd-2.1.10-r0.apk LGPL-2.1-or-later

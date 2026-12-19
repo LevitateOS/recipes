@@ -1,5 +1,5 @@
 # desktop-libs.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-17. musl: Alpine v3.25, locked 2026-12-17.
+# glibc: Fedora 45, locked 2026-12-17. musl: Alpine v3.25, locked 2026-12-19.
 version 2026.12.19
 
 [glibc rpm]
@@ -626,11 +626,11 @@ lxqt-menu-data 77af99bafccd41286c824a08bedc4c0686fef9a5bde3b23b8c20c32808d48ebf 
 lz4-libs fa9a17f0881ea53b8023db58ecfead825a425422649e159dde078c4a0c34b37d 79083 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/lz4-libs-1.10.0-r1.apk BSD-2-Clause AND GPL-2.0-or-later
 mbedtls3 3f3e22948ea869311471a2fcdbe86e19718016453e2c3bcc0926ab5ebbe9fdf9 415856 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/mbedtls3-3.6.8-r0.apk Apache-2.0 OR GPL-2.0-or-later
 menu-cache 541aead09ece694317498643fdfefb847c5deb8c8b77f0ca492f3fd91a8409e8 41658 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/menu-cache-1.1.0-r1.apk GPL-2.0+
-mesa eefa96db193f0259000cf9bf52d12141602365dc8c301b2491df1062ec490fc9 14343682 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/mesa-26.3.1-r0.apk MIT AND SGI-B-2.0 AND BSL-1.0
-mesa-egl f4c74f1459da3fee304b3c511d4c8630ebec3a74cfaa9c67d88e4819a1cae7b0 142301 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/mesa-egl-26.3.1-r0.apk MIT AND SGI-B-2.0 AND BSL-1.0
-mesa-gbm 48788c6703ff7b55a73122416d83984d39372016d5bbeb3eda548819f8d57159 7009 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/mesa-gbm-26.3.1-r0.apk MIT AND SGI-B-2.0 AND BSL-1.0
-mesa-gl 5a625889654944d460d5a6ffa6ebf8d794febb7f45dd06aa5cd3725476d428e2 205591 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/mesa-gl-26.3.1-r0.apk MIT AND SGI-B-2.0 AND BSL-1.0
-mesa-gles 389e4ee8bba869e8a1eb8782bf580dc54a92b9b0a5a7cfe982c23cd0a5ccf4a1 21715 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/mesa-gles-26.3.1-r0.apk MIT AND SGI-B-2.0 AND BSL-1.0
+mesa 2a9fcd34b68c0837ed291e49107323aa1e2d1ab12924bf8fc509ab8d4809f2d7 14345104 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/mesa-26.3.2-r0.apk MIT AND SGI-B-2.0 AND BSL-1.0
+mesa-egl e56feca389911a96f5ec848b2aa37f696e0f194d8190d5eba5b910e717811bd2 142315 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/mesa-egl-26.3.2-r0.apk MIT AND SGI-B-2.0 AND BSL-1.0
+mesa-gbm 57e3a049d2efc298f42e820f97a4877f544c267c2edfb8600594284ac2b7e900 7008 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/mesa-gbm-26.3.2-r0.apk MIT AND SGI-B-2.0 AND BSL-1.0
+mesa-gl 9100f34b927bfc0ddf825aedfb495cb52056b6af36fe8498e3b0737bf0ef87af 205559 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/mesa-gl-26.3.2-r0.apk MIT AND SGI-B-2.0 AND BSL-1.0
+mesa-gles 7a57345f1b35474779cb52463ba181fad2e2063b2378703e2d958ca3c2aa2205 21709 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/mesa-gles-26.3.2-r0.apk MIT AND SGI-B-2.0 AND BSL-1.0
 mkfontscale 2dbfa6c55e37f9b56662c1d9161f44720accace3ebb042657721b4d5e5c959bd 15488 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/mkfontscale-1.2.4-r0.apk MIT
 mpdecimal 9e3153644bab4d6efff4fbe41ba872852034706bd0b14dca6b6936746af59d11 78806 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/mpdecimal-4.0.1-r0.apk BSD-2-Clause
 mpfr4 63c36cd475bad2a18d1fc17b96156e31058e3af9f3f66804772847e22ff71bca 313356 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/mpfr4-4.2.2-r0.apk LGPL-3.0-or-later

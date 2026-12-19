@@ -1,6 +1,6 @@
 # dev-node.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-17. musl: Alpine v3.25, locked 2026-12-17.
-version 2026.12.17
+# glibc: Fedora 45, locked 2026-12-17. musl: Alpine v3.25, locked 2026-12-19.
+version 2026.12.19
 
 [glibc rpm]
 c-ares 1e2d6d49ecd90a05f48dcf6f0a9f759fe01d2ac3095018c0b2723d23735f7d87 134701 - https://kojipkgs.fedoraproject.org/packages/c-ares/1.34.9/1.fc45/data/signed/f577861e/x86_64/c-ares-1.34.9-1.fc45.x86_64.rpm MIT
@@ -14,7 +14,7 @@ nodejs26-npm-bin ecf0232f763d0a2ab8fc1226e67fa9ca2af48585d185bec31d3b7bb28e45326
 ada-libs a58d8e83b8311bf5a703aa5acdafc130ed2680c81cda27c582b62f066d6293a0 285468 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/ada-libs-4.1.1-r0.apk ( Apache-2.0 OR MIT ) AND CC0-1.0
 hdrhistogram-c d1746ccb4e6684e6a83742dc680f7d27c6556f33eb005c5136e3fbb02e5ff44b 26288 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/hdrhistogram-c-0.12.1-r0.apk BSD-2-Clause
 llhttp f4ef3515682bd3e8016025a396906d8713a31b6a7e15cb406440200a318e358e 22629 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/llhttp-9.4.4-r0.apk MIT
-nodejs da782d63392399d83563b411f0246d5d8ccbab2e56ff4d7ce1b950ed2bca4841 22142357 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/nodejs-26.15.0-r1.apk MIT
+nodejs 55ee2b47764667d80b05c3dc5b8da3e5ebf5e91040ee2184e90e33a344fef4b1 22203714 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/nodejs-26.15.1-r0.apk MIT
 npm b5e1230f6ea3cb746f55d3bd3414544074b5fcd1f4d069d001403797d858154c 2428186 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/npm-12.2.3-r0.apk Artistic-2.0
 npm-bash-completion 184a44e79e5cf4ccf8b910ca65c5b3f5b96d88cd27d952599b330ca189a0819d 2265 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/npm-bash-completion-12.2.3-r0.apk Artistic-2.0
 simdjson e43caec072eda380388c088fdef84d27d6288b74a2d94e3140e8dcdae9e91edb 289040 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/simdjson-5.2.0-r0.apk Apache-2.0 OR MIT

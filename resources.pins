@@ -1,6 +1,6 @@
 # resources.pins: written by `cargo xtask base groups`; do not edit.
-# No glibc build. musl: Alpine v3.25, locked 2026-12-17.
-version 2026.12.17
+# No glibc build. musl: Alpine v3.25, locked 2026-12-19.
+version 2026.12.19
 
 [musl apk]
 resources 20310178cd0f8b573531e736e60f806f5aef2f880d5df7c5bccb3c768db382d0 2641529 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/resources-51.0-r0.apk GPL-2.0-or-later

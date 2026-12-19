@@ -1,6 +1,6 @@
 # xlibre.pins: written by `cargo xtask base groups`; do not edit.
-# No glibc build. musl: Alpine v3.25, locked 2026-12-17.
-version 2026.12.17
+# No glibc build. musl: Alpine v3.25, locked 2026-12-19.
+version 2026.12.19
 
 [musl apk]
 font-alias dda061dfb11e15d2037a712e52b09ba95cde0657131b61648c33a67c519649b6 3950 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/font-alias-1.0.6-r0.apk custom
