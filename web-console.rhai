@@ -56,8 +56,8 @@ let deps = [];
 // The archive is the tools family's: files directly at its root, nothing to strip.
 const SOURCES = #{
     glibc: #{
-        url: "https://github.com/LevitateOS/prebuilt/releases/download/tools-203aadad784865b0/tools-recweb.tar.gz",
-        sha256: "87f96242c62e19874e89db8df46b569f87d346639a5d100f2aa70db49f5bcada",
+        url: "https://github.com/LevitateOS/prebuilt/releases/download/tools-a5055da527643252/tools-recweb.tar.gz",
+        sha256: "e8a5cd3e02d00b5f091fad570957686287b37d544639a02e065fb558bb3b9f9d",
         strip: false,
         libc: "glibc",
     },
