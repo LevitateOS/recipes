@@ -1,5 +1,5 @@
 {
-  "commit": "4ef8f442a578a09296b26c99db9a8d5e0bd6884a",
+  "commit": "5f9b902b860100ddad687cacc2f3138029cd2b90",
   "recipes": [
     {
       "about": {
@@ -3897,9 +3897,9 @@
       "description": "opencode terminal coding agent",
       "files": [
         {
-          "bytes": 3122,
+          "bytes": 3125,
           "path": "opencode.rhai",
-          "sha256": "2fb415f1e276e99a5e9193261099168e60b6196ddbec019849f9e599270c7f97"
+          "sha256": "ea2242f0cacbe7c83f90d09e779315da5f03650a52386496a886eed188b60f68"
         }
       ],
       "functions": [],
@@ -3931,7 +3931,7 @@
         "github": "anomalyco/opencode",
         "prefix": "v"
       },
-      "version": "2.6.4-1"
+      "version": "2.6.6-1"
     },
     {
       "about": {
