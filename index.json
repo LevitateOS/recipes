@@ -1,5 +1,5 @@
 {
-  "commit": "5f9b902b860100ddad687cacc2f3138029cd2b90",
+  "commit": "0e646fee108399012eef70319471182d23492c49",
   "recipes": [
     {
       "about": {
@@ -4818,7 +4818,7 @@
         {
           "bytes": 6518,
           "path": "rec-apps.rhai",
-          "sha256": "3981eac4ef91ba7e624f95795c80a30472820a2408d5ad12a0ea4981fe3f7fcc"
+          "sha256": "f34200a6349baf3b7ca9b48145eda963aa1749e7502fe7349ad2d027ac67d1d5"
         }
       ],
       "functions": [],
@@ -4847,7 +4847,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.17"
+      "version": "2026.12.20"
     },
     {
       "about": {
