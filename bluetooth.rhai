@@ -49,11 +49,16 @@ let deps = ["desktop-libs", "audio", "network"];
 
 fn configure(tree) {
     // org.bluez.service names SystemdService=dbus-org.bluez.service, which
-    // exists only as the Alias in bluetooth.service's [Install]. Install only
-    // the D-Bus alias on systemd so bluetoothd activates on demand rather than
-    // eagerly on every boot; keep the OpenRC service on AcornOS.
+    // exists only as the Alias in bluetooth.service's [Install]. Its WantedBy
+    // is bluetooth.target, which systemd reaches only when a Bluetooth adapter
+    // shows up: bluetoothd then starts at boot on a computer that has one, and
+    // not at all on one that has none. On demand alone (D-Bus activation) it
+    // started only when the desktop asked, after the login, so a Bluetooth
+    // keyboard or mouse did nothing on the login screen. The OpenRC service on
+    // AcornOS starts at boot.
     if PACKAGE_FORMAT == "rpm" {
         enable_dbus_alias(tree, "bluetooth.service");
+        put_link(tree, "etc/systemd/system/bluetooth.target.wants/bluetooth.service", "/usr/lib/systemd/system/bluetooth.service");
     } else {
         enable_service(tree, "", "bluetooth");
     }
