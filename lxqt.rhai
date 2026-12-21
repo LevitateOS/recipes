@@ -163,8 +163,8 @@ fn configure(tree) {
     let os = os_facts::of(PACKAGE_FORMAT);
     let mode = os.appearance;
     let p = look::palette(os, mode);
-    let apps = #{ browser: "firefox.desktop", files: "pcmanfm-qt.desktop", image: "lximage-qt.desktop",
-                  pdf: "firefox.desktop", archive: "lxqt-archiver.desktop" };
+    let apps = #{ browser: "org.mozilla.firefox-esr.desktop", files: "pcmanfm-qt.desktop", image: "lximage-qt.desktop",
+                  pdf: "org.mozilla.firefox-esr.desktop", archive: "lxqt-archiver.desktop" };
     put(tree, "etc/xdg/mimeapps.list", look::mimeapps(apps), 0o644);
 
     let cursor = "Adwaita";

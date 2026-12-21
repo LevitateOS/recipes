@@ -24,7 +24,7 @@ const ABOUT = #{
     category: "web",
     libc: ["glibc", "musl"],
     systems: ["levitateos", "acornos"],
-    details: "Firefox, Mozilla's web browser, as the distribution builds it: Fedora's build on LevitateOS, Alpine's on AcornOS.",
+    details: "Firefox, Mozilla's web browser, as the distribution builds it: Fedora's build on LevitateOS, Alpine's long-term (ESR) build on AcornOS, whose menu entry is \"Firefox ESR\". ESR starts with a new profile; the profile of the earlier Firefox stays in ~/.mozilla, but the older ESR cannot open it.",
     homepage: "https://www.firefox.com",
     license: "MPL-2.0",
     adds: #{ programs: ["firefox"], menu: ["Firefox"] },
@@ -41,7 +41,7 @@ const PACKAGE = #{ name: "firefox", description: "The Firefox web browser" };   
 // glibc: LevitateOS (Fedora 45). musl: AcornOS (Alpine 3.25).
 const PACKAGES = #{
     glibc: ["firefox"],
-    musl:  ["firefox"],
+    musl:  ["firefox-esr"],   // Alpine 3.25's `firefox` gets no more security fixes
 };
 
 let deps = ["desktop-libs"];
@@ -55,7 +55,12 @@ let deps = ["desktop-libs"];
 // after the OS, where it has one. No page of ours opens at start.
 fn configure(tree) {
     let os = os_facts::of(PACKAGE_FORMAT);
-    let dir = if PACKAGE_FORMAT == "rpm" { "usr/lib64/firefox/" } else { "usr/lib/firefox/" };
+    let dir = if PACKAGE_FORMAT == "rpm" { "usr/lib64/firefox/" } else { "usr/lib/firefox-esr/" };
+    // Alpine's ESR names its command firefox-esr: `firefox` is it, as on LevitateOS.
+    if PACKAGE_FORMAT == "apk" {
+        if exists(join_path(tree, "usr/bin/firefox")) { throw "firefox: firefox-esr now ships /usr/bin/firefox itself"; }
+        put_link(tree, "usr/bin/firefox", "firefox-esr");
+    }
     tree_text(tree, dir + "distribution/distribution.ini");
     put(tree, dir + "distribution/distribution.ini",
         "[Global]\nid=" + os.id + "\nversion=1.0\nabout=Mozilla Firefox for " + os.name + "\n\n[Preferences]\napp.distributor=" + os.id + "\napp.distributor.channel=" + os.id + "\n",

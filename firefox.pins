@@ -1,10 +1,13 @@
 # firefox.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-17. musl: Alpine v3.25, locked 2026-12-19.
-version 2026.12.19
+# glibc: Fedora 45, locked 2026-12-17. musl: Alpine v3.25, locked 2026-12-22.
+version 2026.12.22
 
 [glibc rpm]
 firefox 46074fccab000fcff9e6f781705798526ad5853182f107e093c156e91b8ee486 98103743 - https://kojipkgs.fedoraproject.org/packages/firefox/162.0/1.fc45/data/signed/f577861e/x86_64/firefox-162.0-1.fc45.x86_64.rpm LicenseRef-Callaway-MPLv1.1 OR GPL-2.0-or-later OR LicenseRef-Callaway-LGPLv2+
 mozilla-filesystem eaaab6e3c57b4eed0028232e853189ef97e6be8d8097b03a5d8330d3a952e177 8920 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/m/mozilla-filesystem-1.9-39.fc45.x86_64.rpm MPL-1.1
 
 [musl apk]
-firefox 25606a1b75dcb9d554302d098aea31f6da52a1265f3eb6c02d79be0b9954cc17 103001655 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/firefox-161.0.1-r0.apk GPL-3.0-only AND LGPL-2.1-only AND LGPL-3.0-only AND MPL-2.0
+ffmpeg7-libavcodec 8eb79779df378051193daa27a56b656605e54b9caa2148ab701f0da3f4c0060d 7393989 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/ffmpeg7-libavcodec-7.1.6-r0.apk GPL-2.0-or-later AND LGPL-2.1-or-later
+ffmpeg7-libavutil 34229fa683b29214a00cd7d3444a1cfcff528dd438d96c60c49bbd88c803127c 425570 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/ffmpeg7-libavutil-7.1.6-r0.apk GPL-2.0-or-later AND LGPL-2.1-or-later
+ffmpeg7-libswresample 1847850473e8a0bc1fdcd5f8256dec68fbe164099cfaee2d5eb6e49ac0e499c8 50001 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/ffmpeg7-libswresample-7.1.6-r0.apk GPL-2.0-or-later AND LGPL-2.1-or-later
+firefox-esr dffa8de1ed63ae2e3a3834152b6eca9b1279b95f782d917f43182c3ffaa7899a 103843880 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/firefox-esr-153.9.0-r0.apk GPL-3.0-only AND LGPL-2.1-only AND LGPL-3.0-only AND MPL-2.0

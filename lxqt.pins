@@ -1,6 +1,6 @@
 # lxqt.pins: written by `cargo xtask base groups`; do not edit.
-# No glibc build. musl: Alpine v3.25, locked 2026-12-19.
-version 2026.12.19
+# No glibc build. musl: Alpine v3.25, locked 2026-12-22.
+version 2026.12.22
 
 [musl apk]
 adwaita-icon-theme a1bcff955ff4536f610ed387b47bf719831da7b29917ad9dfc9fd178ad03ec6a 1880889 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/adwaita-icon-theme-51.0-r0.apk LGPL-3.0-or-later OR CC-BY-SA-3.0
@@ -92,7 +92,7 @@ samba-libs e030e9da24ade250ebfd600f46b470468244086d980d91815f3ab41312aecaff 6106
 samba-util-libs 7789792fbb489dad0c4b717d0835c9bb6086b8bee95b2f7a7dfe316e229f7d70 364466 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/samba-util-libs-4.23.14-r0.apk GPL-3.0-or-later AND LGPL-3.0-or-later
 setxkbmap f50a7835ef5a8465e30923e28147c8d428fe9b7adc3a26a0e353b851aa1ddad7 9766 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/setxkbmap-1.3.5-r0.apk MIT
 solid-libs 199fe4d794aa5dcd2bfdb2290006902bcb059afedf2262d41bdfebbe72fc4901 454208 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/solid-libs-6.32.0-r0.apk LGPL-2.1-only OR LGPL-3.0-only
-talloc 982e34354fc9f4902fef58da0a48076893cba7cfb8156ea190f0804f070ebcf3 18216 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/talloc-2.4.4-r1.apk LGPL-3.0-or-later
+talloc 54ea1261814aafea37084a3e9ce316a2b8f9ecf1dd096a074fcc3c224c194933 19128 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/talloc-2.6.0-r0.apk LGPL-3.0-or-later
 tevent 7864d98160f462f8b795f051b43e25482841f4fe07588eb1fa29189c88de1931 33005 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/tevent-0.17.1-r1.apk LGPL-3.0-or-later
 udisks2 8b36318c81ece24de768979baced11af4b05975dcd38237ff0f86172ab471d3d 654287 var https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/udisks2-2.11.0-r2.apk GPL-2.0-or-later
 udisks2-bash-completion 3073ade8cf64e2ad41b81785b99a8b4cf9ac0ca758597d7d493ba174cfaba66a 2029 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/udisks2-bash-completion-2.11.0-r2.apk GPL-2.0-or-later

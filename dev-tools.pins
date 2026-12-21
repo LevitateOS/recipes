@@ -1,6 +1,6 @@
 # dev-tools.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-17. musl: Alpine v3.25, locked 2026-12-19.
-version 2026.12.19
+# glibc: Fedora 45, locked 2026-12-17. musl: Alpine v3.25, locked 2026-12-22.
+version 2026.12.22
 
 [glibc rpm]
 bind-libs c4579bbc2aa2ca40c54bf1ec821e65d2556d2d271f5a89fa76898443c90b153c 1396518 - https://kojipkgs.fedoraproject.org/packages/bind/9.18.51^git20261102.973d8646/43.fc45/data/signed/f577861e/x86_64/bind-libs-9.18.51^git20261102.973d8646-43.fc45.x86_64.rpm MPL-2.0 AND ISC AND MIT AND BSD-3-Clause AND BSD-2-Clause
@@ -49,7 +49,7 @@ git-init-template ac783b918e63820d7dc2fee5596ca4a272cfef63d5dc31952fcf6e0ffdaafe
 jemalloc 1f981c63f5b5568d27064ca14fe78e90eafb476cff73713c795f8ca06281a994 214077 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/jemalloc-5.3.0-r6.apk BSD-2-Clause
 keyutils-libs 2903e61638a85c603ede1a9941b3b4b9a8f378e8fcc6209a0ec6459e72eeab6c 7641 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/keyutils-libs-1.6.3-r4.apk GPL-2.0-or-later AND LGPL-2.0-or-later
 krb5-conf 26fb32bfc93e7bb335a8048b1b42fadd16eccff985434140c2fc505111ff2975 1749 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/krb5-conf-1.0-r2.apk MIT
-krb5-libs 4ac6a8ed9cd8d4e4c5fd6eb030885d9da8e77b015e07840d9e3d9ebb8652c05e 767636 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/krb5-libs-1.22.4-r0.apk MIT
+krb5-libs 983c76541fd9f466a2c37685e3b0c6214c5646284cfbfcb66a02e149ea87875b 767671 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/krb5-libs-1.22.5-r0.apk MIT
 libdw d2e45bba8b42e7d34b955c7ce79faf8ced544fe4d0a672ab4794e27a3b481255 235772 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libdw-0.195-r0.apk GPL-3.0-or-later AND ( GPL-2.0-or-later OR LGPL-3.0-or-later )
 libverto 72c6e50bc1885648ae2b3a750454765e7d8e2716d315b10098b8d6beba402e39 9284 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libverto-0.3.2-r2.apk MIT
 libxxhash 0e0e467b193c3f1adc86576db00873b862af1183c40a01672a3056b73ccfdeaf 24333 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libxxhash-0.8.3-r1.apk BSD-2-Clause

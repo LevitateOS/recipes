@@ -1,6 +1,6 @@
 # dev-rust.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-17. musl: Alpine v3.25, locked 2026-12-19.
-version 2026.12.19
+# glibc: Fedora 45, locked 2026-12-17. musl: Alpine v3.25, locked 2026-12-22.
+version 2026.12.22
 
 [glibc rpm]
 cargo 89296225457b5e5b080a3b5785e13582d94aff29af5d7111bc55cf1e0efa3d56 8258381 - https://kojipkgs.fedoraproject.org/packages/rust/1.100.0/1.fc45/data/signed/f577861e/x86_64/cargo-1.100.0-1.fc45.x86_64.rpm (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0)
