@@ -1,5 +1,5 @@
 {
-  "commit": "3ba6ce51543d59bd78454012953a7a8a3131a0b5",
+  "commit": "42540aff52eef784c12ba197b01c29affa9a790c",
   "recipes": [
     {
       "about": {
@@ -1664,9 +1664,9 @@
       "description": "Filesystem tools (exFAT and NTFS on desktops; exFAT, XFS, LVM, mdadm and parted on EmberOS)",
       "files": [
         {
-          "bytes": 2589,
+          "bytes": 3580,
           "path": "filesystems.rhai",
-          "sha256": "ed5e1bb426ee70532d2121ace579b4c59e9e130ee6666a155b0c6ef6c4d3e52a"
+          "sha256": "dfc27b8639bbcc1a28b0e393982416635475edab2263b1986699eee209be8dec"
         },
         {
           "bytes": 4425,
@@ -1674,7 +1674,9 @@
           "sha256": "ced78ca700a5c5e7f83dda781541901f579fba4d5afbf134738199cf2d8f86ab"
         }
       ],
-      "functions": [],
+      "functions": [
+        "configure"
+      ],
       "name": "filesystems",
       "needs": {
         "defines": {},
@@ -4256,9 +4258,9 @@
       "description": "The KDE Plasma desktop on Wayland",
       "files": [
         {
-          "bytes": 12415,
+          "bytes": 12846,
           "path": "plasma.rhai",
-          "sha256": "e30af0c1d03b18be2825e85114afedb99868abc41acdf830e04fedf5fe29ec80"
+          "sha256": "d0f1465009e156648e7e0edc638ae4fafcaa86b6dce70744db81a0192d2f6cb5"
         },
         {
           "bytes": 18000,
