@@ -2,8 +2,9 @@ const RECIPE_API = 1;
 // web-console: recweb, the web console of EmberOS, as a Recipe group installed
 // into the system root (`recipe --system install web-console`) with a receipt,
 // so it can be removed or replaced like any other group. Removed, the machine
-// keeps its text logins and ssh; port 9090 stays open in the firewall (the
-// firewall group opens it on EmberOS) with nothing listening.
+// keeps its text logins and ssh. The public firewall zone leaves port 9090
+// closed; open it on a trusted network with firewall-cmd if the console is
+// wanted from another machine.
 //
 // It names no packages (no PACKAGES, no pins file), so `cargo xtask base
 // groups` leaves it alone, as it leaves login-screen.
@@ -36,7 +37,7 @@ const ABOUT = #{
     category: "utilities",
     libc: ["glibc"],
     systems: ["emberos"],
-    details: "recweb, the web console of EmberOS: software, the two roots, releases, services, logs, disks, network and a terminal, in a browser on port 9090. It is started by its socket on the first connection and stops again when idle, and runs as its own account recweb. Removing it leaves the system as it is without a web console.",
+    details: "recweb, the web console of EmberOS: software, the two roots, releases, services, logs, disks, network and a terminal, in a browser on port 9090. It is started by its socket on the first connection and stops again when idle, and runs as its own account recweb. The firewall does not open port 9090 by default; open it only on a trusted network. Removing it leaves the system as it is without a web console.",
     homepage: "https://github.com/LevitateOS/recweb",
     license: "(MIT OR Apache-2.0) AND OFL-1.1 AND MIT",
     steps: #{

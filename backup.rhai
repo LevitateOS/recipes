@@ -1,5 +1,6 @@
 const RECIPE_API = 1;
-// backup: restic, the backup program both OSes ship in their default set
+// backup: restic, the backup program LevitateOS, EmberOS and AcornOS ship in
+// their default sets (or install with `recipe --system install backup`).
 // (production-readiness design 27, phase 1: the engine, D1, and its delivery,
 // D2). Installed into the system root (`recipe --system install backup`) with
 // a receipt, so it can be removed like any other recipe. `rec-apps` depends on
@@ -15,10 +16,11 @@ const RECIPE_API = 1;
 // and rpm; a bare .bz2 stays one compressed file). Fedora's and Alpine's own
 // restic packages are the same Go program, built for each OS's own C library,
 // from frozen release trees that never move. Checked 2026-12-09:
-// - LevitateOS (glibc): Fedora 45's restic-0.19.1-1.fc45.x86_64.rpm, from the
-//   frozen releases/45 tree. Its binary needs only libc and libresolv, which
-//   the base ships. The package also carries the man pages, shell completions
-//   and the licence texts, which this recipe keeps whole.
+// - LevitateOS and EmberOS (glibc): Fedora 45's restic-0.19.1-1.fc45.x86_64.rpm,
+//   from the frozen releases/45 tree. Its binary needs only libc and libresolv
+//   (GLIBC_2.34 at most), which both bases ship, including Rocky Linux 10.3's
+//   glibc 2.39. The package also carries the man pages, shell completions and
+//   the licence texts, which this recipe keeps whole.
 // - AcornOS (musl): Alpine 3.25's restic-0.20.0-r0.apk (AcornOS is on Alpine
 //   3.25), linked against musl. Checked 2026-12-14: the package is signed by
 //   the Alpine release key AcornOS trusts (distro/variants/acorn/keys), and
@@ -52,14 +54,14 @@ const ABOUT = #{
     kind: "system",
     category: "utilities",
     libc: ["glibc", "musl"],
-    systems: ["levitateos", "acornos"],
+    systems: ["levitateos", "emberos", "acornos"],
     details: "restic, the backup program: versioned, deduplicated snapshots of your files, encrypted with a password you choose, kept on a USB disk, in another folder, on an SFTP server, or in cloud storage through rclone. A deleted or changed file is still in the earlier snapshots. The docs' backup page shows the setup, the daily command and how to read a disk back after a reinstall.",
     homepage: "https://restic.net",
     license: "BSD-2-Clause",
     adds: #{ programs: ["restic"], menu: [] },
     steps: #{
-        download: "Downloads the pinned restic package (Fedora's RPM on LevitateOS, Alpine's APK on AcornOS) and the licence text, and checks every SHA-256.",
-        build: "On AcornOS, unpacks Alpine's package and keeps the restic program. On LevitateOS the package is kept whole, with its man pages, completions and licences.",
+        download: "Downloads the pinned restic package (Fedora's RPM on LevitateOS and EmberOS, Alpine's APK on AcornOS) and the licence text, and checks every SHA-256.",
+        build: "On AcornOS, unpacks Alpine's package and keeps the restic program. On LevitateOS and EmberOS the package is kept whole, with its man pages, completions and licences.",
         install: "Writes restic into the system root with a receipt.",
     },
     keeps: [],
