@@ -1,5 +1,5 @@
 {
-  "commit": "0e646fee108399012eef70319471182d23492c49",
+  "commit": "7d745651342009112fd7bca479e14893d2347b37",
   "recipes": [
     {
       "about": {
@@ -228,12 +228,13 @@
         ],
         "license": "BSD-2-Clause",
         "steps": {
-          "build": "On AcornOS, unpacks Alpine's package and keeps the restic program. On LevitateOS the package is kept whole, with its man pages, completions and licences.",
-          "download": "Downloads the pinned restic package (Fedora's RPM on LevitateOS, Alpine's APK on AcornOS) and the licence text, and checks every SHA-256.",
+          "build": "On AcornOS, unpacks Alpine's package and keeps the restic program. On LevitateOS and EmberOS the package is kept whole, with its man pages, completions and licences.",
+          "download": "Downloads the pinned restic package (Fedora's RPM on LevitateOS and EmberOS, Alpine's APK on AcornOS) and the licence text, and checks every SHA-256.",
           "install": "Writes restic into the system root with a receipt."
         },
         "systems": [
           "levitateos",
+          "emberos",
           "acornos"
         ]
       },
@@ -242,9 +243,9 @@
       "description": "Versioned, encrypted file backups with restic",
       "files": [
         {
-          "bytes": 5793,
+          "bytes": 5986,
           "path": "backup.rhai",
-          "sha256": "953b9f7ee17d5f12cc2ba633d73398de6ef9afe8da638d04ef21e26150283d9c"
+          "sha256": "701cc4e3605f2af9588b81b62cb8f0b01952bdd5b80e5a06cd7f27f2199c3550"
         }
       ],
       "functions": [
@@ -367,9 +368,9 @@
       "description": "Bluetooth",
       "files": [
         {
-          "bytes": 3234,
+          "bytes": 3645,
           "path": "bluetooth.rhai",
-          "sha256": "9396400784cfa70b4bd7c504638ad79f64fec7ef3ef5bfd75441ae92fa8b3db9"
+          "sha256": "53bf70a0ad19d8dd26378eb18c99541dbb18bb59f797562a26218f6d3119c9a0"
         },
         {
           "bytes": 2664,
@@ -1786,7 +1787,7 @@
     {
       "about": {
         "category": "utilities",
-        "details": "The firewalld firewall, with its settings. On LevitateOS it also carries Plasma's firewall page, on AcornOS firewall-config; on EmberOS (headless server) it is firewalld alone with no graphical settings, and its public zone also opens TCP 9090 for the web console (recipe web-console).",
+        "details": "The firewalld firewall, with its settings. On LevitateOS it also carries Plasma's firewall page, on AcornOS firewall-config; on EmberOS (headless server) it is firewalld alone with no graphical settings, and the public zone refuses incoming connections except SSH, DHCPv6 and mDNS. The web console's port 9090 is not opened by default.",
         "homepage": "https://firewalld.org",
         "keeps": [],
         "kind": "system",
@@ -1812,9 +1813,9 @@
       "description": "The firewalld firewall, with its settings",
       "files": [
         {
-          "bytes": 4524,
+          "bytes": 4525,
           "path": "firewall.rhai",
-          "sha256": "57c619c93a0ecbbb2af16f851818e4dcaf0044385c4345dd2be763c2b697c0a3"
+          "sha256": "a0b523ebbf866d63595b5d7ac769b5e04b80af607aad69806bceb752841b8b5a"
         },
         {
           "bytes": 8385,
@@ -3016,7 +3017,7 @@
         {
           "bytes": 8967,
           "path": "login-screen.rhai",
-          "sha256": "7680b1a1b501f30770b7121c16664f2c044030d028298470c3ced0b73d6a532e"
+          "sha256": "d0d2949f842133de8fd62fe68cf66fb35912a6bc2147e8778ec6e9167f92676b"
         }
       ],
       "functions": [
@@ -5816,7 +5817,7 @@
     {
       "about": {
         "category": "utilities",
-        "details": "recweb, the web console of EmberOS: software, the two roots, releases, services, logs, disks, network and a terminal, in a browser on port 9090. It is started by its socket on the first connection and stops again when idle, and runs as its own account recweb. Removing it leaves the system as it is without a web console.",
+        "details": "recweb, the web console of EmberOS: software, the two roots, releases, services, logs, disks, network and a terminal, in a browser on port 9090. It is started by its socket on the first connection and stops again when idle, and runs as its own account recweb. The firewall does not open port 9090 by default; open it only on a trusted network. Removing it leaves the system as it is without a web console.",
         "homepage": "https://github.com/LevitateOS/recweb",
         "keeps": [],
         "kind": "system",
@@ -5838,9 +5839,9 @@
       "description": "recweb, the web console",
       "files": [
         {
-          "bytes": 5472,
+          "bytes": 5601,
           "path": "web-console.rhai",
-          "sha256": "5e15b561babdf353fe4c6749903e5d759e3e8e57cfe8366438ccc63e5535480e"
+          "sha256": "93e5654fe0af3faf8893986072c8329d5cd16781d42804bd97791821d2d08b61"
         }
       ],
       "functions": [
