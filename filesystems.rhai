@@ -4,8 +4,8 @@ const RECIPE_API = 1;
 // a share of the packages the OS images shipped burned in until now: the same
 // builds, pinned to the base and desktop locks of each OS.
 //
-// Hand-written: ABOUT, the seeds per C library and per OS, the accounts and
-// the groups it needs (deps). Generated: filesystems.pins beside this file
+// Hand-written: ABOUT, the seeds per C library and per OS, the accounts, the
+// groups it needs (deps) and configure. Generated: filesystems.pins beside this file
 // (the pinned packages and the group's version), written by
 // `cargo xtask base groups levitate` (glibc: Fedora RPMs),
 // `cargo xtask base groups acorn` (musl: Alpine APKs) and
@@ -47,3 +47,25 @@ const PACKAGES = #{
 };
 
 let deps = ["desktop-libs"];
+
+fn want(tree, unit, target) {
+    tree_text(tree, "usr/lib/systemd/system/" + unit);
+    put_link(tree, "etc/systemd/system/" + target + ".wants/" + unit, "/usr/lib/systemd/system/" + unit);
+}
+
+// Only EmberOS has LVM and mdadm here (each known by a file of its own). The
+// packages' install scripts never run, so what they enable is linked here:
+// LVM watches its snapshots, thin pools and mirrors through dmeventd, and
+// RAID arrays are read through once a week to find bad blocks.
+fn configure(tree) {
+    if is_file(join_path(tree, "usr/lib/udev/rules.d/11-dm-lvm.rules")) {
+        want(tree, "lvm2-monitor.service", "sysinit.target");
+        want(tree, "lvm2-lvmpolld.socket", "sysinit.target");
+    }
+    if is_file(join_path(tree, "usr/sbin/dmeventd")) {
+        want(tree, "dm-event.socket", "sockets.target");
+    }
+    if is_file(join_path(tree, "usr/lib/udev/rules.d/64-md-raid-assembly.rules")) {
+        want(tree, "raid-check.timer", "timers.target");
+    }
+}

@@ -74,6 +74,12 @@ fn configure(tree) {
     let os = os_facts::of(PACKAGE_FORMAT);
     let mode = os.appearance;
     enable_service(tree, "power-profiles-daemon.service", "");
+    // udisks2 brings mdadm, whose install script never runs: RAID arrays are
+    // read through once a week to find bad blocks, as Fedora does.
+    if is_file(join_path(tree, "usr/lib/udev/rules.d/64-md-raid-assembly.rules")) {
+        tree_text(tree, "usr/lib/systemd/system/raid-check.timer");
+        put_link(tree, "etc/systemd/system/timers.target.wants/raid-check.timer", "/usr/lib/systemd/system/raid-check.timer");
+    }
     // Documents, Pictures and the other user folders are made at login by this
     // unit: Plasma started by systemd skips the package's autostart entry, and
     // Fedora's presets enable the unit instead.
