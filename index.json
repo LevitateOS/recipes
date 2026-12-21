@@ -1,5 +1,5 @@
 {
-  "commit": "7d745651342009112fd7bca479e14893d2347b37",
+  "commit": "3ba6ce51543d59bd78454012953a7a8a3131a0b5",
   "recipes": [
     {
       "about": {
@@ -943,7 +943,7 @@
         {
           "bytes": 169173,
           "path": "desktop-libs.pins",
-          "sha256": "2156dbbd571794f48aefeb6065446be95593670f8ff135ffa8c6c552df42627c"
+          "sha256": "f6c2555d8f8d7a8b196244edbf914cd38b6b8ed9d2bd26592a48fd0b2285e156"
         }
       ],
       "functions": [
@@ -976,7 +976,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.19"
+      "version": "2026.12.21"
     },
     {
       "about": {
@@ -1671,7 +1671,7 @@
         {
           "bytes": 4425,
           "path": "filesystems.pins",
-          "sha256": "3971c8a0221c6a182c0ab996eaa4da00dd75c62d4bba00162e962b6f836f8e64"
+          "sha256": "ced78ca700a5c5e7f83dda781541901f579fba4d5afbf134738199cf2d8f86ab"
         }
       ],
       "functions": [],
@@ -1701,7 +1701,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.19"
+      "version": "2026.12.21"
     },
     {
       "about": {
@@ -1820,7 +1820,7 @@
         {
           "bytes": 8385,
           "path": "firewall.pins",
-          "sha256": "b080a5e4efffd91ab8bc03f0022a38700fb2d7ea67bf407a404d1a8aec91b704"
+          "sha256": "f86de66442a2ded4338637fabc085cebd0fe4d603272b0b0933c44dc5be34155"
         }
       ],
       "functions": [
@@ -1852,7 +1852,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.19"
+      "version": "2026.12.21"
     },
     {
       "about": {
@@ -3312,7 +3312,7 @@
         {
           "bytes": 2078,
           "path": "manuals.pins",
-          "sha256": "3992a559026b062ebadfe52eaeab0f20133687b94badda3d09562615d11318ea"
+          "sha256": "27c6371bac6fbf20237922ecf391b018955015c79fcde564a56dc486c6ae87a0"
         }
       ],
       "functions": [
@@ -3343,7 +3343,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.19"
+      "version": "2026.12.21"
     },
     {
       "about": {
@@ -3704,7 +3704,7 @@
         {
           "bytes": 4928,
           "path": "network.pins",
-          "sha256": "0918870aa5ffaa2a8538b20be1bab7ed48ec543fff35086857e163a22a4fd32d"
+          "sha256": "32e6ceeaf52ab919deba9b45b00a386850239d4cbe4d67479df4b2247abc40e1"
         }
       ],
       "functions": [
@@ -3737,7 +3737,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.19"
+      "version": "2026.12.21"
     },
     {
       "about": {
