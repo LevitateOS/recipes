@@ -1,5 +1,5 @@
 {
-  "commit": "6fcc2abd1ec4fdd38dbfc0d350600033f78a161c",
+  "commit": "37a738c5042f1ece8c8802686451aa70412fd764",
   "recipes": [
     {
       "about": {
@@ -3019,7 +3019,7 @@
         {
           "bytes": 8967,
           "path": "login-screen.rhai",
-          "sha256": "8d0cddb05317bfc13fd5be17c977c5102e37c1eb38fede1cf07a6999793c7f89"
+          "sha256": "6dbe47746409fec880634723bacb64866c7274221a00ddf693030e7b22b8c80a"
         }
       ],
       "functions": [
@@ -3051,7 +3051,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.17"
+      "version": "2026.12.22"
     },
     {
       "about": {
@@ -4821,7 +4821,7 @@
         {
           "bytes": 6518,
           "path": "rec-apps.rhai",
-          "sha256": "b834487e2869bebfcd07210658e140cc7d9d43153e7f2d35a4d0653c53f1965c"
+          "sha256": "91c6506d2bf0b39612f3185ea45e2c694ae57bdb01029e231a45f491e658bfb9"
         }
       ],
       "functions": [],
@@ -4850,7 +4850,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.20"
+      "version": "2026.12.22"
     },
     {
       "about": {
