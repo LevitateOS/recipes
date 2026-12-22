@@ -19,8 +19,8 @@ const RECIPE_API = 1;
 // desktop-apps` makes from tools/gui/), compiled in each OS's own apps-build
 // root against the Qt that desktop-libs ships: one archive per C library
 // (SOURCES, by libc; Recipe fetches only this system's). The pins follow the
-// newest published key (2026-12-22: glibc desktop-apps-c705f76593e6f01f,
-// 1156425 bytes; musl desktop-apps-849f02c731673322, 1200014 bytes; both builds
+// newest published key (2026-12-22: glibc desktop-apps-8d56ad2cb41324d6,
+// 1157046 bytes; musl desktop-apps-d03f2e5d07f5f277, 1201151 bytes; both builds
 // are stripped and built without the story code); when the apps or the Qt they
 // are built against change, a new key is published and these pins must be moved
 // to it (by hand today: nothing generates them).
@@ -46,7 +46,7 @@ const ABOUT = #{
     keeps: [],
 };
 
-const PACKAGE = #{ name: "rec-apps", version: "2026.12.20", description: "Recipe and Recdirstat, LevitateOS's desktop apps" };
+const PACKAGE = #{ name: "rec-apps", version: "2026.12.22", description: "Recipe and Recdirstat, LevitateOS's desktop apps" };
 
 let deps = ["desktop-libs", "backup"];
 
@@ -54,14 +54,14 @@ let deps = ["desktop-libs", "backup"];
 // Their paths start at usr/, so the top folder is kept (strip: false).
 const SOURCES = #{
     glibc: #{
-        url: "https://github.com/LevitateOS/prebuilt/releases/download/desktop-apps-c705f76593e6f01f/desktop-apps-levitate.tar.gz",
-        sha256: "c5bdb55820334e7fdf6a3f25307383e25d411c8ef1adbf15fc5607dd00660858",
+        url: "https://github.com/LevitateOS/prebuilt/releases/download/desktop-apps-8d56ad2cb41324d6/desktop-apps-levitate.tar.gz",
+        sha256: "b7b4bef8f1842c0e51ddadfd04fd8f7d18df9b98ef8cc6680816ffcd9cef6c47",
         strip: false,
         libc: "glibc",
     },
     musl: #{
-        url: "https://github.com/LevitateOS/prebuilt/releases/download/desktop-apps-849f02c731673322/desktop-apps-acorn.tar.gz",
-        sha256: "67addb81ca2b138e7242f67c40cbf2810afa02430838071998f5fb67acca42cd",
+        url: "https://github.com/LevitateOS/prebuilt/releases/download/desktop-apps-d03f2e5d07f5f277/desktop-apps-acorn.tar.gz",
+        sha256: "6c03ed10e01a66cb6e8e8e4430870202d45a8853eda80e4b6a2a72a48d19924a",
         strip: false,
         libc: "musl",
     },
