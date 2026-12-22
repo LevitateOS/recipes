@@ -1,5 +1,5 @@
 {
-  "commit": "37a738c5042f1ece8c8802686451aa70412fd764",
+  "commit": "c97382db7363df1be388fc6bbe2d283d1eeb6c50",
   "recipes": [
     {
       "about": {
@@ -3902,7 +3902,7 @@
         {
           "bytes": 3125,
           "path": "opencode.rhai",
-          "sha256": "ea2242f0cacbe7c83f90d09e779315da5f03650a52386496a886eed188b60f68"
+          "sha256": "a4d2f00dc4c71f71b285cb2f3bffe17666e31d7f49464077794224411e7dfc6e"
         }
       ],
       "functions": [],
@@ -3934,7 +3934,7 @@
         "github": "anomalyco/opencode",
         "prefix": "v"
       },
-      "version": "2.6.6-1"
+      "version": "2.6.7-1"
     },
     {
       "about": {
