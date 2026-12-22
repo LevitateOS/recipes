@@ -1,5 +1,5 @@
 # printing.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-17. musl: Alpine v3.25, locked 2026-12-22.
+# glibc: Fedora 45, locked 2026-12-22. musl: Alpine v3.25, locked 2026-12-22.
 version 2026.12.22
 
 [glibc rpm]
@@ -10,8 +10,8 @@ adobe-mappings-pdf 76165606c8d741818a48cae06015102f230c4a03d7545c52cad21e94f82ea
 avahi 9c8ec7097eaeaa7a4ff7beb854573b33411c5d0bbd2b421759f256496612b563 465196 var https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/a/avahi-0.9~rc2-9.fc45.x86_64.rpm LGPL-2.1-or-later AND LGPL-2.0-or-later AND BSD-2-Clause-Views AND MIT
 color-filesystem a8d27d949226936a42d6185ae28c9fe2425fe00c5d46eccc5d0dcaee2f955e84 8579 var https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/c/color-filesystem-1-39.fc45.noarch.rpm LicenseRef-Not-Copyrightable
 colord d71dba29b861c79c595904f849db929dfa77817da2722887df16dcf25d01cf64 608698 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/c/colord-1.4.8-5.fc45.x86_64.rpm GPL-2.0-or-later AND LGPL-2.1-or-later
-cups 77bbc87d741835bd3d5d1c2180f129abf9176b7ec9399db42a27003aa60c247f 1593260 - https://kojipkgs.fedoraproject.org/packages/cups/2.4.21/2.fc45/data/signed/f577861e/x86_64/cups-2.4.21-2.fc45.x86_64.rpm Apache-2.0 WITH LLVM-exception AND BSD-3-Clause AND Zlib AND BSD-2-Clause
-cups-client d6ef7354562b0e139efa0c88c479d13cf437cce52fbacdc0f6aa95aef4b95d89 74155 - https://kojipkgs.fedoraproject.org/packages/cups/2.4.21/2.fc45/data/signed/f577861e/x86_64/cups-client-2.4.21-2.fc45.x86_64.rpm Apache-2.0 WITH LLVM-exception AND BSD-3-Clause AND Zlib AND BSD-2-Clause
+cups f3e1fd76e7b9017e9d6e89db4b37f7bd97a40911d67f241d8cb5e7abd116e4c4 1593770 - https://kojipkgs.fedoraproject.org/packages/cups/2.4.21/3.fc45/data/signed/f577861e/x86_64/cups-2.4.21-3.fc45.x86_64.rpm Apache-2.0 WITH LLVM-exception AND BSD-3-Clause AND Zlib AND BSD-2-Clause
+cups-client 8af466e5e560e106c10f01acc20808de0670aa0669f0996e1f68c0104ab58f2e 74288 - https://kojipkgs.fedoraproject.org/packages/cups/2.4.21/3.fc45/data/signed/f577861e/x86_64/cups-client-2.4.21-3.fc45.x86_64.rpm Apache-2.0 WITH LLVM-exception AND BSD-3-Clause AND Zlib AND BSD-2-Clause
 cups-filters ed32105327b7afcadfa63c054c7f801124c77548de8d0a02428f4fac3fb17563 221643 - https://kojipkgs.fedoraproject.org/packages/cups-filters/2.0.1/18.fc45/data/signed/f577861e/x86_64/cups-filters-2.0.1-18.fc45.x86_64.rpm Apache-2.0 WITH LLVM-exception
 ghostscript 51ac9ff21181823eb70694f534d6dc042836fd2a4669128082a9335eaffebbfb 38087 - https://kojipkgs.fedoraproject.org/packages/ghostscript/10.07.1/5.fc45/data/signed/f577861e/x86_64/ghostscript-10.07.1-5.fc45.x86_64.rpm AGPL-3.0-or-later
 ghostscript-tools-fontutils 8eac8bec1fb07fda4aca0423d5ebe0a0cbde38b1e345d7507200e61415c5316b 12484 - https://kojipkgs.fedoraproject.org/packages/ghostscript/10.07.1/5.fc45/data/signed/f577861e/noarch/ghostscript-tools-fontutils-10.07.1-5.fc45.noarch.rpm AGPL-3.0-or-later

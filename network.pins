@@ -1,11 +1,11 @@
 # network.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-17. musl: Alpine v3.25, locked 2026-12-22.
+# glibc: Fedora 45, locked 2026-12-22. musl: Alpine v3.25, locked 2026-12-22.
 version 2026.12.22
 
 [glibc rpm]
-NetworkManager d671027360305dbedf54553eb37d49a9072c2ce291d29bc7c800d21f47cfeb47 2440040 var https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/n/NetworkManager-1.58.1-3.fc45.x86_64.rpm GPL-2.0-or-later AND LGPL-2.1-or-later
-NetworkManager-libnm 2a678dcf3676c22ae0f4bcbf6635d7216a3eff34266f3b9f739527037aed85b0 2293523 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/n/NetworkManager-libnm-1.58.1-3.fc45.x86_64.rpm LGPL-2.1-or-later
-NetworkManager-wifi 87fee075a32918648afe466f90b860575c63cad603697169cb11521d913f7515 141477 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/n/NetworkManager-wifi-1.58.1-3.fc45.x86_64.rpm GPL-2.0-or-later AND LGPL-2.1-or-later
+NetworkManager 8ddf615874ebcf389ecd9f8f7a9b250593a2e397e97b47ba2a3dcf9fb6b93116 2440572 var https://kojipkgs.fedoraproject.org/packages/NetworkManager/1.58.1/4.fc45/data/signed/f577861e/x86_64/NetworkManager-1.58.1-4.fc45.x86_64.rpm GPL-2.0-or-later AND LGPL-2.1-or-later
+NetworkManager-libnm 165a0d3829ac9fb16d9e52527059bcc3a5cfd14004c6d62d96977f09ecace760 2292621 - https://kojipkgs.fedoraproject.org/packages/NetworkManager/1.58.1/4.fc45/data/signed/f577861e/x86_64/NetworkManager-libnm-1.58.1-4.fc45.x86_64.rpm LGPL-2.1-or-later
+NetworkManager-wifi 37045689b8a60988842e80fe5bf954f07ca48a4ab756203fa4fe3c803d70ec77 141329 - https://kojipkgs.fedoraproject.org/packages/NetworkManager/1.58.1/4.fc45/data/signed/f577861e/x86_64/NetworkManager-wifi-1.58.1-4.fc45.x86_64.rpm GPL-2.0-or-later AND LGPL-2.1-or-later
 libndp 0a7dda4e5c4c6249f7796b5c88ea3f19e0fc09cef346f2de6a88b51e5e6dcadb 37961 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/libndp-1.9-6.fc45.x86_64.rpm LGPL-2.1-or-later
 pkcs11-provider c136e282fafec2b162401b14b6b62594e841be3f9bb0bad0f29d87dd7c0ebe94 214078 - https://kojipkgs.fedoraproject.org/packages/pkcs11-provider/1.3.0/1.fc45/data/signed/f577861e/x86_64/pkcs11-provider-1.3.0-1.fc45.x86_64.rpm Apache-2.0
 wpa_supplicant ce191e3d6298e0b510a6e213e6f508711bd6fdae5d3425d8fe23c13d64531c3a 1988409 - https://kojipkgs.fedoraproject.org/packages/wpa_supplicant/2.12.1/1.fc45/data/signed/f577861e/x86_64/wpa_supplicant-2.12.1-1.fc45.x86_64.rpm BSD-3-Clause

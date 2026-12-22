@@ -1,6 +1,6 @@
 # gwenview.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-17. No musl build.
-version 2026.12.17
+# glibc: Fedora 45, locked 2026-12-22. No musl build.
+version 2026.12.22
 
 [glibc rpm]
 cfitsio 9ae90d7c439a4e6d7387a0af6e8b4b6e37b9e124be5de1cd05df7f5cd09b7090 645905 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/c/cfitsio-4.6.4-3.fc45.x86_64.rpm CFITSIO

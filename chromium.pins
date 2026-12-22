@@ -1,10 +1,10 @@
 # chromium.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-17. musl: Alpine v3.25, locked 2026-12-22.
+# glibc: Fedora 45, locked 2026-12-22. musl: Alpine v3.25, locked 2026-12-22.
 version 2026.12.22
 
 [glibc rpm]
-chromium b589cbb3f645a7d0af4add6ba2b566431a87927527058bac2afbcaa0fbb6a324 147543042 - https://kojipkgs.fedoraproject.org/packages/chromium/159.0.8154.58/1.fc45/data/signed/f577861e/x86_64/chromium-159.0.8154.58-1.fc45.x86_64.rpm BSD-3-Clause AND LGPL-2.1-or-later AND Apache-2.0 AND IJG AND MIT AND GPL-2.0-or-later AND ISC AND OpenSSL AND (MPL-1.1 OR GPL-2.0-only OR LGPL-2.0-only)
-chromium-common b6ac4c06c57e1c702bc7e825a92fb7a6d50e1c0bacab3087b42d91852498c87d 14827049 - https://kojipkgs.fedoraproject.org/packages/chromium/159.0.8154.58/1.fc45/data/signed/f577861e/x86_64/chromium-common-159.0.8154.58-1.fc45.x86_64.rpm BSD-3-Clause AND LGPL-2.1-or-later AND Apache-2.0 AND IJG AND MIT AND GPL-2.0-or-later AND ISC AND OpenSSL AND (MPL-1.1 OR GPL-2.0-only OR LGPL-2.0-only)
+chromium 99a516880c4ae436c314e2b218d19ae6923f55ff4aa3dd03cd6d0d23a8f9c7dc 147617423 - https://kojipkgs.fedoraproject.org/packages/chromium/159.0.8154.107/1.fc45/data/signed/f577861e/x86_64/chromium-159.0.8154.107-1.fc45.x86_64.rpm BSD-3-Clause AND LGPL-2.1-or-later AND Apache-2.0 AND IJG AND MIT AND GPL-2.0-or-later AND ISC AND OpenSSL AND (MPL-1.1 OR GPL-2.0-only OR LGPL-2.0-only)
+chromium-common dd69466639cc834969f2da99720189742771d31da87986973a28f230b2d13220 14839704 - https://kojipkgs.fedoraproject.org/packages/chromium/159.0.8154.107/1.fc45/data/signed/f577861e/x86_64/chromium-common-159.0.8154.107-1.fc45.x86_64.rpm BSD-3-Clause AND LGPL-2.1-or-later AND Apache-2.0 AND IJG AND MIT AND GPL-2.0-or-later AND ISC AND OpenSSL AND (MPL-1.1 OR GPL-2.0-only OR LGPL-2.0-only)
 google-crc32c 33484bf4abe77d0398a5ee0dc468c9f0b61d745a3920d7618c379859ad6736f7 22833 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/g/google-crc32c-1.1.2-15.fc45.x86_64.rpm BSD-3-Clause
 
 [musl apk]
