@@ -22,7 +22,7 @@ const NEEDS = #{
     outputs: #{ system: "directory" },
     network: ["github.com:443", "release-assets.githubusercontent.com:443", "objects.githubusercontent.com:443"],
     // Two stripped programs, the fonts, the three background pictures and the
-    // licences: the larger archive (LevitateOS, glibc: 11753025 bytes),
+    // licences: the larger archive (LevitateOS, glibc: 11753052 bytes),
     // rounded up.
     network_max_bytes: 12582912,
     timeout_secs: 1800,
@@ -44,7 +44,7 @@ const ABOUT = #{
     keeps: [],
 };
 
-const PACKAGE = #{ name: "login-screen", version: "2026.12.22", description: "reclogin, the login screen" };
+const PACKAGE = #{ name: "login-screen", version: "2026.12.23", description: "reclogin, the login screen" };
 
 let deps = ["desktop-libs"];
 
@@ -55,8 +55,8 @@ let deps = ["desktop-libs"];
 // so nothing is left out when it is unpacked (strip: false).
 const SOURCES = #{
     glibc: #{
-        url: "https://github.com/LevitateOS/prebuilt/releases/download/login-screen-631c103d5d8cda77/login-screen-levitate.tar.gz",
-        sha256: "485215d120a560ef429a1a70c2400fa137c5fe61139bc49dbf1f25dac8d28f8d",
+        url: "https://github.com/LevitateOS/prebuilt/releases/download/login-screen-2ab3583e5774f17e/login-screen-levitate.tar.gz",
+        sha256: "aa7737e6639eb0f86caa17d9aee25f0c58929dad14178a95051475834ff0096b",
         strip: false,
         libc: "glibc",
     },
