@@ -1,6 +1,6 @@
 # lib32.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-22. No musl build.
-version 2026.12.22
+# glibc: Fedora 45, locked 2026-12-23. No musl build.
+version 2026.12.23
 
 [glibc rpm]
 NetworkManager-libnm.i686 020fb498c9f3a2967c55fc43f67b5a20ad8a5ddb8188b7b8f580ceabd50f89f9 2319099 - https://kojipkgs.fedoraproject.org/packages/NetworkManager/1.58.1/4.fc45/data/signed/f577861e/i686/NetworkManager-libnm-1.58.1-4.fc45.i686.rpm LGPL-2.1-or-later

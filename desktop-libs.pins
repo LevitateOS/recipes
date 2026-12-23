@@ -1,6 +1,6 @@
 # desktop-libs.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-22. musl: Alpine v3.25, locked 2026-12-22.
-version 2026.12.22
+# glibc: Fedora 45, locked 2026-12-23. musl: Alpine v3.25, locked 2026-12-22.
+version 2026.12.23
 
 [glibc rpm]
 LibRaw 5e74ee24bb2d324695d3f554b23a3600c2682d5357d011fcae386c028acfdb33 499919 - https://kojipkgs.fedoraproject.org/packages/LibRaw/0.22.3/1.fc45/data/signed/f577861e/x86_64/LibRaw-0.22.3-1.fc45.x86_64.rpm BSD-3-Clause and (CDDL-1.0 or LGPL-2.1-only)
@@ -256,7 +256,7 @@ libnice cae94bbba6eaca5cda77982c7d4d491b972f4ee0a96aa56483d87e6027422013 211167 
 libnotify e0863d445dedd48d06a2a89cec44cb0ed67b2c871083c157a7a0df1ac432e0a1 58079 - https://kojipkgs.fedoraproject.org/packages/libnotify/0.8.9/1.fc45/data/signed/f577861e/x86_64/libnotify-0.8.9-1.fc45.x86_64.rpm LGPL-2.1-or-later
 libogg c1cfd2e9b1996f8d2ff93a4aad9dc9b892b1afee95eb50599440c918608e1418 34554 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/libogg-1.3.6-4.fc45.x86_64.rpm BSD-3-Clause
 libopenjph ab514a99f650cec7ae6f5880c1adc8c57d09105cf6e83f5fb24244c79ac72aef 180644 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/libopenjph-0.31.0-1.fc45.x86_64.rpm BSD-2-Clause
-libopenmpt fecac8b44a3f804755daacaa76fffcabfb3a2e2de5cca73c68c9eb69257a65d6 829721 - https://kojipkgs.fedoraproject.org/packages/libopenmpt/0.8.10/1.fc45/data/signed/f577861e/x86_64/libopenmpt-0.8.10-1.fc45.x86_64.rpm BSD-3-Clause
+libopenmpt 7b3f12fb8a086907834baecfd7a407c7f797ddae738009ac4a3b9a247f474a34 830247 - https://kojipkgs.fedoraproject.org/packages/libopenmpt/0.8.11/1.fc45/data/signed/f577861e/x86_64/libopenmpt-0.8.11-1.fc45.x86_64.rpm BSD-3-Clause
 libpcap 020111d5575dbe04691a28b45c19694604b7ed3fc96d4cef5be0e578e9b703f7 204096 - https://kojipkgs.fedoraproject.org/packages/libpcap/1.11.1/1.fc45/data/signed/f577861e/x86_64/libpcap-1.11.1-1.fc45.x86_64.rpm ISC AND BSD-2-Clause AND BSD-3-Clause AND BSD-4-Clause-UC
 libpciaccess 1992e2f0336e4c3b9b7d7f442b58ea527fc9d65d879b18790d58206fe5e2c49b 27814 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/libpciaccess-0.16-18.fc45.x86_64.rpm HPND AND MIT
 libplacebo 761cb45fcc86501a6206594f1f21951b95447e9f6bbfb4f3621e817211041413 465203 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/libplacebo-7.360.1-4.fc45.x86_64.rpm LGPL-2.0-or-later

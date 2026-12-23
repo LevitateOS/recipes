@@ -1,9 +1,9 @@
 # firefox.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-22. musl: Alpine v3.25, locked 2026-12-22.
-version 2026.12.22
+# glibc: Fedora 45, locked 2026-12-23. musl: Alpine v3.25, locked 2026-12-22.
+version 2026.12.23
 
 [glibc rpm]
-firefox 46074fccab000fcff9e6f781705798526ad5853182f107e093c156e91b8ee486 98103743 - https://kojipkgs.fedoraproject.org/packages/firefox/162.0/1.fc45/data/signed/f577861e/x86_64/firefox-162.0-1.fc45.x86_64.rpm LicenseRef-Callaway-MPLv1.1 OR GPL-2.0-or-later OR LicenseRef-Callaway-LGPLv2+
+firefox 0521ecfe8a8545a9b277f6b477e6667e48687245d2c835817a6c9777528e9fe5 98156521 - https://kojipkgs.fedoraproject.org/packages/firefox/162.0.2/1.fc45/data/signed/f577861e/x86_64/firefox-162.0.2-1.fc45.x86_64.rpm LicenseRef-Callaway-MPLv1.1 OR GPL-2.0-or-later OR LicenseRef-Callaway-LGPLv2+
 mozilla-filesystem eaaab6e3c57b4eed0028232e853189ef97e6be8d8097b03a5d8330d3a952e177 8920 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/m/mozilla-filesystem-1.9-39.fc45.x86_64.rpm MPL-1.1
 
 [musl apk]

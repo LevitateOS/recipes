@@ -1,6 +1,6 @@
 # dev-tools.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-22. musl: Alpine v3.25, locked 2026-12-22.
-version 2026.12.22
+# glibc: Fedora 45, locked 2026-12-23. musl: Alpine v3.25, locked 2026-12-22.
+version 2026.12.23
 
 [glibc rpm]
 bind-libs c4579bbc2aa2ca40c54bf1ec821e65d2556d2d271f5a89fa76898443c90b153c 1396518 - https://kojipkgs.fedoraproject.org/packages/bind/9.18.51^git20261102.973d8646/43.fc45/data/signed/f577861e/x86_64/bind-libs-9.18.51^git20261102.973d8646-43.fc45.x86_64.rpm MPL-2.0 AND ISC AND MIT AND BSD-3-Clause AND BSD-2-Clause

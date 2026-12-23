@@ -1,9 +1,9 @@
 # screen-reader.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-22. musl: Alpine v3.25, locked 2026-12-22.
-version 2026.12.22
+# glibc: Fedora 45, locked 2026-12-23. musl: Alpine v3.25, locked 2026-12-22.
+version 2026.12.23
 
 [glibc rpm]
-brlapi b023d8f04bec6281cdd3ade78b5cf87106a7848b1dc7a92fddb720973c4a25ad 203065 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/b/brlapi-0.8.8-9.fc45.x86_64.rpm LGPL-2.0-or-later AND LGPL-2.1-or-later AND GPL-2.0-or-later
+brlapi dd53e10d29e544e1bdec21fa6980f30ec861cc1062b2fed2efe7dcc5b4763115 203113 - https://kojipkgs.fedoraproject.org/packages/brltty/6.9.1/10.fc45/data/signed/f577861e/x86_64/brlapi-0.8.8-10.fc45.x86_64.rpm LGPL-2.0-or-later AND LGPL-2.1-or-later AND GPL-2.0-or-later
 dotconf 5431ac4ec8a2481e08c2270ce497cd687d8fda318db45119cb0ae9170f551657 31716 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/d/dotconf-1.4.1-8.fc45.x86_64.rpm LGPL-2.1-only AND Apache-1.1
 espeak-ng bb0421e2ce542fa0d2890b69d85c8780ecdb0c815564c4b140e73acf3d80c4f6 9742910 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/e/espeak-ng-1.52.0-4.fc45.x86_64.rpm GPL-3.0-only AND GPL-3.0-or-later AND Apache-2.0 AND BSD-2-Clause AND Unicode-DFS-2016 AND CC-BY-SA-3.0
 libao 99113e417e37ade253d29185a7d61eeb6d78d134823df39516f6e5b189cc0447 54779 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/libao-1.2.0-32.fc45.x86_64.rpm GPL-2.0-or-later
@@ -11,7 +11,7 @@ liblouis 6ec9577feddbe5d64f72c2066cbcce768a5507af5bc38f4215647e524191c2e7 218693
 liblouis-tables 9869b7c3d51c0e2cec3a090b8ef2275303576178655dcfd4c313d2e6048173f9 2432555 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/liblouis-tables-3.33.0-9.fc45.noarch.rpm LGPL-2.1-or-later AND LGPL-3.0-or-later
 orca fe0022dd00bd17b9653896b37013330f7bafb3ed04b0a36c0c58b97ae3c70eb6 4574190 - https://kojipkgs.fedoraproject.org/packages/orca/51.2/1.fc45/data/signed/f577861e/noarch/orca-51.2-1.fc45.noarch.rpm LGPL-2.1-or-later AND CC-BY-SA-3.0
 pcaudiolib 2f6eadbe1890733d589096c92fcd7d604f7be6e945b72d12b7ebbd9c0d205cf5 29487 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/p/pcaudiolib-1.1-20.fc45.x86_64.rpm GPL-3.0-or-later
-python3-brlapi f2c22f0f5716ea079c80222145349b8207e2b9ab6e139799029ccf316c897731 112145 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/p/python3-brlapi-0.8.8-9.fc45.x86_64.rpm LGPL-2.0-or-later AND LGPL-2.1-or-later AND GPL-2.0-or-later
+python3-brlapi a4e0c02d6727e2d2d0667e6bcff6a1312b9af23800d1ae029d856cbd93b16c0d 111849 - https://kojipkgs.fedoraproject.org/packages/brltty/6.9.1/10.fc45/data/signed/f577861e/x86_64/python3-brlapi-0.8.8-10.fc45.x86_64.rpm LGPL-2.0-or-later AND LGPL-2.1-or-later AND GPL-2.0-or-later
 python3-dasbus e49b688045f7f50f4c5da5fd9f2cbd7bc62990adc12c6fa21f812624e03a0202 123919 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/p/python3-dasbus-1.7-16.fc45.noarch.rpm LGPL-2.1-or-later
 python3-louis 4fff81b783064107a54f5fde1479f03cd563896b3082ccedbd369625b6fbee44 20106 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/p/python3-louis-3.33.0-9.fc45.noarch.rpm LGPL-2.1-or-later
 python3-pyatspi 4081af0f6c57ae0af16815b5ba712d406ad9223a1a6f94a04a871a46a7352458 117833 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/p/python3-pyatspi-2.58.2-6.fc45.noarch.rpm LGPL-2.0-or-later AND GPL-2.0-or-later

@@ -1,6 +1,6 @@
 # bluetooth.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-22. musl: Alpine v3.25, locked 2026-12-22.
-version 2026.12.22
+# glibc: Fedora 45, locked 2026-12-23. musl: Alpine v3.25, locked 2026-12-22.
+version 2026.12.23
 
 [glibc rpm]
 bluedevil ff586963ec3906102d51e492dc63b46d367d480e24c5b6e1f5f228084f19937c 864492 - https://kojipkgs.fedoraproject.org/packages/bluedevil/6.8.4/2.fc45/data/signed/f577861e/x86_64/bluedevil-6.8.4-2.fc45.x86_64.rpm GPL-2.0-or-later
