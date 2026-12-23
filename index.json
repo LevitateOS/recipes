@@ -1,5 +1,5 @@
 {
-  "commit": "a90acb4e8185c3bf43e3c53418dca1bba1e2094c",
+  "commit": "7395748ccb9f4024b22f9685b612fc0c26d3c570",
   "recipes": [
     {
       "about": {
@@ -3019,7 +3019,7 @@
         {
           "bytes": 8967,
           "path": "login-screen.rhai",
-          "sha256": "9f76f13349fee883bf98fa91a9c47a0ff231843ce82f6341c2b36e546c6c4f16"
+          "sha256": "5be5fbffcab251678ba576a45ff420c6e07acdb7e1a3436eb266cb571732e10b"
         }
       ],
       "functions": [
