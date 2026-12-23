@@ -1,5 +1,5 @@
 {
-  "commit": "7395748ccb9f4024b22f9685b612fc0c26d3c570",
+  "commit": "9fb99a2976733dfdf9590cd912994862a016ca26",
   "recipes": [
     {
       "about": {
@@ -3574,7 +3574,7 @@
         {
           "bytes": 2312,
           "path": "muse.rhai",
-          "sha256": "a6ae3c3fe3e71df7d0443bd25a91218f658c68f34b7af7ed3b45a9423488b939"
+          "sha256": "9828f320162f501531faa6d2877dd89fb1ee35d261b1ab3179d293a39a8d2954"
         }
       ],
       "functions": [],
@@ -3601,7 +3601,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "1.5.4-R11531.1"
+      "version": "1.5.5-R11585.1"
     },
     {
       "about": {
