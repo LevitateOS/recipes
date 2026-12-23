@@ -1,12 +1,12 @@
 const RECIPE_API = 1;
-// Antigravity (Google's agent-first desktop application, "Antigravity App" 2.42.0), x86_64 Linux tarball: an Electron
+// Antigravity (Google's agent-first desktop application, "Antigravity App" 2.43.0), x86_64 Linux tarball: an Electron
 // 44.9.1 program (glibc, RPATH $ORIGIN) that carries its own Chromium libraries (libffmpeg.so, libvulkan.so.1,
 // SwiftShader) but links GTK, NSS, X11, GLib and the C library from the host. This recipe is the first trial of
 // "Programs somebody else linked" (docs/recipe-self-contained-packages.md): it builds on the desktop-runtime recipe,
 // and carry_libraries rewrites the program and its bundled libraries to the runtime's loader and libraries, so it
 // runs on LevitateOS without the host providing any of them.
 // Archive SHA-256: computed from our own download. Google publishes no checksum for this tarball, so the pin below is
-// trust on first use of the bytes the pinned URL served on 2026-12-18 (size 234426772). The archive's checksum covers
+// trust on first use of the bytes the pinned URL served on 2026-12-23 (size 236161953). The archive's checksum covers
 // every file in it; nothing is compiled. Google's signed package repositories (us-central1-apt.pkg.dev and
 // us-central1-yum.pkg.dev, project antigravity-auto-updater-dev) carry only the older Antigravity IDE, 1.x up to 1.23.2,
 // and not this App build (checked 2026-12-07), so there is no signed chain to check; ABOUT says so.
@@ -71,21 +71,21 @@ const ABOUT = #{
     license: "proprietary (Google terms; bundles Electron MIT, Chromium and Apache-2.0 parts)",
     adds: #{ programs: ["antigravity"], menu: ["Antigravity"] },
     steps: #{
-        download: "Downloads the pinned Antigravity tarball from Google's storage and checks its SHA-256. Google publishes no checksum; the digest is from our own download on 2026-12-18.",
+        download: "Downloads the pinned Antigravity tarball from Google's storage and checks its SHA-256. Google publishes no checksum; the digest is from our own download on 2026-12-23.",
         build: "Puts the application under lib/antigravity without its setuid helper, adds the desktop runtime's data, rewrites the program and its libraries to the carried C library and libraries, and adds a starter, a menu entry and an icon; nothing is compiled.",
         install: "Activates the package in the profile.",
     },
     keeps: [],
 };
 
-const PACKAGE = #{ name: "antigravity", version: "2.42.0", description: "Antigravity agent-first desktop application" };
+const PACKAGE = #{ name: "antigravity", version: "2.43.0", description: "Antigravity agent-first desktop application" };
 
 let build_deps = ["desktop-runtime"];
 
 const SOURCES = #{
     release: #{
-        url: "https://storage.googleapis.com/antigravity-public/antigravity-hub/2.42.0-6194469217894400/linux-x64/Antigravity.tar.gz",
-        sha256: "3d676365baf5620584ddd81e14f25b62d6886f8dd75305ec06d2827cbf8987b2",
+        url: "https://storage.googleapis.com/antigravity-public/antigravity-hub/2.43.0-5263520628080640/linux-x64/Antigravity.tar.gz",
+        sha256: "33bbb3033bc1eb97157d122200b7a6bfdf0b5fc50e0e55c5a3eca4b197f3b1f6",
     },
 };
 
@@ -103,10 +103,10 @@ const FILES = [
     ["resources/bin/language_server", "lib/antigravity/resources/bin/language_server", 0o755],
 ];
 
-// app.asar is an uncompressed archive: 8 bytes, the header pickle (318632 bytes), then the files; icon.png sits at
-// 8 + 318632 + 7891178, and the asar header records the digest below.
+// app.asar is an uncompressed archive: 8 bytes, the header pickle (318896 bytes), then the files; icon.png sits at
+// 8 + 318896 + 8319748, and the asar header records the digest below.
 const ICON = #{
-    offset: 8209818,
+    offset: 8638652,
     size: 48633,
     sha256: "b27f0e4a6f14f491ba31bb24533a1f43c677362b12a0744a53fdd09d7c785317",
 };
