@@ -1,5 +1,5 @@
 {
-  "commit": "0dc47053833cf62e1163911e1a95b304d4c02fbf",
+  "commit": "2eb2ba437dbb6cb7bc99ac0e8af0ae603c13b1b0",
   "recipes": [
     {
       "about": {
@@ -169,9 +169,9 @@
       "description": "Sound: PipeWire and WirePlumber",
       "files": [
         {
-          "bytes": 6061,
+          "bytes": 6062,
           "path": "audio.rhai",
-          "sha256": "fef7871b0143fbd01c435bbd929c30c6c641d503b58706ba27aa8d26007f1751"
+          "sha256": "b3ae250e880b5aa3d0cfedc4f684339ada2bee977d293cf3d1568c62ca654acf"
         },
         {
           "bytes": 6288,
@@ -368,9 +368,9 @@
       "description": "Bluetooth",
       "files": [
         {
-          "bytes": 3645,
+          "bytes": 3925,
           "path": "bluetooth.rhai",
-          "sha256": "53bf70a0ad19d8dd26378eb18c99541dbb18bb59f797562a26218f6d3119c9a0"
+          "sha256": "20819e3e4191a13652642d58eed4bcf8c02fddcadd8c5dd0e265c1f0591b6e02"
         },
         {
           "bytes": 2664,
@@ -1664,9 +1664,9 @@
       "description": "Filesystem tools (exFAT and NTFS on desktops; exFAT, XFS, LVM, mdadm and parted on EmberOS)",
       "files": [
         {
-          "bytes": 3580,
+          "bytes": 4316,
           "path": "filesystems.rhai",
-          "sha256": "dfc27b8639bbcc1a28b0e393982416635475edab2263b1986699eee209be8dec"
+          "sha256": "dcca747c69019070ebacd7818b9450ab8cadf0389479b8e184f0abd9103e781a"
         },
         {
           "bytes": 4894,
@@ -1815,9 +1815,9 @@
       "description": "The firewalld firewall, with its settings",
       "files": [
         {
-          "bytes": 4525,
+          "bytes": 8915,
           "path": "firewall.rhai",
-          "sha256": "a0b523ebbf866d63595b5d7ac769b5e04b80af607aad69806bceb752841b8b5a"
+          "sha256": "0f0591ab1f001335bc0b352e145fbdbf3ffcd4862fec870bb33d67b50c61eed6"
         },
         {
           "bytes": 8385,
@@ -3017,9 +3017,9 @@
       "description": "reclogin, the login screen",
       "files": [
         {
-          "bytes": 8967,
+          "bytes": 8904,
           "path": "login-screen.rhai",
-          "sha256": "df8422d45193104f35e24a6d57282add52fb7495bb32c5609853347e992c6fef"
+          "sha256": "c13e42625bd70f266a2901778f8f8a12088f31a566542b9ef42400f37e1e63bc"
         }
       ],
       "functions": [
@@ -4258,9 +4258,9 @@
       "description": "The KDE Plasma desktop on Wayland",
       "files": [
         {
-          "bytes": 12846,
+          "bytes": 12998,
           "path": "plasma.rhai",
-          "sha256": "d0f1465009e156648e7e0edc638ae4fafcaa86b6dce70744db81a0192d2f6cb5"
+          "sha256": "3a8172dece3f23773c3a670e2834caa52db88cc2e543c7bf5a0d205d7631cecc"
         },
         {
           "bytes": 18000,
@@ -4411,9 +4411,9 @@
       "description": "Printing: CUPS with driverless printers",
       "files": [
         {
-          "bytes": 6022,
+          "bytes": 6255,
           "path": "printing.rhai",
-          "sha256": "2b0ffdc5e20a614c4ee6b849ec6d01f38c15cec4b9381672515d840545e05444"
+          "sha256": "32914463aa6be61c01ed29a6db0a698b16e5e97aeb1016422babf46983e28b54"
         },
         {
           "bytes": 15769,
@@ -5777,9 +5777,9 @@
       "description": "Guest agent for SPICE virtual machines",
       "files": [
         {
-          "bytes": 2647,
+          "bytes": 2867,
           "path": "vm-guest.rhai",
-          "sha256": "bad3b5a02bf380e50fba9126aeb422bf5e3b6d0aaa81e4f17e46bac98d9a50f0"
+          "sha256": "912625741009cf6911273202b17f51253ed9addfc30283ee56349d43a3ee5daa"
         },
         {
           "bytes": 822,
