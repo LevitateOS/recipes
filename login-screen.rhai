@@ -106,7 +106,6 @@ const PLACED = [
     ["usr/share/licenses/reclogin/LICENSE-APACHE", 0o644],
     ["usr/share/licenses/reclogin/THIRD-PARTY-LICENSES.txt", 0o644],
     ["usr/share/reclogin/fonts/Newsreader.ttf", 0o644],
-    ["usr/share/reclogin/fonts/Newsreader-Italic.ttf", 0o644],
     ["usr/share/reclogin/fonts/NewsreaderDisplay.ttf", 0o644],
     ["usr/share/reclogin/fonts/NewsreaderDisplay-Italic.ttf", 0o644],
     ["usr/share/reclogin/fonts/InstrumentSans.ttf", 0o644],

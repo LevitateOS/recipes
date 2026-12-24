@@ -74,6 +74,9 @@ fn configure(tree) {
     let os = os_facts::of(PACKAGE_FORMAT);
     let mode = os.appearance;
     enable_service(tree, "power-profiles-daemon.service", "");
+    put(tree, "etc/systemd/system/power-profiles-daemon.service.d/50-after-graphical.conf",
+        "[Unit]\nAfter=graphical.target\n",
+        0o644);
     // udisks2 brings mdadm, whose install script never runs: RAID arrays are
     // read through once a week to find bad blocks, as Fedora does.
     if is_file(join_path(tree, "usr/lib/udev/rules.d/64-md-raid-assembly.rules")) {

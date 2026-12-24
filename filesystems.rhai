@@ -63,7 +63,7 @@ fn configure(tree) {
         want(tree, "lvm2-lvmpolld.socket", "sysinit.target");
         // Skip spawning `lvm vgchange --monitor` when no LVM device exists.
         put(tree, "etc/systemd/system/lvm2-monitor.service.d/50-conditional.conf",
-            "[Service]\nExecStart=\nExecStart=/bin/sh -c 'for d in /sys/block/dm-*/dm/uuid; do case \"$(cat \"$d\" 2>/dev/null)\" in LVM-*) exec /usr/sbin/lvm vgchange --monitor y ;; esac; done; exit 0'\nExecStop=\nExecStop=/bin/sh -c 'for d in /sys/block/dm-*/dm/uuid; do case \"$(cat \"$d\" 2>/dev/null)\" in LVM-*) exec /usr/sbin/lvm vgchange --monitor n ;; esac; done; exit 0'\n",
+            "[Unit]\nConditionPathExistsGlob=/sys/block/dm-*\n\n[Service]\nExecStart=\nExecStart=/bin/sh -c 'for d in /sys/block/dm-*/dm/uuid; do [ -r \"$d\" ] && read -r u < \"$d\" && case \"$u\" in LVM-*) exec /usr/sbin/lvm vgchange --monitor y ;; esac; done; exit 0'\nExecStop=\nExecStop=/bin/sh -c 'for d in /sys/block/dm-*/dm/uuid; do [ -r \"$d\" ] && read -r u < \"$d\" && case \"$u\" in LVM-*) exec /usr/sbin/lvm vgchange --monitor n ;; esac; done; exit 0'\n",
             0o644);
     }
     if is_file(join_path(tree, "usr/sbin/dmeventd")) {

@@ -64,7 +64,7 @@ fn configure(tree) {
         // Skip bluetoothd when no Bluetooth adapter is present, without
         // marking the service failed or crashed.
         put(tree, "etc/conf.d/bluetooth",
-            "start() {\n    if [ ! -d /sys/class/bluetooth ] || [ -z \"$(ls -A /sys/class/bluetooth 2>/dev/null)\" ]; then\n        mark_service_inactive\n        return 0\n    fi\n    ebegin \"Starting Bluetooth\"\n    start-stop-daemon --start --background --make-pidfile --pidfile /run/bluetoothd.pid --exec /usr/lib/bluetooth/bluetoothd\n    eend $?\n}\n",
+            "rc_after=\"reclogin\"\nstart() {\n    set -- /sys/class/bluetooth/*\n    if [ ! -e \"$1\" ]; then\n        mark_service_inactive\n        return 0\n    fi\n    ebegin \"Starting Bluetooth\"\n    start-stop-daemon --start --background --make-pidfile --pidfile /run/bluetoothd.pid --exec /usr/lib/bluetooth/bluetoothd\n    eend $?\n}\n",
             0o644);
     }
     // A headset's or car's buttons and display work with the media player of

@@ -104,7 +104,7 @@ fn configure(tree) {
         put(tree, "etc/init.d/early-firewall", early_init, 0o755);
         put_link(tree, "etc/runlevels/boot/early-firewall", "/etc/init.d/early-firewall");
         put(tree, "etc/conf.d/firewalld",
-            "rc_after=\"reclogin\"\nstart_post() {\n    /usr/sbin/nft delete table inet rec_early_firewall 2>/dev/null || true\n}\n",
+            "rc_after=\"reclogin\"\nretry=\"TERM/3/KILL/1\"\nstart_post() {\n    /usr/sbin/nft delete table inet rec_early_firewall 2>/dev/null || true\n}\n",
             0o644);
     }
     // What Fedora's install script chooses for a system that is none of its
