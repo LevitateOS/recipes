@@ -55,7 +55,7 @@ let deps = ["desktop-libs"];
 // so nothing is left out when it is unpacked (strip: false).
 const SOURCES = #{
     glibc: #{
-        url: "https://github.com/LevitateOS/prebuilt/releases/download/login-screen-2ab3583e5774f17e/login-screen-levitate.tar.gz",
+        url: "https://github.com/LevitateOS/prebuilt/releases/download/login-screen-61be74dd44f27f46/login-screen-levitate.tar.gz",
         sha256: "aa7737e6639eb0f86caa17d9aee25f0c58929dad14178a95051475834ff0096b",
         strip: false,
         libc: "glibc",
