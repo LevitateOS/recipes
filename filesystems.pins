@@ -1,11 +1,13 @@
 # filesystems.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-23. musl: Alpine v3.25, locked 2026-12-22.
-version 2026.12.23
+# glibc: Fedora 45, locked 2026-12-24. musl: Alpine v3.25, locked 2026-12-22.
+version 2026.12.24
 
 [glibc rpm]
 exfatprogs 3a8f2199c74ebd25ca69da8467e50c51a24d7f712f7a4eba04c5dfa55fe498a4 157138 - https://kojipkgs.fedoraproject.org/packages/exfatprogs/1.4.5/1.fc45/data/signed/f577861e/x86_64/exfatprogs-1.4.5-1.fc45.x86_64.rpm GPL-2.0-only
-ntfs-3g 55f4485880d557fd74ceb44a7cb53dab6a58b3d51fedcecbba36af4c5be8030b 136676 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/n/ntfs-3g-2026.2.25-3.fc45.x86_64.rpm GPL-2.0-or-later
-ntfs-3g-libs ff325017b0a427cd575fcfe32e2d570ef03589cf9020acdf110ce0c03c2b4697 188950 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/n/ntfs-3g-libs-2026.2.25-3.fc45.x86_64.rpm GPL-2.0-or-later
+hwinfo-libs f2bf512153be04f9b7bfdf229661a6394875fc760c409a33baadeb6c8a86a3de 949144 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/h/hwinfo-libs-23.2-9.fc45.x86_64.rpm GPL-1.0-or-later
+libx86emu 811d52b60a1a551c574bbc7a73e4e9c7559f43422dcd16aee83c86d2302039ba 71682 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/libx86emu-3.7-4.fc45.x86_64.rpm HPND-sell-variant
+ntfs-3g 3327f12833944d3c7ad9c5df6e4a3b30f61b6d48dc345d4d707b0d22c280380c 137864 - https://kojipkgs.fedoraproject.org/packages/ntfs-3g/2026.12.17/2.fc45/data/signed/f577861e/x86_64/ntfs-3g-2026.12.17-2.fc45.x86_64.rpm GPL-2.0-or-later
+ntfs-3g-libs b6106e5f438fe3bdfe024953021fcecb9243d0e61495d18fab070dbcc20464f9 193247 - https://kojipkgs.fedoraproject.org/packages/ntfs-3g/2026.12.17/2.fc45/data/signed/f577861e/x86_64/ntfs-3g-libs-2026.12.17-2.fc45.x86_64.rpm GPL-2.0-or-later
 
 [musl apk]
 exfatprogs c2de40ebbcb303fe9d93e11a2e567a21212e906905670c7d6f674460757ce071 228405 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/exfatprogs-1.4.5-r0.apk GPL-2.0-or-later

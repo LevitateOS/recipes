@@ -1,6 +1,6 @@
 # desktop-libs.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-23. musl: Alpine v3.25, locked 2026-12-22.
-version 2026.12.23
+# glibc: Fedora 45, locked 2026-12-24. musl: Alpine v3.25, locked 2026-12-22.
+version 2026.12.24
 
 [glibc rpm]
 LibRaw 5e74ee24bb2d324695d3f554b23a3600c2682d5357d011fcae386c028acfdb33 499919 - https://kojipkgs.fedoraproject.org/packages/LibRaw/0.22.3/1.fc45/data/signed/f577861e/x86_64/LibRaw-0.22.3-1.fc45.x86_64.rpm BSD-3-Clause and (CDDL-1.0 or LGPL-2.1-only)
@@ -168,7 +168,7 @@ kf6-syndication a9bf073eb9d1ad31bcbff0333ee0fe45bbacc4418018a68958a199e4942e47f5
 kf6-syntax-highlighting f74b0e36540be62e2bb062bb8c04c6b5b20a3a06d2b0ec663abcf3e035e6b5ff 1887235 - https://kojipkgs.fedoraproject.org/packages/kf6-syntax-highlighting/6.33.0/1.fc45/data/signed/f577861e/x86_64/kf6-syntax-highlighting-6.33.0-1.fc45.x86_64.rpm MIT AND BSD-2-Clause AND BSD-3-Clause AND CC0-1.0 AND GPL-2.0-only AND LGPL-2.0-or-later
 kpipewire fd4ecf6f227ca27882c2dcae9753c130ebce87d2486991d7a716745e6a89d735 239445 - https://kojipkgs.fedoraproject.org/packages/kpipewire/6.8.4/2.fc45/data/signed/f577861e/x86_64/kpipewire-6.8.4-2.fc45.x86_64.rpm BSD-3-Clause AND CC0-1.0 AND LGPL-2.1-only AND LGPL-3.0-only
 ksystemstats 86516720ee44418e6d0be6b17f9f14e7a1b4602e2f6efde14947fc3370feeb27 458075 - https://kojipkgs.fedoraproject.org/packages/ksystemstats/6.8.4/1.fc45/data/signed/f577861e/x86_64/ksystemstats-6.8.4-1.fc45.x86_64.rpm BSD-2-Clause AND BSD-3-Clause AND CC0-1.0 AND GPL-2.0-only AND GPL-3.0-only AND (GPL-2.0-only OR GPL-3.0-only)
-lame-libs 55188b65329196087e5a2f41754714e0f77aa56a7c8401f4b7eb0ab08ea20d93 283032 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/lame-libs-4.0-1.fc45.x86_64.rpm LGPL-2.0-or-later AND LGPL-2.1-or-later
+lame-libs b5acc337153e5c78b461d5b3f60b636d8f4edf2ca7de1bdc401fc5abc55bec4a 381696 - https://kojipkgs.fedoraproject.org/packages/lame/4.1/2.fc45/data/signed/f577861e/x86_64/lame-libs-4.1-2.fc45.x86_64.rpm LGPL-2.0-or-later AND LGPL-2.1-or-later
 layer-shell-qt ca58f087d438132da045060fe54d72463791e33033b2ee52fc4fa4aab506c3d0 75412 - https://kojipkgs.fedoraproject.org/packages/layer-shell-qt/6.8.4/2.fc45/data/signed/f577861e/x86_64/layer-shell-qt-6.8.4-2.fc45.x86_64.rpm BSD-3-Clause AND CC0-1.0 AND LGPL-3.0-or-later AND MIT
 lcms2 80d7003e93a85b7a3b14798cde18478254e1d17545d13b035dc9400d54b148fc 194883 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/lcms2-2.16-8.fc45.x86_64.rpm MIT AND GPL-3.0-or-later
 leptonica 26f58adf6d8c867b6e11233748a99231190edebbde5e891befe03bb7c2898838 1320144 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/leptonica-1.87.0-5.fc45.x86_64.rpm Leptonica
@@ -399,9 +399,9 @@ sratom d8b0f915fd981a7c361c50cb8d7cacb7ecc7e24b78d5600be22b61fe1665da9d 28342 - 
 srt-libs e93008f0bbbce06ca68e9d89b1ecfbbaeb98656d26594ea9f553df78f49474d0 439152 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/s/srt-libs-1.5.7-1.fc45.x86_64.rpm MPL-2.0
 svt-av1-libs c2b7ba6135df7501745fa2b4e27225db33f289cbbb7d5e2a5fe853c8cd9fe81d 2119746 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/s/svt-av1-libs-3.1.2-3.fc45.x86_64.rpm LicenseRef-BSD-3-Clause-Clear-WITH-AdditionRef-AOMPL-1.0 AND MIT AND ISC AND LicenseRef-Fedora-Public-Domain AND BSD-2-Clause
 taglib 320172103b5e6e32b45a7313c1a394587900f8b8e566150e07b52d42458c1a51 538965 - https://kojipkgs.fedoraproject.org/packages/taglib/2.3.2/3.fc45/data/signed/f577861e/x86_64/taglib-2.3.2-3.fc45.x86_64.rpm (LGPL-2.1-only OR MPL-1.1) AND BSD-2-Clause AND LGPL-2.1-only
-tesseract-common 626215984c0503b11ebee0e089de9d0413ca5fc68cb8a82d29e3bffa97265c78 24889 - https://kojipkgs.fedoraproject.org/packages/tesseract/5.5.5/1.fc45/data/signed/f577861e/noarch/tesseract-common-5.5.5-1.fc45.noarch.rpm Apache-2.0
+tesseract-common 4c226a33e1d1c1baabac07fcf79f8654f8ee9e44cd21966ac7aba0cbf898bc12 24805 - https://kojipkgs.fedoraproject.org/packages/tesseract/5.5.6/1.fc45/data/signed/f577861e/noarch/tesseract-common-5.5.6-1.fc45.noarch.rpm Apache-2.0
 tesseract-langpack-eng 637ea6574e6839f9a7aae59627b062964caf5371e6c1300fdbf512965291062e 1817178 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/t/tesseract-langpack-eng-4.1.0-13.fc45.noarch.rpm Apache-2.0
-tesseract-libs 7d1078900cdb823148ac13cde4163c4ab40bb7fd21c37ea6db7d40ee7cce7887 1493620 - https://kojipkgs.fedoraproject.org/packages/tesseract/5.5.5/1.fc45/data/signed/f577861e/x86_64/tesseract-libs-5.5.5-1.fc45.x86_64.rpm Apache-2.0
+tesseract-libs 56d54c6d1fe51f783d393baf8132448d3b94abfa3cb43930cf93a10359647a39 1528809 - https://kojipkgs.fedoraproject.org/packages/tesseract/5.5.6/1.fc45/data/signed/f577861e/x86_64/tesseract-libs-5.5.6-1.fc45.x86_64.rpm Apache-2.0
 tesseract-tessdata-doc 0ac0ff54111813364b7eee24897a42405101961c7fbb74e6433685ff8d84dca2 13658 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/t/tesseract-tessdata-doc-4.1.0-13.fc45.noarch.rpm Apache-2.0
 tslib ca449804f17254f87fee8e3345d6e006e18156bbb1187684bc2c239223a936ab 162146 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/t/tslib-1.24-3.fc45.x86_64.rpm LGPL-2.1-only
 twolame-libs c977cef7245eca9b274e7366089127d0a235b39e30b27ba3f7b98caa0166f23a 69850 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/t/twolame-libs-0.4.0-10.fc45.x86_64.rpm LGPL-2.1-or-later

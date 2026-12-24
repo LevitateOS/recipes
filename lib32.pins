@@ -1,6 +1,6 @@
 # lib32.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-23. No musl build.
-version 2026.12.23
+# glibc: Fedora 45, locked 2026-12-24. No musl build.
+version 2026.12.24
 
 [glibc rpm]
 NetworkManager-libnm.i686 020fb498c9f3a2967c55fc43f67b5a20ad8a5ddb8188b7b8f580ceabd50f89f9 2319099 - https://kojipkgs.fedoraproject.org/packages/NetworkManager/1.58.1/4.fc45/data/signed/f577861e/i686/NetworkManager-libnm-1.58.1-4.fc45.i686.rpm LGPL-2.1-or-later
@@ -27,7 +27,7 @@ graphite2.i686 3b1ccc4ae8c15258c0897ae7b8149f397d10e555939398894da05e2dafd992c5 
 gsm.i686 5ff2e3d4a15bbdc80ff748dd74dac46f0533eead34ff76abbfa8ab98cc21fd05 37166 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/g/gsm-1.0.24-3.fc45.i686.rpm tu-berlin-2.0
 harfbuzz.i686 829d1f0fa06df7177b2ae6ad47cc508e6945a2b2130d57b4ceb2ce44705e9ac9 1419116 - https://kojipkgs.fedoraproject.org/packages/harfbuzz/15.0.0/2.fc45/data/signed/f577861e/i686/harfbuzz-15.0.0-2.fc45.i686.rpm MIT-Modern-Variant
 jbigkit-libs.i686 71413adb9812b38534078862e7e7a59d9c28a63f31724aca2d87ac5b7d2df007 55531 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/j/jbigkit-libs-2.1-34.fc45.i686.rpm GPL-2.0-or-later
-lame-libs.i686 273549fb36bac5c6706096b2619a6960006526adfb378798cfcae15c42f11ee4 289363 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/lame-libs-4.0-1.fc45.i686.rpm LGPL-2.0-or-later AND LGPL-2.1-or-later
+lame-libs.i686 75478da4a5b4fefe2903d2031cc4889b6cabe26a216c409c6380d32118080f43 383396 - https://kojipkgs.fedoraproject.org/packages/lame/4.1/2.fc45/data/signed/f577861e/i686/lame-libs-4.1-2.fc45.i686.rpm LGPL-2.0-or-later AND LGPL-2.1-or-later
 libICE.i686 8203cb03110c72108fafdb2dc76d534027a2a705460f22cc726a1fc47a851684 83676 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/libICE-1.1.2-5.fc45.i686.rpm MIT-open-group
 libX11-xcb.i686 4a041e66e9049df7efeaedeb68c96e1f1771bd920027047ab945ff77b4e989e1 10978 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/libX11-xcb-1.8.13-3.fc45.i686.rpm MIT AND X11
 libX11.i686 61297b577e9df3d94ae1ce26dcf8eb2a88468f9d4f9321262b05f425da39f53f 718926 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/libX11-1.8.13-3.fc45.i686.rpm MIT AND X11

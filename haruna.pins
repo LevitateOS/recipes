@@ -1,6 +1,6 @@
 # haruna.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-23. No musl build.
-version 2026.12.23
+# glibc: Fedora 45, locked 2026-12-24. No musl build.
+version 2026.12.24
 
 [glibc rpm]
 compat-lua-libs 7bc3ca2d79044fe690866c05b0d16b2436b3f2c215bf63d8a590288345e65932 171355 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/c/compat-lua-libs-5.1.5-32.fc45.x86_64.rpm MIT

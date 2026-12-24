@@ -1,10 +1,10 @@
 # chromium.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-23. musl: Alpine v3.25, locked 2026-12-22.
-version 2026.12.23
+# glibc: Fedora 45, locked 2026-12-24. musl: Alpine v3.25, locked 2026-12-22.
+version 2026.12.24
 
 [glibc rpm]
-chromium 99a516880c4ae436c314e2b218d19ae6923f55ff4aa3dd03cd6d0d23a8f9c7dc 147617423 - https://kojipkgs.fedoraproject.org/packages/chromium/159.0.8154.107/1.fc45/data/signed/f577861e/x86_64/chromium-159.0.8154.107-1.fc45.x86_64.rpm BSD-3-Clause AND LGPL-2.1-or-later AND Apache-2.0 AND IJG AND MIT AND GPL-2.0-or-later AND ISC AND OpenSSL AND (MPL-1.1 OR GPL-2.0-only OR LGPL-2.0-only)
-chromium-common dd69466639cc834969f2da99720189742771d31da87986973a28f230b2d13220 14839704 - https://kojipkgs.fedoraproject.org/packages/chromium/159.0.8154.107/1.fc45/data/signed/f577861e/x86_64/chromium-common-159.0.8154.107-1.fc45.x86_64.rpm BSD-3-Clause AND LGPL-2.1-or-later AND Apache-2.0 AND IJG AND MIT AND GPL-2.0-or-later AND ISC AND OpenSSL AND (MPL-1.1 OR GPL-2.0-only OR LGPL-2.0-only)
+chromium 7098a818db7fe80aca8c01265dd86c5db82a93b6f96a13c5d87873f4c35cf0be 147612554 - https://kojipkgs.fedoraproject.org/packages/chromium/159.0.8154.112/1.fc45/data/signed/f577861e/x86_64/chromium-159.0.8154.112-1.fc45.x86_64.rpm BSD-3-Clause AND LGPL-2.1-or-later AND Apache-2.0 AND IJG AND MIT AND GPL-2.0-or-later AND ISC AND OpenSSL AND (MPL-1.1 OR GPL-2.0-only OR LGPL-2.0-only)
+chromium-common 6416844f9af094b75fd3842c0424ca9f49f62625fa17dad3cfb547d2fad42257 14842534 - https://kojipkgs.fedoraproject.org/packages/chromium/159.0.8154.112/1.fc45/data/signed/f577861e/x86_64/chromium-common-159.0.8154.112-1.fc45.x86_64.rpm BSD-3-Clause AND LGPL-2.1-or-later AND Apache-2.0 AND IJG AND MIT AND GPL-2.0-or-later AND ISC AND OpenSSL AND (MPL-1.1 OR GPL-2.0-only OR LGPL-2.0-only)
 google-crc32c 33484bf4abe77d0398a5ee0dc468c9f0b61d745a3920d7618c379859ad6736f7 22833 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/g/google-crc32c-1.1.2-15.fc45.x86_64.rpm BSD-3-Clause
 
 [musl apk]

@@ -1,11 +1,11 @@
 # dev-rust.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-23. musl: Alpine v3.25, locked 2026-12-22.
-version 2026.12.23
+# glibc: Fedora 45, locked 2026-12-24. musl: Alpine v3.25, locked 2026-12-22.
+version 2026.12.24
 
 [glibc rpm]
 cargo d0fceeb5c12de41bdfdb2a314e27803875b496ea43ed4b6054ac03fa7193c083 8258957 - https://kojipkgs.fedoraproject.org/packages/rust/1.100.1/1.fc45/data/signed/f577861e/x86_64/cargo-1.100.1-1.fc45.x86_64.rpm (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0)
 clippy 73857e28252565bb9b86768bfdbe7013c50d3edc29a85d5cc5dc464f3dab2bac 3551085 - https://kojipkgs.fedoraproject.org/packages/rust/1.100.1/1.fc45/data/signed/f577861e/x86_64/clippy-1.100.1-1.fc45.x86_64.rpm (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0)
-libgit2_1.9 b751bc432c027f110d505993e3123e4150510c18298b28c595a786b37c066290 626727 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/libgit2_1.9-1.9.7-3.fc45.x86_64.rpm GPL-2.0-only WITH GCC-exception-2.0 AND MIT AND LicenseRef-Fedora-Public-Domain AND Apache-2.0 AND SSLeay-standalone AND BSD-2-Clause AND NCSA AND Unlicense
+libgit2_1.9 ee8edb3cfb5f891b63e7d1b1ade1238f3d78ffa4ae50fd2b9ab1e097177dcb3b 633811 - https://kojipkgs.fedoraproject.org/packages/libgit2_1.9/1.9.8/1.fc45/data/signed/f577861e/x86_64/libgit2_1.9-1.9.8-1.fc45.x86_64.rpm GPL-2.0-only WITH GCC-exception-2.0 AND MIT AND LicenseRef-Fedora-Public-Domain AND Apache-2.0 AND SSLeay-standalone AND BSD-2-Clause AND NCSA AND Unlicense
 libssh2 3c991b398068bf2a069919b95720e4d959f5610a8a2e4df4b23a29c9766345ed 152487 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/libssh2-1.11.1-10.fc45.x86_64.rpm BSD-3-Clause
 llhttp 5c225c5e94d2febdbd76a54e8786614dd44ec66c24a0ed96b9190dd5abc11f43 39451 - https://kojipkgs.fedoraproject.org/packages/llhttp/9.4.4/1.fc45/data/signed/f577861e/x86_64/llhttp-9.4.4-1.fc45.x86_64.rpm MIT
 rust 5ad867f0c409a80910be1b0f89a40e0c6b41fd45ed842836dfde5099a61173fb 33412533 - https://kojipkgs.fedoraproject.org/packages/rust/1.100.1/1.fc45/data/signed/f577861e/x86_64/rust-1.100.1-1.fc45.x86_64.rpm (Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0)

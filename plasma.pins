@@ -1,6 +1,6 @@
 # plasma.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-23. No musl build.
-version 2026.12.23
+# glibc: Fedora 45, locked 2026-12-24. No musl build.
+version 2026.12.24
 
 [glibc rpm]
 accountsservice 759425bb99b5408edde1d64642bf356ac04933f3ff26999d45dd964a8d19972d 149203 var https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/a/accountsservice-26.27.3-2.fc45.x86_64.rpm GPL-3.0-or-later
@@ -33,7 +33,7 @@ i2c-tools 9a175c53ab95d5d67226f0d13b1d7260cbd221409555f52d9812dd58f2396a46 73722
 ibus-libs ddd6f8beafbd8a452980ed3300ba30675a7ae02288d02881d565a23429f76c9d 277702 - https://kojipkgs.fedoraproject.org/packages/ibus/1.5.35/2.fc45/data/signed/f577861e/x86_64/ibus-libs-1.5.35-2.fc45.x86_64.rpm LGPL-2.1-or-later
 iio-sensor-proxy 87016dc74214aa9c71ff9c1e6ab0a6b864db2b10ee6da3d0a8dcfcf9091e3c46 67901 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/i/iio-sensor-proxy-3.9-3.fc45.x86_64.rpm GPL-3.0-or-later
 imath 40731041a84feabab05b583bb58a7f6a73bd7d3f768f895fb086d72bb6f68500 104059 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/i/imath-3.1.12-9.fc45.x86_64.rpm BSD-3-Clause
-jxrlib 8a55c18909f56fb16a2dda3dc8292d43674ba139bcf8be9d692feab7587805d8 475849 - https://kojipkgs.fedoraproject.org/packages/jxrlib/1.4.9/1.fc45/data/signed/f577861e/x86_64/jxrlib-1.4.9-1.fc45.x86_64.rpm BSD-2-Clause
+jxrlib fa5a416d7227b87356966a1bf3d39cabe45a02fb9f7a356005fcfce6b91a11e3 476140 - https://kojipkgs.fedoraproject.org/packages/jxrlib/1.4.10/1.fc45/data/signed/f577861e/x86_64/jxrlib-1.4.10-1.fc45.x86_64.rpm BSD-2-Clause
 kactivitymanagerd 645e0f89ad5ec746ad7791e15ebc36eae73cb7d2ab5b099873c0c876505b8fc8 294154 - https://kojipkgs.fedoraproject.org/packages/kactivitymanagerd/6.8.4/1.fc45/data/signed/f577861e/x86_64/kactivitymanagerd-6.8.4-1.fc45.x86_64.rpm CC0-1.0 AND GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-only AND LGPL-2.1-only AND LGPL-3.0-only AND (GPL-2.0-only OR GPL-3.0-only) AND (LGPL-2.1-only OR LGPL-3.0-only)
 kde-cli-tools 805d2f86202138e7c64b8ddab983f8b70df12c42860429155c60ced2b6e22f1e 907367 - https://kojipkgs.fedoraproject.org/packages/kde-cli-tools/6.8.4/2.fc45/data/signed/f577861e/x86_64/kde-cli-tools-6.8.4-2.fc45.x86_64.rpm Artistic-2.0 AND GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-only AND LGPL-2.0-only AND LGPL-2.0-or-later AND LGPL-2.1-only AND LGPL-2.1-only AND LGPL-3.0-only AND (GPL-2.0-only OR GPL-3.0-only) AND (LGPL-2.1-only OR LGPL-3.0-only)
 kde-gtk-config 8ff4f0c0d5e6911063a9599d63b563cd3f2283d73c83d8f97cf2314d5365525d 139538 - https://kojipkgs.fedoraproject.org/packages/kde-gtk-config/6.8.4/1.fc45/data/signed/f577861e/x86_64/kde-gtk-config-6.8.4-1.fc45.x86_64.rpm BSD-2-Clause AND BSD-3-Clause AND CC0-1.0 AND GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-only AND (GPL-2.0-only OR GPL-3.0-only)

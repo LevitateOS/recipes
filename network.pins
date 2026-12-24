@@ -1,6 +1,6 @@
 # network.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-23. musl: Alpine v3.25, locked 2026-12-22.
-version 2026.12.23
+# glibc: Fedora 45, locked 2026-12-24. musl: Alpine v3.25, locked 2026-12-22.
+version 2026.12.24
 
 [glibc rpm]
 NetworkManager 8ddf615874ebcf389ecd9f8f7a9b250593a2e397e97b47ba2a3dcf9fb6b93116 2440572 var https://kojipkgs.fedoraproject.org/packages/NetworkManager/1.58.1/4.fc45/data/signed/f577861e/x86_64/NetworkManager-1.58.1-4.fc45.x86_64.rpm GPL-2.0-or-later AND LGPL-2.1-or-later

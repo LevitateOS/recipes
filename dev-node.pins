@@ -1,6 +1,6 @@
 # dev-node.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-23. musl: Alpine v3.25, locked 2026-12-22.
-version 2026.12.23
+# glibc: Fedora 45, locked 2026-12-24. musl: Alpine v3.25, locked 2026-12-22.
+version 2026.12.24
 
 [glibc rpm]
 c-ares 1e2d6d49ecd90a05f48dcf6f0a9f759fe01d2ac3095018c0b2723d23735f7d87 134701 - https://kojipkgs.fedoraproject.org/packages/c-ares/1.34.9/1.fc45/data/signed/f577861e/x86_64/c-ares-1.34.9-1.fc45.x86_64.rpm MIT
