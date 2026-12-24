@@ -66,45 +66,60 @@ fn configure(tree) {
     zone += "  <forward/>\n</zone>\n";
     put(tree, "etc/firewalld/zones/public.xml", zone, 0o644);
     enable_service(tree, "firewalld.service", "firewalld");
-    // Early default-deny nftables ruleset loaded before network starts so
-    // firewalld can start asynchronously without delaying the critical path.
-    let early_nft = "table inet rec_early_firewall {\n"
+    // firewalld counts as started before its rules are set (about a second
+    // later), so the network came up without a firewall. These rules, set
+    // before the network, cover that second: what the public zone lets in
+    // and nothing else. They go when firewalld answers that its own rules are
+    // set, and stay when it fails, so SSH still works then. They come only
+    // with firewalld: a system where it is turned off gets none.
+    let early_nft = "# Until firewalld has set its rules. Replaced as a whole when loaded again.\n"
+        + "table inet rec_early_firewall {\n}\n"
+        + "delete table inet rec_early_firewall\n"
+        + "table inet rec_early_firewall {\n"
         + "    chain input {\n"
         + "        type filter hook input priority filter; policy drop;\n"
         + "        iifname \"lo\" accept\n"
         + "        ct state established,related accept\n"
+        + "        meta l4proto { icmp, ipv6-icmp } accept\n"
         + "        ct state invalid drop\n"
-        + "        ip protocol icmp accept\n"
-        + "        ip6 nexthdr ipv6-icmp accept\n"
-        + "        udp dport 546 accept\n"
-        + "    }\n"
-        + "    chain forward {\n"
-        + "        type filter hook forward priority filter; policy accept;\n"
-        + "    }\n"
-        + "    chain output {\n"
-        + "        type filter hook output priority filter; policy accept;\n"
+        + "        tcp dport 22 accept\n"
+        + "        ip6 daddr fe80::/64 udp dport 546 accept\n"
+        + "        ip daddr 224.0.0.251 udp dport 5353 accept\n"
+        + "        ip6 daddr ff02::fb udp dport 5353 accept\n"
         + "    }\n"
         + "}\n";
     put(tree, "etc/nftables/early-firewall.nft", early_nft, 0o644);
     if PACKAGE_FORMAT == "rpm" {
-        let early_unit = "[Unit]\nDescription=Early default-deny nftables ruleset before firewalld\n"
-            + "DefaultDependencies=no\nBefore=network-pre.target\nWants=network-pre.target\n\n"
-            + "[Service]\nType=oneshot\nRemainAfterExit=yes\n"
-            + "ExecStart=/usr/sbin/nft -f /etc/nftables/early-firewall.nft\n\n"
-            + "[Install]\nWantedBy=sysinit.target\n";
-        put(tree, "usr/lib/systemd/system/early-firewall.service", early_unit, 0o644);
-        put_link(tree, "etc/systemd/system/sysinit.target.wants/early-firewall.service", "/usr/lib/systemd/system/early-firewall.service");
-        put(tree, "etc/systemd/system/firewalld.service.d/50-async-boot.conf",
-            "[Unit]\nBefore=\nAfter=early-firewall.service dbus.socket\n\n[Service]\nExecStartPost=-/usr/sbin/nft delete table inet rec_early_firewall\nTimeoutStopSec=3\n",
-            0o644);
+        put(tree, "usr/lib/systemd/system/early-firewall.service",
+            "[Unit]\nDescription=Close the network until firewalld has set its rules\n"
+            + "DefaultDependencies=no\nBefore=firewalld.service network-pre.target\nWants=network-pre.target\n\n"
+            + "[Service]\nType=oneshot\nExecStart=/usr/sbin/nft -f /etc/nftables/early-firewall.nft\n", 0o644);
+        put(tree, "usr/lib/systemd/system/early-firewall-end.service",
+            "[Unit]\nDescription=Leave the network to firewalld once its rules are set\nAfter=firewalld.service\n\n"
+            + "[Service]\nType=oneshot\nTimeoutStartSec=90\n"
+            + "ExecStart=/bin/sh -c 'until busctl --auto-start=no get-property org.fedoraproject.FirewallD1 /org/fedoraproject/FirewallD1 org.fedoraproject.FirewallD1 state >/dev/null 2>&1; do systemctl is-active --quiet firewalld.service || exit 1; sleep 0.2; done'\n"
+            + "ExecStart=/usr/sbin/nft destroy table inet rec_early_firewall\n", 0o644);
+        put(tree, "etc/systemd/system/firewalld.service.d/50-early-firewall.conf",
+            "[Unit]\nWants=early-firewall.service early-firewall-end.service\n", 0o644);
     } else if PACKAGE_FORMAT == "apk" {
-        let early_init = "#!/sbin/openrc-run\ndescription=\"Early default-deny nftables ruleset before firewalld\"\n\n"
-            + "depend() {\n    before net\n}\n\n"
-            + "start() {\n    /usr/sbin/nft -f /etc/nftables/early-firewall.nft\n}\n";
-        put(tree, "etc/init.d/early-firewall", early_init, 0o755);
+        put(tree, "etc/init.d/early-firewall",
+            "#!/sbin/openrc-run\ndescription=\"Close the network until firewalld has set its rules\"\n\n"
+            + "depend() {\n    after modules\n    before net\n}\n\n"
+            + "start() {\n    set -- /etc/runlevels/*/firewalld\n    [ -e \"$1\" ] || return 0\n"
+            + "    ebegin \"Closing the network until firewalld starts\"\n"
+            + "    /usr/sbin/nft -f /etc/nftables/early-firewall.nft\n    eend $?\n}\n", 0o755);
         put_link(tree, "etc/runlevels/boot/early-firewall", "/etc/init.d/early-firewall");
         put(tree, "etc/conf.d/firewalld",
-            "rc_after=\"reclogin\"\nretry=\"TERM/3/KILL/1\"\nstart_post() {\n    /usr/sbin/nft delete table inet rec_early_firewall 2>/dev/null || true\n}\n",
+            "# After the login screen: early-firewall covers the time until then.\n"
+            + "rc_after=\"reclogin\"\nretry=\"TERM/15/KILL/5\"\n\n"
+            + "# Also for a restart, which removes firewalld's rules first.\nstart_pre() {\n    /usr/sbin/nft -f /etc/nftables/early-firewall.nft\n    return 0\n}\n\n"
+            + "# Leave the network to firewalld once it answers that its rules are set.\n"
+            + "start_post() {\n    local i=0\n    while [ \"$i\" -lt 300 ]; do\n"
+            + "        if dbus-send --system --print-reply --reply-timeout=30000 --dest=org.fedoraproject.FirewallD1 /org/fedoraproject/FirewallD1 org.freedesktop.DBus.Properties.Get string:org.fedoraproject.FirewallD1 string:state >/dev/null 2>&1; then\n"
+            + "            /usr/sbin/nft delete table inet rec_early_firewall 2>/dev/null\n            return 0\n        fi\n"
+            + "        if [ \"$i\" -gt 25 ] && ! pidof -x firewalld >/dev/null; then break; fi\n"
+            + "        sleep 0.2\n        i=$((i + 1))\n    done\n"
+            + "    ewarn \"firewalld does not answer; the early rules stay, with SSH open\"\n    return 0\n}\n",
             0o644);
     }
     // What Fedora's install script chooses for a system that is none of its

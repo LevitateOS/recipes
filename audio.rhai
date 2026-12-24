@@ -86,7 +86,7 @@ mkfifo "$FIFO" || { stop; exit 1; }
 exec 3<>"$FIFO"
 ( trap 'kill "$C" 2>/dev/null' TERM INT; /usr/bin/pipewire & C="$!"; wait "$C"; printf '\n' >&3 ) & P1="$!"
 i=0
-while [ ! -S "$RUNTIME/pipewire-0" ] && [ "$i" -lt 250 ]; do sleep 0.02; i=$((i + 1)); done
+while [ ! -S "$RUNTIME/pipewire-0" ] && [ "$i" -lt 500 ]; do sleep 0.02; i=$((i + 1)); done
 if ! kill -0 "$P1" 2>/dev/null; then stop; exit 1; fi
 ( trap 'kill "$C" 2>/dev/null' TERM INT; /usr/bin/wireplumber & C="$!"; wait "$C"; printf '\n' >&3 ) & P2="$!"
 ( trap 'kill "$C" 2>/dev/null' TERM INT; /usr/bin/pipewire-pulse & C="$!"; wait "$C"; printf '\n' >&3 ) & P3="$!"

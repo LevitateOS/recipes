@@ -48,6 +48,8 @@ fn configure(tree) {
     tree_text(tree, "etc/init.d/spice-vdagentd");   // fails when spice-vdagent no longer ships its OpenRC service
     let s = "#!/sbin/openrc-run\ndescription=\"Start spice-vdagentd when the machine is a VM with its port\"\n\n";
     s += "depend() {\n    need localmount\n    after udev-trigger reclogin\n}\n\nstart() {\n";
+    // The port's link is udev's work, which nothing before this waits for.
+    s += "    [ -d /sys/class/virtio-ports ] && udevadm settle --timeout=10 --exit-if-exists=/dev/virtio-ports/com.redhat.spice.0\n";
     s += "    [ -e /dev/virtio-ports/com.redhat.spice.0 ] && rc-service spice-vdagentd start\n";
     s += "    return 0\n}\n";
     put(tree, "etc/init.d/spice-vdagent-vm", s, 0o755);
