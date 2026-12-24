@@ -91,7 +91,12 @@ fn configure(tree) {
     // Keep rules in place on shutdown so firewalld stops quickly without
     // tearing down nftables tables.
     if PACKAGE_FORMAT == "rpm" {
-        let conf = tree_text(tree, "etc/firewalld/firewalld-standard.conf");
+        let conf_src = if exists(join_path(tree, "etc/firewalld/firewalld-standard.conf")) {
+            "etc/firewalld/firewalld-standard.conf"
+        } else {
+            "etc/firewalld/firewalld.conf"
+        };
+        let conf = tree_text(tree, conf_src);
         conf = conf.replace("CleanupOnExit=yes", "CleanupOnExit=no");
         put(tree, "etc/firewalld/firewalld.conf", conf, 0o644);
         let early_unit = "[Unit]\nDescription=Early default-deny nftables ruleset before firewalld\n"
