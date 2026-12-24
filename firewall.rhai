@@ -76,9 +76,7 @@ fn configure(tree) {
         + "        ct state invalid drop\n"
         + "        ip protocol icmp accept\n"
         + "        ip6 nexthdr ipv6-icmp accept\n"
-        + "        tcp dport 22 accept\n"
         + "        udp dport 546 accept\n"
-        + "        udp dport 5353 accept\n"
         + "    }\n"
         + "    chain forward {\n"
         + "        type filter hook forward priority filter; policy accept;\n"
@@ -88,17 +86,7 @@ fn configure(tree) {
         + "    }\n"
         + "}\n";
     put(tree, "etc/nftables/early-firewall.nft", early_nft, 0o644);
-    // Keep rules in place on shutdown so firewalld stops quickly without
-    // tearing down nftables tables.
     if PACKAGE_FORMAT == "rpm" {
-        let conf_src = if exists(join_path(tree, "etc/firewalld/firewalld-standard.conf")) {
-            "etc/firewalld/firewalld-standard.conf"
-        } else {
-            "etc/firewalld/firewalld.conf"
-        };
-        let conf = tree_text(tree, conf_src);
-        conf = conf.replace("CleanupOnExit=yes", "CleanupOnExit=no");
-        put(tree, "etc/firewalld/firewalld.conf", conf, 0o644);
         let early_unit = "[Unit]\nDescription=Early default-deny nftables ruleset before firewalld\n"
             + "DefaultDependencies=no\nBefore=network-pre.target\nWants=network-pre.target\n\n"
             + "[Service]\nType=oneshot\nRemainAfterExit=yes\n"
@@ -110,11 +98,6 @@ fn configure(tree) {
             "[Unit]\nBefore=\nAfter=early-firewall.service dbus.socket\n\n[Service]\nExecStartPost=-/usr/sbin/nft delete table inet rec_early_firewall\nTimeoutStopSec=3\n",
             0o644);
     } else if PACKAGE_FORMAT == "apk" {
-        if exists(join_path(tree, "etc/firewalld/firewalld.conf")) {
-            let conf = tree_text(tree, "etc/firewalld/firewalld.conf");
-            conf = conf.replace("CleanupOnExit=yes", "CleanupOnExit=no");
-            put(tree, "etc/firewalld/firewalld.conf", conf, 0o644);
-        }
         let early_init = "#!/sbin/openrc-run\ndescription=\"Early default-deny nftables ruleset before firewalld\"\n\n"
             + "depend() {\n    before net\n}\n\n"
             + "start() {\n    /usr/sbin/nft -f /etc/nftables/early-firewall.nft\n}\n";
