@@ -61,6 +61,11 @@ fn configure(tree) {
         put_link(tree, "etc/systemd/system/bluetooth.target.wants/bluetooth.service", "/usr/lib/systemd/system/bluetooth.service");
     } else {
         enable_service(tree, "", "bluetooth");
+        // Skip bluetoothd when no Bluetooth adapter is present, without
+        // marking the service failed or crashed.
+        put(tree, "etc/conf.d/bluetooth",
+            "start() {\n    if [ ! -d /sys/class/bluetooth ] || [ -z \"$(ls -A /sys/class/bluetooth 2>/dev/null)\" ]; then\n        mark_service_inactive\n        return 0\n    fi\n    ebegin \"Starting Bluetooth\"\n    start-stop-daemon --start --background --make-pidfile --pidfile /run/bluetoothd.pid --exec /usr/lib/bluetooth/bluetoothd\n    eend $?\n}\n",
+            0o644);
     }
     // A headset's or car's buttons and display work with the media player of
     // the session through this user service, which Fedora's presets enable.

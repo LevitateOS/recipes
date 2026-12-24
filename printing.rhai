@@ -90,6 +90,9 @@ fn configure(tree) {
     } else {
         enable_service(tree, "", "cupsd");
         enable_service(tree, "", "avahi-daemon");
+        // Defer printing and mDNS daemons until after the login screen starts.
+        put(tree, "etc/conf.d/cupsd", "rc_after=\"reclogin\"\n", 0o644);
+        put(tree, "etc/conf.d/avahi-daemon", "rc_after=\"reclogin\"\n", 0o644);
         // Alpine 3.25's cups no longer installs the CUPS web-page menu entry.
         // When the package ships it, hide it (the printer settings program
         // does the job); when it does not, there is nothing to hide.

@@ -61,6 +61,10 @@ fn configure(tree) {
     if is_file(join_path(tree, "usr/lib/udev/rules.d/11-dm-lvm.rules")) {
         want(tree, "lvm2-monitor.service", "sysinit.target");
         want(tree, "lvm2-lvmpolld.socket", "sysinit.target");
+        // Skip spawning `lvm vgchange --monitor` when no LVM device exists.
+        put(tree, "etc/systemd/system/lvm2-monitor.service.d/50-conditional.conf",
+            "[Service]\nExecStart=\nExecStart=/bin/sh -c 'for d in /sys/block/dm-*/dm/uuid; do case \"$(cat \"$d\" 2>/dev/null)\" in LVM-*) exec /usr/sbin/lvm vgchange --monitor y ;; esac; done; exit 0'\nExecStop=\nExecStop=/bin/sh -c 'for d in /sys/block/dm-*/dm/uuid; do case \"$(cat \"$d\" 2>/dev/null)\" in LVM-*) exec /usr/sbin/lvm vgchange --monitor n ;; esac; done; exit 0'\n",
+            0o644);
     }
     if is_file(join_path(tree, "usr/sbin/dmeventd")) {
         want(tree, "dm-event.socket", "sockets.target");
