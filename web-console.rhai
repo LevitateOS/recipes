@@ -27,7 +27,7 @@ const NEEDS = #{
     outputs: #{ system: "directory" },
     network: ["github.com:443", "release-assets.githubusercontent.com:443", "objects.githubusercontent.com:443"],
     // One stripped static program with a TLS stack, the notice and five small
-    // files: the archive is 2673455 bytes; 4 MiB leaves room for redirects.
+    // files: the archive is 2381647 bytes; 4 MiB leaves room for redirects.
     network_max_bytes: 4194304,
     timeout_secs: 1800,
 };
@@ -48,7 +48,7 @@ const ABOUT = #{
     keeps: [],
 };
 
-const PACKAGE = #{ name: "web-console", version: "2026.12.14", description: "recweb, the web console" };
+const PACKAGE = #{ name: "web-console", version: "2026.12.25", description: "recweb, the web console" };
 
 // recweb is static and its helpers (recipe, recab, recupdate) are in the base.
 // It does not depend on the firewall group, so either can be removed alone.
@@ -57,8 +57,8 @@ let deps = [];
 // The archive is the tools family's: files directly at its root, nothing to strip.
 const SOURCES = #{
     glibc: #{
-        url: "https://github.com/LevitateOS/prebuilt/releases/download/tools-a5055da527643252/tools-recweb.tar.gz",
-        sha256: "e8a5cd3e02d00b5f091fad570957686287b37d544639a02e065fb558bb3b9f9d",
+        url: "https://github.com/LevitateOS/prebuilt/releases/download/tools-2c5f1a9b61b49b0d/tools-recweb.tar.gz",
+        sha256: "24419a4ecc41fab7223e96eb5d462e63a9c59af3efe43905bda44ac0fe4a4f51",
         strip: false,
         libc: "glibc",
     },
