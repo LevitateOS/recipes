@@ -61,7 +61,7 @@ const SOURCES = #{
         libc: "glibc",
     },
     musl: #{
-        url: "https://github.com/LevitateOS/prebuilt/releases/download/login-screen-446685e4c776e47b/login-screen-acorn.tar.gz",
+        url: "https://github.com/LevitateOS/prebuilt/releases/download/login-screen-5412a668220b0939/login-screen-acorn.tar.gz",
         sha256: "ebb2066b6acb03c9bed86a8473540bd2903f5060668133947a201fa263f39e26",
         strip: false,
         libc: "musl",
