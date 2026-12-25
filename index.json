@@ -1,5 +1,5 @@
 {
-  "commit": "577f2f6602cbec4f2bc859569fd1cd904cc84671",
+  "commit": "84a9bb2a31c9e3a325411caff4f37ad04fa47b8e",
   "recipes": [
     {
       "about": {
@@ -3019,7 +3019,7 @@
         {
           "bytes": 8904,
           "path": "login-screen.rhai",
-          "sha256": "c494b8219769120ef271b32f7d01cf444dc6572fa989bfcd1e8c16e70c4d1ded"
+          "sha256": "887fa91e0626fbfae5d2847a4577b60746efe879acf26138256fd8766bbc78b8"
         }
       ],
       "functions": [
@@ -4821,7 +4821,7 @@
         {
           "bytes": 6518,
           "path": "rec-apps.rhai",
-          "sha256": "3f720f5bada951c1c0a3f774d405b39528c6f09b111c68826b24cb00cc17e745"
+          "sha256": "03d70061071674a5803c36bd0eaadadd4329427726a6097e69a314d70a45dd2a"
         }
       ],
       "functions": [],
@@ -5905,7 +5905,7 @@
         {
           "bytes": 7367,
           "path": "xlibre.rhai",
-          "sha256": "9a59b7abfea92a03589f983ef7d471fd3553ecf659c130360333d10c3469fc10"
+          "sha256": "6b70fa0806d9d98f4fc9223ff3423bbc71eedf6b1cb7ce373be3f25f50251e82"
         },
         {
           "bytes": 1375,
