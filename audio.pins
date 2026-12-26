@@ -1,6 +1,6 @@
 # audio.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-26. musl: Alpine v3.25, locked 2026-12-26.
-version 2026.12.26
+# glibc: Fedora 45, locked 2026-12-26. musl: Alpine v3.25, locked 2026-12-27.
+version 2026.12.27
 
 [glibc rpm]
 pipewire c4fc2802ec64c033ee49d82276ef64d116c59b0f1bcf664aa89e7336289849a4 145793 - https://kojipkgs.fedoraproject.org/packages/pipewire/1.6.12/1.fc45/data/signed/f577861e/x86_64/pipewire-1.6.12-1.fc45.x86_64.rpm MIT
@@ -23,16 +23,21 @@ libmenuw 0aa5a7375daa500f00d8bf27c2cd33c13cba6183a7e2dedecd3c70ae480a24df 13855 
 lua5.4-libs 77c8a9f89ef0792a8863c83b7f3224d7a6a3a62494c13599e274552e6426caac 104420 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/lua5.4-libs-5.4.9-r0.apk MIT
 pipewire 2dc64d1a0240052709d1cf2dad2bd3fa7fc480c506fa1fb57b475f2438c0075c 92211 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/pipewire-1.6.12-r2.apk MIT
 pipewire-alsa 1aae7030efe1edc3804480811604ea9668bfc5b0bd27465e8d0309f5c8e2c988 64659 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/pipewire-alsa-1.6.12-r2.apk MIT
+pipewire-lang 00081e9a61c3b60c3fa4d54ef50158ab4b16c979858c7a1738c54cd97a6cd119 127935 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/pipewire-lang-1.6.12-r2.apk MIT
 pipewire-openrc cdc82e5ae5e1f00f3172905fc91489d6e002544bdc54077a7be11981142d30e5 1823 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/pipewire-openrc-1.6.12-r2.apk MIT
 pipewire-pulse df59c2aba9b8fbcae359f2479541bcbe1b43da6efb3ad53bba0edad3a44520d0 260982 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/pipewire-pulse-1.6.12-r2.apk MIT
 pipewire-pulse-openrc 85f5ab9738d5243c875c138098919042c0c2ac2310de38857367a70dba6a4028 1810 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/pipewire-pulse-openrc-1.6.12-r2.apk MIT
 pipewire-udev 1b8de7ca67ca030f31a3afd2e434e544a5ae90ab63128a241671e30556770928 4872 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/pipewire-udev-1.6.12-r2.apk MIT
 pulseaudio-alsa a7b1f82d31538b574dec2c657400ebfb13e60bca3baccc8a2601d0886414300e 132448 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/pulseaudio-alsa-17.0-r10.apk LGPL-2.1-or-later
 pulseaudio-bash-completion 40b55cebe5abde25ddbe3f8b140469169149f04f87eb27f6249f9a9626c3437d 4514 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/pulseaudio-bash-completion-17.0-r10.apk LGPL-2.1-or-later
+pulseaudio-lang 5dcd5c6ffa493253a59fbe0dd5d6321b781fe50177a4899c989c5890ae7ae7d5 768685 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/pulseaudio-lang-17.0-r10.apk LGPL-2.1-or-later
 pulseaudio-openrc 639e8a9bc98be707b13cbacecd594da20dea4e26ac5451414c73255bc2b78c59 2946 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/pulseaudio-openrc-17.0-r10.apk LGPL-2.1-or-later
 pulseaudio-utils 42fe8414cfcf9c920a150d4d3e8042baf6fe1f20d4755a663cece56d7637606a 57541 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/pulseaudio-utils-17.0-r10.apk LGPL-2.1-or-later
 pulseaudio-wireplumber 3c23ddb82e2a8e64c4a4b38cc59dc38f9c774a4722879df1d498f7cdca2f1028 1745 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/pulseaudio-wireplumber-17.0-r10.apk LGPL-2.1-or-later
+rtkit c991bfd8d6422284d8b89a4ba4d2a2304ba6329b2c95368b7714acc6bc941149 28824 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/rtkit-0.14-r0.apk GPL-3.0-only AND MIT
+rtkit-openrc e1a854ad5c71e562a3ba24c1b91eff84ee0b9aa324c35bb968bc87fbef9cf236 1940 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/rtkit-openrc-0.14-r0.apk GPL-3.0-only AND MIT
 wireplumber 0dbc643c59351b28ebf7f0d4490cba7776570278de91564d9ef58c5d0d7c229f 282830 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/wireplumber-0.5.19-r1.apk MIT
 wireplumber-bash-completion fc108271cf47d0eac6c09f7806b7227cac747a8eec3880312759133a55b0fd05 2146 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/wireplumber-bash-completion-0.5.19-r1.apk MIT
+wireplumber-lang edcec9c9454fda599f8a1d25d413add93750d6d3521be2d82906f207625f6af8 43443 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/wireplumber-lang-0.5.19-r1.apk MIT
 wireplumber-libs 52af33d7c00b07ae349ebdda22555ab1d823a3eefc9cbf64d89c55659e9d378a 181765 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/wireplumber-libs-0.5.19-r1.apk MIT
 wireplumber-openrc 3971d348905669dbb368602d35462bdfb35aaef563b279fe3ad01b3783076ae1 1798 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/wireplumber-openrc-0.5.19-r1.apk MIT

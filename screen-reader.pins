@@ -1,6 +1,6 @@
 # screen-reader.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-26. musl: Alpine v3.25, locked 2026-12-26.
-version 2026.12.26
+# glibc: Fedora 45, locked 2026-12-26. musl: Alpine v3.25, locked 2026-12-27.
+version 2026.12.27
 
 [glibc rpm]
 brlapi dd53e10d29e544e1bdec21fa6980f30ec861cc1062b2fed2efe7dcc5b4763115 203113 - https://kojipkgs.fedoraproject.org/packages/brltty/6.9.1/10.fc45/data/signed/f577861e/x86_64/brlapi-0.8.8-10.fc45.x86_64.rpm LGPL-2.0-or-later AND LGPL-2.1-or-later AND GPL-2.0-or-later
@@ -26,6 +26,7 @@ dconf-bash-completion 551bf1e7634a72c042e8c948904a6783d50d971db184174788c52c8938
 espeak-ng 2e000c2c347c424c7ad8f7749a8ed40346c8ed0b1cc0f70ac2380e11eedf66c5 9393967 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/espeak-ng-1.52.0-r1.apk GPL-3.0-or-later
 gst-plugin-pipewire 67bded033bff073df85779d4dea7129951e7ee57bea0d794fea7813a93be8b4d 77536 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/gst-plugin-pipewire-1.6.12-r2.apk MIT
 gst-plugins-good 0b1a33b4dc128aad52d8fc6e475a77035755165d3a7e0e432931f774de30ae99 2947985 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/gst-plugins-good-1.28.9-r0.apk GPL-2.0-or-later LGPL-2.0-or-later
+gst-plugins-good-lang eaea6d2063885b594025a19a0844d0e062bb750eca4e67ce6258d38cbcf8cabe 116176 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/gst-plugins-good-lang-1.28.9-r0.apk GPL-2.0-or-later LGPL-2.0-or-later
 libavc1394 2da57009abb6fa552a9a4c45324b214f7ecc6b00a535fa56e9e9328dc579a974 36132 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libavc1394-0.5.4-r3.apk GPL-2.0-or-later LGPL-2.0-or-later
 libcanberra c3a570f57c75330d07cbad1e0c343077562daebfd034744658e713206263c938 31773 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libcanberra-0.30-r12.apk LGPL-2.1-or-later
 libcanberra-gstreamer 47d7ecc22188337d1567bfcfdea33338f84d6bbd9b2821d8317ea39393d533b1 7678 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libcanberra-gstreamer-0.30-r12.apk LGPL-2.1-or-later
@@ -37,9 +38,11 @@ libshout bc2435e4fbe10d5d182df8ff42879dacfeeaba65a6d4ad467b92d353cfc2b1b9 51720 
 libtag 52a0ea13f3082bdac92f777bb3a99f6bd69ff61e767b4f7c684ccf865237f045 375544 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libtag-2.2.1-r0.apk LGPL-2.1-only OR MPL-1.1
 ncurses 40ab923acb03760ff7d8b1c6a18dbd028c9e4bc5661f81d31e2e85e3c85b4f90 84421 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/ncurses-6.6_p20261114-r0.apk X11
 onboard 22fdcd8a6e07c39eeefbf3895798ddf6d8b066b33c00e8c5f81411f10ef9cf57 9477018 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/onboard-1.4.4.5-r0.apk GPL-3.0-only
+onboard-lang b4a14dfc5a4b5527ed95af9a7e0b4c3ab575b450545faa55dc225f093ce6d702 764892 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/onboard-lang-1.4.4.5-r0.apk GPL-3.0-only
 onboard-pyc 305c36c947638b977faf01b4d277384f5dc422572dba10346e21767e3a31691e 739350 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/onboard-pyc-1.4.4.5-r0.apk GPL-3.0-only
 opencore-amr f4120203d8ab5afcc3f85c8a0fcc251236b0cce41d3ea8d5a4b4a35b03a07b36 130534 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/opencore-amr-0.1.6-r1.apk Apache-2.0
 orca a9ec59aa0f001588b51d658b55410feb4b14a439993121012aa0e23b96d3971a 831455 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/orca-51.2-r0.apk LGPL-2.1-or-later
+orca-lang 6551d0b41c96f6d722910c5c728b50082b8e6c3dca40870a778a5a34b5b845b1 2843398 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/orca-lang-51.2-r0.apk LGPL-2.1-or-later
 orca-pyc 99f0edb42b4a041517ffc93a24ba56315ecb26b1e3e2148752769326ff62a589 1868355 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/orca-pyc-51.2-r0.apk LGPL-2.1-or-later
 pcaudiolib 1bd9717f00ee47cada34714e705688dcdda482449af4163f01ab6ddf96567781 5262 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/pcaudiolib-1.3-r0.apk GPL-3.0-or-later
 py3-atspi 2c3227b162c151359f3212d6a837dc8db054568b5d891f4bac0e007e5626b7fd 40013 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/py3-atspi-2.58.2-r1.apk GPL-2.0-or-later
@@ -51,6 +54,7 @@ py3-xdg d1f4cd59e6b0ac2c9b5210ed6ecc50f9aa339fe4edcb3d019b6adaca95692b24 47712 -
 py3-xdg-pyc 64bcea89836268c035366f769f5cca622c9e91cb6ccb0167ab3eef24792c8e50 88555 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/py3-xdg-pyc-0.28-r7.apk LGPL-2.1-only
 sound-theme-freedesktop e54af4cf7209fc4ca2520893749c373e4e7c6004c29e4e284c522db30fa8da8f 390175 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/sound-theme-freedesktop-0.8-r2.apk CC-BY-SA-3.0 AND GPL-2.0-or-later AND GPL-2.0-only AND CC-BY-3.0
 speech-dispatcher 05ae78dde0b50b787588702ad8399544ddfd5b05cd502646be6bbfa9f9ab2fca 5260646 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/speech-dispatcher-0.12.1-r5.apk LGPL-2.1-or-later
+speech-dispatcher-lang 6aa12a3845bff015cf911a01b381a65564de307de98a156495413e2926f15f82 65019 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/speech-dispatcher-lang-0.12.1-r5.apk LGPL-2.1-or-later
 speech-dispatcher-pyc de1404b6c5318df9aaff5106a209e7b95eaa6496f618f1ecb30ea1ae37ec172f 108112 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/speech-dispatcher-pyc-0.12.1-r5.apk LGPL-2.1-or-later
 speex bd919671793e4d70887610bd96d68b7f006d5706dba14a61fe7b6f83f09d793e 48256 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/speex-1.2.1-r2.apk BSD-3-Clause
 wavpack-libs 5c39741e7b699354b78bbd144f51eb0c846c68e8f2c65dbcfc92a12795fc6a02 98965 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/wavpack-libs-5.9.0-r0.apk BSD-3-Clause

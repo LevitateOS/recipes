@@ -1,6 +1,6 @@
 # network.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-26. musl: Alpine v3.25, locked 2026-12-26.
-version 2026.12.26
+# glibc: Fedora 45, locked 2026-12-26. musl: Alpine v3.25, locked 2026-12-27.
+version 2026.12.27
 
 [glibc rpm]
 NetworkManager 8ddf615874ebcf389ecd9f8f7a9b250593a2e397e97b47ba2a3dcf9fb6b93116 2440572 var https://kojipkgs.fedoraproject.org/packages/NetworkManager/1.58.1/4.fc45/data/signed/f577861e/x86_64/NetworkManager-1.58.1-4.fc45.x86_64.rpm GPL-2.0-or-later AND LGPL-2.1-or-later
@@ -18,6 +18,7 @@ libnm fdd0ec83ab883a08887b85a562e93901217045717872ab135c9a54b353878173 472747 - 
 networkmanager 2171042df09eb33d42f1aa3bb0996e65a5f9564de23efa1cb37d4eccf84c84d8 1537235 var https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/networkmanager-1.58.1-r1.apk GPL-2.0-or-later
 networkmanager-bash-completion b4f3a758bd79739708a2d3be2c604c67fc6c29cb31fa7a07393dda53fb42d51c 3305 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/networkmanager-bash-completion-1.58.1-r1.apk GPL-2.0-or-later
 networkmanager-cli 3615e506ea7da5bda7d11b183ea7bd5618fb6506250813d80d63385adec56648 264937 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/networkmanager-cli-1.58.1-r1.apk GPL-2.0-or-later
+networkmanager-lang 9e6aeedbad29a344d6300c86498ab46561b8f692f00f9acce5193ee75a4adfd1 3291456 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/networkmanager-lang-1.58.1-r1.apk GPL-2.0-or-later
 networkmanager-openrc e572bbb4a975a31232ef17a6ab9d74e52670c88c66369d47b1830cd6f79c5e25 1958 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/networkmanager-openrc-1.58.1-r1.apk GPL-2.0-or-later
 networkmanager-wifi a0ea7c5a41d04ef1b90a309d35c033db2808f4452742c0222d2defea4fbee11d 108955 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/networkmanager-wifi-1.58.1-r1.apk GPL-2.0-or-later
 networkmanager-wwan b9e3baace0dad849ea78ce39c569e09b9358b593f0c18aba9cb218b06011ee1a 57825 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/networkmanager-wwan-1.58.1-r1.apk GPL-2.0-or-later

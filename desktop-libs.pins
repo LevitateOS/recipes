@@ -1,6 +1,6 @@
 # desktop-libs.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-26. musl: Alpine v3.25, locked 2026-12-26.
-version 2026.12.26
+# glibc: Fedora 45, locked 2026-12-26. musl: Alpine v3.25, locked 2026-12-27.
+version 2026.12.27
 
 [glibc rpm]
 LibRaw 5e74ee24bb2d324695d3f554b23a3600c2682d5357d011fcae386c028acfdb33 499919 - https://kojipkgs.fedoraproject.org/packages/LibRaw/0.22.3/1.fc45/data/signed/f577861e/x86_64/LibRaw-0.22.3-1.fc45.x86_64.rpm BSD-3-Clause and (CDDL-1.0 or LGPL-2.1-only)
@@ -434,7 +434,9 @@ adwaita-fonts-sans 3f7ded84882ac2e94801b6f6e56cb39d332c3c8cde4c05a1f061938eee59b
 alsa-lib ab350a0544927eefb087ae7f13a08a5ae4ea5cd00e086de19bb5dc1a4fb33f1b 489200 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/alsa-lib-1.2.16.1-r0.apk LGPL-2.1-or-later
 aom-libs f1630df4ff65067357c28551d75ec07cb81fbf7c7585566f01701fbf79a7035e 3280051 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/aom-libs-3.15.3-r0.apk BSD-2-Clause AND custom
 at-spi2-core 39bfa2748d396738319a88ec885e9f83862d569236bcfb0350a98f969ea0c85a 61265 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/at-spi2-core-2.62.2-r0.apk LGPL-2.1-or-later
+at-spi2-core-lang be2275e45561b09131db7933d830d70e780ce6b96fb002aa908eb3dceb331036 294122 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/at-spi2-core-lang-2.62.2-r0.apk LGPL-2.1-or-later
 at-spi2-core-libs 78adb1b5f3fa6a2cd25d31aeaaeb579bb349f8605c7058fe19d7875a594fac24 84088 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/at-spi2-core-libs-2.62.2-r0.apk LGPL-2.1-or-later
+avahi-glib b60fa1adeb100cb80da54e8eebc10296d3c119d978367d1a81c485865be72b6f 19933 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/avahi-glib-0.9_rc5-r1.apk LGPL-2.1-or-later
 avahi-libs d87a39508b044ce249c5fd9a4492152d8deab7ebb1879498e65e013487798755 42353 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/avahi-libs-0.9_rc5-r1.apk LGPL-2.1-or-later
 bc 3e754960b2b313698f33ba4be25b5789c05f4770b96f427f92ce3cae1266cac4 56065 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/bc-1.08.2-r1.apk GPL-3.0-or-later
 bubblewrap 83d8602d197a2ed777d919cbfd75d3793fda3fd1150a18cf96724247516ad369 28326 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/bubblewrap-0.13.1-r1.apk LGPL-2.1-or-later
@@ -448,6 +450,7 @@ cups-libs ffbbd2fb2c3ceacade6a91325729403478792bcedb191b94549d5aee364f7a5c 23882
 desktop-file-utils 9143785868f407a4123addf8f7ed515c784a46460a9a8744d1bdb41fc39d9564 49569 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/desktop-file-utils-0.28-r0.apk GPL-2.0-or-later
 directfb f87eba00a071accb0c41c9ad95b2bcd6655b3c402390589dc7e15263dfa16db1 1092628 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/directfb-1.7.7-r8.apk LGPL-2.0-or-later
 double-conversion 7b32aacd92b17d6793aa2f6569e3fb8af1ddbe8a64c86c379621bd5f70731abb 39616 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/double-conversion-3.4.0-r0.apk BSD-3-Clause
+elogind-lang 33e405a499998136b26cedfb63b72041d2d3b0d4d5f406070107814fe5163a7f 60887 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/elogind-lang-255.24-r2.apk GPL-2.0-or-later LGPL-2.1-or-later
 encodings 9e862860dfacf21d0456e073f4efb451f2fc969dbb7fd562bebf7b4b92c50da7 588301 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/encodings-1.1.0-r0.apk Public Domain
 faac 2e0ce7adec0bd1b551c882386cd32910017a5131f9dea15cd519a3bd7ef87a80 70053 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/faac-1.31.1-r0.apk GPL-3.0-or-later
 faad2-libs 74867ea596843ae2e20565a8a89414aba23b0fa145a1eb4ba7595a6272ad7efc 311795 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/faad2-libs-2.11.2-r0.apk GPL-2.0-or-later
@@ -465,15 +468,20 @@ freetype 3b29df0c081fce1ecab6841801cc188a5b0135b4aa9b9998baa811200f63304a 354376
 fribidi 276dc95a682a1a1b485d44e6f7ad268eb3630b1080416ff695a38c3ac56d7640 32622 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/fribidi-1.0.18-r1.apk LGPL-2.1-or-later
 gcr 9df35f0f3d8290c29004c65a86f54be867307be2afdfaa6b822764632d173023 70827 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/gcr-3.41.2-r3.apk LGPL-2.0-or-later
 gcr-base b9f7c4f416a411e9f46e664f82724abf4360a509ec8bde8a3da3273e8421de17 401876 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/gcr-base-3.41.2-r3.apk LGPL-2.0-or-later
+gcr-lang a0282703e92ea4632db180be43d2851fd187101037162a242db4fb66be96f063 338246 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/gcr-lang-3.41.2-r3.apk LGPL-2.0-or-later
 gcr4-base 540d3de0233d1ba09879b05aaed38582ff21c8fb2b48fb4fa666405f4867e681 283695 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/gcr4-base-4.4.0.1-r1.apk LGPL-2.0-or-later
 gdbm de5d5cfcfd3cc5039e7e4f546cd681f8e00c47e8d824559634c44f279c5d31b4 31903 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/gdbm-1.26-r0.apk GPL-3.0-or-later
 gdk-pixbuf a042db7213ac86df92e64bd35e3bb28dd1d376d623b22352f88d98f5d102e910 93943 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/gdk-pixbuf-2.44.8-r0.apk LGPL-2.1-or-later
+gdk-pixbuf-lang ae2736655716a9a8933d83faa0dd36667cdca709e33f9f12c256dca72f047bd0 591761 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/gdk-pixbuf-lang-2.44.8-r0.apk LGPL-2.1-or-later
+glib-lang 85cfa14739df7e4b72fe9b672e5c373cae351b3abcf7ad36c11bd5c97520e6fc 3176829 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/glib-lang-2.90.2-r0.apk LGPL-2.1-or-later
 glib-networking 747a90e0be392d23cf4cd3d4cb1cb4e114c6ad5fb6fd92721f79b616d62c597f 55368 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/glib-networking-2.90.1-r0.apk LGPL-2.0-or-later
+glib-networking-lang 2314f7701845e8866e6d06aede17218045591a73ba041c330a21bace5987b3c3 136517 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/glib-networking-lang-2.90.1-r0.apk LGPL-2.0-or-later
 glslang-libs d18b0ce650132268b6c3218382e6bbf2847549da341c599654a447758f8d6440 779435 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/glslang-libs-1.4.341.0-r0.apk BSD-3-Clause AND BSD-2-Clause AND MIT AND Apache-2.0 AND GPL-3.0-or-later
 glycin-image-rs f888d41be3c88d3be878f3505e2c165196308b496447e06eec08f53bb694fbbe 1938437 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/glycin-image-rs-2.2.6-r0.apk MPL-2.0 OR LGPL-2.0-or-later
 glycin-svg bc75aef583501e60b46f40817ca5f2d739334c8e137a840c6ebd0bb68775ebb7 677873 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/glycin-svg-2.2.6-r0.apk MPL-2.0 OR LGPL-2.0-or-later
 gmp 2f453d0d7f508170a311cd49bf23024eb36079c2626919fd0d251918d64cde98 220072 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/gmp-6.3.0-r4.apk LGPL-3.0-or-later OR GPL-2.0-or-later
 gnome-keyring d495759734f2f8d0e712c819b7bd767701ffc4c4ca37c0d1d9086fa9f968d57e 1052987 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/gnome-keyring-51.1-r0.apk GPL-2.0-only LGPL-2.0-only
+gnome-keyring-lang 325a06d57665bd1d8b50a4fa54047b3a2bcd5f19156f523e7e615cc8269e3b98 208442 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/gnome-keyring-lang-51.1-r0.apk GPL-2.0-only LGPL-2.0-only
 gnome-keyring-openrc d1f41780640cbb2737d6086f27c31a46678196cb35c8e1568d9fce10e17fc6d6 2053 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/gnome-keyring-openrc-51.1-r0.apk GPL-2.0-only LGPL-2.0-only
 gnome-keyring-pam 78148b1fa0486dbaa843d2b43d6ff9d6272b99d8f8110149e2509c4d0eebbf43 12767 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/gnome-keyring-pam-51.1-r0.apk GPL-2.0-only LGPL-2.0-only
 gnutls ec16381af082be5338d4f7323dadfcc0e82d0031c30143d89c606867c6a4789e 971433 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/gnutls-3.8.14-r0.apk LGPL-2.1-or-later
@@ -481,15 +489,21 @@ gobject-introspection 2de71ecf6c4c76f6bf7352bfcf241054df13bdee8554ea89333fbebafb
 graphene e47bf084692d886d69fd47d26b9a3ffd1893d0e8a1d46c888711fc2a60fdb3b3 50461 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/graphene-1.10.8-r6.apk MIT
 graphite2 2ddc4de37e500c0977f9e90dd25180ae1a788c4394b36eee7e366181d0d1dca4 64379 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/graphite2-1.3.15-r0.apk LGPL-2.1-or-later OR MPL-1.1
 gsettings-desktop-schemas 450cdad5aa02a463c52371e97b4bf5c0713c5ba6faa0ed778050a2e48f974c74 33193 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/gsettings-desktop-schemas-51.0-r0.apk LGPL-2.0-or-later
+gsettings-desktop-schemas-lang b3f66ba66d5724817c2a44875a94e7b65f55a2445783a5f3b2ca7854995968fc 2011308 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/gsettings-desktop-schemas-lang-51.0-r0.apk LGPL-2.0-or-later
 gsm d6d6b6c372bcf40505a1fec8be45378d3ca0b00cad5b75973148956386f878a0 20056 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/gsm-1.0.24-r0.apk TU-Berlin-2.0
 gst-plugins-bad 898d58218ff0abe61a0f5bba0e4fce1d42ea6f73809c3709ee17a6b12e88edc0 5272614 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/gst-plugins-bad-1.28.9-r0.apk GPL-2.0-or-later LGPL-2.0-or-later
+gst-plugins-bad-lang 73b0583f1d3097cfd65d29d5862f208e9ae246df25bfd9d3409a5cf7f5226064 41543 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/gst-plugins-bad-lang-1.28.9-r0.apk GPL-2.0-or-later LGPL-2.0-or-later
 gst-plugins-base ca03ad737a0e90daf14c87f56c66cd56f35450fa13ab20177e4f6f2d261a9ae3 2685727 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/gst-plugins-base-1.28.9-r0.apk GPL-2.0-or-later AND LGPL-2.0-or-later
+gst-plugins-base-lang 9c7fd822a5dec460fe4bfe0df82222597287e61b6a243b2a4a2a3579a59c1bc4 204655 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/gst-plugins-base-lang-1.28.9-r0.apk GPL-2.0-or-later AND LGPL-2.0-or-later
 gstreamer a18910ae9994c5323400e85c4bb161fbb140ba549519225b3bb34a1494641c08 1294107 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/gstreamer-1.28.9-r1.apk LGPL-2.0-or-later
 gstreamer-bash-completion 52cc5cb7e9751bc592002867e72309fe8c2ee59ac834d3a61582e397f583304e 3700 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/gstreamer-bash-completion-1.28.9-r1.apk LGPL-2.0-or-later
+gstreamer-lang e85c2cafdeca15e4ebf7bdf7876f44ad3fc01b689a5184bd57a49f932891269f 568649 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/gstreamer-lang-1.28.9-r1.apk LGPL-2.0-or-later
 gstreamer-ptp-helper dba6375370a97e6b20990580c4c210244b5cf3cba492cbdd9cfa5c3e94c93f98 325060 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/gstreamer-ptp-helper-1.28.9-r1.apk LGPL-2.0-or-later
 gtk+3.0 57c0deb4e30079a0eaed49d76050102bcc75c70bdf9af99ef8a339c447ec73d8 3989470 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/gtk+3.0-3.24.52-r0.apk LGPL-2.1-or-later
+gtk+3.0-lang 576e2ef5016d0727d8f158c1086d8b8a25eb3337f57cee13878ee58833bc121a 10282333 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/gtk+3.0-lang-3.24.52-r0.apk LGPL-2.1-or-later
 gtk-update-icon-cache 1f891ce0c768169214ad966b5c467836b9f669e81cb882a28cfe1d91fb0bc935 14497 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/gtk-update-icon-cache-3.24.52-r0.apk LGPL-2.1-or-later
 gtk4.0 acb3fa3c05958302d41f2e81e409a2f0413b7542b302cb9b53613a65be02164f 10445515 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/gtk4.0-4.24.2-r0.apk LGPL-2.1-or-later
+gtk4.0-lang f232285338fd1ac880a207b90abcfc93c0dc800451062b3f77f4da503087962d 5957589 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/gtk4.0-lang-4.24.2-r0.apk LGPL-2.1-or-later
 harfbuzz 94b19fc355728dccb861a5c0cc4e06f6c811e6cd5d5f96a33c077f37efe1981f 897900 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/harfbuzz-15.1.0-r0.apk MIT
 harfbuzz-subset 357fb6b96968aa31b672d6d1408f11e503d08d34fddc909ee306568c6ad5339e 827617 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/harfbuzz-subset-15.1.0-r0.apk MIT
 hicolor-icon-theme d3124ba26405dad43483c9d212e9120c727c5cc55ec7a9f26940f8b30227f50d 27640 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/hicolor-icon-theme-0.18-r0.apk GPL-2.0-or-later
@@ -497,19 +511,25 @@ icu-data-full a41fef53527ed67f7e074af820c54a776401604d1cfa79a67ddb129c315a7781 1
 icu-libs dc44561d30ae4a3b67c4b474f41479917a635b065729efe519a3027fafdd4fb0 1949568 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/icu-libs-78.3-r0.apk ICU
 imath 9fe92bcd1665985fa6dcf77499b6312c69336a348b759f94233d11342245c8f5 90688 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/imath-3.2.2-r1.apk BSD-3-Clause
 iso-codes b88b248de763b0ae96841f3e0ad1540f6927999b57c5781056decfec05577e85 360365 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/iso-codes-4.20.1-r0.apk LGPL-2.1-or-later
+iso-codes-lang 11c2f9a4f36e9bb26d2de1fa7dd8e34bb4bb9a6f2f9a575836eabc07e7a72bc7 20438 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/iso-codes-lang-4.20.1-r0.apk LGPL-2.1-or-later
 jansson 510b7e602c913e4a1a1957b764b1191003d49132cad82adf4e3980dd277d9376 49277 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/jansson-2.15.1-r0.apk MIT
 json-glib ff9ef1b5594ae93b211abbfaadb00a0ae576f591b6a0c008756d9aca73be15e7 65715 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/json-glib-1.10.8-r0.apk LGPL-2.1-or-later
+json-glib-lang ad7f2d33bd81a457da09ab69785a9f8863c9a5a0d460001978a59eb62d9dc5c5 86696 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/json-glib-lang-1.10.8-r0.apk LGPL-2.1-or-later
 kwindowsystem 8da8ea929cae78351d448653d1dbcb5c4c3fdc42f63fde7e848717ccf9ba8233 265829 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/kwindowsystem-6.32.0-r0.apk MIT AND (LGPL-2.1-only OR LGPL-3.0-only
+kwindowsystem-lang 751b9aefac3d6b32f866efb24e9e9d7fd5fa08d2dbfd1fe92f3b8cbb81623953 14948 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/kwindowsystem-lang-6.32.0-r0.apk MIT AND (LGPL-2.1-only OR LGPL-3.0-only
 lame-libs a6b11d8bcd0d1beffb9013c2f1124fc9e0e0ab9558867200bb838de41b20c9f9 124663 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/lame-libs-3.100-r5.apk LGPL-2.0-or-later
+lang 0ae13ba5c850bb6d1ecc8f638a13aa409c51ae85e6b76c8a1bad16c7763b8055 1273 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/lang-0.1-r2.apk GPL-2.0-only
 layer-shell-qt 56ca6e5d29d4801ff5b18849ecc30f66abfd599fa1581706ccc00ea4ef29c946 43364 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/layer-shell-qt-6.8.4-r0.apk GPL-2.0-or-later AND (GPL-2.0-only OR GPL-3.0-only)
 lcms2 d40ebc6ea0e1df1c157667192fc30c0f98aed2214691688ee2d9f09b2ba4cbf2 153300 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/lcms2-2.19.1-r0.apk MIT
 libSvtAv1Enc b3c02676875574ae161083c45d10d295983c60726ce2a880fd3c62f6185688ab 3281772 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libSvtAv1Enc-4.3.1-r0.apk BSD-3-Clause-Clear
 libadwaita b64eb6ea2a75cd42d5741e955bbdd6cafbc2689b5cb00545d115dfd9b71ed365 572779 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libadwaita-1.10.0-r0.apk LGPL-2.1-or-later
+libadwaita-lang 83cab4ee696f2dcf78f07c7e3651bf99680c9ac8b1d8a14277761e08828e8362 154145 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libadwaita-lang-1.10.0-r0.apk LGPL-2.1-or-later
 libarchive 5659b26c4df0f2236dd4a69a10838164e4ac082a6bc32742d1f924dc6dd64e5d 325524 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libarchive-3.8.11-r1.apk BSD-2-Clause AND BSD-3-Clause AND Public-Domain
 libass e3dd13ee0bfe41d757261558fb6a0d4c28818b7de0a75c2450cbb606f2455d21 92567 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libass-0.17.5-r0.apk ISC
 libasyncns 98f4e3f634de8472d842332eb0178786750fd6fe7858676c71d7bc8e2581d737 9821 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libasyncns-0.8-r5.apk LGPL-2.0-or-later
 libatk-1.0 fb96634a525313f7f81bca0862d9c284659a1ffb11a1b01316ece9bed92eda20 71231 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libatk-1.0-2.62.2-r0.apk LGPL-2.1-or-later
 libatk-bridge-2.0 e79333d82b20b28bb7f00c3ca83421607e6c40f4e83111a84798c2299d29c788 68569 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libatk-bridge-2.0-2.62.2-r0.apk LGPL-2.1-or-later
+libavif 89c1399581ab030f375b8d07c15b60f330f1f9b674d38fde6f79b12a9e00cbcd 121570 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libavif-1.4.2-r0.apk BSD-2-Clause
 libb2 8dac9da861f53a25153e6bf97ca2b599c68fe7947cddfbd121efd296b0050ea0 49883 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libb2-0.98.1-r3.apk CC0-1.0
 libbluray 4f2d6d4a5449f334bb611761fbb238b355b11fd5d05cb2b4e70b7e9af2b8dbac 113344 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libbluray-1.5.0-r0.apk LGPL-2.1-or-later
 libbz2 054648db79954c365dd7013697e0c33b065dece1d1cf70119e58f8ec5a11d840 35469 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libbz2-1.0.8-r6.apk bzip2-1.0.6
@@ -530,6 +550,7 @@ libexif 07f1c8060a7ee91ac14be795871857ece93e1affea6847519e624f3331a66c13 69624 -
 libflac 380bce29ccdac10e4707bc8dd11ad53877dd06551b97801de134023284c1c210 215500 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libflac-1.5.0-r0.apk BSD-3-Clause AND GPL-2.0-or-later
 libfm-extra bd5f441cb790b93d29e31118f0923e45dc994bb753eefb4cddb713543cc0dfe9 11373 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libfm-extra-1.3.2-r1.apk GPL-2.0-or-later
 libfm-qt 5708bbf18b8944b15d40d2df663f3314e36860409e0985729b722498b9480e6e 608554 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libfm-qt-2.4.0-r3.apk LGPL-2.0-or-later
+libfm-qt-lang cec0ce57b430f25e00942b830c1f578988a3a84a48bda4fe1ed4cb75c7dcf50a 373455 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libfm-qt-lang-2.4.0-r3.apk LGPL-2.0-or-later
 libfontenc 345fe092f780397ededb5ad851179dfefc3acf09f0853c5b1c9462e392ed3caf 11589 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libfontenc-1.1.10-r0.apk MIT
 libfreeaptx 85d671d634f0e6990e2ab0f734336f09d8d9b65d75838d0efb48ec849bc125c9 11690 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libfreeaptx-0.2.2-r0.apk LGPL-2.1-or-later
 libgcrypt 7130f069b10858cbb3aaf39765a8bff2c5bf1db41890ce80fad51a727a71b578 607343 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libgcrypt-1.12.4-r0.apk LGPL-2.1-or-later AND GPL-2.0-or-later
@@ -538,6 +559,8 @@ libgomp 4a97a9ebf8d0f54cbfd7cd135367f4bd45f10350b52a8df0239864565177cab1 153725 
 libgpg-error ee82f986381b07a5c36c25a4b76c0ddf25e386ac4d72d1e6b31d84edad30c0e9 77787 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libgpg-error-1.61-r0.apk GPL-2.0-or-later AND LGPL-2.1-or-later
 libgphoto2 f1544ead1011e999288462b46ba29b93a94c04cc4cc10958935cda5e02a731c9 733662 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libgphoto2-2.5.33-r1.apk LGPL-2.1-or-later
 libgphoto2-udev 95cf1d7e72207ac77c1c0c6a44b31c07a8bcf75dbfc3cd04fb5981b787805938 13270 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libgphoto2-udev-2.5.33-r1.apk LGPL-2.1-or-later
+libgtop 43efe2de302ce6c52353d0e3db7a99b1bae38e5dab7d76bf1078892f49bcb422 44439 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libgtop-2.41.3-r1.apk LGPL-2.1-or-later
+libgtop-lang 1f9d330328c6b6d4d5ddfb6c93ff0f18776ac9b6620e20f271f26c6186f4f188 86351 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libgtop-lang-2.41.3-r1.apk LGPL-2.1-or-later
 libgudev d6ac6261de4ac63691dab5d8a18070b08d3ecb198a61284288f33142e32e4ac1 15566 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libgudev-238-r1.apk LGPL-2.1-or-later
 libhunspell e20698fbcee5754a0e68c15f125ef9b16063a1d1745078375a176702da6f9e07 352618 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libhunspell-1.7.3-r0.apk GPL-2.0-or-later OR LGPL-2.1-or-later OR MPL-1.1
 libhwy bc072bc684d6a22e16a3de196b7450a06c3f1a0548169bcc14ef17d8213a7783 25409 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libhwy-1.4.0-r1.apk Apache-2.0
@@ -550,6 +573,7 @@ libldac 2332b7fe1352223de1253f95e95dff7e2c6c59f7fadda7d33e0ec748d4d1898e 25209 -
 libldap 43e4c352b4e08e7db3a9f8d605c30afb7071f38ff11ec80936d1ec70f12dbf82 164078 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libldap-2.6.15-r0.apk OLDAP-2.8
 libltdl 91a3116c4398738b2bc6daf16e30b81cd19d118563f348f77dee0bac1a55a7bc 16497 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libltdl-2.6.2-r1.apk LGPL-2.0-or-later AND GPL-2.0-or-later
 liblxqt f9480dfbcb2727ebe52af4157d9f54af79d5199456aef48eb04f013a42ad0764 153895 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/liblxqt-2.4.0-r0.apk LGPL-2.0-or-later
+liblxqt-lang 7a18e00618d61a99ff48c261e0aa929189bd1bb0a5b5130f9a3c010f0c15efcb 44839 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/liblxqt-lang-2.4.0-r0.apk LGPL-2.0-or-later
 libmagic 314efce49ce84bb2252acae71d558321a323a241ed1c60977aade312fde0e475 532817 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libmagic-5.48-r0.apk BSD-2-Clause
 libmm-glib 030f8825270950772f2125110863330cb6cebc56910672601a85d68abc2efca5 380702 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libmm-glib-1.25.95_git20261117-r0.apk GPL-2.0-or-later AND LGPL-2.1-or-later
 libmodplug 6ac885d11d8c2b70e5197d21a7a9a074c2d93c94646133a5e9388d0cecafdecc 139178 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libmodplug-0.8.9.0-r3.apk custom
@@ -562,6 +586,7 @@ libplacebo ee44633ba395568d4426cbc01a321c0c95fc477caa9e910d5079efb9e28950f2 5024
 libpng bbd461b3dd0532db36f8775276159d7146f03b387a3e1302b26ac8e1810936da 95871 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libpng-1.6.59-r0.apk Libpng
 libproxy b60cf7a33ec30324f8b1c5f154527ce96bac4b843e3bccca04cc48b7186e3e94 20756 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libproxy-0.5.12-r0.apk LGPL-2.0-or-later
 libpulse 727ca6c3c2db0e84248a7b421f7579993756f8cd7571f58a867298dae1431c62 567601 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libpulse-17.0-r10.apk LGPL-2.1-or-later
+libpwquality-lang 01946fc6de39baab51a584379da32c4fc328275d6520b5a0ef69c6d72d45dd48 64672 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libpwquality-lang-1.4.5-r6.apk BSD-3-Clause
 libqtxdg 44ff8d6abba711ad459c39412dd1f66b4c014394324e372a54f0e3260574deee 175429 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libqtxdg-4.4.0-r3.apk LGPL-2.0-or-later
 libraw1394 c414242be7d8620f699280574b71a7d30cf131f2a24c160b35c2cf98bdc6bf72 24422 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libraw1394-2.1.2-r5.apk LGPL-2.1-or-later
 librist a7c1e3d84e3e38b209db4d3553754a355324e832c15fc5fe8b79eb8ed77b286d 72243 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/librist-0.2.15-r0.apk BSD-2-Clause
@@ -569,11 +594,13 @@ librsvg ed47f23e4420dec93a52ab4aad3f001fb94e11847d2bd17c2a44acc7d42596cf 1634638
 librtmp eda7f79b329a4b83ebf0645d1c8b74cb4786cdc3781cd79bf39853203b164623 63523 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/librtmp-2.4_git20190330-r5.apk GPL-2.0-or-later
 libsasl 8bc62819ad4a2e90d1bc966865798800eee1ee8ed23134af1bbf0772e67191c9 65848 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libsasl-2.1.28-r9.apk BSD-3-Clause-Attribution AND BSD-4-Clause
 libsecret 0bb70fd415a6d58bce2e55dfe12335b753aa55e7babe213b1b9c1546529e7142 131607 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libsecret-0.21.7-r0.apk LGPL-2.1-or-later
+libsecret-lang f939b333fcc32fac008fdca117add1b56f0e69802e4cbff6fb0432b327b60826 35113 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libsecret-lang-0.21.7-r0.apk LGPL-2.1-or-later
 libsharpyuv 003b8122ce4accca1a788498a3cca60bc8d1a6a2214eae1178f835b00a4089c3 11999 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libsharpyuv-1.6.0-r0.apk BSD-3-Clause
 libsm 1accdd6d8678bb734e8875eac23f4035756cd6db8f0aae5c21eb83b91f94d6a9 14373 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libsm-1.2.6-r0.apk MIT
 libsndfile 1008b1c62a8897f864eb35f434b2ebfd005a71d4881623e1121dfb4caa584735 217714 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libsndfile-1.2.2-r3.apk LGPL-2.1-or-later
 libsodium 97a8a7e01e1ed87d7040f7165b659e6fcdc89497e7dcfaf3deaf3efcba3f27ce 199173 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libsodium-1.0.22-r0.apk ISC
 libsoup3 6bf06d12112fa46fdb76bda301ce079fa19e269af3dd6b583bfad4a27a23762c 239677 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libsoup3-3.6.6-r0.apk LGPL-2.0-or-later
+libsoup3-lang 646a310d9f0f8e012763cad79bfa382d6e96062ffa51051852e237fe6dd40e82 86470 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libsoup3-lang-3.6.6-r0.apk LGPL-2.0-or-later
 libsrt 952038ad5c56632ccca1ebe19c54ec328e737b895419b51c883de6f4712b5e7a 435104 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libsrt-1.5.5-r0.apk MPL-2.0
 libsrtp d0354a4e05fb22a7503d5c64fa52c9d67202f3f3a308effd415f9ef3dcfe75a2 32483 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libsrtp-2.8.0-r0.apk BSD-3-Clause
 libssh e2451fa84c42822ccd66956777f1cd2e05d29c9e9714f67bea4ede57d360da8c 206152 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libssh-0.12.2-r0.apk LGPL-2.1-or-later BSD-2-Clause
@@ -599,6 +626,10 @@ libxcursor 295bcff489bc8abfdbe2ba3a04bf4c98c7d6672ab9d596ef8061ba8a2be7d341 1864
 libxdamage 33d7f9c4f7dc0fc398d60fba710beec65212760096a033c3067b110656585e1d 4891 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libxdamage-1.1.7-r0.apk MIT
 libxdmcp a47c6bf18785807495076f3295c0efc9c98b1dfdd0bec24590ffd2f4072db9c5 9362 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libxdmcp-1.1.5-r1.apk MIT
 libxext 291216ac62b4885a7af342391fe3a59c394a2147f0d22cf3fa52eed4a82ea265 25344 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libxext-1.3.7-r0.apk MIT
+libxfce4ui 282a262b54c08ad75425931297026e9a71e899cef075b89f10b38a59f946b2d4 150200 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libxfce4ui-4.20.1-r1.apk GPL-2.0-only
+libxfce4ui-lang cfd74e073e9bd7e03b3227cb5ee4bdb93cacbebde2a374cbd844120f8f986d3d 298222 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libxfce4ui-lang-4.20.1-r1.apk GPL-2.0-only
+libxfce4util 57eb2cc1aea182bd8fc922796c91aea2d89da16f0afd869e1fdd746a24adb0ba 37429 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libxfce4util-4.20.1-r0.apk GPL-2.0-only
+libxfce4util-lang 597e962aafe8d4e8cdb50c7f36f83c473243066596450a444c115b905b74a729 74269 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libxfce4util-lang-4.20.1-r0.apk GPL-2.0-only
 libxfixes e7bd39b94769a0726851d2f18782d4e3d936a96128af1e11ab6e9f88f7409d54 8579 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libxfixes-6.0.2-r0.apk MIT
 libxft 1e6de781a3e629cdba006b1300ecde6cdc7f4fb926117dc0e3f4941348b91ebb 38061 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libxft-2.3.9-r0.apk MIT
 libxi f19299da90059bec6bd6d12aa8adbfb57026db6a6a71b7bd88afa40d5a805403 28154 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libxi-1.8.4-r0.apk MIT AND X11
@@ -617,6 +648,7 @@ libxt 0c4aa63280800d8a2d30ebbd37532e4f64ddebce7796bc6012606e3282c231f6 153504 - 
 libxtst 395f72ec79dc526dd1368f68f6054e86e1b77c2270842d13597ffdc7fbc38dc6 9903 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libxtst-1.2.6-r0.apk MIT
 libxv d3fc2983fd0fd1e4c39b49def47eacdb9160f73a89f766fe934119e32d401a12 8163 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libxv-1.0.13-r0.apk MIT
 libxxf86vm e539fbbb177ad5d04c8bf8580e5470888af06ac00868ffce77415edb7c9b4b10 7656 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libxxf86vm-1.1.7-r0.apk MIT
+libyuv 0e923c0cbd9502ff32f2c93037744db805aa944b45764abdcd52fd7f94675aa0 840997 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libyuv-0.0.1985-r0.apk BSD-3-Clause
 libzbar db72def24de106d5b9ec3dccd8a3ca1c429d7379e68552e29aabd771fe1e11d5 100411 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libzbar-0.23.93-r2.apk LGPL-2.0-or-later
 libzmq 26be3257e193a3fd7656d7ad3e7e0acf4fd648262f87934876f47962cccb1f32 261407 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libzmq-4.3.5-r2.apk MPL-2.0
 lilv-libs 1096bea165d948b58d3542e7cf6711b6e086bbad1e2728363c02ba44df1ab7b1 39567 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/lilv-libs-0.28.0-r0.apk ISC
@@ -656,7 +688,10 @@ pango c8bc14882dc0a718d589a39fbcf9d8181c694c27beb4721a087c0e85ed440f09 269012 - 
 pipewire-libs f51788030472ad4566cd49a190a119044a77d7df666c8c98d2942222dcbee377 2380030 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/pipewire-libs-1.6.12-r2.apk MIT AND LGPL-2.1-or-later
 pixman 821b1678eb356644615e25ba4306dc70caa57620064e77d1e2b7358299fdb492 240295 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/pixman-0.46.4-r0.apk MIT
 pkgconf bf6361f7686aa95977b688a3f14ca0c58f040d11ec6585e394f4f7034f0278a6 94655 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/pkgconf-3.0.11-r0.apk ISC
+polkit-lang dd22982961cc45b33f81c1fff3413a58ff9f02fd88b3ac173c902d34c8fc6540 34397 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/polkit-lang-128-r0.apk GPL-2.0-or-later
 poppler 4bb5f199d9c21cab2c2c2cc503409edf3d238deb9aba899f8550087cb4e3a150 1050102 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/poppler-25.12.0-r1.apk GPL-2.0-or-later
+poppler-utils 8517f4b71ede45484e5d3da7223c46629561e92fcf16586eff7726f9728b9db5 211519 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/poppler-utils-25.12.0-r1.apk GPL-2.0-or-later
+procps-ng-lang 3efc7e3ac0858a6e960ae9ea49dce55c116e6a604140dd33fc808347aadfc05e 427627 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/procps-ng-lang-4.0.7-r2.apk GPL-2.0-or-later AND LGPL-2.1-or-later
 py3-cairo 3f2f7a7f34bdc61f6482da8ca7f85f44e795dd02b187724e0674d388055010ea 106560 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/py3-cairo-1.28.0-r1.apk LGPL-2.0-or-later
 py3-cairo-pyc 131a622c2c83fc6ef2b4c5676502acecc015bba0fb33b793f0f7676bed7b180f 2508 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/py3-cairo-pyc-1.28.0-r1.apk LGPL-2.0-or-later
 py3-dbus 71ef37f5817366c907c435cf71a28a8003cb5367f4f002717f8c734599573984 89852 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/py3-dbus-1.4.0-r1.apk MIT
@@ -674,6 +709,7 @@ qt6-qtbase-wayland 5a4ebeb2840a69f90ee9e7b37e2f5b4f1efb3bccef40133e30aaea13975c0
 qt6-qtbase-x11 f128aa830a639a66def3725000296ba8fd5fabe0f8ec4f1884b7cb0d90da10dc 9373243 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/qt6-qtbase-x11-6.12.1-r0.apk LGPL-2.1-only AND LGPL-3.0-only AND GPL-3.0-only AND Qt-GPL-exception-1.0
 qt6-qtdeclarative 33c5f9a6ef891f5a72324658e582aa7fbbbd81eade7c6b66f94d88c9a6d5da59 21701680 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/qt6-qtdeclarative-6.12.1-r0.apk LGPL-2.1-only AND LGPL-3.0-only AND GPL-3.0-only AND Qt-GPL-exception-1.0
 qt6-qtsvg 2a570bf1f867fca179e5362796172c13e71b099847a9f88bad9560ff2a3e772c 320439 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/qt6-qtsvg-6.12.1-r0.apk LGPL-2.1-only AND LGPL-3.0-only AND GPL-3.0-only AND Qt-GPL-exception-1.0
+qt6-qttranslations fb1b2414257891dea532294cb70dc5e5b2f41f9be56e9e2b92d8660a86b49791 4430941 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/qt6-qttranslations-6.12.1-r0.apk LGPL-2.1-only AND LGPL-3.0-only AND GPL-3.0-only AND Qt-GPL-exception-1.0
 rav1e-libs 57e39c5d5067d047b662ef41d9fdd804decaeff54726f2d1d8cc6080dbf1eac3 929043 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/rav1e-libs-0.8.1-r0.apk BSD-2-Clause custom
 roc-toolkit-libs 1bc8ec4f1dbc882909d5bb1ad7855d98fb0a17799f4891e4ec8b74e6fe3387d1 459589 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/roc-toolkit-libs-0.4.0-r1.apk MPL-2.0
 sbc 4f3b6b594823f505819b6577fe6b76104ae1f52a5f59db9e1b661a5f4d948357 20816 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/sbc-2.1-r0.apk GPL-2.0-or-later AND LGPL-2.1-or-later
@@ -681,6 +717,7 @@ scudo-malloc bb0e1acf36a6c59c8247dc76c99b7f810ef71628fcc21c0be6bea5cf7dad50fc 43
 serd-libs 085a7af15aba228fe8ac58d9eb18e924ec047501c96feb1a54c4db55db54da4c 30397 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/serd-libs-0.32.10-r0.apk ISC
 shaderc d4b16f67044df0fc66e15664c7eeec98ad4480da7e3bf3532adae72e6031a77e 90777 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/shaderc-2026.1-r0.apk Apache-2.0
 shared-mime-info 3fe7cb586402d8a9aa035f421544ada1122ff1fb746d704bfe30b3ee0041d79e 370531 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/shared-mime-info-2.4-r7.apk GPL-2.0-or-later
+shared-mime-info-lang 5e066ad655585faa429215737b6de7baee48ce54bac9095cd45b1dcfd443ace6 829027 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/shared-mime-info-lang-2.4-r7.apk GPL-2.0-or-later
 sndio-libs 37c3bea3961bf730ab10e3a0a8d1e95c8a6192cd48ea1dd3be036807fe0f1826 23516 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/sndio-libs-1.11.0-r0.apk ISC
 sord-libs ce962249684767aee720ad3b4b7cdf8e2a897e82a863a92fa6a5fa2e60e1f3dd 11980 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/sord-libs-0.16.22-r0.apk ISC
 soundtouch fa632cf0e76358c37e62c986d8f9c3c9c7a6340cb5a0184de33e1b245c2aff4f 58769 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/soundtouch-2.4.1-r0.apk LGPL-2.0-or-later
@@ -688,7 +725,6 @@ soxr be1342f21714a4a236a2fdddd68cd56e4408b39a0717fa13a32911cdd5329a1e 74086 - ht
 spandsp 3dc82698585afb961ba9469a3bfcfb59cd284a146eb61dee93bfbc259c3cacfd 287616 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/spandsp-0.0.6-r5.apk LGPL-2.1-only
 speexdsp 8488551d1eb2c6438443591e8f966bcb944bf0fa476cc3e9e481406f63100804 34806 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/speexdsp-1.2.1-r2.apk BSD-3-Clause
 spirv-tools d907a6a2ffdb29b5cc145d6712e5e0a2f0a1b7ec0ec950a269ba245f158e6a58 1962111 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/spirv-tools-1.4.357.0-r0.apk Apache-2.0
-sqlite-libs 043c7afb6f3397f4d21f11cb5ddcd00de36a9b2d82477c73dee37b46b9bad236 891637 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/sqlite-libs-3.54.1-r1.apk blessing
 sratom 1f5db77757fd6c9e7729cdc174f4a8e807f2f6df65595ab25fa4ca9c708f8866 12410 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/sratom-0.6.22-r0.apk ISC
 startup-notification dafecb62d76cef59023355de96f4d2ccf7ed2592792d5c7456856c1dc9a42b86 15102 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/startup-notification-0.12-r8.apk LGPL-2.0-or-later
 tdb-libs 223f83a0a6630edaee7ace3c0be08f640dc34f7c9eb9cb23e589d0e6e9981bd1 41562 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/tdb-libs-1.4.15-r1.apk LGPL-3.0-or-later
@@ -711,7 +747,11 @@ xcb-util-keysyms 64cd80b26ec86ce4fc2eb15a859182356766ee1ac0ae590da42051d2d9ea592
 xcb-util-renderutil 70454dd753a4fe3e1c7e68c075e5c5491b04ef85a8a9437f0c194773fa408d65 6227 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/xcb-util-renderutil-0.3.10-r0.apk MIT
 xcb-util-wm d1fa35ed844a14779b2d54e779596521619e2c681f6d922e065678abb1400205 20876 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/xcb-util-wm-0.4.2-r0.apk MIT
 xdg-utils 295bfd4d5b8ce479535e581256351a97140b4c131dba9e1d61d3a79b3eaf5954 72627 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/xdg-utils-1.2.1-r1.apk MIT
+xfconf ebe243316734c47bb739c390954b465a6b1ffc8422e55ef56d8f24fbc1bdb66e 93713 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/xfconf-4.20.0-r2.apk GPL-2.0-only
+xfconf-bash-completion ca5a12ea395bc363fa2b5f36382587518571dabf3e5a13405be45b1f319c538b 2647 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/xfconf-bash-completion-4.20.0-r2.apk GPL-2.0-only
+xfconf-lang 7f65c5c82ee5617a8f5e8b471c7655645b5517a2d5a9c184ba0d642429e85c34 109488 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/xfconf-lang-4.20.0-r2.apk GPL-2.0-only
 xkeyboard-config e49ff30004aa3ba675fbc1629b79d22273b6d919d90cfb4bf80e4291e1c669ee 573193 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/xkeyboard-config-2.49-r0.apk MIT
+xkeyboard-config-lang f6bb1772c13a1016008a341c9dc838d72fd8ad7d9b34cb5f05fdc5dda898f7fb 2412958 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/xkeyboard-config-lang-2.49-r0.apk MIT
 xprop 766a75ef149caa56999118b12cf3364a9b757207f6a55a79cb1c23c75c2c1132 17127 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/xprop-1.2.8-r0.apk MIT
 xset 98f616f43fbf140bf5dbd095588e9f886eb5188d5d42f930db2e27d12c505da7 12006 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/xset-1.2.5-r1.apk MIT
 xvidcore 057bd0ed0695bfc709e5bf732eab836167edf34df6f8a1e3fcaf7f4f2766d858 147709 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/xvidcore-1.3.7-r2.apk GPL-2.0-or-later

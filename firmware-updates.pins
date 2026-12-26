@@ -1,9 +1,10 @@
 # firmware-updates.pins: written by `cargo xtask base groups`; do not edit.
-# No glibc build. musl: Alpine v3.25, locked 2026-12-26.
-version 2026.12.26
+# No glibc build. musl: Alpine v3.25, locked 2026-12-27.
+version 2026.12.27
 
 [musl apk]
 fwupd f0798689264eb3d1817a0406a8521f09ae12737217f9bc80c53536369926c1c3 8141203 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/fwupd-2.1.10-r0.apk LGPL-2.1-or-later
+fwupd-lang 416c5603baadd7195591aae086df4991c74811de4740c3cfcc17c12045009e09 1023183 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/fwupd-lang-2.1.10-r0.apk LGPL-2.1-or-later
 fwupd-openrc 189833ac48278fa819e48ce3d27e7ecb46edf43eea420d3a3b650684d3444c2c 2009 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/fwupd-openrc-2.1.10-r0.apk LGPL-2.1-or-later
 fwupd-polkit 86d3d1c6f92aba5711a0000eaca4e4eaadf006d6abb408f8599de7d96be6d06c 39165 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/fwupd-polkit-2.1.10-r0.apk LGPL-2.1-or-later
 libmbim d1497b3ec939c0de604ee615e0fe8eed0c5862817106297ea5897518370120ea 277764 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libmbim-1.34.0-r1.apk GPL-2.0-or-later AND LGPL-2.1-or-later

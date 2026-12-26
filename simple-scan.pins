@@ -1,6 +1,6 @@
 # simple-scan.pins: written by `cargo xtask base groups`; do not edit.
-# No glibc build. musl: Alpine v3.25, locked 2026-12-26.
-version 2026.12.26
+# No glibc build. musl: Alpine v3.25, locked 2026-12-27.
+version 2026.12.27
 
 [musl apk]
 hplip-libs 08dd67bd18cc21b070784b802ba85c8b0eb468320c00fe4c7a6dbed9329be207 120672 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/hplip-libs-3.26.6-r0.apk GPL-2.0-only AND BSD-3-Clause AND MIT
@@ -10,6 +10,7 @@ libieee1284 e8031247152a3337b3963debc79ef7b3014e31ba0455dc596c6ed641f3a8b0c8 177
 net-snmp-libs e2ca5885f4f6b3d53ce319ffef4eff92bf2fb514ef988e07f5eb64b30f26468a 616733 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/net-snmp-libs-5.9.5.2-r2.apk Net-SNMP
 poppler-glib 95a0792a890f9baacf79294ca173823cc2bd3adfcdd79cdf02cc297fe3bd0060 183822 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/poppler-glib-25.12.0-r1.apk GPL-2.0-or-later
 sane 10200632e346b956dfe330aeba42abe25d9b773e4db0b6ff388f4d7e90eb5d5d 100800 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/sane-1.4.0-r4.apk GPL-2.0-or-later GPL-2.0-or-later-with-sane-exception Public-Domain
+sane-airscan 9b9e01ebd23301815a48bee70ef0408a59eb1d6c421194363e11534e82bed8ef 200419 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/sane-airscan-0.99.38-r0.apk GPL-2.0-or-later
 sane-backend-abaton 5c82071408d1df8c2b2f362bf8fc6f768dfa06d5a7564d8cf3ff1f0f03afdc83 26951 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/sane-backend-abaton-1.4.0-r4.apk GPL-2.0-or-later GPL-2.0-or-later-with-sane-exception Public-Domain
 sane-backend-agfafocus 44179f23169f4abb03a7e848d0049e0fe20175f8a9f3c41cb0c0944286577d72 30336 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/sane-backend-agfafocus-1.4.0-r4.apk GPL-2.0-or-later GPL-2.0-or-later-with-sane-exception Public-Domain
 sane-backend-apple d23178168abbfd8363644703a647c8068bceac00fd5aac4552bd01a88abbab6d 31542 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/sane-backend-apple-1.4.0-r4.apk GPL-2.0-or-later GPL-2.0-or-later-with-sane-exception Public-Domain
@@ -105,3 +106,4 @@ sane-saned 283fec44332a2b3482a1ee863d993dac3154438c6215ce3aa0d70cc30821eaaf 2587
 sane-udev e7f2e83ab0a658b53413b31603c24c1ec0aefee902f2d8dadbebee6f6ef50bc0 19801 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/sane-udev-1.4.0-r4.apk GPL-2.0-or-later GPL-2.0-or-later-with-sane-exception Public-Domain
 sane-utils 348b120799d07abdef0c35130e37ce4b62ce194f7175274d1a0f8d188357538b 75940 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/sane-utils-1.4.0-r4.apk GPL-2.0-or-later GPL-2.0-or-later-with-sane-exception Public-Domain
 simple-scan 8cbdb41a03b9d8c61c0a9bbbb2bb80a357d0fb22b7f429a8a082af6854448538 172466 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/simple-scan-50.0-r0.apk GPL-3.0-or-later
+simple-scan-lang 6614d5260ee73460d4bc6fe753ea710a270e10b31dff224e1c000ac5be5e5b8e 413609 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/simple-scan-lang-50.0-r0.apk GPL-3.0-or-later

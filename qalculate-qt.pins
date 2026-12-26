@@ -1,13 +1,12 @@
 # qalculate-qt.pins: written by `cargo xtask base groups`; do not edit.
-# No glibc build. musl: Alpine v3.25, locked 2026-12-26.
-version 2026.12.26
+# No glibc build. musl: Alpine v3.25, locked 2026-12-27.
+version 2026.12.27
 
 [musl apk]
 gnuplot 6415b632a69bb9f99d7ef085b223a1fbada511575044bb3d1287e4c796ffb1f4 1075037 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/gnuplot-6.0.6-r0.apk MIT
-libavif 89c1399581ab030f375b8d07c15b60f330f1f9b674d38fde6f79b12a9e00cbcd 121570 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libavif-1.4.2-r0.apk BSD-2-Clause
 libcerf 61bd39f049407c317e31062646bd139f5e957f91a8bdcf636d7fe49a39021f9e 106977 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libcerf-3.9-r0.apk MIT
 libgd 7ade71b803341e86778e37191bf545b3a1b70bed317554bb7329ccfa6c3cc9a6 115734 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libgd-2.3.3-r10.apk GD
 libqalculate 5607d4a3e34964c35b36390715cb32dfd022688535ce40c2d38c196254e4f0c2 2133549 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libqalculate-5.11.0-r0.apk GPL-2.0-or-later
+libqalculate-lang 57534412cbc71207195f8e4ae061e73adf126acce7999554e0673118af1b002e 270333 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libqalculate-lang-5.11.0-r0.apk GPL-2.0-or-later
 libxpm 4cb2c49a8968d99405c2a2e016d08524e0067c382f8e8b801a649590e6741a8e 43408 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libxpm-3.5.20-r0.apk X11
-libyuv 0e923c0cbd9502ff32f2c93037744db805aa944b45764abdcd52fd7f94675aa0 840997 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libyuv-0.0.1985-r0.apk BSD-3-Clause
 qalculate-qt ee0cb920d5606e7cb41a2f692e5026db29b89ec071146c0608357e590f6daee0 1811591 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/qalculate-qt-5.11.0-r0.apk GPL-2.0-or-later

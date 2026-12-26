@@ -1,6 +1,12 @@
 # lximage-qt.pins: written by `cargo xtask base groups`; do not edit.
-# No glibc build. musl: Alpine v3.25, locked 2026-12-26.
-version 2026.12.26
+# No glibc build. musl: Alpine v3.25, locked 2026-12-27.
+version 2026.12.27
 
 [musl apk]
+karchive 7fb5852b360afc9dc8a55fcd55bf02ba93cd029a3bc3c9f64dff5dc03e148c98 138879 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/karchive-6.32.0-r0.apk LGPL-2.0-or-later AND LGPL-2.1-or-later
+karchive-lang e1674dae9e9b1306c6eb94b3b45b2ea4116b24904d9fe85438db8871b8e4ddb0 98882 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/karchive-lang-6.32.0-r0.apk LGPL-2.0-or-later AND LGPL-2.1-or-later
+kimageformats 32ca136ad3206bf076c3f06ec08854c7fec9f94ad51f1256c1784283bbad138c 1061302 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/kimageformats-6.32.0-r0.apk LGPL-2.1-or-later
+libraw 7db1833fd3d0a5f4ea6b9febb541e1360c194f00f8c67dddcd6b1298d2fa7793 977715 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libraw-0.22.2-r0.apk CDDL-1.0 OR LGPL-2.1-only
 lximage-qt c0ef880ab583bbf0be5e34d3b78f61d7b984a1d042cd87b30650267cedc179ca 186277 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/lximage-qt-2.4.0-r0.apk LGPL-2.0-or-later
+lximage-qt-lang 871b4e77978f257b2128736d94113e1b6309acc98813ae4d11af04d9744781f8 174831 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/lximage-qt-lang-2.4.0-r0.apk LGPL-2.0-or-later
+qt6-qtimageformats ff22310a7abd71ea4adcf7c10a1786f3a4143348fcb2b23fd812c210dcd68c8a 224047 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/qt6-qtimageformats-6.12.1-r0.apk LGPL-2.1-only AND LGPL-3.0-only AND GPL-3.0-only AND Qt-GPL-exception-1.0

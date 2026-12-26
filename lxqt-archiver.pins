@@ -1,7 +1,8 @@
 # lxqt-archiver.pins: written by `cargo xtask base groups`; do not edit.
-# No glibc build. musl: Alpine v3.25, locked 2026-12-26.
-version 2026.12.26
+# No glibc build. musl: Alpine v3.25, locked 2026-12-27.
+version 2026.12.27
 
 [musl apk]
 7zip c25ea766d68e5f6f066510ded23fbeabf7b226a7bce996ac2c922f4fae7e5092 917196 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/7zip-26.06-r0.apk LGPL-2.0-only
 lxqt-archiver 8da596b7830ac8209b65dfa523282706b80b243f318a91211ed95c0334326f3a 196195 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/lxqt-archiver-1.4.0-r0.apk LGPL-2.0-or-later
+lxqt-archiver-lang cc43feb3e4644b4de1cc548b62c64ad072cc7c957def75a1127ea093f50e9710 140662 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/lxqt-archiver-lang-1.4.0-r0.apk LGPL-2.0-or-later

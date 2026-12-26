@@ -1,6 +1,7 @@
 # screengrab.pins: written by `cargo xtask base groups`; do not edit.
-# No glibc build. musl: Alpine v3.25, locked 2026-12-26.
-version 2026.12.26
+# No glibc build. musl: Alpine v3.25, locked 2026-12-27.
+version 2026.12.27
 
 [musl apk]
 screengrab 8b5b99c90debdf96cc177a3522de0abef17cf1b200cdff0bbed7b68c47e40d43 154463 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/screengrab-3.2.0-r0.apk GPL-2.0-or-later
+screengrab-lang 0d80374deea111d479c4ff78b4168cdd7bbc8c120ff59279cf7a7489488b899c 117560 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/screengrab-lang-3.2.0-r0.apk GPL-2.0-or-later

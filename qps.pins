@@ -1,6 +1,7 @@
 # qps.pins: written by `cargo xtask base groups`; do not edit.
-# No glibc build. musl: Alpine v3.25, locked 2026-12-26.
-version 2026.12.26
+# No glibc build. musl: Alpine v3.25, locked 2026-12-27.
+version 2026.12.27
 
 [musl apk]
 qps e7757ce7625ec07064a0eee61ef24002f5f7af91d3eb5e57c2996889afedd0d7 249109 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/qps-2.13.0-r0.apk LGPL-2.0-or-later
+qps-lang 1043d9945493c2169aa9360b501d4985b445c73fd64c0828fbd9be6323700c35 213847 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/qps-lang-2.13.0-r0.apk LGPL-2.0-or-later

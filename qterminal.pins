@@ -1,7 +1,9 @@
 # qterminal.pins: written by `cargo xtask base groups`; do not edit.
-# No glibc build. musl: Alpine v3.25, locked 2026-12-26.
-version 2026.12.26
+# No glibc build. musl: Alpine v3.25, locked 2026-12-27.
+version 2026.12.27
 
 [musl apk]
 qterminal b1926b6ecd64376a30e63662fb4a1967f0f9c2828d994a5ee41ca9b581b0991d 215269 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/qterminal-2.4.0-r0.apk LGPL-2.0-or-later
+qterminal-lang 804d3885f11a683d2beb3447b9378d52d04b7f684c132735f31afbee59d5a18e 202210 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/qterminal-lang-2.4.0-r0.apk LGPL-2.0-or-later
 qtermwidget 6b4016c80b7aa51c2498129195c255099c13141b6aaa723643c09e509f7555fa 297797 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/qtermwidget-2.4.0-r0.apk LGPL-2.0-or-later
+qtermwidget-lang 918cdb5422a466f83d1cb1dde066929dcccdcd0eb929f3982703392decc17c74 30467 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/qtermwidget-lang-2.4.0-r0.apk LGPL-2.0-or-later

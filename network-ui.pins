@@ -1,6 +1,6 @@
 # network-ui.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-26. musl: Alpine v3.25, locked 2026-12-26.
-version 2026.12.26
+# glibc: Fedora 45, locked 2026-12-26. musl: Alpine v3.25, locked 2026-12-27.
+version 2026.12.27
 
 [glibc rpm]
 NetworkManager-openvpn aa4e21e1573d96425c9bc3e90a04419eeeb4840794d8bdebc286d5f2d47c44ad 318926 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/n/NetworkManager-openvpn-1.12.5-5.fc45.x86_64.rpm GPL-2.0-or-later
@@ -17,6 +17,15 @@ libdbusmenu-glib 8d52cc49e9c72d2c84aad3c2c461b00c5fa6d3f8714692a3f55b8e883e9458e
 libdbusmenu-gtk3 c87e4b82088db850ab2b9786c9b378482e9c5058afd67eb95fe20461c73dfdd2 27396 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libdbusmenu-gtk3-16.04.0-r6.apk GPL-3.0-or-later AND LGPL-2.1-or-later AND LGPL-3.0-or-later
 libnma d700cb23ea396892d500ca990dcd1e33e8332b82e295db2d1759c7b3882f1d08 95024 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libnma-1.10.6-r4.apk LGPL-2.1-or-later
 libnma-common 9a3054f2aabfea15c00be87eccb7d5eae87e65f29abe75814cb5b28155a92eac 1920 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libnma-common-1.10.6-r4.apk LGPL-2.1-or-later
+libnma-gtk4 14fe96f4a2b5bb295dcd35cdb6c0014be3f7efcb902d132b8276f8367b8a3bca 93981 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libnma-gtk4-1.10.6-r4.apk LGPL-2.1-or-later
+libnma-lang c8defac9ce5abe3061b5742df39b0c55244ac6d8e60f90aafa9e1a62995a0029 228501 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libnma-lang-1.10.6-r4.apk LGPL-2.1-or-later
+lzo 02d8b148da7b65647093ce54596b8bef58d819639d8fbe7b79fa6acf53ecd484 85091 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/lzo-2.10-r5.apk GPL-2.0-or-later
 mobile-broadband-provider-info 3e3ea75fd457ab4b5cbb8adb80ec0f4267f8ad57ddb1e0eee8c24463662c3458 80545 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/mobile-broadband-provider-info-20261111-r0.apk CC-PDDC
 network-manager-applet 2a619843c7d46aa4b768b180cf642b56e6f94f7f18a5135fc5ea8b6ee369bd67 348758 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/network-manager-applet-1.36.0-r0.apk GPL-2.0-or-later
-networkmanager-openvpn 4c4974278dd27f401d7d9236fd733505ba6142d042019fdb24fecb9fd9e1f094 1786 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/networkmanager-openvpn-1.12.5-r0.apk GPL-2.0-or-later
+network-manager-applet-lang bdd9753ccf42d7bae3c39e3252a94b7946a9ef538ab3d691c995770f2d1f47fc 1366365 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/network-manager-applet-lang-1.36.0-r0.apk GPL-2.0-or-later
+networkmanager-openvpn-gui a3200a3e474dc27752fdfc739d0d7535ade189de32e1c2a618c847f1f058fba3 79079 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/networkmanager-openvpn-gui-1.12.5-r0.apk GPL-2.0-or-later
+networkmanager-openvpn-lang 5fa9bf023334416c2e28fb8c02f38eeae8db0bad55d43700df9bfaac304da5e4 411386 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/networkmanager-openvpn-lang-1.12.5-r0.apk GPL-2.0-or-later
+networkmanager-openvpn-minimal bc2466e32d88e302ed7ac2aff09dcb172f13fba314b6d8a43197aecbeb694691 55133 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/networkmanager-openvpn-minimal-1.12.5-r0.apk GPL-2.0-or-later
+openvpn 666862093c3b94472e0643b3224a5016d52ecc8bfe33769597c1c5fc4804e4eb 380805 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/openvpn-2.7.10-r0.apk GPL-2.0-only WITH openvpn-openssl-exception
+openvpn-openrc 660c553bf568e4feec184ef979e88ec1cb0c950e28083b33cbd190ec23efe71d 3855 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/openvpn-openrc-2.7.10-r0.apk GPL-2.0-only WITH openvpn-openssl-exception
+pkcs11-helper bb02637833da165e5e94972d34111d76793887c823b58452e0cf4a1a92d8d912 42346 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/pkcs11-helper-1.31.0-r0.apk GPL-2.0-only AND BSD-3-Clause

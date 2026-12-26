@@ -1,16 +1,14 @@
 # mousepad.pins: written by `cargo xtask base groups`; do not edit.
-# No glibc build. musl: Alpine v3.25, locked 2026-12-26.
-version 2026.12.26
+# No glibc build. musl: Alpine v3.25, locked 2026-12-27.
+version 2026.12.27
 
 [musl apk]
 enchant2-data 7a246a30f582430b56d903796093a2e91abe54b0a48d742f5cf1e9cd15c881e0 1692 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/enchant2-data-2.8.15-r0.apk LGPL-2.1-or-later
 enchant2-hunspell 107952c4ee880f8bca7427a07f83e947f1c701ee0a4638c3b6326a7548c81e93 12682 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/enchant2-hunspell-2.8.15-r0.apk LGPL-2.1-or-later
 enchant2-libs 6ca8d0e046539d15ff45ef5fb274c4563bbcd85dbcfaf231395950df2c267514 26648 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/enchant2-libs-2.8.15-r0.apk LGPL-2.1-or-later
 gspell b3f9ee2607349ceecfb567724b802102191cae2cdf3cc6fc36ad4e5e1f740f06 117798 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/gspell-1.14.6-r0.apk LGPL-2.1-or-later
+gspell-lang 0d6fc109588760c14f7907e59802dfcd5d53453e27cce0c4c2b520b5681b0ac2 51099 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/gspell-lang-1.14.6-r0.apk LGPL-2.1-or-later
 gtksourceview4 c707e77a90730898527454a15e75c0604d5434694eca1a87fea83436921958a6 587237 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/gtksourceview4-4.8.4-r4.apk GPL-2.0-or-later
-libgtop 43efe2de302ce6c52353d0e3db7a99b1bae38e5dab7d76bf1078892f49bcb422 44439 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libgtop-2.41.3-r1.apk LGPL-2.1-or-later
-libxfce4ui 282a262b54c08ad75425931297026e9a71e899cef075b89f10b38a59f946b2d4 150200 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libxfce4ui-4.20.1-r1.apk GPL-2.0-only
-libxfce4util 57eb2cc1aea182bd8fc922796c91aea2d89da16f0afd869e1fdd746a24adb0ba 37429 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libxfce4util-4.20.1-r0.apk GPL-2.0-only
+gtksourceview4-lang 6eed5baa605f6f47f9507709fe116bf913c43557b3bc1c840a24b1c92c563ef1 563959 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/gtksourceview4-lang-4.8.4-r4.apk GPL-2.0-or-later
 mousepad cf598db06632b66b4961389881c09ca7703272dde16615d9ed471cd5a1d8077e 188892 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/mousepad-0.7.0-r0.apk GPL-2.0-or-later
-xfconf ebe243316734c47bb739c390954b465a6b1ffc8422e55ef56d8f24fbc1bdb66e 93713 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/xfconf-4.20.0-r2.apk GPL-2.0-only
-xfconf-bash-completion ca5a12ea395bc363fa2b5f36382587518571dabf3e5a13405be45b1f319c538b 2647 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/xfconf-bash-completion-4.20.0-r2.apk GPL-2.0-only
+mousepad-lang 2df0cc6e18ee8d17c4bbc44265cc1c4189ac494441496bf48c07f6ef2f455a5d 638609 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/mousepad-lang-0.7.0-r0.apk GPL-2.0-or-later

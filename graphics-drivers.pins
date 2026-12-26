@@ -1,6 +1,6 @@
 # graphics-drivers.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-26. musl: Alpine v3.25, locked 2026-12-26.
-version 2026.12.26
+# glibc: Fedora 45, locked 2026-12-26. musl: Alpine v3.25, locked 2026-12-27.
+version 2026.12.27
 
 [glibc rpm]
 intel-gmmlib 123828b6b1ce74813f2c6b1653a7232d07aab0734aadb35fb28853de4d44b00e 209261 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/i/intel-gmmlib-22.10.2-1.fc45.x86_64.rpm MIT AND BSD-3-Clause
@@ -14,3 +14,6 @@ mesa-dri-gallium 303ae396534f33fef86214d6af1957d7eae17a3589dfe8dda0598319d4b5169
 mesa-va-gallium 1acf35d5e9d85e5d81e71168ae4f6db4003bc6ae628faa52d4389e6cb4a98ef4 1731 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/mesa-va-gallium-26.3.2-r0.apk MIT AND SGI-B-2.0 AND BSL-1.0
 mesa-vulkan-ati cf720ec289f3cd00cb71255a4fec571940733572adf873880dff40d30c7a2a38 4587784 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/mesa-vulkan-ati-26.3.2-r0.apk MIT AND SGI-B-2.0 AND BSL-1.0
 mesa-vulkan-intel 1ba3c6a287258ae5aba74b20bf09e23f53aca1a3b65c242f6c36d05d0d755dc2 10577607 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/mesa-vulkan-intel-26.3.2-r0.apk MIT AND SGI-B-2.0 AND BSL-1.0
+mesa-vulkan-nouveau 8c6f06c60938d7e96a44465d6edba1300cf4d63533dfd72f90209ed0785f07a3 3765053 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/mesa-vulkan-nouveau-26.3.2-r0.apk MIT AND SGI-B-2.0 AND BSL-1.0
+mesa-vulkan-swrast 5bfdcfb604aabe26744078e444d708d93c6332305df444c9ddffec085ccd7e4a 2934654 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/mesa-vulkan-swrast-26.3.2-r0.apk MIT AND SGI-B-2.0 AND BSL-1.0
+mesa-vulkan-virtio 0610cd1feaa9db7e2e94312c51a570d2336ee7506f742b02c1a15ff396bd22ab 749861 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/mesa-vulkan-virtio-26.3.2-r0.apk MIT AND SGI-B-2.0 AND BSL-1.0
