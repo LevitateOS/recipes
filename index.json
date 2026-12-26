@@ -1,5 +1,5 @@
 {
-  "commit": "84a9bb2a31c9e3a325411caff4f37ad04fa47b8e",
+  "commit": "d1ba61b85884742d7d1ebf248f09aa71e9582d71",
   "recipes": [
     {
       "about": {
@@ -4258,9 +4258,9 @@
       "description": "The KDE Plasma desktop on Wayland",
       "files": [
         {
-          "bytes": 12998,
+          "bytes": 13532,
           "path": "plasma.rhai",
-          "sha256": "3a8172dece3f23773c3a670e2834caa52db88cc2e543c7bf5a0d205d7631cecc"
+          "sha256": "361f0f716b1bfc8cceaaa7f9c925fca1f7ecde3efef50af52232fcaf41c43435"
         },
         {
           "bytes": 18000,
