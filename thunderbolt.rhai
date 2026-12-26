@@ -22,7 +22,7 @@ const ABOUT = #{
     category: "drivers-codecs",
     libc: ["glibc", "musl"],
     systems: ["levitateos", "acornos"],
-    details: "bolt, which authorises Thunderbolt devices; Plasma's settings page for it on LevitateOS.",
+    details: "bolt, which authorises Thunderbolt devices; Plasma's settings page for it on LevitateOS. On AcornOS nothing asks: authorise a device once with `boltctl enroll`.",
     homepage: "https://gitlab.freedesktop.org/bolt/bolt",
     license: "LGPL-2.1-or-later",
     steps: #{
@@ -42,3 +42,30 @@ const PACKAGES = #{
 };
 
 let deps = ["desktop-libs"];
+
+// Alpine's bolt ships only the systemd unit, and its D-Bus activation needs
+// systemd, so nothing would start boltd. The unit's two directories are made
+// here as systemd makes them there; a failure only leaves boltd stopped.
+const BOLT_SERVICE = `#!/sbin/openrc-run
+description="Thunderbolt device authorisation"
+supervisor=supervise-daemon
+command=/usr/libexec/boltd
+
+depend() {
+    need dbus
+    after polkit reclogin
+}
+
+start_pre() {
+    checkpath -d -m 0700 /var/lib/boltd
+    checkpath -d -m 0700 /run/boltd
+    return 0
+}
+`;
+
+fn configure(tree) {
+    if PACKAGE_FORMAT != "apk" { return; }
+    if !is_file(join_path(tree, "usr/libexec/boltd")) { throw "thunderbolt: the packages lack usr/libexec/boltd"; }
+    put(tree, "etc/init.d/bolt", BOLT_SERVICE, 0o755);
+    enable_service(tree, "", "bolt");
+}

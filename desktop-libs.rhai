@@ -51,12 +51,13 @@ const PACKAGE = #{ name: "desktop-libs", description: "Libraries more than one s
 // openal-soft: lib32's 64-bit set and Haruna (through mpv-libs) both need it,
 // so it lives here rather than in lib32.
 // musl: file, openssl and pkgconf are needed by dev-tools, dev-c and most desktop
-// groups on AcornOS.
+// groups on AcornOS. lang and qt6-qttranslations: Alpine splits the translations
+// off, and without them every program is in English whatever the language.
 // libatomic: lib32's 64-bit set, dev-c and dev-node all need it.
 // git-core, bzip2, unzip: dev-tools names them as programs it brings, but
 // plasma, kwrite and ark need them too; they live here so none of those
 // groups has to declare dev-tools (dev-tools declares desktop-libs).
-const PACKAGES = #{ glibc: ["libXScrnSaver", "openal-soft", "libatomic", "git-core", "bzip2", "unzip"], musl: ["file", "openssl", "pkgconf"], emberos: ["glib2"] };
+const PACKAGES = #{ glibc: ["libXScrnSaver", "openal-soft", "libatomic", "git-core", "bzip2", "unzip"], musl: ["file", "openssl", "pkgconf", "lang", "qt6-qttranslations"], emberos: ["glib2"] };
 
 // Accounts the packages' files or daemons need that their own
 // usr/lib/sysusers.d does not make (sysusers.d `g`/`u` lines). Fedora packages

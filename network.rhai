@@ -58,10 +58,39 @@ const ACCOUNTS = #{ musl: ["g plugdev -"] };
 
 let deps = ["desktop-libs"];
 
+// AcornOS only (configure). NetworkManager is up long before the network is, so
+// a share would be mounted too early: with one in fstab, wait up to 30 seconds
+// for the connections of the boot, after the login screen so it waits for
+// nothing. Without one, or without a network, the service just goes on.
+const NETMOUNT_CONF = `# Mounts the network shares of /etc/fstab (see network.rhai).
+rc_need="networkmanager"
+rc_after="reclogin"
+
+start_pre() {
+    if awk '
+        $1 ~ /^#/ || $4 ~ /(^|,)noauto(,|$)/ { next }
+        $3 ~ /^(nfs|nfs4|cifs|smb3)$/ || $4 ~ /(^|,)_netdev(,|$)/ { found = 1 }
+        END { exit !found }
+    ' /etc/fstab 2>/dev/null; then
+        nm-online -s -q -t 30 || true
+    fi
+    return 0
+}
+`;
+
 // NetworkManager starts at boot: this group enables it, in the system root it
 // is installed into and in the live overlay.
 fn configure(tree) {
     enable_service(tree, "NetworkManager.service", "networkmanager");
+    if PACKAGE_FORMAT == "apk" {
+        // Network shares of /etc/fstab. OpenRC names a service after its link,
+        // and netmount.networkmanager reads conf.d/netmount (the base's file)
+        // and then its own, so the base's files stay as they are. The boot
+        // script is only a link, so it is enabled by hand.
+        put_link(tree, "etc/init.d/netmount.networkmanager", "netmount");
+        put(tree, "etc/conf.d/netmount.networkmanager", NETMOUNT_CONF, 0o644);
+        put_link(tree, "etc/runlevels/default/netmount.networkmanager", "/etc/init.d/netmount.networkmanager");
+    }
     if PACKAGE_FORMAT != "rpm" { return; }
     // The two units NetworkManager.service names in its Also= lines. The
     // dispatcher runs the scripts of dispatcher.d when a connection changes

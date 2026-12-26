@@ -28,7 +28,7 @@ const ABOUT = #{
     category: "utilities",
     libc: ["musl"],
     systems: ["acornos"],
-    details: "LXQt on X11 (XLibre): the session, panel, runner, settings, notifications, power management, the polkit agent and Openbox, with the picom compositor, gvfs for removable drives, phones, cameras and network shares, the desktop portals, keyboard and monitor settings, notify-send and the Adwaita cursor theme. AcornOS's default desktop; removing it and installing another desktop is how desktops are changed.",
+    details: "LXQt on X11 (XLibre): the session, panel, runner, settings, notifications, power management, the polkit agent and Openbox, with the picom compositor, gvfs for removable drives, Android phones, cameras and network shares, the desktop portals, keyboard and monitor settings, notify-send and the Adwaita cursor theme. AcornOS's default desktop; removing it and installing another desktop is how desktops are changed.",
     homepage: "https://lxqt-project.org",
     license: "LGPL-2.1-or-later AND GPL-2.0-or-later AND GPL-3.0-or-later",
     steps: #{
@@ -42,21 +42,38 @@ const PACKAGE = #{ name: "lxqt", description: "The LXQt desktop on X11" };   // 
 
 // What this group installs, by name; the generator adds what they need.
 // glibc: LevitateOS (Fedora 45). musl: AcornOS (Alpine 3.25). upower: LXQt's
-// power management and battery display talk to it.
+// power management and battery display talk to it, and its power profiles come
+// from power-profiles-daemon, which D-Bus starts on demand.
+// gvfs-fuse: programs without gvfs open files on phones and shares through it.
+// gvfs-avahi and wsdd (gvfs starts it): the computers and NAS boxes under
+// Network. Windows computers, which wsdd looks for, show up only when the
+// firewall lets their answers in (UDP from port 3702).
+// openrc-settingsd: the D-Bus services the time and date settings change the
+// clock, the time zone and NTP through. redshift: night light, off until its
+// menu entry is started. xev: rec-displays, below.
+// xscreensaver-extras and xscreensaver-gl-extras: xscreensaver-systemd and
+// xscreensaver-gfx, which Alpine ships with the animations (configure).
 const PACKAGES = #{
     musl: [
-        "lxqt-desktop", "picom", "gvfs", "gvfs-mtp", "gvfs-gphoto2", "gvfs-smb", "gvfs-nfs", "udisks2", "upower",
+        "lxqt-desktop", "picom", "gvfs", "gvfs-mtp", "gvfs-gphoto2", "gvfs-smb", "gvfs-nfs",
+        "gvfs-fuse", "gvfs-dav", "gvfs-avahi", "wsdd", "udisks2", "upower", "power-profiles-daemon",
+        "openrc-settingsd", "openrc-settingsd-openrc", "redshift", "xfce4-clipman-plugin", "xev",
+        "xscreensaver-extras", "xscreensaver-gl-extras",
         "xdg-desktop-portal", "xdg-desktop-portal-lxqt", "setxkbmap", "xrandr", "dbus-x11",
         "adwaita-icon-theme", "breeze-icons"
     ],
 };
 
+// The account of wsdd's own service (gvfs runs wsdd as the person), which Alpine
+// makes in an install script.
+const ACCOUNTS = #{ musl: ["g wsdd -", "u wsdd - 'Web Services Discovery daemon' /dev/null /sbin/nologin"] };
+
 let deps = ["desktop-libs", "xlibre", "qterminal", "pcmanfm-qt", "lxqt-archiver"];
 
-// The keyboard-backlight shortcuts (configure() writes this beside the
-// packaged defaults, which stay as shipped): XF86 keys, one entry each for
-// brighter, dimmer and on/off.
-const KBD_SHORTCUTS = `# The keyboard backlight (see lxqt.rhai): read with the packaged
+// The keyboard-backlight and screen reader shortcuts (configure() writes this
+// beside the packaged defaults, which stay as shipped): XF86 keys, one entry
+// each for brighter, dimmer and on/off, and Meta+Alt+S, Plasma's key, for Orca.
+const SHORTCUTS = `# Keyboard backlight and screen reader (see lxqt.rhai): read with the packaged
 # usr/share/lxqt/globalkeyshortcuts.conf, which keeps the other defaults.
 [XF86KbdBrightnessUp.32]
 Comment=Keyboard backlight up
@@ -72,6 +89,11 @@ Exec=/usr/libexec/rec-kbd-backlight, down
 Comment=Keyboard backlight on/off
 Enabled=true
 Exec=/usr/libexec/rec-kbd-backlight, toggle
+
+[Meta%2BAlt%2BS.35]
+Comment=Screen reader
+Enabled=true
+Exec=orca, --replace
 `;
 
 // What the shortcuts above run. Busybox sh only.
@@ -100,12 +122,156 @@ dbus-send --system --dest="$BUS" "$OBJ" "$IFACE.SetBrightness" "int32:$NEW" >/de
 exit 0
 `;
 
+// Nothing in LXQt acts on a screen that is plugged in or unplugged, so this does,
+// for the whole session: a new screen extends the desktop to the right, an
+// unplugged one gives its part back, and screens that come back get the layout
+// they had in this session. It acts only on such a change, never at the start,
+// so a layout the user saved, or a panel that is off under a closed lid, stays.
+// Busybox sh only.
+const REC_DISPLAYS = `#!/bin/sh
+set -u
+# What xrandr says now, one word per screen:
+#   CONNECTED  every connected output with its preferred size (HDMI-1:1920x1080)
+#   ACTIVE, DARK  the connected outputs that show a picture, and those that do not
+#   GONE  unplugged outputs that still hold a part of the desktop
+#   RIGHT  the rightmost active output; LAYOUT  the xrandr options for all of it
+look() {
+    CONNECTED=""; ACTIVE=""; DARK=""; GONE=""; RIGHT=""; LAYOUT=""
+    while read -r KEY REST; do
+        case "$KEY" in
+            connected) CONNECTED=$REST;;
+            active) ACTIVE=$REST;;
+            dark) DARK=$REST;;
+            gone) GONE=$REST;;
+            right) RIGHT=$REST;;
+            layout) LAYOUT=$REST;;
+        esac
+    done <<EOF
+$(xrandr --current 2>/dev/null | awk '
+    /^[^ \t]+ (connected|disconnected)/ {
+        out = $1; geo = ""; turn = "normal"; first = ($3 == "primary") ? " --primary" : ""
+        if (match($0, /[0-9]+x[0-9]+[+][0-9]+[+][0-9]+/)) {
+            geo = substr($0, RSTART, RLENGTH)
+            rest = substr($0, RSTART + RLENGTH); sub(/[(].*/, "", rest)
+            if (match(rest, /left|right|inverted/)) turn = substr(rest, RSTART, RLENGTH)
+        }
+        if ($2 == "disconnected") { if (geo != "") gone = gone " " out; out = ""; next }
+        n++; name[n] = out; best[n] = ""
+        if (geo == "") { dark = dark " " out; next }
+        active = active " " out
+        split(geo, g, /[x+]/)
+        if (right == "" || g[1] + g[3] > edge) { right = out; edge = g[1] + g[3] }
+        next
+    }
+    /^[^ \t]/ { out = ""; next }
+    out != "" {
+        if (best[n] == "" || /[+]/) if (!(n in fixed)) { best[n] = $1; if (/[+]/) fixed[n] = 1 }
+        if (geo != "" && match($0, /[0-9.]+[*]/))
+            layout = layout " --output " out " --mode " $1 " --rate " substr($0, RSTART, RLENGTH - 1) " --pos " g[3] "x" g[4] " --rotate " turn first
+    }
+    END {
+        for (i = 1; i <= n; i++) all = all " " name[i] ":" best[i]
+        print "connected" all; print "active" active; print "dark" dark
+        print "gone" gone; print "right " right; print "layout" layout
+    }')
+EOF
+}
+# Keep the layout of the screens that are connected now; the newest one counts.
+remember() {
+    LAYOUTS=$(printf '%s\n' "$LAYOUTS" | grep -vF "|$CONNECTED|"; printf '|%s|%s\n' "$CONNECTED" "$LAYOUT")
+}
+react() {
+    look
+    # Nothing connected: a screen that sleeps or is switched off. Leave it.
+    if [ -z "$CONNECTED" ]; then return; fi
+    if [ "$CONNECTED" = "$LAST" ]; then remember; return; fi
+    BEFORE=" $LAST"
+    LAST=$CONNECTED
+    OFF=""
+    for O in $GONE; do
+        case "$BEFORE" in *" $O:"*) OFF="$OFF --output $O --off";; esac
+    done
+    KNOWN=$(printf '%s\n' "$LAYOUTS" | awk -F'|' -v s="$CONNECTED" '$2 == s { print $3 }')
+    if [ -n "$KNOWN" ]; then
+        REST=""
+        for O in $ACTIVE; do
+            case "$KNOWN " in *"--output $O "*) ;; *) REST="$REST --output $O --off";; esac
+        done
+        xrandr $OFF $REST $KNOWN && return
+    fi
+    NEW=""
+    for O in $DARK; do
+        case "$BEFORE" in *" $O:"*) continue;; esac
+        NEW="$NEW --output $O --auto"
+        if [ -n "$RIGHT" ]; then NEW="$NEW --right-of $RIGHT"; fi
+        RIGHT=$O
+    done
+    # The last screen in use was unplugged: use one that is left.
+    if [ -z "$RIGHT" ]; then
+        for O in $DARK; do NEW="--output $O --auto"; break; done
+    fi
+    if [ -n "$OFF$NEW" ]; then xrandr $OFF $NEW; fi
+}
+LAYOUTS=""
+xev -root -event randr 2>/dev/null | {
+    look
+    LAST=$CONNECTED
+    remember
+    while read -r LINE; do
+        case "$LINE" in *XRROutputChangeNotifyEvent*) react;; esac
+    done
+}
+exit 0
+`;
+
+const REC_DISPLAYS_DESKTOP = `[Desktop Entry]
+Type=Application
+Name=Screens
+Comment=Uses a screen when it is plugged in
+TryExec=/usr/libexec/rec-displays
+Exec=/usr/libexec/rec-displays
+OnlyShowIn=LXQt;
+X-LXQt-Module=true
+`;
+
+// Clipman keeps what was copied after its program closes. Its packaged entry is
+// hidden and for Xfce only.
+const REC_CLIPMAN_DESKTOP = `[Desktop Entry]
+Type=Application
+Name=Clipboard
+TryExec=xfce4-clipman
+Exec=xfce4-clipman
+OnlyShowIn=LXQt;
+X-LXQt-Need-Tray=true
+`;
+
+// LXQt's power settings where its own defaults are wrong for a laptop: with a
+// nearly empty battery, suspend after the 30 seconds' warning instead of nothing
+// (4: suspend); the power button asks (6: the leave dialog) instead of shutting
+// down at once.
+// No suspend on idle: LXQt ignores a program's request to stay awake, so it would suspend during a call.
+const POWER_CONF = `[General]
+powerLowAction=4
+powerKeyAction=6
+`;
+
+// Night light: warm from evening to morning by the clock, so it asks no location
+// service. In /etc/redshift.conf because redshift 1.12 does not find a file in
+// /etc/xdg. A user's own ~/.config/redshift/redshift.conf replaces it.
+const REDSHIFT_CONF = `[redshift]
+adjustment-method=randr
+temp-day=6500
+temp-night=4000
+dawn-time=6:00-7:45
+dusk-time=18:35-20:15
+`;
+
 // XScreenSaver's packaged defaults (usr/lib/X11/app-defaults/XScreenSaver)
 // with the desktop's behaviour and the login page's look: lock on, no grace
 // time, blank after 10 idle minutes, the screen off 5 minutes later (DPMS on,
 // all three stages at 15 minutes: X wants standby <= suspend <= off), no
-// animation (the hacks are separate Alpine packages none of which is
-// installed here, so random would show nothing: mode blank), no splash and no
+// animation (configure() leaves the animations out, so random would show
+// nothing: mode blank), no splash and no
 // news feed (textMode file with an empty textFile fetches nothing), and the
 // password dialog in the OS's dark palette with Noto (what the fonts group
 // installs: the login page's serif headings and sans body). The unlock button
@@ -164,7 +330,7 @@ fn configure(tree) {
     let mode = os.appearance;
     let p = look::palette(os, mode);
     let apps = #{ browser: "org.mozilla.firefox-esr.desktop", files: "pcmanfm-qt.desktop", image: "lximage-qt.desktop",
-                  pdf: "org.mozilla.firefox-esr.desktop", archive: "lxqt-archiver.desktop" };
+                  pdf: "org.mozilla.firefox-esr.desktop", archive: "lxqt-archiver.desktop", text: "org.xfce.mousepad.desktop" };
     put(tree, "etc/xdg/mimeapps.list", look::mimeapps(apps), 0o644);
 
     let cursor = "Adwaita";
@@ -191,6 +357,10 @@ fn configure(tree) {
     gtk += "gtk-application-prefer-dark-theme=" + (if mode == "dark" { "true" } else { "false" }) + "\n";
     put(tree, "etc/gtk-3.0/settings.ini", gtk, 0o644);
     put(tree, "etc/gtk-4.0/settings.ini", gtk, 0o644);
+    // libadwaita programs (Resources, Document Scanner) read only this setting.
+    if mode == "dark" {
+        put(tree, "usr/share/glib-2.0/schemas/90_" + os.id + ".gschema.override", "[org.gnome.desktop.interface]\ncolor-scheme='prefer-dark'\n", 0o644);
+    }
     let decoration = if mode == "dark" { "Onyx" } else { "Clearlooks" };
     tree_text(tree, "usr/share/themes/" + decoration + "/openbox-3/themerc");
     let rc = "etc/xdg/openbox/rc.xml";
@@ -248,18 +418,39 @@ fn configure(tree) {
     if !exists(join_path(tree, "usr/libexec/xscreensaver/xscreensaver-auth")) { throw "lxqt: the packages lack usr/libexec/xscreensaver/xscreensaver-auth"; }
     target_mode(tree, "usr/libexec/xscreensaver/xscreensaver-auth", 0o4755);
 
+    // The daemon draws nothing itself: xscreensaver-gfx blanks the screen, and
+    // without it the desktop stays visible behind the lock. xscreensaver-systemd
+    // keeps the screen on while a film plays. Both come with some 300 animations
+    // that mode "blank" never runs, so only the four helpers stay.
+    let keep = ["xscreensaver-auth", "xscreensaver-gfx", "xscreensaver-gl-visual", "xscreensaver-systemd"];
+    for helper in keep {
+        if !exists(join_path(tree, "usr/libexec/xscreensaver/" + helper)) { throw "lxqt: the packages lack usr/libexec/xscreensaver/" + helper; }
+    }
+    for file in glob_list(join_path(tree, "usr/libexec/xscreensaver/*")) {
+        if !keep.contains(basename(file)) { rm(file); }
+    }
+    for file in glob_list(join_path(tree, "usr/share/xscreensaver/config/*.xml")) { rm(file); }
+
     xscreensaver_defaults(tree, os, p);
 
-    // The keyboard-backlight keys have no shortcut: the packaged defaults
+    put(tree, "etc/xdg/lxqt/lxqt-powermanagement.conf", POWER_CONF, 0o644);
+    put(tree, "etc/redshift.conf", REDSHIFT_CONF, 0o644);
+    put(tree, "etc/xdg/autostart/rec-clipman.desktop", REC_CLIPMAN_DESKTOP, 0o644);
+    put(tree, "usr/libexec/rec-displays", REC_DISPLAYS, 0o755);
+    put(tree, "etc/xdg/autostart/rec-displays.desktop", REC_DISPLAYS_DESKTOP, 0o644);
+    // No D-Bus activation file ships with it, so it runs from boot.
+    enable_service(tree, "", "openrc-settingsd");
+
+    // The keyboard-backlight keys and Orca have no shortcut: the packaged defaults
     // (usr/share/lxqt/globalkeyshortcuts.conf) stop at the monitor keys.
     // The daemon reads every lxqt/globalkeyshortcuts.conf on its config
     // path, including /usr/share under the session, and merges their actions
     // (skipping a file's actions only once the user has their own), so this
-    // file holds only the three additions and the packaged ones stay as
-    // shipped. Numbered 32-34, past the packaged 1-8 and 30-31, the way
+    // file holds only the four additions and the packaged ones stay as
+    // shipped. Numbered 32-35, past the packaged 1-8 and 30-31, the way
     // upstream numbers late additions.
-    put(tree, "etc/xdg/lxqt/globalkeyshortcuts.conf", KBD_SHORTCUTS, 0o644);
-    // The keys run this, which steps the keyboard backlight through UPower's
+    put(tree, "etc/xdg/lxqt/globalkeyshortcuts.conf", SHORTCUTS, 0o644);
+    // The backlight keys run this, which steps the keyboard backlight through UPower's
     // KbdBacklight interface: the installed bus policy lets any local user
     // call it, so no password and no polkit check. dbus-send is the base
     // dbus package's; upower itself is this group's.

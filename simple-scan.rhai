@@ -37,8 +37,10 @@ const PACKAGE = #{ name: "simple-scan", description: "A scanning program, with t
 
 // What this group installs, by name; the generator adds what they need.
 // glibc: LevitateOS (Fedora 45). musl: AcornOS (Alpine 3.25).
+// sane-airscan: driverless network scanners (eSCL, and WSD where the
+// firewall lets the answers in: UDP from port 3702).
 const PACKAGES = #{
-    musl:  ["simple-scan", "sane-backends"],
+    musl:  ["simple-scan", "sane-backends", "sane-airscan"],
 };
 
 // Accounts the packages' files or daemons need that their own

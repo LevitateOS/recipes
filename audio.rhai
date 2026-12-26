@@ -36,9 +36,11 @@ const PACKAGE = #{ name: "audio", description: "Sound: PipeWire and WirePlumber"
 
 // What this group installs, by name; the generator adds what they need.
 // glibc: LevitateOS (Fedora 45). musl: AcornOS (Alpine 3.25).
+// rtkit: gives PipeWire real-time priority, for every user and the guest. Fedora's
+// pipewire brings it; Alpine's does not.
 const PACKAGES = #{
     glibc: ["pipewire", "pipewire-pulseaudio", "pipewire-alsa", "wireplumber"],
-    musl:  ["pipewire", "pipewire-pulse", "pipewire-alsa", "wireplumber"],
+    musl:  ["pipewire", "pipewire-pulse", "pipewire-alsa", "wireplumber", "rtkit"],
 };
 
 // Accounts the packages' files or daemons need that their own

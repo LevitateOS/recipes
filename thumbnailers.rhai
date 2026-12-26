@@ -38,7 +38,16 @@ const PACKAGE = #{ name: "thumbnailers", description: "File thumbnails" };   // 
 // glibc: LevitateOS (Fedora 45). musl: AcornOS (Alpine 3.25).
 const PACKAGES = #{
     glibc: ["kdegraphics-thumbnailers", "ffmpegthumbs"],
-    musl:  ["ffmpegthumbnailer"],
+    musl:  ["ffmpegthumbnailer", "poppler-utils"],
 };
 
 let deps = ["desktop-libs"];
+
+// Alpine has no PDF thumbnailer, so poppler's pdftoppm is one: the first page,
+// written to standard output, because pdftoppm adds .png to a file name itself.
+fn configure(tree) {
+    if PACKAGE_FORMAT != "apk" { return; }
+    put(tree, "usr/libexec/rec-pdf-thumbnailer", "#!/bin/sh\nexec pdftoppm -png -singlefile -scale-to \"$3\" \"$1\" > \"$2\"\n", 0o755);
+    put(tree, "usr/share/thumbnailers/rec-pdf.thumbnailer",
+        "[Thumbnailer Entry]\nTryExec=pdftoppm\nExec=/usr/libexec/rec-pdf-thumbnailer %i %o %s\nMimeType=application/pdf;\n", 0o644);
+}

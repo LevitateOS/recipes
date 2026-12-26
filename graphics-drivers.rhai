@@ -36,9 +36,11 @@ const PACKAGE = #{ name: "graphics-drivers", description: "Mesa's OpenGL, Vulkan
 
 // What this group installs, by name; the generator adds what they need.
 // glibc: LevitateOS (Fedora 45). musl: AcornOS (Alpine 3.25).
+// musl: the Vulkan drivers Fedora has in one package, with NVIDIA's (nouveau), the
+// one of virtual machines (virtio) and the software one (swrast) for the rest.
 const PACKAGES = #{
     glibc: ["mesa-vulkan-drivers", "libva-intel-media-driver"],
-    musl:  ["mesa-dri-gallium", "mesa-va-gallium", "intel-media-driver", "mesa-vulkan-intel", "mesa-vulkan-ati"],
+    musl:  ["mesa-dri-gallium", "mesa-va-gallium", "intel-media-driver", "mesa-vulkan-intel", "mesa-vulkan-ati", "mesa-vulkan-nouveau", "mesa-vulkan-virtio", "mesa-vulkan-swrast"],
 };
 
 let deps = ["desktop-libs"];

@@ -40,9 +40,10 @@ const PACKAGE = #{ name: "bluetooth", description: "Bluetooth" };   // version: 
 // audio group) cannot play through a Bluetooth headset. Alpine splits it out
 // of pipewire; Fedora carries the same plug-in in pipewire-libs, which
 // desktop-libs already installs, so only musl seeds it here.
+// bluez-obexd sends and receives files (Blueman's); D-Bus starts it on demand.
 const PACKAGES = #{
     glibc: ["bluez", "bluedevil"],
-    musl:  ["bluez", "blueman", "pipewire-spa-bluez"],
+    musl:  ["bluez", "blueman", "pipewire-spa-bluez", "bluez-obexd"],
 };
 
 let deps = ["desktop-libs", "audio", "network"];

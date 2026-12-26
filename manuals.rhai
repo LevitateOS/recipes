@@ -42,7 +42,7 @@ const PACKAGE = #{ name: "manuals", description: "Manual pages" };   // version:
 // explicitly so a future glibc-seed change cannot silently move Ember).
 const PACKAGES = #{
     glibc: ["man-db"],
-    musl:  ["mandoc", "man-pages"],
+    musl:  ["mandoc", "mandoc-apropos", "man-pages"],
     emberos: ["man-db"],
 };
 

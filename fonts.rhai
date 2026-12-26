@@ -22,7 +22,7 @@ const ABOUT = #{
     category: "utilities",
     libc: ["glibc", "musl"],
     systems: ["levitateos", "acornos"],
-    details: "Google's Noto fonts: sans, monospace and colour emoji on LevitateOS, the Noto set on AcornOS.",
+    details: "Google's Noto fonts: sans, monospace and colour emoji on LevitateOS, the Noto set and colour emoji on AcornOS.",
     homepage: "https://fonts.google.com/noto",
     license: "OFL-1.1",
     steps: #{
@@ -38,7 +38,7 @@ const PACKAGE = #{ name: "fonts", description: "The Noto fonts the desktop uses"
 // glibc: LevitateOS (Fedora 45). musl: AcornOS (Alpine 3.25).
 const PACKAGES = #{
     glibc: ["google-noto-sans-fonts", "google-noto-sans-mono-fonts", "google-noto-color-emoji-fonts"],
-    musl:  ["font-noto"],
+    musl:  ["font-noto", "font-noto-emoji"],
 };
 
 let deps = ["desktop-libs"];

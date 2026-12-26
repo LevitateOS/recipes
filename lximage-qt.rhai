@@ -37,8 +37,9 @@ const PACKAGE = #{ name: "lximage-qt", description: "LXQt's image viewer" };   /
 
 // What this group installs, by name; the generator adds what they need.
 // glibc: LevitateOS (Fedora 45). musl: AcornOS (Alpine 3.25).
+// qt6-qtimageformats: WebP and TIFF. kimageformats: AVIF, HEIF and JPEG XL.
 const PACKAGES = #{
-    musl:  ["lximage-qt"],
+    musl:  ["lximage-qt", "qt6-qtimageformats", "kimageformats"],
 };
 
 let deps = ["desktop-libs"];

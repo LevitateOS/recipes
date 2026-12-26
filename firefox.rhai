@@ -41,7 +41,7 @@ const PACKAGE = #{ name: "firefox", description: "The Firefox web browser" };   
 // glibc: LevitateOS (Fedora 45). musl: AcornOS (Alpine 3.25).
 const PACKAGES = #{
     glibc: ["firefox"],
-    musl:  ["firefox-esr"],   // Alpine 3.25's `firefox` gets no more security fixes
+    musl:  ["firefox-esr", "p11-kit-trust"],   // Alpine 3.25's `firefox` gets no more security fixes; p11-kit-trust: configure
 };
 
 let deps = ["desktop-libs"];
@@ -78,6 +78,14 @@ fn configure(tree) {
     policies += "    \"DisableTelemetry\": true,\n    \"DisableFirefoxStudies\": true,\n    \"DisableAppUpdate\": true,\n";
     policies += "    \"DontCheckDefaultBrowser\": true,\n    \"OverrideFirstRunPage\": \"\",\n    \"OverridePostUpdatePage\": \"\",\n";
     policies += "    \"NoDefaultBookmarks\": true,\n";
+    // Fedora's Firefox trusts the certificates the administrator adds to the
+    // system; Alpine's has only its own list. This module reads the system's
+    // (/etc/ssl/certs/ca-certificates.crt), so Firefox trusts them here too.
+    if PACKAGE_FORMAT == "apk" {
+        let trust = "usr/lib/pkcs11/p11-kit-trust.so";
+        if !exists(join_path(tree, trust)) { throw "firefox: the packages lack " + trust; }
+        policies += "    \"SecurityDevices\": {\"Add\": {\"System certificates\": \"/" + trust + "\"}},\n";
+    }
     // The OS's website is a toolbar bookmark, never a start page: Firefox opens no
     // page of ours by itself. An OS without a website gets no bookmark.
     if os.home_url != "" {

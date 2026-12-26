@@ -63,7 +63,7 @@ const PACKAGE = #{ name: "dev-tools", description: "Command-line tools for devel
 // glibc: LevitateOS (Fedora 45). musl: AcornOS (Alpine v3.25).
 const PACKAGES = #{
     glibc: ["git-credential-libsecret", "patch", "file", "rsync", "tree", "wget2-wget", "strace", "make", "zip", "xz", "zstd", "lsof", "openssl", "bind-utils", "nmap-ncat", "cmake"],
-    musl:  ["git", "git-credential-libsecret", "patch", "rsync", "tree", "wget", "strace", "make", "zip", "unzip", "xz", "zstd", "bzip2", "bind-tools", "netcat-openbsd", "cmake"],
+    musl:  ["git", "git-credential-libsecret", "patch", "rsync", "tree", "wget", "strace", "make", "zip", "unzip", "xz", "zstd", "bzip2", "lsof", "bind-tools", "netcat-openbsd", "cmake"],
 };
 
 let deps = ["desktop-libs"];
