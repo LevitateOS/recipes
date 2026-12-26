@@ -57,7 +57,8 @@ const PACKAGE = #{ name: "desktop-libs", description: "Libraries more than one s
 // git-core, bzip2, unzip: dev-tools names them as programs it brings, but
 // plasma, kwrite and ark need them too; they live here so none of those
 // groups has to declare dev-tools (dev-tools declares desktop-libs).
-const PACKAGES = #{ glibc: ["libXScrnSaver", "openal-soft", "libatomic", "git-core", "bzip2", "unzip"], musl: ["file", "openssl", "pkgconf", "lang", "qt6-qttranslations"], emberos: ["glib2"] };
+// poppler-utils: printing (cups-filters) and thumbnailers both need it.
+const PACKAGES = #{ glibc: ["libXScrnSaver", "openal-soft", "libatomic", "git-core", "bzip2", "unzip"], musl: ["file", "openssl", "pkgconf", "lang", "qt6-qttranslations", "poppler-utils"], emberos: ["glib2"] };
 
 // Accounts the packages' files or daemons need that their own
 // usr/lib/sysusers.d does not make (sysusers.d `g`/`u` lines). Fedora packages
