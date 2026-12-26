@@ -42,7 +42,10 @@ const PACKAGE = #{ name: "desktop-libs", description: "Libraries more than one s
 
 // What this group installs, by name; the generator adds what they need.
 // glibc: LevitateOS (Fedora 45). musl: AcornOS (Alpine 3.25). emberos:
-// EmberOS (Rocky Linux 10; none of its own: shared closure only).
+// EmberOS (Rocky Linux 10): glib2, which only network needs there since the
+// firewall is recfirewall. It is named here so that this group keeps a share
+// on EmberOS: without one its pins file has no EmberOS section, and Recipe
+// would take LevitateOS's.
 // libXScrnSaver (25 kB): lib32's 64-bit set and OnlyOffice both need it for
 // presentation blanking, so it lives here rather than in either group.
 // openal-soft: lib32's 64-bit set and Haruna (through mpv-libs) both need it,
@@ -53,7 +56,7 @@ const PACKAGE = #{ name: "desktop-libs", description: "Libraries more than one s
 // git-core, bzip2, unzip: dev-tools names them as programs it brings, but
 // plasma, kwrite and ark need them too; they live here so none of those
 // groups has to declare dev-tools (dev-tools declares desktop-libs).
-const PACKAGES = #{ glibc: ["libXScrnSaver", "openal-soft", "libatomic", "git-core", "bzip2", "unzip"], musl: ["file", "openssl", "pkgconf"], emberos: [] };
+const PACKAGES = #{ glibc: ["libXScrnSaver", "openal-soft", "libatomic", "git-core", "bzip2", "unzip"], musl: ["file", "openssl", "pkgconf"], emberos: ["glib2"] };
 
 // Accounts the packages' files or daemons need that their own
 // usr/lib/sysusers.d does not make (sysusers.d `g`/`u` lines). Fedora packages

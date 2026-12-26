@@ -2,9 +2,9 @@ const RECIPE_API = 1;
 // web-console: recweb, the web console of EmberOS, as a Recipe group installed
 // into the system root (`recipe --system install web-console`) with a receipt,
 // so it can be removed or replaced like any other group. Removed, the machine
-// keeps its text logins and ssh. The public firewall zone leaves port 9090
-// closed; open it on a trusted network with firewall-cmd if the console is
-// wanted from another machine.
+// keeps its text logins and ssh. The firewall leaves port 9090 closed; when the
+// console is wanted from another machine, open it with
+// `recfirewall change open 9090/tcp --from private --why "Web console"`.
 //
 // It names no packages (no PACKAGES, no pins file), so `cargo xtask base
 // groups` leaves it alone, as it leaves login-screen.
@@ -18,16 +18,16 @@ const RECIPE_API = 1;
 // `tools-<key16>` that `prebuilt publish tools recweb` makes from tools/recweb
 // (the prebuilt family `tools`, archive `tools-recweb.tar.gz`). The archive
 // holds, flat at its root: recweb, THIRD-PARTY-LICENSES.txt, LICENSE-MIT,
-// LICENSE-APACHE, recweb.service, recweb.socket, recweb.sysusers and
-// recweb.firewalld.xml (the last four are tools/recweb/data). The key changes
+// LICENSE-APACHE, recweb.service, recweb.socket and recweb.sysusers (the last
+// three are tools/recweb/data). The key changes
 // with the program, the notice or any of those files; when it does, a new
 // archive is published and the SOURCES below must be moved to its key and
 // SHA-256 by hand: nothing generates them.
 const NEEDS = #{
     outputs: #{ system: "directory" },
     network: ["github.com:443", "release-assets.githubusercontent.com:443", "objects.githubusercontent.com:443"],
-    // One stripped static program with a TLS stack, the notice and five small
-    // files: the archive is 2381647 bytes; 4 MiB leaves room for redirects.
+    // One stripped static program with a TLS stack, the notice and a few small
+    // files: the archive is 2370690 bytes; 4 MiB leaves room for redirects.
     network_max_bytes: 4194304,
     timeout_secs: 1800,
 };
@@ -37,12 +37,12 @@ const ABOUT = #{
     category: "utilities",
     libc: ["glibc"],
     systems: ["emberos"],
-    details: "recweb, the web console of EmberOS: software, the two roots, releases, services, logs, disks, network and a terminal, in a browser on port 9090. It is started by its socket on the first connection and stops again when idle, and runs as its own account recweb. The firewall does not open port 9090 by default; open it only on a trusted network. Removing it leaves the system as it is without a web console.",
+    details: "recweb, the web console of EmberOS: software, the two roots, releases, services, logs, disks, network and a terminal, in a browser on port 9090. It is started by its socket on the first connection and stops again when idle, and runs as its own account recweb. The firewall keeps port 9090 closed; open it for private addresses to reach the console from another computer. Removing it leaves the system as it is without a web console.",
     homepage: "https://github.com/LevitateOS/recweb",
     license: "(MIT OR Apache-2.0) AND OFL-1.1 AND MIT",
     steps: #{
         download: "Downloads the pinned prebuilt archive and checks its SHA-256.",
-        build: "Unpacks it and keeps the program, its service and socket units, its account, its firewalld service definition and the licences.",
+        build: "Unpacks it and keeps the program, its service and socket units, its account and the licences.",
         install: "Publishes the system tree for Recipe to write into the system root, with a receipt, and enables the socket at boot.",
     },
     keeps: [],
@@ -57,8 +57,8 @@ let deps = [];
 // The archive is the tools family's: files directly at its root, nothing to strip.
 const SOURCES = #{
     glibc: #{
-        url: "https://github.com/LevitateOS/prebuilt/releases/download/tools-2c5f1a9b61b49b0d/tools-recweb.tar.gz",
-        sha256: "24419a4ecc41fab7223e96eb5d462e63a9c59af3efe43905bda44ac0fe4a4f51",
+        url: "https://github.com/LevitateOS/prebuilt/releases/download/tools-502769c738c58649/tools-recweb.tar.gz",
+        sha256: "9893b95eff83fe2ec2090896c11531f06dd06844d572f84e85bb638e3e9bbfb3",
         strip: false,
         libc: "glibc",
     },
@@ -80,7 +80,6 @@ const PLACED = [
     ["recweb.service", "usr/lib/systemd/system/recweb.service", 0o644],
     ["recweb.socket", "usr/lib/systemd/system/recweb.socket", 0o644],
     ["recweb.sysusers", "usr/lib/sysusers.d/recweb.conf", 0o644],
-    ["recweb.firewalld.xml", "usr/lib/firewalld/services/recweb.xml", 0o644],
     ["LICENSE-MIT", "usr/share/licenses/web-console/LICENSE-MIT", 0o644],
     ["LICENSE-APACHE", "usr/share/licenses/web-console/LICENSE-APACHE", 0o644],
     ["THIRD-PARTY-LICENSES.txt", "usr/share/licenses/web-console/THIRD-PARTY-LICENSES.txt", 0o644],

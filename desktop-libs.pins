@@ -1,6 +1,6 @@
 # desktop-libs.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-24. musl: Alpine v3.25, locked 2026-12-22.
-version 2026.12.24
+# glibc: Fedora 45, locked 2026-12-26. musl: Alpine v3.25, locked 2026-12-26.
+version 2026.12.26
 
 [glibc rpm]
 LibRaw 5e74ee24bb2d324695d3f554b23a3600c2682d5357d011fcae386c028acfdb33 499919 - https://kojipkgs.fedoraproject.org/packages/LibRaw/0.22.3/1.fc45/data/signed/f577861e/x86_64/LibRaw-0.22.3-1.fc45.x86_64.rpm BSD-3-Clause and (CDDL-1.0 or LGPL-2.1-only)
@@ -60,7 +60,7 @@ game-music-emu 5a2b4bdee12fdbfbacab5879e877a287351346da55e0ab49171f24e12e4fb93c 
 gdk-pixbuf2 26ad92539a2c8fa8ef7493a9bd999f180d969d9b426d357659ace233bb2493f2 522844 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/g/gdk-pixbuf2-2.44.8-3.fc45.x86_64.rpm LGPL-2.1-or-later
 geoclue2 e1c4141bd632af99f35a6772fc765d6e545c24d23eface965e01c49d54e8dcb6 153354 var https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/g/geoclue2-2.8.2-2.fc45.x86_64.rpm GPL-2.0-or-later
 giflib 23f63d3ccc485e92f26268156e2444e85157d330210011fb9adaba53559ccc3d 56957 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/g/giflib-6.1.3-3.fc45.x86_64.rpm MIT
-git-core eafa447ba78b1abc426c1b7c1b2971b8641216135c53c7df81885d2e6bd7088e 6044440 - https://kojipkgs.fedoraproject.org/packages/git/2.56.1/1.fc45/data/signed/f577861e/x86_64/git-core-2.56.1-1.fc45.x86_64.rpm BSD-3-Clause AND GPL-2.0-only AND GPL-2.0-or-later AND LGPL-2.1-or-later AND MIT
+git-core 5a0f52104468a4248f1425eb7cf0e3b397d269492c371e410fde50eaf42890af 6210143 - https://kojipkgs.fedoraproject.org/packages/git/2.98.0/1.fc45/data/signed/f577861e/x86_64/git-core-2.98.0-1.fc45.x86_64.rpm BSD-3-Clause AND GPL-2.0-only AND GPL-2.0-or-later AND LGPL-2.1-or-later AND MIT
 glib-networking 43dcef92d89613e95d933b4d01aadf6cc558949a62971c3501357627a757bca9 220086 - https://kojipkgs.fedoraproject.org/packages/glib-networking/2.90.1/1.fc45/data/signed/f577861e/x86_64/glib-networking-2.90.1-1.fc45.x86_64.rpm LGPL-2.1-or-later WITH cryptsetup-OpenSSL-exception
 glib2 64c28b13cb2770808dc48de4843cbf782ad46b7b49c657555681c090ef0a537b 3366148 - https://kojipkgs.fedoraproject.org/packages/glib2/2.90.2/1.fc45/data/signed/f577861e/x86_64/glib2-2.90.2-1.fc45.x86_64.rpm LGPL-2.1-or-later
 glibc-gconv-extra 8ec43d447de26dffc236a917810e8305f8a9b41b18189074c7e48a21d791223b 1785967 - https://kojipkgs.fedoraproject.org/packages/glibc/2.44/3.fc45/data/signed/f577861e/x86_64/glibc-gconv-extra-2.44-3.fc45.x86_64.rpm LGPL-2.1-or-later AND SunPro AND LGPL-2.1-or-later WITH GCC-exception-2.0 AND BSD-3-Clause AND GPL-2.0-or-later AND LGPL-2.1-or-later WITH GNU-compiler-exception AND GPL-2.0-only AND ISC AND LicenseRef-Fedora-Public-Domain AND HPND AND CMU-Mach AND LGPL-2.0-or-later AND Unicode-3.0 AND GFDL-1.1-or-later AND GPL-1.0-or-later AND FSFUL AND MIT AND Inner-Net-2.0 AND X11 AND GPL-2.0-or-later WITH GCC-exception-2.0 AND GFDL-1.3-only AND GFDL-1.1-only AND GPL-3.0-or-later AND GPL-3.0-or-later WITH Autoconf-exception-generic-3.0 AND GPL-3.0-or-later WITH Texinfo-exception
@@ -355,7 +355,6 @@ poppler-qt6 e75f085150b49f054163e6bb6bee97e2b40bfbbef2e2fd63ebd2211879b3244c 244
 pugixml db9736a3b76e34767486ee52eaef7747c7d9d35fd3d52444ca53902fd893939c 117625 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/p/pugixml-1.16-2.fc45.x86_64.rpm MIT
 pulseaudio-libs 26f59b7ef381403ccf991de832d37b8341aab303d63514391babc43a56fadab9 721836 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/p/pulseaudio-libs-17.0-11.fc45.x86_64.rpm LGPL-2.1-or-later
 python3-cairo 16c1b30542e4feaba71611149e092407cca24efa17a19e70c47fad9b080d497b 132841 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/p/python3-cairo-1.28.0-8.fc45.x86_64.rpm LGPL-2.1-only OR MPL-1.1
-python3-dbus f7b8dbf1ad90f6e46fe4a70d43fbf3a5b9803b53a34e45a68f8e1d2b2db07bc5 168087 - https://kojipkgs.fedoraproject.org/packages/dbus-python/1.5.1/1.fc45/data/signed/f577861e/x86_64/python3-dbus-1.5.1-1.fc45.x86_64.rpm MIT
 python3-gobject be760d168b3147627646797f43f9f1d7afca44f766da59da065d2db339959c63 19390 - https://kojipkgs.fedoraproject.org/packages/pygobject3/3.58.1/6.fc45/data/signed/f577861e/x86_64/python3-gobject-3.58.1-6.fc45.x86_64.rpm LGPL-2.1-or-later
 python3-gobject-base efb4257fef0246b81f16d59c6e362660964315e4eee97de243576efc09bc5835 417216 - https://kojipkgs.fedoraproject.org/packages/pygobject3/3.58.1/6.fc45/data/signed/f577861e/x86_64/python3-gobject-base-3.58.1-6.fc45.x86_64.rpm LGPL-2.1-or-later
 qcoro-qt6 cccbb34018d05502aa3a9972a51a40c7038719e97fd3629f2233bf9fa576d948 148658 - https://kojipkgs.fedoraproject.org/packages/qcoro/0.12.0/8.fc45/data/signed/f577861e/x86_64/qcoro-qt6-0.12.0-8.fc45.x86_64.rpm MIT

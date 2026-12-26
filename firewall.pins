@@ -1,45 +1,24 @@
 # firewall.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-24. musl: Alpine v3.25, locked 2026-12-22.
-version 2026.12.24
+# glibc: Fedora 45, locked 2026-12-26. musl: Alpine v3.25, locked 2026-12-26.
+version 2026.12.26
 
 [glibc rpm]
-firewalld a214f928b56fb678ccba8c328e976d02ef5684a4915ec216ca4ea86df473b541 560763 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/f/firewalld-2.5.2-1.fc45.noarch.rpm GPL-2.0-or-later
-firewalld-filesystem ac762b333c9bbc7c0072fa224f12010453dd7a8278ce95ae02a35349465817f4 10041 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/f/firewalld-filesystem-2.5.2-1.fc45.noarch.rpm GPL-2.0-or-later
 iptables-libs 2e918ea84115596b7469fbe5a335e5f25cd438f8f3a412acd6f10c1c50550676 415476 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/i/iptables-libs-1.8.13-3.fc45.x86_64.rpm GPL-2.0-only AND Artistic-2.0 AND ISC
 libnetfilter_conntrack 929bfe0bd5def4a1b8d9ce63b70e7a3bf688f5e15bcb9625f349d4f73c2d8e51 63697 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/libnetfilter_conntrack-1.1.1-2.fc45.x86_64.rpm GPL-2.0-or-later
 libnfnetlink d332a8c13a1aff44d45b9106b883dcada5d50d8f399f13bd6dd5c23e8d516a1e 29887 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/libnfnetlink-1.0.2-2.fc45.x86_64.rpm GPL-2.0-or-later
 libnftnl b79fbb57a0852c4e6e3b6d94221ac2c6ac195c166d846ea47297fd5ed69ee080 91975 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/libnftnl-1.3.1-3.fc45.x86_64.rpm GPL-2.0-or-later
 nftables 6cd8d5b71430fa8aec48d012aa3b663d53dbf703ac7d753be633d35716b7dc64 459829 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/n/nftables-1.1.6-4.fc45.x86_64.rpm GPL-2.0-only
 nftables-services 01755da25f0fca3082369a821cf627a5bef4c317ced0911991f5b0c9dc76ff10 21833 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/n/nftables-services-1.1.6-4.fc45.noarch.rpm GPL-2.0-only
-plasma-firewall 7426d32bb96d3fca8f71133476b31f17f45a75208d1446f51d5432b025e2beee 500517 - https://kojipkgs.fedoraproject.org/packages/plasma-firewall/6.8.4/1.fc45/data/signed/f577861e/x86_64/plasma-firewall-6.8.4-1.fc45.x86_64.rpm BSD-3-Clause AND CC0-1.0 AND FSFAP AND GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-only AND GPL-3.0-or-later AND (GPL-2.0-only OR GPL-3.0-only)
-plasma-firewall-firewalld 085e651ddd79f042c0326367b0edc331f6af585b869a861e5ef21586b5ba8223 68459 - https://kojipkgs.fedoraproject.org/packages/plasma-firewall/6.8.4/1.fc45/data/signed/f577861e/x86_64/plasma-firewall-firewalld-6.8.4-1.fc45.x86_64.rpm BSD-3-Clause AND CC0-1.0 AND FSFAP AND GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-only AND GPL-3.0-or-later AND (GPL-2.0-only OR GPL-3.0-only)
-python3-firewall 08a28652e5f832fafb71c980190977b71fcaa1d7396c96312e416b0c01e7dff9 529323 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/p/python3-firewall-2.5.2-1.fc45.noarch.rpm GPL-2.0-or-later
-python3-nftables fe9473c5269c296aceb0b2ef09b8a46af57da3399142df8b7cc0fa9ba13535d0 21819 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/p/python3-nftables-1.1.6-4.fc45.noarch.rpm GPL-2.0-only
 
 [musl apk]
-firewalld dc02d9dcfc0e21b0b2a8a9c8c79c2e17ba076f3f241b1f38253f89702af98bec 1364728 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/firewalld-2.5.2-r0.apk GPL-2.0-or-later
-firewalld-bash-completion 954c96651385c53b02b76b86ddaca917447aab3dd01dd1419ea32f29853f89c8 4289 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/firewalld-bash-completion-2.5.2-r0.apk GPL-2.0-or-later
-firewalld-gui d68fbbf617df0db7c8384d04f68a8e66ddc2b53aadf50f433de877b35615cf12 110492 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/firewalld-gui-2.5.2-r0.apk GPL-2.0-or-later
-firewalld-openrc db1df91d04f92c24eecb58da18b0e97fea8c3a4302d905795582c2326128b3cc 1788 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/firewalld-openrc-2.5.2-r0.apk GPL-2.0-or-later
 libnftnl a0dfa1e50a1d15cfe987352184c3f105a0027a39ae72b2774813ec5d31d9342e 67809 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libnftnl-1.3.2-r0.apk GPL-2.0-or-later
 nftables 6e0925e8a86a7c70c175498c3758e4e95fb4a5ce9ec6f9b57c69dd70aee4c67a 355706 var https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/nftables-1.1.7-r1.apk GPL-2.0-or-later
 nftables-openrc 4a0099506ce17ec99a8ce2a561c4c7ca8c1e73dfe40a3992dedf2b9ba8d2b1a8 3744 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/nftables-openrc-1.1.7-r1.apk GPL-2.0-or-later
-py3-libcap-ng a17fd2a5b5578e3b017632abfeb370229de6c36f74d5a364e5250b71234ff5de 25600 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/py3-libcap-ng-0.9.6-r0.apk GPL-2.0-or-later AND LGPL-2.1-or-later
-py3-nftables 8f57fb1ec11a3c0d650e6e02fccee2c0f137d2388f8e365219df89e3678e22d0 7075 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/py3-nftables-1.1.7-r1.apk GPL-2.0-or-later
-py3-nftables-pyc 660f7638e8dee52dd4dc04b297cba30e8d7f1088a6bbd4718ef240e786b5ec87 9731 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/py3-nftables-pyc-1.1.7-r1.apk GPL-2.0-or-later
 
 [emberos glibc rpm]
-firewalld d01d481f5c4a8fd1feabd1207b4600594af86718c07f529b8d42621fa6ce420a 482634 - https://dl.rockylinux.org/pub/rocky/10.3/BaseOS/x86_64/os/Packages/f/firewalld-2.4.3-4.el10_2.noarch.rpm GPL-2.0-or-later
-firewalld-filesystem 945914a43232c9b9b78c3c893d69494d2d29f42a0dbd61727ab8f4fdc8c37db5 7901 - https://dl.rockylinux.org/pub/rocky/10.3/BaseOS/x86_64/os/Packages/f/firewalld-filesystem-2.4.3-4.el10_2.noarch.rpm GPL-2.0-or-later
-gobject-introspection 7cc2a937446e842ce1be52e6b937908b8782fcade5fde6d339358c0ee1f0d12d 107647 - https://dl.rockylinux.org/pub/rocky/10.3/BaseOS/x86_64/os/Packages/g/gobject-introspection-1.79.1-7.el10.x86_64.rpm GPL-2.0-or-later AND LGPL-2.0-or-later AND LGPL-2.1-or-later AND BSD-2-Clause
 iptables-libs b2d94196b2adb6fc8e1dd1aa898fa6d8b9eba250000c156cb13f6f846fbe720c 392346 - https://dl.rockylinux.org/pub/rocky/10.3/BaseOS/x86_64/os/Packages/i/iptables-libs-1.8.11-16.el10_2.x86_64.rpm GPL-2.0-only AND Artistic-2.0 AND ISC
 jansson 57f9c81975b42e67632066c0873db7f0ab9c1581ca5f66cdb8eae20aca2491b6 46492 - https://dl.rockylinux.org/pub/rocky/10.3/BaseOS/x86_64/os/Packages/j/jansson-2.14-3.el10.x86_64.rpm MIT AND LicenseRef-Fedora-Public-Domain
 libnetfilter_conntrack 9e140f6d83a04a555aabee619ded1b2f2952f70fd8763b28e8a9367c64e2829d 59742 - https://dl.rockylinux.org/pub/rocky/10.3/BaseOS/x86_64/os/Packages/l/libnetfilter_conntrack-1.0.9-12.el10.x86_64.rpm GPL-2.0-or-later
 libnfnetlink 387ac350c7e6a14accf30e1d8bcb9a71b2804737583cd46fc073766f04c609da 29883 - https://dl.rockylinux.org/pub/rocky/10.3/BaseOS/x86_64/os/Packages/l/libnfnetlink-1.0.2-3.el10.x86_64.rpm GPL-2.0-or-later
 libnftnl 92c24cc6b58ef3850ba28c55626e46e2a500d4c9c4cafdff24a6495c6fe1f20e 88752 - https://dl.rockylinux.org/pub/rocky/10.3/BaseOS/x86_64/os/Packages/l/libnftnl-1.3.0-3.el10.x86_64.rpm GPL-2.0-or-later
 nftables c5f478d8ae534be12be5c34404dd2dff7209daac6fe132a0feff3e57c7e8088c 457458 - https://dl.rockylinux.org/pub/rocky/10.3/BaseOS/x86_64/os/Packages/n/nftables-1.1.5-6.el10_2.x86_64.rpm GPL-2.0-only
-python3-dbus f8a4d557418b6192a5ffea995bcb730d25cec37f99d9bd8a3ab9c3ba63e0589d 162817 - https://dl.rockylinux.org/pub/rocky/10.3/BaseOS/x86_64/os/Packages/p/python3-dbus-1.3.2-8.el10.x86_64.rpm MIT
-python3-firewall 616471dca5bcab533c8f60d9a00ffbf0de6af1c4c9c1a8b4410310cae59fccf4 489360 - https://dl.rockylinux.org/pub/rocky/10.3/BaseOS/x86_64/os/Packages/p/python3-firewall-2.4.3-4.el10_2.noarch.rpm GPL-2.0-or-later
-python3-gobject-base d662f65f66a5cee4268d912da7c615784ed269d887d641ec35be844c763f77c6 205533 - https://dl.rockylinux.org/pub/rocky/10.3/BaseOS/x86_64/os/Packages/p/python3-gobject-base-3.46.0-7.el10.x86_64.rpm LGPL-2.1-or-later
-python3-gobject-base-noarch d0f5fd8bb0c8259f1ec1ffba85ec58dcfef33ea42f8c7957f6cb19f6128e0244 197696 - https://dl.rockylinux.org/pub/rocky/10.3/BaseOS/x86_64/os/Packages/p/python3-gobject-base-noarch-3.46.0-7.el10.noarch.rpm LGPL-2.1-or-later
-python3-nftables 5ea4624c3f67607d8cdc9047fe4e1ff5caebe1a4e3ad7b1d793f52649d4767ee 25932 - https://dl.rockylinux.org/pub/rocky/10.3/BaseOS/x86_64/os/Packages/p/python3-nftables-1.1.5-6.el10_2.x86_64.rpm GPL-2.0-only

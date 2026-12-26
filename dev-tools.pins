@@ -1,6 +1,6 @@
 # dev-tools.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-24. musl: Alpine v3.25, locked 2026-12-22.
-version 2026.12.24
+# glibc: Fedora 45, locked 2026-12-26. musl: Alpine v3.25, locked 2026-12-26.
+version 2026.12.26
 
 [glibc rpm]
 bind-libs c4579bbc2aa2ca40c54bf1ec821e65d2556d2d271f5a89fa76898443c90b153c 1396518 - https://kojipkgs.fedoraproject.org/packages/bind/9.18.51^git20261102.973d8646/43.fc45/data/signed/f577861e/x86_64/bind-libs-9.18.51^git20261102.973d8646-43.fc45.x86_64.rpm MPL-2.0 AND ISC AND MIT AND BSD-3-Clause AND BSD-2-Clause
@@ -12,7 +12,7 @@ ed a33c67c16da14405655743a1b79590de82748b6710d8511ad169ed6762e8a079 87679 - http
 file 5acf10f9d7244f5e07b31eb0aeeaa3e8fe9037e5bfb510c6424ca6d2b4c55d90 51866 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/f/file-5.48-3.fc45.x86_64.rpm BSD-2-Clause-Darwin AND BSD-2-Clause
 file-libs 1778d0f344f62e006c5b537813868b8c3848f13da7ffdc94e6fc11635d61419c 906283 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/f/file-libs-5.48-3.fc45.x86_64.rpm BSD-2-Clause-Darwin AND BSD-2-Clause
 fstrm c2f341e3cbbbe2731114845d21651c972db69ac2083a1e51b19a72ef4265ef48 29960 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/f/fstrm-0.6.1-15.fc45.x86_64.rpm MIT AND NTP
-git-credential-libsecret 06952147c10340b52ba815c70517eebd780347e7246b122d8b399b3009f1fba3 16707 - https://kojipkgs.fedoraproject.org/packages/git/2.56.1/1.fc45/data/signed/f577861e/x86_64/git-credential-libsecret-2.56.1-1.fc45.x86_64.rpm BSD-3-Clause AND GPL-2.0-only AND GPL-2.0-or-later AND LGPL-2.1-or-later AND MIT
+git-credential-libsecret 900b24014efc0e6ff551043261952e114f34f13a78765630868abbef8bc15036 16701 - https://kojipkgs.fedoraproject.org/packages/git/2.98.0/1.fc45/data/signed/f577861e/x86_64/git-credential-libsecret-2.98.0-1.fc45.x86_64.rpm BSD-3-Clause AND GPL-2.0-only AND GPL-2.0-or-later AND LGPL-2.1-or-later AND MIT
 gnutls-dane fccda8b809182c7aa6d7f004426b5f0b0b395e11900cc109ae8b7788a3f1d0d5 56740 - https://kojipkgs.fedoraproject.org/packages/gnutls/3.8.14/1.fc45/data/signed/f577861e/x86_64/gnutls-dane-3.8.14-1.fc45.x86_64.rpm GPL-3.0-or-later AND LGPL-2.1-or-later
 hiredis 0666727f351fd479c700bc23259feecdfb9631b04abbdbe2ca7c12a119e0e464 53428 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/h/hiredis-1.2.0-10.fc45.x86_64.rpm LicenseRef-Callaway-BSD
 libmaxminddb 8ec61abac1922816181e62f4e3aa191d3ffb6808b4ebbd514a5660e97283f0ba 47164 - https://kojipkgs.fedoraproject.org/packages/libmaxminddb/1.14.1/1.fc45/data/signed/f577861e/x86_64/libmaxminddb-1.14.1-1.fc45.x86_64.rpm Apache-2.0 AND BSD-3-Clause
