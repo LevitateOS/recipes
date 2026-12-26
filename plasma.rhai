@@ -88,6 +88,14 @@ fn configure(tree) {
     // Fedora's presets enable the unit instead.
     tree_text(tree, "usr/lib/systemd/user/xdg-user-dirs.service");
     put_link(tree, "etc/systemd/user/graphical-session-pre.target.wants/xdg-user-dirs.service", "/usr/lib/systemd/user/xdg-user-dirs.service");
+    // Plasma's shell stops before the user's D-Bus: its own unit only waits for
+    // dbus.socket, so at shutdown the bus could go first, and the shell then
+    // sometimes hung until its 40-second limit. A shell that hangs all the same
+    // is ended after 10 seconds.
+    tree_text(tree, "usr/lib/systemd/user/plasma-plasmashell.service");
+    put(tree, "usr/lib/systemd/user/plasma-plasmashell.service.d/50-stop-before-dbus.conf",
+        "[Unit]\nAfter=dbus-broker.service\n\n[Service]\nTimeoutStopSec=10s\n",
+        0o644);
     // Nothing provides the Unity GTK module its user unit starts.
     put_link(tree, "etc/systemd/user/unity-gtk-module.service", "/dev/null");
 
