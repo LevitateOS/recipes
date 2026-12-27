@@ -1,5 +1,5 @@
 {
-  "commit": "d1ba61b85884742d7d1ebf248f09aa71e9582d71",
+  "commit": "5bc63e99556f59914c59149641037c7cb2d41e33",
   "recipes": [
     {
       "about": {
@@ -110,7 +110,7 @@
         {
           "bytes": 1140,
           "path": "ark.pins",
-          "sha256": "2100f5658d10202bde21630768b60ab03467d1fb111cb4556c02c08f33c806a5"
+          "sha256": "844359e3d0cc46409c236db7c9b97aea4e167cf70e0b75747c824610f78dfbec"
         }
       ],
       "functions": [],
@@ -139,7 +139,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.24"
+      "version": "2026.12.26"
     },
     {
       "about": {
@@ -169,14 +169,14 @@
       "description": "Sound: PipeWire and WirePlumber",
       "files": [
         {
-          "bytes": 6062,
+          "bytes": 6197,
           "path": "audio.rhai",
-          "sha256": "b3ae250e880b5aa3d0cfedc4f684339ada2bee977d293cf3d1568c62ca654acf"
+          "sha256": "03df0ce082adcf128a6d51db9b879ca419e748dba4d9bec4a688a17bfc4b9456"
         },
         {
-          "bytes": 6288,
+          "bytes": 7224,
           "path": "audio.pins",
-          "sha256": "deb33a8dd17080ff7bb77c999d5c07dc3286cbe844bde01dd871db09c546efab"
+          "sha256": "52092d1876242898280218bbb56dfbc734f5ed734f12453c8d2579f7ac5d5d45"
         }
       ],
       "functions": [
@@ -207,7 +207,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.24"
+      "version": "2026.12.27"
     },
     {
       "about": {
@@ -368,14 +368,14 @@
       "description": "Bluetooth",
       "files": [
         {
-          "bytes": 3925,
+          "bytes": 4020,
           "path": "bluetooth.rhai",
-          "sha256": "20819e3e4191a13652642d58eed4bcf8c02fddcadd8c5dd0e265c1f0591b6e02"
+          "sha256": "958270b9fca99b4fc1c5de6b0825e7f1746ed69fd928d4db5505b325208f98e1"
         },
         {
-          "bytes": 2664,
+          "bytes": 3248,
           "path": "bluetooth.pins",
-          "sha256": "800de3bb99b52c485de001b8bf78b090dc4f766883167d9af696b4717bb6ec0c"
+          "sha256": "0fe6823b10c16ce54d0a26fbf6978fba9371be45a0ebb1db6c7975f5c9b72803"
         }
       ],
       "functions": [
@@ -406,7 +406,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.24"
+      "version": "2026.12.27"
     },
     {
       "about": {
@@ -580,9 +580,9 @@
           "sha256": "fbe0fb3ec96dc365edfcd0af69e83ac0f260a15be487ad8ce4203eeca5bd0ebb"
         },
         {
-          "bytes": 2328,
+          "bytes": 2527,
           "path": "chromium.pins",
-          "sha256": "61e0404c3dc1193534bdea0c4620ea604bb0a488cd3fe469cf6aa82502239f74"
+          "sha256": "b8213fc1797c938ae8e76d2f0a2d83d1be33a9f99ec9993ef1fbafb1188d077e"
         }
       ],
       "functions": [],
@@ -611,7 +611,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.24"
+      "version": "2026.12.27"
     },
     {
       "about": {
@@ -760,9 +760,9 @@
       "description": "Full FFmpeg codecs: H.264, HEVC, AAC",
       "files": [
         {
-          "bytes": 9283,
+          "bytes": 9207,
           "path": "codecs.rhai",
-          "sha256": "a7ef9f31ca566a292540397c4ffaf4faf49397ec5a9ff95c4d930b7f3db2a4b2"
+          "sha256": "b5ccc113b4894acaece6421af48397606944f2e82b6103ceba6efc518810837b"
         }
       ],
       "functions": [],
@@ -936,14 +936,14 @@
       "description": "Libraries more than one system group needs",
       "files": [
         {
-          "bytes": 4897,
+          "bytes": 5352,
           "path": "desktop-libs.rhai",
-          "sha256": "e6fe20c1acabccd13fb6e09bffc9a07302da6536481dc85e95838babfa36712b"
+          "sha256": "b20834dd2a681b8237191ff93f7f690015362e24cfe7c75bf536fc9f73aeb5ab"
         },
         {
-          "bytes": 169198,
+          "bytes": 176337,
           "path": "desktop-libs.pins",
-          "sha256": "433e0baa5fbc9744b17f2355ff38b1d113c476792299153c4aaa4a73aaee9c48"
+          "sha256": "d0f421d0bbc2bac7943532d0febfa8233ae78f4c1a42880668ef12772ee07844"
         }
       ],
       "functions": [
@@ -976,7 +976,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.24"
+      "version": "2026.12.27"
     },
     {
       "about": {
@@ -1073,7 +1073,8 @@
         },
         "systems": [
           "levitateos",
-          "acornos"
+          "acornos",
+          "emberos"
         ]
       },
       "build_deps": [],
@@ -1084,14 +1085,14 @@
       "description": "C and C++ compilers, linker and libc headers",
       "files": [
         {
-          "bytes": 3689,
+          "bytes": 3861,
           "path": "dev-c.rhai",
-          "sha256": "1bc23db4b3f974d957eb820c4f27866c4688ff9da899f064f1060a6c7353d8ae"
+          "sha256": "16c180c6b51d94ec6f201b5d77262bc157b9e3b5bc0ec08bae2b64230b3c7b53"
         },
         {
-          "bytes": 11681,
+          "bytes": 22829,
           "path": "dev-c.pins",
-          "sha256": "29c773649da3b14c3f1bbf6f7d10f47b8d71f1e3fd0c41679eba57e2fb1573e0"
+          "sha256": "de60b600e19cfc52d2f5d8181ce2a12f553f6f642156aa4e589a2841c88fa7a6"
         }
       ],
       "functions": [
@@ -1105,6 +1106,7 @@
         "network": [
           "dl-cdn.alpinelinux.org:443",
           "dl.fedoraproject.org:443",
+          "dl.rockylinux.org:443",
           "kojipkgs.fedoraproject.org:443"
         ],
         "network_max_bytes": 0,
@@ -1122,7 +1124,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.24"
+      "version": "2026.12.27"
     },
     {
       "about": {
@@ -1151,7 +1153,8 @@
         },
         "systems": [
           "levitateos",
-          "acornos"
+          "acornos",
+          "emberos"
         ]
       },
       "build_deps": [],
@@ -1161,14 +1164,14 @@
       "description": "Node.js with npm, npx and corepack",
       "files": [
         {
-          "bytes": 4653,
+          "bytes": 5391,
           "path": "dev-node.rhai",
-          "sha256": "e94f84fbc7c15d36c7fd70c7f72774177cb04a93e5727a2ffcb830f380e79b20"
+          "sha256": "316c81d488455162283af16bbfa1e2d4cf2b32259b029e47b8fba0e7a2f8aadd"
         },
         {
-          "bytes": 3575,
+          "bytes": 6384,
           "path": "dev-node.pins",
-          "sha256": "73a388aafda1f1353c7ae693a1fd8b711b39145b5c8f44abaf26ad47b0c53bad"
+          "sha256": "fe85d9266ec94e127a356835ba48548565e5908839ac8ce7e4afbb2a6ad2cff4"
         }
       ],
       "functions": [
@@ -1182,6 +1185,7 @@
         "network": [
           "dl-cdn.alpinelinux.org:443",
           "dl.fedoraproject.org:443",
+          "dl.rockylinux.org:443",
           "kojipkgs.fedoraproject.org:443",
           "registry.npmjs.org:443"
         ],
@@ -1200,7 +1204,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.24"
+      "version": "2026.12.27"
     },
     {
       "about": {
@@ -1232,7 +1236,8 @@
         },
         "systems": [
           "levitateos",
-          "acornos"
+          "acornos",
+          "emberos"
         ]
       },
       "build_deps": [],
@@ -1243,14 +1248,14 @@
       "description": "Rust compiler, cargo, rustfmt and clippy",
       "files": [
         {
-          "bytes": 2708,
+          "bytes": 2878,
           "path": "dev-rust.rhai",
-          "sha256": "ba96f46fbc233e6ea3fb07e71dee696b5dfe4762f7396aaa6370ff5941cb113f"
+          "sha256": "c9a8b9fedecd8863419913d45c86bd14b231897defed31749680dc8d8a4dc2d2"
         },
         {
-          "bytes": 3658,
+          "bytes": 5608,
           "path": "dev-rust.pins",
-          "sha256": "f28dde00a84e86b23688cc42de91adad944b227bcc95183bddf1f971452bf28e"
+          "sha256": "ee4f90a1c514709ddfed09decbb3c300a1797c809ce3f7e8c61f2ba42420e369"
         }
       ],
       "functions": [],
@@ -1262,6 +1267,7 @@
         "network": [
           "dl-cdn.alpinelinux.org:443",
           "dl.fedoraproject.org:443",
+          "dl.rockylinux.org:443",
           "kojipkgs.fedoraproject.org:443"
         ],
         "network_max_bytes": 0,
@@ -1279,7 +1285,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.24"
+      "version": "2026.12.27"
     },
     {
       "about": {
@@ -1322,7 +1328,8 @@
         },
         "systems": [
           "levitateos",
-          "acornos"
+          "acornos",
+          "emberos"
         ]
       },
       "build_deps": [],
@@ -1332,14 +1339,14 @@
       "description": "Command-line tools for developers and coding agents",
       "files": [
         {
-          "bytes": 5019,
+          "bytes": 5885,
           "path": "dev-tools.rhai",
-          "sha256": "ee2044e5239b3373269218d2239ebc2ae00fc13b2d5e596940c27f914bd5b9d1"
+          "sha256": "b195aa3a80ef6497020fb0f828e549188d8b7b786321666246cf188e290c6f8e"
         },
         {
-          "bytes": 14053,
+          "bytes": 22693,
           "path": "dev-tools.pins",
-          "sha256": "f92d7cd3ee1714991f6bfb72dbe0922233452b81d5378254c4b77e72a85ed1de"
+          "sha256": "adbef85e57fd23bc6a0616753d9319bc4c682bcd97031cd5edba4a08642ac55c"
         }
       ],
       "functions": [
@@ -1353,6 +1360,7 @@
         "network": [
           "dl-cdn.alpinelinux.org:443",
           "dl.fedoraproject.org:443",
+          "dl.rockylinux.org:443",
           "kojipkgs.fedoraproject.org:443"
         ],
         "network_max_bytes": 0,
@@ -1370,7 +1378,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.24"
+      "version": "2026.12.27"
     },
     {
       "about": {
@@ -1413,7 +1421,7 @@
         {
           "bytes": 1312,
           "path": "dolphin.pins",
-          "sha256": "3108d79ca6e7343dcd71c11eacfcf69a99fcea372546e82318a9ce8589d1d31d"
+          "sha256": "6136be7a25859e7df06b02141b0f620a1c16d6dda8d47a6e9200f7588ed52619"
         }
       ],
       "functions": [],
@@ -1442,7 +1450,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.24"
+      "version": "2026.12.26"
     },
     {
       "about": {
@@ -1485,7 +1493,7 @@
         {
           "bytes": 2508,
           "path": "drkonqi.pins",
-          "sha256": "ed232abab3b49d62ef067eca723b51d44e3c4e91f67bfae4fa28afce6e38bd96"
+          "sha256": "6b439943d4bcd604b7a746dc0eb9908e64d15ef5e49c6622934673568828abc6"
         }
       ],
       "functions": [],
@@ -1514,7 +1522,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.24"
+      "version": "2026.12.26"
     },
     {
       "about": {
@@ -1669,9 +1677,9 @@
           "sha256": "dcca747c69019070ebacd7818b9450ab8cadf0389479b8e184f0abd9103e781a"
         },
         {
-          "bytes": 4894,
+          "bytes": 4707,
           "path": "filesystems.pins",
-          "sha256": "6b2c2306123b59e1df03ab809f3413ba9fb4a043c00b93111f1aa4557aea8d1f"
+          "sha256": "adb21c0873fbf48b94218cda8424a65ec522b0b8c56075324fc0a292593462b3"
         }
       ],
       "functions": [
@@ -1703,7 +1711,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.24"
+      "version": "2026.12.27"
     },
     {
       "about": {
@@ -1741,9 +1749,9 @@
       "description": "The Firefox web browser",
       "files": [
         {
-          "bytes": 5093,
+          "bytes": 5664,
           "path": "firefox.rhai",
-          "sha256": "2b30df3fec6f2648e5fbf98f9fe464f335f12498e092dff22cc4febf25867e59"
+          "sha256": "96d06ae59d44dc736f619558a2940960fb639142bdb4fab37ab5498a56342720"
         },
         {
           "bytes": 4719,
@@ -1751,9 +1759,9 @@
           "sha256": "9b448406d3b0304884688cd4cb6bb36942377b9b3485932036105bd2d4c367bc"
         },
         {
-          "bytes": 1629,
+          "bytes": 1814,
           "path": "firefox.pins",
-          "sha256": "ce8d4d7a13be3c12d01058b087dd4e2e67dc7d52c8aa1ab0c9868dcd599540ba"
+          "sha256": "6290892f01f6763b1bca807a724512be7e5b2615b3f6add347f3ee95d5835a22"
         }
       ],
       "functions": [
@@ -1784,23 +1792,23 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.24"
+      "version": "2026.12.27"
     },
     {
       "about": {
         "category": "utilities",
-        "details": "The firewalld firewall, with its settings. On LevitateOS it also carries Plasma's firewall page, on AcornOS firewall-config; on EmberOS (headless server) it is firewalld alone with no graphical settings, and the public zone refuses incoming connections except SSH, DHCPv6 and mDNS. The web console's port 9090 is not opened by default.",
-        "homepage": "https://firewalld.org",
+        "details": "recfirewall, a firewall your AI can manage, and the nftables program it loads its rules with. One file, /etc/recfirewall.toml, says what may reach this computer, from where and why; everything else is refused. It comes with SSH and the discovery of printers and other devices open. A small service holds the rules, so that no other program can change or wipe them. `recfirewall state` shows what is open. At its first start it takes over the ports that were opened in firewalld.",
+        "homepage": "https://github.com/LevitateOS/recfirewall",
         "keeps": [],
         "kind": "system",
         "libc": [
           "glibc",
           "musl"
         ],
-        "license": "GPL-2.0-or-later",
+        "license": "(MIT OR Apache-2.0) AND GPL-2.0-only",
         "steps": {
-          "download": "Takes each pinned package by its SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror.",
-          "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
+          "download": "Takes each pinned package and the pinned recfirewall prebuilt by their SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror, and GitHub.",
+          "install": "Unpacks the packages natively into one system tree, without running their scripts, adds recfirewall with its settings and its service, enabled at boot, and writes the tree into the system root with a receipt."
         },
         "systems": [
           "levitateos",
@@ -1812,17 +1820,17 @@
       "deps": [
         "desktop-libs"
       ],
-      "description": "The firewalld firewall, with its settings",
+      "description": "recfirewall, a firewall your AI can manage",
       "files": [
         {
-          "bytes": 8915,
+          "bytes": 6743,
           "path": "firewall.rhai",
-          "sha256": "0f0591ab1f001335bc0b352e145fbdbf3ffcd4862fec870bb33d67b50c61eed6"
+          "sha256": "6b5640391b42f49e1a44bbe02a1ffd56fc4f57d9be65606070c1a0c0ef79f984"
         },
         {
-          "bytes": 8385,
+          "bytes": 3247,
           "path": "firewall.pins",
-          "sha256": "4698e1e7b23089886921e9f853fa80aa26c9686e17840ae79337db39a09c7f04"
+          "sha256": "c65b3e6488e344dc0c42054952e278e27f16c9602ebb7265b8a4624b528b2dbd"
         }
       ],
       "functions": [
@@ -1837,9 +1845,12 @@
           "dl-cdn.alpinelinux.org:443",
           "dl.fedoraproject.org:443",
           "dl.rockylinux.org:443",
-          "kojipkgs.fedoraproject.org:443"
+          "github.com:443",
+          "kojipkgs.fedoraproject.org:443",
+          "objects.githubusercontent.com:443",
+          "release-assets.githubusercontent.com:443"
         ],
-        "network_max_bytes": 0,
+        "network_max_bytes": 4194304,
         "outputs": {
           "system": "directory"
         },
@@ -1854,7 +1865,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.24"
+      "version": "2026.12.27"
     },
     {
       "about": {
@@ -1887,9 +1898,9 @@
           "sha256": "eb166a71b9b221cbbd690af2e586bc417ce1e85f64cba48654feb8636e60a3e9"
         },
         {
-          "bytes": 2768,
+          "bytes": 2958,
           "path": "firmware-updates.pins",
-          "sha256": "f665c6e0840a140ea3ffe8e07a69ae831cf791ba41a8ff0a1a2f7e92b2b017ea"
+          "sha256": "5c86a0372fe88b8c0e4300c9654e155233b02afb54d7409be790632daf0853bb"
         }
       ],
       "functions": [],
@@ -1917,7 +1928,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.22"
+      "version": "2026.12.27"
     },
     {
       "about": {
@@ -1954,7 +1965,7 @@
         {
           "bytes": 638,
           "path": "fonts-cjk.pins",
-          "sha256": "bc4e2789c120ef6c7bd98eaf7a1ce2c159c217001ade392c002fcee6b06bb38e"
+          "sha256": "0fafbc5d36cd6febc9954091df34403795fa92e9f49d1d5849c5b50498e6ebc2"
         }
       ],
       "functions": [],
@@ -1982,7 +1993,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.24"
+      "version": "2026.12.27"
     },
     {
       "about": {
@@ -2019,7 +2030,7 @@
         {
           "bytes": 1364,
           "path": "fonts-office.pins",
-          "sha256": "7c1293aeecb58a784f19e09384dab229adbe256f5e523920cec0867d257fe844"
+          "sha256": "911a6d6f1f1cd62230234ef8cf7ad8027af992a92b4c0c3937aef71f2d5da90a"
         }
       ],
       "functions": [],
@@ -2047,12 +2058,12 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.24"
+      "version": "2026.12.27"
     },
     {
       "about": {
         "category": "utilities",
-        "details": "Google's Noto fonts: sans, monospace and colour emoji on LevitateOS, the Noto set on AcornOS.",
+        "details": "Google's Noto fonts: sans, monospace and colour emoji on LevitateOS, the Noto set and colour emoji on AcornOS.",
         "homepage": "https://fonts.google.com/noto",
         "keeps": [],
         "kind": "system",
@@ -2077,14 +2088,14 @@
       "description": "The Noto fonts the desktop uses",
       "files": [
         {
-          "bytes": 2030,
+          "bytes": 2066,
           "path": "fonts.rhai",
-          "sha256": "f16768532b574e85fe5d218dd80ddf8cfe3333a5bb453f92272337d7de1c3ddb"
+          "sha256": "33804987fb12ee4a2af59242003f520fa8597f7e183ea47612fe5ac5848987fe"
         },
         {
-          "bytes": 1729,
+          "bytes": 1918,
           "path": "fonts.pins",
-          "sha256": "7b9c556147923a0445193b7765cffb6841f79848ddf933424d8a6e1c6d693e66"
+          "sha256": "0b7f3e7b96ebd2b70402f5cbc0afde613833e8874f7dbca51d060af7555cb680"
         }
       ],
       "functions": [],
@@ -2112,7 +2123,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.24"
+      "version": "2026.12.27"
     },
     {
       "about": {
@@ -2318,14 +2329,14 @@
       "description": "Mesa's OpenGL, Vulkan and video decoding drivers",
       "files": [
         {
-          "bytes": 2194,
+          "bytes": 2425,
           "path": "graphics-drivers.rhai",
-          "sha256": "616706a62af94d38d53b231ae36f137ef96c1cc7b5170c0fc840f70c0507b26b"
+          "sha256": "8c76f305883e8e8f80223d1dfeada353d4ec9688219a249e85650bcbd2312b5e"
         },
         {
-          "bytes": 2194,
+          "bytes": 2834,
           "path": "graphics-drivers.pins",
-          "sha256": "63474dd4fdbd4564c72fc42c6f0bd02297937515c62296577d8f63ade0f82ab7"
+          "sha256": "23a8e91681f5a0b201e63b936417808994b6dd57f4fa00cea252f8c954cc8893"
         }
       ],
       "functions": [],
@@ -2354,7 +2365,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.24"
+      "version": "2026.12.27"
     },
     {
       "about": {
@@ -2398,7 +2409,7 @@
         {
           "bytes": 1700,
           "path": "gwenview.pins",
-          "sha256": "44eb8fe653152d03539a6600861a80d2be5812c41b76f4d2e3bddf7830a24a2d"
+          "sha256": "f6233a76033aba557e1b763fe33695c7dedab5a99c9a79de49d669aa4e2ddc09"
         }
       ],
       "functions": [],
@@ -2426,7 +2437,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.24"
+      "version": "2026.12.26"
     },
     {
       "about": {
@@ -2523,7 +2534,7 @@
         {
           "bytes": 7172,
           "path": "haruna.pins",
-          "sha256": "6a759bcc5043abf4e90682d4d8dc4886180392b9007892376dabdb5463608ecd"
+          "sha256": "e75df5938e9f1c6969f5b5b8e24424ec697912310497c46697df32f5b5c9e2e2"
         }
       ],
       "functions": [],
@@ -2551,7 +2562,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.24"
+      "version": "2026.12.26"
     },
     {
       "about": {
@@ -2653,7 +2664,7 @@
         {
           "bytes": 373,
           "path": "kcalc.pins",
-          "sha256": "f4fe51abda2a5190cf5f0cc1ffe9e0a09be31d0c8a2041e1d070cb657b349ffc"
+          "sha256": "c68e88afe398365ca8842f1188b2e82875bb927d56312361d7a93436c3dff330"
         }
       ],
       "functions": [],
@@ -2682,7 +2693,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.24"
+      "version": "2026.12.26"
     },
     {
       "about": {
@@ -2735,7 +2746,7 @@
         {
           "bytes": 1556,
           "path": "konsole.pins",
-          "sha256": "eea33d26be6a7ee143fc542e67a51cbd68bc193d2262a836e3ca6259d5311891"
+          "sha256": "7cae79846a487e94224f953ce682b800f64ec45c404bcee41f5c5b6de4fc4fc3"
         }
       ],
       "functions": [
@@ -2766,7 +2777,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.24"
+      "version": "2026.12.26"
     },
     {
       "about": {
@@ -2809,7 +2820,7 @@
         {
           "bytes": 645,
           "path": "kwrite.pins",
-          "sha256": "1c15dcdd1a7ed48dfd6f6ad19c50202d5e3fc6991d24cedf04e2d4247ee3a312"
+          "sha256": "b747a0c6b43aa4c7fa6056d25b7418bb2b2873fb05d85f17b8c6d994cfe06e3f"
         }
       ],
       "functions": [],
@@ -2838,7 +2849,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.24"
+      "version": "2026.12.26"
     },
     {
       "about": {
@@ -2873,7 +2884,7 @@
         {
           "bytes": 33967,
           "path": "lib32.pins",
-          "sha256": "455b6a0b258dab67d389a27ad1bb50011426937e0925d70a67498c3a68c84ccb"
+          "sha256": "1ae04301a8438a99841757ee2d208fc9a4d573c2c49787e5d33ae7f74efbbf6d"
         }
       ],
       "functions": [
@@ -2904,7 +2915,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.24"
+      "version": "2026.12.26"
     },
     {
       "about": {
@@ -2957,7 +2968,7 @@
         {
           "bytes": 12810,
           "path": "libreoffice.pins",
-          "sha256": "318ccdcd209eecada78e008730fdd02b67566633d3b8f703a49145519fbfdd58"
+          "sha256": "338f519638c6ae60ab5f21da53301d51a8fc64043941bd44cc83fb9aafe9b6f6"
         }
       ],
       "functions": [
@@ -2986,7 +2997,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.22"
+      "version": "2026.12.27"
     },
     {
       "about": {
@@ -3017,9 +3028,9 @@
       "description": "reclogin, the login screen",
       "files": [
         {
-          "bytes": 8904,
+          "bytes": 8915,
           "path": "login-screen.rhai",
-          "sha256": "887fa91e0626fbfae5d2847a4577b60746efe879acf26138256fd8766bbc78b8"
+          "sha256": "42464ffa731cba7a62d33a697cdfc225f6e1908ba3d17845f27c6c03a6b09f2e"
         }
       ],
       "functions": [
@@ -3087,14 +3098,14 @@
       "description": "LXQt's image viewer",
       "files": [
         {
-          "bytes": 1951,
+          "bytes": 2067,
           "path": "lximage-qt.rhai",
-          "sha256": "f412ca1da70ddebb0b77db581353b203d0f670a15cd9086f149bf3fed635438b"
+          "sha256": "e1a449c6c40192e48e737500deae13e8bb93bd158ba8351b816c6bccab4014d6"
         },
         {
-          "bytes": 346,
+          "bytes": 1613,
           "path": "lximage-qt.pins",
-          "sha256": "2a9c34d41692a2bd70e4030c394753d3caaf9b6dd11b1e5d6eaa516d5807b3aa"
+          "sha256": "9c721e2f553e0c56a70c85b789a34b315fc2ab566ceac0d25c4d718532402189"
         }
       ],
       "functions": [],
@@ -3122,7 +3133,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.22"
+      "version": "2026.12.27"
     },
     {
       "about": {
@@ -3164,9 +3175,9 @@
           "sha256": "2a8579b7f7c6bf41f4c2d98456e5f5e2e56c3d4f2c0f5571777fa49978724aac"
         },
         {
-          "bytes": 522,
+          "bytes": 726,
           "path": "lxqt-archiver.pins",
-          "sha256": "72b87406da57e1868f4c36e60c4324692d219654a69462d7427879e5de0dc6df"
+          "sha256": "50e947e32fcb0a39b57b3732422837a2cb0a5a36873bca7d0c1c67409259e39d"
         }
       ],
       "functions": [],
@@ -3194,12 +3205,12 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.22"
+      "version": "2026.12.27"
     },
     {
       "about": {
         "category": "utilities",
-        "details": "LXQt on X11 (XLibre): the session, panel, runner, settings, notifications, power management, the polkit agent and Openbox, with the picom compositor, gvfs for removable drives, phones, cameras and network shares, the desktop portals, keyboard and monitor settings, notify-send and the Adwaita cursor theme. AcornOS's default desktop; removing it and installing another desktop is how desktops are changed.",
+        "details": "LXQt on X11 (XLibre): the session, panel, runner, settings, notifications, power management, the polkit agent and Openbox, with the picom compositor, gvfs for removable drives, Android phones, cameras and network shares, the desktop portals, keyboard and monitor settings, notify-send and the Adwaita cursor theme. AcornOS's default desktop; removing it and installing another desktop is how desktops are changed.",
         "homepage": "https://lxqt-project.org",
         "keeps": [],
         "kind": "system",
@@ -3226,9 +3237,9 @@
       "description": "The LXQt desktop on X11",
       "files": [
         {
-          "bytes": 17027,
+          "bytes": 25447,
           "path": "lxqt.rhai",
-          "sha256": "426db5583dec567053647d155706d5e0f2eb870e5f7a7aebb60ac7fd80000a25"
+          "sha256": "c127cd89bb0097a62c1a6c838f0a0df44535f3c7a023f82b828219a45b3c7036"
         },
         {
           "bytes": 18000,
@@ -3246,9 +3257,9 @@
           "sha256": "9b448406d3b0304884688cd4cb6bb36942377b9b3485932036105bd2d4c367bc"
         },
         {
-          "bytes": 21215,
+          "bytes": 28821,
           "path": "lxqt.pins",
-          "sha256": "537fdebda6b721e0491cee24a53cec5d7f64ce166fa3f4c4e11c562053dbbaf1"
+          "sha256": "f169e7b3c504656eacc8fea9f0413240160e4ace2f07dc6e9be1c0d06c4f061e"
         }
       ],
       "functions": [
@@ -3278,7 +3289,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.22"
+      "version": "2026.12.27"
     },
     {
       "about": {
@@ -3307,14 +3318,14 @@
       "description": "Manual pages",
       "files": [
         {
-          "bytes": 3690,
+          "bytes": 3708,
           "path": "manuals.rhai",
-          "sha256": "47d499292a45a9a90e7b97db88b2af3dc43a46cf017957fbb3542b8b27c458d6"
+          "sha256": "8767f039fac9305f192a93343aa13842c27cba62e3d8fd931ee547837fb5cc01"
         },
         {
-          "bytes": 2078,
+          "bytes": 2255,
           "path": "manuals.pins",
-          "sha256": "8871b1ff2d164a20e09f7402e0b21f7a37a44c1f109b46957da228ff92b30276"
+          "sha256": "a74d228a535e66205bf2c32d4c7558972cb232a7273670d86738b4914a40f07a"
         }
       ],
       "functions": [
@@ -3345,7 +3356,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.24"
+      "version": "2026.12.27"
     },
     {
       "about": {
@@ -3446,9 +3457,9 @@
           "sha256": "4901eb9f800c0a38638fc3a1bab3cf22a979cd80c7e3e87790cb86f904d08826"
         },
         {
-          "bytes": 2238,
+          "bytes": 1892,
           "path": "mousepad.pins",
-          "sha256": "28cd6a9dccdc7729d31f760f9c8f460ad5d9edad6ca135786a3d3057cb2072bb"
+          "sha256": "9d672ecaec3d13dd98a2eba5b9300cac7b99f0e7e925fd7c751d868b3bc11b09"
         }
       ],
       "functions": [],
@@ -3476,7 +3487,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.22"
+      "version": "2026.12.27"
     },
     {
       "about": {
@@ -3519,7 +3530,7 @@
         {
           "bytes": 3158,
           "path": "mpv.pins",
-          "sha256": "d20486995cbe7694068d529e905a396bf67cf5af47162e19607150cb8f07a5ca"
+          "sha256": "8feedd1287742a9c5e25690ba93b4fbe62e808e021f8182c24ab1ad8ae4dd8c4"
         }
       ],
       "functions": [],
@@ -3546,7 +3557,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.22"
+      "version": "2026.12.27"
     },
     {
       "about": {
@@ -3632,14 +3643,14 @@
       "description": "Network settings in the desktop, with OpenVPN",
       "files": [
         {
-          "bytes": 2184,
+          "bytes": 2949,
           "path": "network-ui.rhai",
-          "sha256": "32d523cae107fe903ce11264431a3fccc75dfd3418b4b657ac4383cce220665a"
+          "sha256": "3a8c6eeebd5baa71b40d1c7ed5fa9baa83f57f091c47213f9caca270617ee56a"
         },
         {
-          "bytes": 4100,
+          "bytes": 5949,
           "path": "network-ui.pins",
-          "sha256": "b9450b0b4e64b22068ea4a38f1cc8d0d62544157c1910e9406be27e89076f938"
+          "sha256": "02b469364131f4ec326ef4860506f6dc8b0820c2d180acdf731ed7c520919ec0"
         }
       ],
       "functions": [],
@@ -3668,7 +3679,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.24"
+      "version": "2026.12.27"
     },
     {
       "about": {
@@ -3699,14 +3710,14 @@
       "description": "NetworkManager (WiFi on desktop variants, wired-only on EmberOS)",
       "files": [
         {
-          "bytes": 4216,
+          "bytes": 5543,
           "path": "network.rhai",
-          "sha256": "7dc5bbb5bdcb47f8231df8f5fd781e9570cf0898ab7195051d6722bb7c6172db"
+          "sha256": "2cde07e5164338f8e1bbf03098b58c5bd7ef5b4b42e44876ad23d6aaa2ea9037"
         },
         {
-          "bytes": 4961,
+          "bytes": 5168,
           "path": "network.pins",
-          "sha256": "0d038b060a1201463a4006f34e6266d75716589aa153fab067ee8697bc582af4"
+          "sha256": "285ea5c41855a894903a4ac34a1c112170d3cbb94941cb34b3ebdeda05afbb24"
         }
       ],
       "functions": [
@@ -3739,7 +3750,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.24"
+      "version": "2026.12.27"
     },
     {
       "about": {
@@ -3837,7 +3848,7 @@
         {
           "bytes": 660,
           "path": "onlyoffice.pins",
-          "sha256": "28dd67080868518f80277ff7af6edf5c661fa4110bb9406849d6a0d8ba9d1d36"
+          "sha256": "64f55d7b89b4bbc00b8e25a8d70c60ca85f3122211b578e523fd28fa934182a3"
         }
       ],
       "functions": [
@@ -3870,7 +3881,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.24"
+      "version": "2026.12.26"
     },
     {
       "about": {
@@ -3975,9 +3986,9 @@
           "sha256": "dd8483719720bd9a1a3d22e1d996de650fca5eaf2cbcbec64055f361abbab144"
         },
         {
-          "bytes": 567,
+          "bytes": 773,
           "path": "pavucontrol-qt.pins",
-          "sha256": "0dff64b2faac173bb01af1ea56b573c1dfbf6f1570ccd81825a6cb7fa7337439"
+          "sha256": "cb6f9dc29e7544909e059f10971284a81406436e4e9a6a2ff56f7c25c0c6b679"
         }
       ],
       "functions": [],
@@ -4005,7 +4016,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.22"
+      "version": "2026.12.27"
     },
     {
       "about": {
@@ -4056,9 +4067,9 @@
           "sha256": "9b448406d3b0304884688cd4cb6bb36942377b9b3485932036105bd2d4c367bc"
         },
         {
-          "bytes": 346,
+          "bytes": 544,
           "path": "pcmanfm-qt.pins",
-          "sha256": "aee1fbe664618975d26ad3f2147a499a03b5b0071764fb07bfe11975617b5c64"
+          "sha256": "f3025c39a5d674db90f45469fe23af11f82ccf971c2cca37e02564062ea0f187"
         }
       ],
       "functions": [
@@ -4088,7 +4099,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.22"
+      "version": "2026.12.27"
     },
     {
       "about": {
@@ -4198,7 +4209,7 @@
         {
           "bytes": 623,
           "path": "plasma-systemmonitor.pins",
-          "sha256": "e4c3e0a4c14dd87abd17927339939f2aaa8e0e5b9db4fafbb84a57690fadd6d4"
+          "sha256": "354529c126cc371224ea5d5e3045701cd06adaf53667442f8781d1fefb7b0a4d"
         }
       ],
       "functions": [],
@@ -4227,7 +4238,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.24"
+      "version": "2026.12.26"
     },
     {
       "about": {
@@ -4278,9 +4289,9 @@
           "sha256": "9b448406d3b0304884688cd4cb6bb36942377b9b3485932036105bd2d4c367bc"
         },
         {
-          "bytes": 48933,
+          "bytes": 48936,
           "path": "plasma.pins",
-          "sha256": "84633d3e07361a54496f6e655d0dbbb8f8189e4c104b553f6c52c5fe23c56dd3"
+          "sha256": "2434094606cff67a4585449da02c5eed3e40983522f8f6816184a9bbcebc2150"
         }
       ],
       "functions": [
@@ -4311,7 +4322,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.24"
+      "version": "2026.12.26"
     },
     {
       "about": {
@@ -4350,9 +4361,9 @@
           "sha256": "a425513166dc50fccb9bd3c54501ff0233a1e446b9b0c7dc49e77d6b94931771"
         },
         {
-          "bytes": 1439,
+          "bytes": 1664,
           "path": "print-manager.pins",
-          "sha256": "6ff9cdbaac505ea891709e3ab2fdb26b4c85ac1032b9a90d25ff7f00d82313d6"
+          "sha256": "2bf58328afc742b67696f2d7649a187258fb725d220c7c6bcb391c37e21160a5"
         }
       ],
       "functions": [],
@@ -4381,12 +4392,12 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.24"
+      "version": "2026.12.26"
     },
     {
       "about": {
         "category": "utilities",
-        "details": "CUPS with its filters and driverless network printers found through Avahi; IPP over USB on LevitateOS, and the printer settings program system-config-printer on AcornOS. Plasma's printer settings are the print-manager recipe, which needs both this and Plasma.",
+        "details": "CUPS with its filters and driverless network printers found through Avahi; IPP over USB on LevitateOS, and the printer settings program system-config-printer on AcornOS. On AcornOS, USB printers and scanners that only speak IPP over USB are not supported. Plasma's printer settings are the print-manager recipe, which needs both this and Plasma.",
         "homepage": "https://openprinting.github.io/cups/",
         "keeps": [],
         "kind": "system",
@@ -4411,14 +4422,14 @@
       "description": "Printing: CUPS with driverless printers",
       "files": [
         {
-          "bytes": 6255,
+          "bytes": 6341,
           "path": "printing.rhai",
-          "sha256": "32914463aa6be61c01ed29a6db0a698b16e5e97aeb1016422babf46983e28b54"
+          "sha256": "712f217d3e6205d291bdb74a81034d65d7ed2f2c87b46b27059e9ad18df26a95"
         },
         {
-          "bytes": 15769,
+          "bytes": 15977,
           "path": "printing.pins",
-          "sha256": "045b11551bad45ed006948ca7b4269cd29175d973731638850742d2d8f844ae2"
+          "sha256": "6b76ec74651853edaea9f91091af552694d26b5fbe7ebef775a211c34d7055be"
         }
       ],
       "functions": [
@@ -4449,7 +4460,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.24"
+      "version": "2026.12.27"
     },
     {
       "about": {
@@ -4544,9 +4555,9 @@
           "sha256": "7a7b8931548ae819cce0d7703b3a234e3beaf8f3c1ae5f29f8a0b03ff6285859"
         },
         {
-          "bytes": 1546,
+          "bytes": 1403,
           "path": "qalculate-qt.pins",
-          "sha256": "e7738a89516bb754fb565aac20b5db60585131abd392ffc48427ada5cfdd159c"
+          "sha256": "d024e8e0cb4448d62dca43a19def544907f7be72ee6553b658dfa54f38b9b742"
         }
       ],
       "functions": [],
@@ -4574,7 +4585,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.22"
+      "version": "2026.12.27"
     },
     {
       "about": {
@@ -4615,9 +4626,9 @@
           "sha256": "780e9f759c513cce6f85706e9d64ab6b999c9a7fc8d4a950f7d901603bdf7cda"
         },
         {
-          "bytes": 326,
+          "bytes": 511,
           "path": "qps.pins",
-          "sha256": "031efaa8395079f8c51fea97c3e7c20b6779c46e419279da95c5186cf7ed4184"
+          "sha256": "15c663ce8008f071a2f1ebe147efdbbfd461a8e176da8070234e795995b76a7d"
         }
       ],
       "functions": [],
@@ -4645,7 +4656,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.22"
+      "version": "2026.12.27"
     },
     {
       "about": {
@@ -4696,9 +4707,9 @@
           "sha256": "9b448406d3b0304884688cd4cb6bb36942377b9b3485932036105bd2d4c367bc"
         },
         {
-          "bytes": 533,
+          "bytes": 928,
           "path": "qterminal.pins",
-          "sha256": "f0bdd5f3a376a89e544d971832d9e8a13186bef181d84759e9680f9351e6efd3"
+          "sha256": "7d8056b6ea5a5c7905a1165245917f3878f9c0fa0af5bfc3c21303a3e5965356"
         }
       ],
       "functions": [
@@ -4728,7 +4739,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.22"
+      "version": "2026.12.27"
     },
     {
       "about": {
@@ -4821,7 +4832,7 @@
         {
           "bytes": 6518,
           "path": "rec-apps.rhai",
-          "sha256": "03d70061071674a5803c36bd0eaadadd4329427726a6097e69a314d70a45dd2a"
+          "sha256": "28b18a911fb15b8f46e87767797dd543c185bcb723c2493d2f4dc2f3d9b0e8d7"
         }
       ],
       "functions": [],
@@ -4891,9 +4902,9 @@
           "sha256": "70d0fe0b472ff61ece734a6a9b63ceb780b9b7c9a2c0d971806ace7d63c9b4c7"
         },
         {
-          "bytes": 342,
+          "bytes": 536,
           "path": "resources.pins",
-          "sha256": "f97f018edccaf8964255167ae68451ff3f45d69047bcd6cef015f042eeb89114"
+          "sha256": "a53d7734eb327db1417bad928a3043cb77d7e5ca3fa5e1274e93b433cdfc1a82"
         }
       ],
       "functions": [],
@@ -4921,7 +4932,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.22"
+      "version": "2026.12.27"
     },
     {
       "about": {
@@ -5016,9 +5027,9 @@
           "sha256": "5c1e5e21684a622f46549f5d43748f3036a3a0ceb71bd23d4a60d22a77ee96ac"
         },
         {
-          "bytes": 10576,
+          "bytes": 11391,
           "path": "screen-reader.pins",
-          "sha256": "a87003a2caade956f6a00c0db85d6ba65fc1a33f599fe85938d4f7d71c76c0fc"
+          "sha256": "71f4e43357fe1d809f9567ce126c59fd34e68dff2866162a59dfa46e9c248a89"
         }
       ],
       "functions": [
@@ -5049,7 +5060,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.24"
+      "version": "2026.12.27"
     },
     {
       "about": {
@@ -5090,9 +5101,9 @@
           "sha256": "651a9be62e88e58239adb4c4fade7bfd3d1e425248a2c81aeee4da9ff481c44d"
         },
         {
-          "bytes": 345,
+          "bytes": 542,
           "path": "screengrab.pins",
-          "sha256": "c94cff94f040e3576bd9b1bf800eecc15c1149330b2900273b0c9e509b51491b"
+          "sha256": "75df3d574a0b33b56efa9635c546a60c1451793831c25144f29b8b5df7fbb319"
         }
       ],
       "functions": [],
@@ -5120,7 +5131,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.22"
+      "version": "2026.12.27"
     },
     {
       "about": {
@@ -5156,14 +5167,14 @@
       "description": "A scanning program, with the scanner drivers",
       "files": [
         {
-          "bytes": 2485,
+          "bytes": 2625,
           "path": "simple-scan.rhai",
-          "sha256": "4cb88e77ebe9a27d1f5a1058bee155a90988e5f562c287fa54f07e01d2b04028"
+          "sha256": "c26c7c0a5633e5cc9359290f0f80bf92cd3cb14972a90e6e4190e30b118a50c8"
         },
         {
-          "bytes": 25647,
+          "bytes": 26038,
           "path": "simple-scan.pins",
-          "sha256": "62eac21dd1d6ba3178f8f81164c9d6a02062715b9c28633564e32df586975a05"
+          "sha256": "51708f69bb44dd3e42a88c91c1cd6e37361cfa086926586b5a4f83803fe76db6"
         }
       ],
       "functions": [],
@@ -5191,7 +5202,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.22"
+      "version": "2026.12.27"
     },
     {
       "about": {
@@ -5234,7 +5245,7 @@
         {
           "bytes": 2895,
           "path": "skanlite.pins",
-          "sha256": "30aab8d74167075974d672a927535ec42ba6803b5482391c4dd4d1e1dfe09fd3"
+          "sha256": "40f8f33f8b52f2e0622b15f8053220f43fa319c6c22c55a35c4a215c59daf806"
         }
       ],
       "functions": [
@@ -5265,7 +5276,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.24"
+      "version": "2026.12.26"
     },
     {
       "about": {
@@ -5308,7 +5319,7 @@
         {
           "bytes": 732,
           "path": "spectacle.pins",
-          "sha256": "fb62c552d4fb62b94dbe27beba99e56308b165a81780bd2168513272ec69a1c9"
+          "sha256": "eb143a0b108a106e71453b78e3ffbb768fd1c74ad64abebf204140cec0d262c7"
         }
       ],
       "functions": [],
@@ -5337,7 +5348,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.24"
+      "version": "2026.12.26"
     },
     {
       "about": {
@@ -5372,9 +5383,9 @@
           "sha256": "b8d9695b6e20f2102c66e644e480d7d2a6fbf496082aa93c2d8245f85f29b241"
         },
         {
-          "bytes": 5437,
+          "bytes": 5657,
           "path": "spelling.pins",
-          "sha256": "7c6b85494826f3095f4f935797660d543672131ead2eaac3940f4cf075ad20f8"
+          "sha256": "cb44776961f3e784d61359762ea9975424737e9316f2ef7a7906814801f9e118"
         }
       ],
       "functions": [],
@@ -5403,7 +5414,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.24"
+      "version": "2026.12.27"
     },
     {
       "about": {
@@ -5447,7 +5458,7 @@
         {
           "bytes": 1557,
           "path": "spotify.pins",
-          "sha256": "8d29fb4065f9a30346e4a247ac8dc8305ca45e6b1301c2c574ca76a963fc1296"
+          "sha256": "28f2f6a8cb707c4c789ec4ecd1b2396d84a425a2250d81a666f1c60166769072"
         }
       ],
       "functions": [
@@ -5478,7 +5489,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.24"
+      "version": "2026.12.26"
     },
     {
       "about": {
@@ -5524,7 +5535,7 @@
         {
           "bytes": 640,
           "path": "steam.pins",
-          "sha256": "9f39b1be803173c994ed21c6ca91a631105d2dbbcf29a41e2fcc52ef9f2bcf72"
+          "sha256": "ba60b3af8cf9e58eb94ccb4210d05763dee4ed42af70f3a966c2ea05c509478e"
         }
       ],
       "functions": [
@@ -5555,7 +5566,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.24"
+      "version": "2026.12.26"
     },
     {
       "about": {
@@ -5585,17 +5596,19 @@
       "description": "File thumbnails",
       "files": [
         {
-          "bytes": 2006,
+          "bytes": 2639,
           "path": "thumbnailers.rhai",
-          "sha256": "c2ff03d9226d16a031b2aa1aa9c520d31f3f7e0c529526ed3869b8a71f2dcbae"
+          "sha256": "66939b9bb635b30fc6a51222f7626547cdc6d566ba403eb4477f0bcab133938f"
         },
         {
           "bytes": 914,
           "path": "thumbnailers.pins",
-          "sha256": "138f71e4ce37cae7c1a10d610bfd2b7be0a89dcf9098e76b04d57e08c47672d3"
+          "sha256": "ddac2e5193b4aa91c29f6bfc72fcaff786ce0c87d1446c8072e090314d5ccf1c"
         }
       ],
-      "functions": [],
+      "functions": [
+        "configure"
+      ],
       "name": "thumbnailers",
       "needs": {
         "defines": {},
@@ -5621,12 +5634,12 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.24"
+      "version": "2026.12.27"
     },
     {
       "about": {
         "category": "drivers-codecs",
-        "details": "bolt, which authorises Thunderbolt devices; Plasma's settings page for it on LevitateOS.",
+        "details": "bolt, which authorises Thunderbolt devices; Plasma's settings page for it on LevitateOS. On AcornOS nothing asks: authorise a device once with `boltctl enroll`.",
         "homepage": "https://gitlab.freedesktop.org/bolt/bolt",
         "keeps": [],
         "kind": "system",
@@ -5651,17 +5664,19 @@
       "description": "Thunderbolt device authorisation",
       "files": [
         {
-          "bytes": 2051,
+          "bytes": 2935,
           "path": "thunderbolt.rhai",
-          "sha256": "49b98876cc12501112d4f717190b6326524feb7caa0107706e2c84c5a4edb75d"
+          "sha256": "6de3421661ece48e333c2f5b2a3fb74d5f286956f3c8ccc80511868c5978a18e"
         },
         {
           "bytes": 1110,
           "path": "thunderbolt.pins",
-          "sha256": "be33672dd1dbb4ff7dc86c842b1e17e60b0bdba9398ddc91e1c023fd17841447"
+          "sha256": "b4a35f81c4bdce002bf1150d110ecea85d75eb14c461f72efd468feb048afcbf"
         }
       ],
-      "functions": [],
+      "functions": [
+        "configure"
+      ],
       "name": "thunderbolt",
       "needs": {
         "defines": {},
@@ -5687,7 +5702,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.24"
+      "version": "2026.12.27"
     },
     {
       "about": {
@@ -5784,7 +5799,7 @@
         {
           "bytes": 822,
           "path": "vm-guest.pins",
-          "sha256": "1663bcee6a3ff230cedd2d6906d794c0faf0914971233d604753a4c84dea8c41"
+          "sha256": "dd2c66586163ddd9b30e88a89e589a21d686ef01074185028e046f5cbe527d5f"
         }
       ],
       "functions": [
@@ -5814,12 +5829,12 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.24"
+      "version": "2026.12.27"
     },
     {
       "about": {
         "category": "utilities",
-        "details": "recweb, the web console of EmberOS: software, the two roots, releases, services, logs, disks, network and a terminal, in a browser on port 9090. It is started by its socket on the first connection and stops again when idle, and runs as its own account recweb. The firewall does not open port 9090 by default; open it only on a trusted network. Removing it leaves the system as it is without a web console.",
+        "details": "recweb, the web console of EmberOS: software, the two roots, releases, services, logs, disks, network and a terminal, in a browser on port 9090. It is started by its socket on the first connection and stops again when idle, and runs as its own account recweb. The firewall keeps port 9090 closed; open it for private addresses to reach the console from another computer. Removing it leaves the system as it is without a web console.",
         "homepage": "https://github.com/LevitateOS/recweb",
         "keeps": [],
         "kind": "system",
@@ -5828,7 +5843,7 @@
         ],
         "license": "(MIT OR Apache-2.0) AND OFL-1.1 AND MIT",
         "steps": {
-          "build": "Unpacks it and keeps the program, its service and socket units, its account, its firewalld service definition and the licences.",
+          "build": "Unpacks it and keeps the program, its service and socket units, its account and the licences.",
           "download": "Downloads the pinned prebuilt archive and checks its SHA-256.",
           "install": "Publishes the system tree for Recipe to write into the system root, with a receipt, and enables the socket at boot."
         },
@@ -5841,9 +5856,9 @@
       "description": "recweb, the web console",
       "files": [
         {
-          "bytes": 5601,
+          "bytes": 5827,
           "path": "web-console.rhai",
-          "sha256": "9b2da32ab13e091269bb436f2dd6fa3b268543d50c998e2b90223c250a9fb25c"
+          "sha256": "dd7920cce00a35c9bc53637bfd98a63b1d846597fb539f7a3d627e4d23811371"
         }
       ],
       "functions": [
@@ -5905,12 +5920,12 @@
         {
           "bytes": 7367,
           "path": "xlibre.rhai",
-          "sha256": "6b70fa0806d9d98f4fc9223ff3423bbc71eedf6b1cb7ce373be3f25f50251e82"
+          "sha256": "0f77f7d53e827ea65c189876cc9d5039f2c4e3d2a6d219ec5e5aebf6beb8bfb7"
         },
         {
           "bytes": 1375,
           "path": "xlibre.pins",
-          "sha256": "3d28b73a1edf8a37f56849338bf6d2a0d42d76b64d3e3864abc690b55ed2deb3"
+          "sha256": "8f97eb06e7c63fca01fee46bbef918309366bfac7442f174c07f7d9df327e94c"
         }
       ],
       "functions": [
@@ -5943,7 +5958,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.22"
+      "version": "2026.12.27"
     },
     {
       "about": {
