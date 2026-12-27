@@ -24,7 +24,7 @@ const RECIPE_API = 1;
 // recipe install --any-libc antigravity.
 // No UPSTREAM: the tarball is on Google's storage, not a GitHub release, and no release page is known to read.
 const STARTER = `#!/bin/sh
-# Starts Antigravity from its package: finds the package through the profile's symlink, names the carried
+# Starts Antigravity from its package: finds the package from its own real path, names the carried
 # runtime's data to the libraries that read it, and runs the program itself (never through the loader:
 # Chromium starts its helpers through /proc/self/exe, which must be the program).
 set -eu
@@ -41,7 +41,7 @@ export GLYCIN_DATA_DIR="$share"
 printenv LANG >/dev/null || export LANG=C.UTF-8
 exec "$lib/antigravity/antigravity" "$@"
 `;
-const STARTER_SHA256 = "5e233f8864b09da0bd6bd64cf82f690143fd90218b5c2cb6508d45c9d03e00c3";
+const STARTER_SHA256 = "85929faf2b4e6c475544568f8b518f2044000d62990e3027d8aaa952beff8f76";
 const DESKTOP_ENTRY = `[Desktop Entry]
 Type=Application
 Name=Antigravity
@@ -70,6 +70,7 @@ const ABOUT = #{
     homepage: "https://antigravity.google",
     license: "proprietary (Google terms; bundles Electron MIT, Chromium and Apache-2.0 parts)",
     adds: #{ programs: ["antigravity"], menu: ["Antigravity"] },
+    agents: ["antigravity"],
     steps: #{
         download: "Downloads the pinned Antigravity tarball from Google's storage and checks its SHA-256. Google publishes no checksum; the digest is from our own download on 2026-12-24.",
         build: "Puts the application under lib/antigravity without its setuid helper, adds the desktop runtime's data, rewrites the program and its libraries to the carried C library and libraries, and adds a starter, a menu entry and an icon; nothing is compiled.",

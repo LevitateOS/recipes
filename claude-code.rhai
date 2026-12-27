@@ -10,8 +10,9 @@ const RECIPE_API = 1;
 // DISABLE_AUTOUPDATER=1 (stops the background update check) and DISABLE_UPDATES=1 (also blocks `claude update` and
 // `claude install`, so Recipe is the only way the program changes), then execs it. Both variables are documented at
 // https://code.claude.com/docs/en/setup#disable-auto-updates ; the documented settings.json `env` key would write
-// into the user's home, so the launcher is used instead. Packages hold no symlinks, so the launcher follows its own
-// link (the profile's bin/claude links into the package) the way pi.rhai does.
+// into the user's home, so the launcher is used instead. It finds lib/claude-code from its own real path, the way
+// pi.rhai does. claude is an AI agent (ABOUT.agents), so the profile's bin/claude is Recipe's script, which runs
+// this launcher by its path in the package.
 const NEEDS = #{
     outputs: #{ "package": "directory" },
     network: ["downloads.claude.ai:443"],
@@ -27,6 +28,7 @@ const ABOUT = #{
     homepage: "https://claude.com/product/claude-code",
     license: "proprietary (Anthropic Commercial Terms, all rights reserved)",
     adds: #{ programs: ["claude"], menu: [] },
+    agents: ["claude"],
     steps: #{
         download: "Downloads the pinned file from Anthropic and checks it against the digest in Anthropic's signed release manifest.",
         build: "Writes the launcher bin/claude, which turns the program's own updater off; nothing is compiled.",

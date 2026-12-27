@@ -4,7 +4,8 @@ const RECIPE_API = 1;
 // native/linux/prebuilds/linux-x64/linux-platform-x11.node). Upstream publishes a glibc build only.
 // Archive SHA-256: upstream SHA256SUMS at the pinned release, verified against our own download; nothing is compiled.
 // Packages may not hold symlinks, so the tree lives whole under lib/pi/ and bin/pi is a small launcher, the same
-// pattern go.rhai uses, but following its own symlink first (the profile's bin/pi links into the package): it sets
+// pattern go.rhai uses, but finding the package from its own real path (pi is an AI agent, ABOUT.agents, so the
+// profile's bin/pi is Recipe's script, which runs this launcher by its path in the package): it sets
 // PI_PACKAGE_DIR (documented upstream) and execs lib/pi/pi, whose real path keeps the binary beside its assets.
 // The archive carries no licence file, so LICENSE (MIT) comes from the same pinned upstream tag; its SHA-256 was
 // computed from a download on 2026-12-22.
@@ -23,6 +24,7 @@ const ABOUT = #{
     homepage: "https://pi.dev",
     license: "MIT",
     adds: #{ programs: ["pi"], menu: [] },
+    agents: ["pi"],
     steps: #{
         download: "Downloads the pinned upstream release archive and its licence file, checking the archive against upstream's SHA256SUMS and every SHA-256.",
         build: "Writes the launcher bin/pi; nothing is compiled.",

@@ -20,6 +20,7 @@ const ABOUT = #{
     homepage: "https://dev.meta.ai",
     license: "proprietary (Meta terms)",
     adds: #{ programs: ["muse"], menu: [] },
+    agents: ["muse"],
     steps: #{
         download: "Downloads the pinned file from Meta and checks it against the digest in Meta's release manifest.",
         install: "Puts the muse command in bin.",

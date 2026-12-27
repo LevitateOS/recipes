@@ -19,6 +19,7 @@ const ABOUT = #{
     homepage: "https://github.com/openai/codex",
     license: "Apache-2.0",
     adds: #{ programs: ["codex"], menu: [] },
+    agents: ["codex"],
     steps: #{
         download: "Downloads the pinned upstream musl release archive and its licence and notice files, checking every SHA-256.",
         install: "Puts the codex command in bin and its licence and notice in share/licenses/codex.",

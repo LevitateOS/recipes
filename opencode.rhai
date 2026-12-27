@@ -22,6 +22,7 @@ const ABOUT = #{
     homepage: "https://opencode.ai",
     license: "MIT",
     adds: #{ programs: ["opencode"], menu: [] },
+    agents: ["opencode"],
     steps: #{
         download: "Downloads the pinned upstream release archive and its licence file, checking every SHA-256.",
         install: "Puts the opencode command in bin and its licence in share/licenses/opencode.",
