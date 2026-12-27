@@ -28,10 +28,8 @@ gcc-gdb 08933fc60a3c843ecc6e82e8edfef7202e0c343279f74bd2ab92973487249320 30307 -
 gdb f0b38812c25d8f34150fe5b40990f0fd620c35cccf7e4297a3fe576e64f51f74 5036585 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/gdb-16.3-r4.apk GPL-3.0-or-later AND LGPL-3.0-or-later
 isl26 782cbf6fb40a40b3a7bdc6d72ed3f9217d61f72aec4caedf8646331b0f0535d2 915986 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/isl26-0.26-r2.apk MIT
 libatomic c6fb201728605a2a3b3a336801d317b6d319bc1c7c322b2341fb25ed90423746 10236 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libatomic-15.2.0-r9.apk GPL-2.0-or-later AND LGPL-2.1-or-later
-libdebuginfod a9664638e38d9274533d3e3ca78d1737b098b7ad768f2ef9ac408e72337d3365 34304 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libdebuginfod-0.195-r0.apk GPL-3.0-or-later AND ( GPL-2.0-or-later OR LGPL-3.0-or-later )
 libgcc-static a1afacfc4b1c678f14a1597aa5dc9a68a934ccbcacfb2ec7789a5dffd8f29eae 2251036 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libgcc-static-15.2.0-r9.apk GPL-2.0-or-later AND LGPL-2.1-or-later
 libstdc++-dev 08637b567639953254e8082f557113bf21b30490fb021fbfed17ec62fa69c83b 4145105 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libstdc++-dev-15.2.0-r9.apk GPL-2.0-or-later AND LGPL-2.1-or-later
 linux-headers 45e0d4df3e4002122c953d0af6e208f1e8369fc6c88c67138400b87f871fd54b 2017036 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/linux-headers-7.2.1-r0.apk GPL-2.0-only
 mpc1 9ed0cea03ed6ffbda84f5a34d53652cd75e2f24af3afb3c398a3d89e93ba4f51 48546 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/mpc1-1.3.1-r1.apk LGPL-3.0-or-later
-musl-dbg 80f05ff93e1c6abd49f51047ae987d27507c6989cdf5baad60bf40f5894fee60 1028738 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/musl-dbg-1.2.6-r7.apk MIT
 musl-dev 4919412b97031273abfb67a863b51a93b3cdbd7e76e8740d73a9409660c4843d 3422049 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/musl-dev-1.2.6-r7.apk MIT
