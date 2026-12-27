@@ -54,14 +54,14 @@ let deps = ["desktop-libs", "backup"];
 // Their paths start at usr/, so the top folder is kept (strip: false).
 const SOURCES = #{
     glibc: #{
-        url: "https://github.com/LevitateOS/prebuilt/releases/download/desktop-apps-2cc2d258871c45fe/desktop-apps-levitate.tar.gz",
-        sha256: "c6d17cc5c15ae03bcd1efecc9995e0f4559b08ce623c2abdfaf32ca1afd1cb7f",
+        url: "https://github.com/LevitateOS/prebuilt/releases/download/desktop-apps-044c6dea4f89d2ef/desktop-apps-levitate.tar.gz",
+        sha256: "4cc1b74c6def4fa0643904f85c467775259b24bbe8b3162f071354915f27e741",
         strip: false,
         libc: "glibc",
     },
     musl: #{
-        url: "https://github.com/LevitateOS/prebuilt/releases/download/desktop-apps-888c57da5682d308/desktop-apps-acorn.tar.gz",
-        sha256: "4c753e4feecd1258c33c4fd5643aa6751bfb15ecd524896c4b0555d96976140a",
+        url: "https://github.com/LevitateOS/prebuilt/releases/download/desktop-apps-d8697d6c33db8627/desktop-apps-acorn.tar.gz",
+        sha256: "f319d3323951c760d06fae57ab9b2c29057433b5fd071789fbfa5af14e1ab130",
         strip: false,
         libc: "musl",
     },

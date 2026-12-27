@@ -67,8 +67,8 @@ let deps = ["desktop-libs"];
 // The archive is the tools family's: files directly at its root, nothing to strip.
 const SOURCES = #{
     recfirewall: #{
-        url: "https://github.com/LevitateOS/prebuilt/releases/download/tools-d00327a5143a9bf0/tools-recfirewall.tar.gz",
-        sha256: "070615ae25b4dd48cb9557beaa706873dde57da10e3acfb777c8fd6959d374c1",
+        url: "https://github.com/LevitateOS/prebuilt/releases/download/tools-e06fdfd81dfeb661/tools-recfirewall.tar.gz",
+        sha256: "5abfbe102aa8438ad8afc703ffdc00b591fe3b3dc3b2f4aa86ec35b761372a88",
         strip: false,
     },
 };
