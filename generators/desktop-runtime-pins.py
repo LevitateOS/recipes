@@ -5,7 +5,7 @@ The approach of `cargo xtask base lock` (LevitateOS xtask/src/tasks/base.rs),
 narrowed to what a carried runtime needs:
 
 - read the seeds from the recipe's `PACKAGES` declaration (a plain list,
-  docs/recipe-format.md section 2.6);
+  docs/recipe-format.md of LevitateOS/recipe, section 2.6);
 - read the Fedora RELEASE release and updates repositories' primary index
   (checked against repomd.xml), newest build of each x86_64/noarch name;
 - resolve the closure of the seeds following only *shared-library* requires

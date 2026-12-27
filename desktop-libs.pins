@@ -756,3 +756,4 @@ zix-libs 5101d7069225f7b964e4d23a9648ddaa1c96f3cc57885c03446a421e4e942d95 21043 
 
 [emberos glibc rpm]
 glib2 c38830c56386b7b524c9b739b1fc15e46fa37923d74a4039f18d4c65edb03a01 3157302 - https://dl.rockylinux.org/pub/rocky/10.3/BaseOS/x86_64/os/Packages/g/glib2-2.80.4-22.el10_3.24.x86_64.rpm LGPL-2.1-or-later
+jansson 57f9c81975b42e67632066c0873db7f0ab9c1581ca5f66cdb8eae20aca2491b6 46492 - https://dl.rockylinux.org/pub/rocky/10.3/BaseOS/x86_64/os/Packages/j/jansson-2.14-3.el10.x86_64.rpm MIT AND LicenseRef-Fedora-Public-Domain

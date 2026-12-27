@@ -7,8 +7,9 @@ const RECIPE_API = 1;
 // Hand-written: ABOUT, the seeds per C library, the accounts and the groups it
 // needs (deps). Generated: dev-tools.pins beside this file (the pinned packages and
 // the group's version), written by `cargo xtask base groups levitate` (glibc:
-// Fedora RPMs) and `cargo xtask base groups acorn` (musl: Alpine APKs) from the
-// seeds below. A package more than one group needs belongs to desktop-libs.
+// Fedora RPMs), `cargo xtask base groups acorn` (musl: Alpine APKs) and
+// `cargo xtask base groups ember` (emberos: Rocky Linux RPMs) from the seeds
+// below. A package more than one group needs belongs to desktop-libs.
 //
 // The everyday command-line tools developers and coding agents reach for, in the
 // default set of both systems: git, patch, file, rsync, tree, wget, strace, make,
@@ -35,7 +36,7 @@ const RECIPE_API = 1;
 //   expect in front of them.
 const NEEDS = #{
     outputs: #{ system: "directory" },
-    network: ["dl.fedoraproject.org:443", "kojipkgs.fedoraproject.org:443", "dl-cdn.alpinelinux.org:443"],
+    network: ["dl.fedoraproject.org:443", "kojipkgs.fedoraproject.org:443", "dl-cdn.alpinelinux.org:443", "dl.rockylinux.org:443"],
     memory_mib: 4096,
     storage_max_objects: 262144,
     timeout_secs: 7200,
@@ -45,7 +46,7 @@ const ABOUT = #{
     kind: "system",
     category: "utilities",
     libc: ["glibc", "musl"],
-    systems: ["levitateos", "acornos"],
+    systems: ["levitateos", "acornos", "emberos"],
     details: "The everyday command-line tools for developing and for coding agents: git with its credential helpers, patch, file, rsync, tree, wget, strace, make, zip and unzip, xz, zstd and bzip2, lsof, the openssl command, dig, nc and cmake. Compilers and language runtimes are the optional dev-c, dev-rust and dev-node groups.",
     homepage: "https://git-scm.com",
     license: "GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-or-later AND BSD-3-Clause AND Info-ZIP AND OpenSSL AND MPL-2.0 AND ISC",
@@ -64,6 +65,11 @@ const PACKAGE = #{ name: "dev-tools", description: "Command-line tools for devel
 const PACKAGES = #{
     glibc: ["git-credential-libsecret", "patch", "file", "rsync", "tree", "wget2-wget", "strace", "make", "zip", "xz", "zstd", "lsof", "openssl", "bind-utils", "nmap-ncat", "cmake"],
     musl:  ["git", "git-credential-libsecret", "patch", "rsync", "tree", "wget", "strace", "make", "zip", "unzip", "xz", "zstd", "bzip2", "bind-tools", "netcat-openbsd", "cmake"],
+    // Rocky Linux 10. git-core, bzip2 and unzip are named here (desktop-libs
+    // takes only glib2 there), wget is `wget`, and xz is in the base. No
+    // git-credential-libsecret: Rocky's requires the whole `git` package with
+    // its Perl scripts, and a headless server runs no secret service for it.
+    emberos: ["git-core", "patch", "file", "rsync", "tree", "wget", "strace", "make", "zip", "unzip", "zstd", "bzip2", "lsof", "openssl", "bind-utils", "nmap-ncat", "cmake"],
 };
 
 let deps = ["desktop-libs"];
@@ -76,4 +82,8 @@ fn configure(tree) {
         put_link(tree, "usr/bin/nc", "ncat");
         put_link(tree, "usr/share/man/man1/nc.1.gz", "ncat.1.gz");
     }
+    // Rocky's elfutils sets kernel.yama.ptrace_scope to 0. The kernel's own 1 stays, which
+    // recagent needs; strace and gdb still work on the programs they start.
+    let yama = join_path(tree, "usr/lib/sysctl.d/10-default-yama-scope.conf");
+    if exists(yama) { rm(yama); }
 }

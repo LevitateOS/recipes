@@ -12,7 +12,6 @@ ntfs-3g-libs b6106e5f438fe3bdfe024953021fcecb9243d0e61495d18fab070dbcc20464f9 19
 [musl apk]
 exfatprogs c2de40ebbcb303fe9d93e11a2e567a21212e906905670c7d6f674460757ce071 228405 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/exfatprogs-1.4.5-r0.apk GPL-2.0-or-later
 ntfs-3g 601d1874de48d047930ab18dd020694336ef74b74b50c27134916bf029b69553 97236 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/ntfs-3g-2026.11.23-r0.apk GPL-2.0-only
-ntfs-3g-libs 443b4326874f8a44179e7233572a627e0258d6c34700866cc17375572cff406d 140246 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/ntfs-3g-libs-2026.11.23-r0.apk GPL-2.0-only
 
 [emberos glibc rpm]
 device-mapper-event 3d0647a68861ca9aabb08d15999042be41eb58671607344c28e70ec96aac783a 38500 - https://dl.rockylinux.org/pub/rocky/10.3/BaseOS/x86_64/os/Packages/d/device-mapper-event-1.02.215-3.el10.x86_64.rpm GPL-2.0-only

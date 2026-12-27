@@ -116,7 +116,7 @@ const PLACED = [
     ["etc/security/limits.d/50-reclogin-guest.conf", 0o644],
     ["etc/ssh/sshd_config.d/50-reclogin-guest.conf", 0o644],
     // The guest's polkit rule: its name sorts before every other rule file
-    // (tools/reclogin/README.md, "The guest's polkit rule is read first").
+    // (tools/reclogin/docs/how-it-works.md, "The guest's polkit rule is read first").
     ["usr/share/polkit-1/rules.d/00-reclogin-guest.rules", 0o644],
     ["usr/libexec/reclogin/reclogin-guest-notice", 0o755],
     ["usr/share/reclogin/guest-home/.config/autostart/reclogin-guest-notice.desktop", 0o644],

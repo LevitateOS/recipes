@@ -5,8 +5,7 @@ const RECIPE_API = 1;
 // codecs already, so it needs and gets no such recipe; ABOUT.libc and
 // ABOUT.systems say so, and there is no musl source.
 //
-// Why it exists (docs/desktop-todo.md, decision 4; docs/product-handoff.md,
-// section 2.6): the desktop libraries group (desktop-libs) installs Fedora's
+// Why it exists: the desktop libraries group (desktop-libs) installs Fedora's
 // cut-down FFmpeg, libavcodec-free 9.0.2-3.fc45, which leaves out H.264, HEVC
 // and most AAC because of patents. Software of that kind is never in the image;
 // the user chooses it, and this recipe fetches it from its own upstream.

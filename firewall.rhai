@@ -42,7 +42,7 @@ const ABOUT = #{
     libc: ["glibc", "musl"],
     systems: ["levitateos", "acornos", "emberos"],
     details: "recfirewall, a firewall your AI can manage, and the nftables program it loads its rules with. One file, /etc/recfirewall.toml, says what may reach this computer, from where and why; everything else is refused. It comes with SSH and the discovery of printers and other devices open. A small service holds the rules, so that no other program can change or wipe them. `recfirewall state` shows what is open. At its first start it takes over the ports that were opened in firewalld.",
-    homepage: "https://github.com/LevitateOS/LevitateOS/tree/master/tools/recfirewall",
+    homepage: "https://github.com/LevitateOS/recfirewall",
     license: "(MIT OR Apache-2.0) AND GPL-2.0-only",
     steps: #{
         download: "Takes each pinned package and the pinned recfirewall prebuilt by their SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror, and GitHub.",

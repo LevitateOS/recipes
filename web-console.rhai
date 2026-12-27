@@ -18,8 +18,9 @@ const RECIPE_API = 1;
 // `tools-<key16>` that `prebuilt publish tools recweb` makes from tools/recweb
 // (the prebuilt family `tools`, archive `tools-recweb.tar.gz`). The archive
 // holds, flat at its root: recweb, THIRD-PARTY-LICENSES.txt, LICENSE-MIT,
-// LICENSE-APACHE, recweb.service, recweb.socket and recweb.sysusers (the last
-// three are tools/recweb/data). The key changes
+// LICENSE-APACHE, recweb.service, recweb.socket, recweb.sysusers and
+// recweb.firewalld.xml (the last four are tools/recweb/data; an archive may
+// lack the firewalld file). The key changes
 // with the program, the notice or any of those files; when it does, a new
 // archive is published and the SOURCES below must be moved to its key and
 // SHA-256 by hand: nothing generates them.
@@ -80,6 +81,7 @@ const PLACED = [
     ["recweb.service", "usr/lib/systemd/system/recweb.service", 0o644],
     ["recweb.socket", "usr/lib/systemd/system/recweb.socket", 0o644],
     ["recweb.sysusers", "usr/lib/sysusers.d/recweb.conf", 0o644],
+    ["recweb.firewalld.xml", "usr/lib/firewalld/services/recweb.xml", 0o644],
     ["LICENSE-MIT", "usr/share/licenses/web-console/LICENSE-MIT", 0o644],
     ["LICENSE-APACHE", "usr/share/licenses/web-console/LICENSE-APACHE", 0o644],
     ["THIRD-PARTY-LICENSES.txt", "usr/share/licenses/web-console/THIRD-PARTY-LICENSES.txt", 0o644],
@@ -88,7 +90,11 @@ const PLACED = [
 fn build(src, out) {
     for file in PLACED {
         let from = join_path(src.glibc, file[0]);
-        if !is_file(from) { throw "the prebuilt web console lacks " + file[0]; }
+        if !is_file(from) {
+            // firewalld's service `recweb`: placed when the archive holds it.
+            if file[0] == "recweb.firewalld.xml" { continue; }
+            throw "the prebuilt web console lacks " + file[0];
+        }
         let dest = join_path(out, file[1]);
         mkdir(dirname(dest));
         copy_file(from, dest);

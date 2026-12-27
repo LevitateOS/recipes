@@ -17,7 +17,6 @@ nftables-openrc 4a0099506ce17ec99a8ce2a561c4c7ca8c1e73dfe40a3992dedf2b9ba8d2b1a8
 
 [emberos glibc rpm]
 iptables-libs b2d94196b2adb6fc8e1dd1aa898fa6d8b9eba250000c156cb13f6f846fbe720c 392346 - https://dl.rockylinux.org/pub/rocky/10.3/BaseOS/x86_64/os/Packages/i/iptables-libs-1.8.11-16.el10_2.x86_64.rpm GPL-2.0-only AND Artistic-2.0 AND ISC
-jansson 57f9c81975b42e67632066c0873db7f0ab9c1581ca5f66cdb8eae20aca2491b6 46492 - https://dl.rockylinux.org/pub/rocky/10.3/BaseOS/x86_64/os/Packages/j/jansson-2.14-3.el10.x86_64.rpm MIT AND LicenseRef-Fedora-Public-Domain
 libnetfilter_conntrack 9e140f6d83a04a555aabee619ded1b2f2952f70fd8763b28e8a9367c64e2829d 59742 - https://dl.rockylinux.org/pub/rocky/10.3/BaseOS/x86_64/os/Packages/l/libnetfilter_conntrack-1.0.9-12.el10.x86_64.rpm GPL-2.0-or-later
 libnfnetlink 387ac350c7e6a14accf30e1d8bcb9a71b2804737583cd46fc073766f04c609da 29883 - https://dl.rockylinux.org/pub/rocky/10.3/BaseOS/x86_64/os/Packages/l/libnfnetlink-1.0.2-3.el10.x86_64.rpm GPL-2.0-or-later
 libnftnl 92c24cc6b58ef3850ba28c55626e46e2a500d4c9c4cafdff24a6495c6fe1f20e 88752 - https://dl.rockylinux.org/pub/rocky/10.3/BaseOS/x86_64/os/Packages/l/libnftnl-1.3.0-3.el10.x86_64.rpm GPL-2.0-or-later

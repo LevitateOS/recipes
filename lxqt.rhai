@@ -53,12 +53,13 @@ const PACKAGE = #{ name: "lxqt", description: "The LXQt desktop on X11" };   // 
 // menu entry is started. xev: rec-displays, below.
 // xscreensaver-extras and xscreensaver-gl-extras: xscreensaver-systemd and
 // xscreensaver-gfx, which Alpine ships with the animations (configure).
+// qtxdg-tools: qtxdg-mat, which xdg-open runs on LXQt to open a folder or file.
 const PACKAGES = #{
     musl: [
         "lxqt-desktop", "picom", "gvfs", "gvfs-mtp", "gvfs-gphoto2", "gvfs-smb", "gvfs-nfs",
         "gvfs-fuse", "gvfs-dav", "gvfs-avahi", "wsdd", "udisks2", "upower", "power-profiles-daemon",
         "openrc-settingsd", "openrc-settingsd-openrc", "redshift", "xfce4-clipman-plugin", "xev",
-        "xscreensaver-extras", "xscreensaver-gl-extras",
+        "xscreensaver-extras", "xscreensaver-gl-extras", "qtxdg-tools",
         "xdg-desktop-portal", "xdg-desktop-portal-lxqt", "setxkbmap", "xrandr", "dbus-x11",
         "adwaita-icon-theme", "breeze-icons"
     ],

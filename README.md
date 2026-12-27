@@ -1,32 +1,34 @@
 # LevitateOS recipes
 
-The official source of software for LevitateOS and AcornOS: what a person
-chooses and manages themselves, apart from the OS image. Each `NAME.rhai` is a
-recipe that [Recipe](https://github.com/LevitateOS/recipe) runs and installs
-into a profile. A recipe that starts no program runs on the host, confined; any
-other runs inside a Ginux domain, with only the network and files its `NEEDS`
-declare. [ripgrep](ripgrep.rhai) is the first.
+The official collection of software for [Recipe](https://github.com/LevitateOS/recipe), the package manager of LevitateOS, EmberOS, AcornOS and AcornOCI. It has command-line tools (ripgrep, fd, jq, gh), development tools, browsers, office programs, coding agents (Codex, Claude Code, OpenCode), and the parts the desktops are made of (Plasma, LXQt, sound, printing).
 
-The systems ship this source, so nothing needs adding there:
+Each `NAME.rhai` is one readable file: where the program comes from, what it may use, and what it installs. Every download is pinned by its checksum (for a group of distribution packages, in `NAME.pins` beside the recipe). You can read a recipe before you install it, and change it when you need something else.
+
+## Use
+
+LevitateOS, EmberOS, AcornOS and AcornOCI have this source already:
 
 ```sh
 recipe list
-sudo recipe install ripgrep
-sudo recipe update ripgrep   # installs the version the recipe names
-sudo recipe remove ripgrep
+recipe info ripgrep
+recipe install ripgrep     # for yourself; works at once, no root needed
+recipe update ripgrep
+recipe remove ripgrep
 ```
 
-On an A/B system, `sudo recipe install` is system scope: it writes into the
-unlocked other root, and the software is active when that root is booted. A
-recipe whose `ABOUT.libc` this system's C library cannot run is refused at install
-(`recipe list --json` says `runs_here: false` and why); on AcornOS (musl) that
-is every recipe built for glibc.
-
-Elsewhere, add it once:
+On another x86_64 Linux, [install Recipe](https://github.com/LevitateOS/recipe#install) and, if `recipe source list` does not show `levitate`, add it:
 
 ```sh
 recipe source add https://github.com/LevitateOS/recipes --branch master
 ```
+
+Parts of the system, such as printing or the desktop, are installed for the whole computer with `sudo recipe --system install NAME`. On a computer with two root partitions, A and B, they go into the one that is not running and are active when you start it.
+
+Not every recipe runs everywhere: `recipe info NAME` says which C library and which systems it is made for, and Recipe refuses to install one this computer does not fit. Most programs built for glibc, for example, do not run on AcornOS, which uses musl.
+
+## Licences of the programs
+
+This repository holds recipes, not programs. Recipe downloads each program when you install it and checks it against the recipe's checksum. `license` in a recipe is the program's own licence. Some are proprietary, such as Chrome, Steam, Spotify and Claude Code: the recipe says so, and their makers' terms apply to you.
 
 ## How it is used
 
@@ -60,11 +62,15 @@ committed. A push whose index is behind the recipes fails the Index check.
   `share/PATH` files.
 - Build tools publish `tools` instead, are named only under `build_deps`, and
   are never activated into a profile. Their `ABOUT.kind` is `library` so a
-  front end hides them until asked. Both OS variants use the same glibc build
+  front end hides them until asked. All systems use the same glibc build
   image; these tools run there, independently of the host C library.
 - Files beside a recipe that share its name belong to it and are fetched with
   it: `NAME.svg` is its icon, `NAME.pins` the pinned packages of a group
   (written only by the generator, never by hand).
+- Paths such as `docs/...` and `tools/...`, and the command
+  `cargo xtask base groups` in the comments, belong to the
+  [LevitateOS repository](https://github.com/LevitateOS/LevitateOS), which this
+  repository is a part of. The command writes most `NAME.pins` files.
 - [`repo.toml`](repo.toml) is what this source says about itself.
 - [`generators/`](generators) holds scripts that write pinned parts of a
   recipe, not recipes: `desktop-runtime-pins.py` regenerates the Fedora pins
@@ -91,6 +97,7 @@ recipe source add --path .
 ## Licence
 
 The recipe files, pins, generators and index are MIT OR Apache-2.0, at your
-option (`LICENSE-MIT`, `LICENSE-APACHE`). This covers every commit, including
-those made before these files existed. The `license` field inside a recipe is
-the licence of the program it installs, not of the recipe.
+choice: [LICENSE-MIT](LICENSE-MIT), [LICENSE-APACHE](LICENSE-APACHE). This
+covers every commit, including those made before these files existed. The
+`license` field inside a recipe is the licence of the program it installs, not
+of the recipe.
