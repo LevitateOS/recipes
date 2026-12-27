@@ -55,7 +55,6 @@ font-freefont 294210f9ec8b723ec0862ad5bd9105cbfb5685d03d947c66fb5df12fc3f413c3 4
 ghostscript 06c7c22579ac40907a23303737393fd15e71a947237fa0f768e221029cc67487 17171589 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/ghostscript-10.08.0-r0.apk AGPL-3.0-or-later
 jbig2dec e8ec77689821cd462c6ea6d92f7068707611b5e909055066bab3433db48264b9 55221 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/jbig2dec-0.20-r0.apk AGPL-3.0-or-later
 libdaemon 59a1e4d7bdd04c6548267d645cec5109ccd3e4850135dd34fc992dd77db483d6 10803 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libdaemon-0.14-r6.apk MIT
-libnotify 4aed63d79627dcf204287e5c8fe3e9807dc119dd8aa47926375c4047702a0a48 26953 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/libnotify-0.8.9-r0.apk LGPL-2.1-or-later
 libpaper ffcc14e62eecaba6ce3603aaad46a955be81bf0a117587f883ec5519fdbc75c6 29791 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/libpaper-2.2.8-r0.apk LGPL-2.1-or-later OR MIT
 py3-certifi 018236feb0012ccb4f2f4ef40a392fd2c9f5b578c913249f2880d6e119764363 5896 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/py3-certifi-2026.11.20-r0.apk MPL-2.0
 py3-certifi-pyc 7996bf44060e117f0e35ca80b716059f41a97672d45a38fec6e470afb19ded84 4868 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/py3-certifi-pyc-2026.11.20-r0.apk MPL-2.0
