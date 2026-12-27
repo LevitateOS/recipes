@@ -60,8 +60,8 @@ const SOURCES = #{
         libc: "glibc",
     },
     musl: #{
-        url: "https://github.com/LevitateOS/prebuilt/releases/download/desktop-apps-935528f665f07704/desktop-apps-acorn.tar.gz",
-        sha256: "50682733601177f39bf10649f24deb774b7574c130896cb367857411d4d028e4",
+        url: "https://github.com/LevitateOS/prebuilt/releases/download/desktop-apps-888c57da5682d308/desktop-apps-acorn.tar.gz",
+        sha256: "4c753e4feecd1258c33c4fd5643aa6751bfb15ecd524896c4b0555d96976140a",
         strip: false,
         libc: "musl",
     },

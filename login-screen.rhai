@@ -55,14 +55,14 @@ let deps = ["desktop-libs"];
 // so nothing is left out when it is unpacked (strip: false).
 const SOURCES = #{
     glibc: #{
-        url: "https://github.com/LevitateOS/prebuilt/releases/download/login-screen-6fc1191e81f0a738/login-screen-levitate.tar.gz",
-        sha256: "9989e387ba5b21c22f55028f398f339c03fadcbf169fe1c24f0abc04e64cc185",
+        url: "https://github.com/LevitateOS/prebuilt/releases/download/login-screen-2cba861885841bd9/login-screen-levitate.tar.gz",
+        sha256: "73708f303c7776d6dd5bebfb48fd98df147f37459685b6ff9eee223ba13c269f",
         strip: false,
         libc: "glibc",
     },
     musl: #{
-        url: "https://github.com/LevitateOS/prebuilt/releases/download/login-screen-5412a668220b0939/login-screen-acorn.tar.gz",
-        sha256: "ebb2066b6acb03c9bed86a8473540bd2903f5060668133947a201fa263f39e26",
+        url: "https://github.com/LevitateOS/prebuilt/releases/download/login-screen-6b7de984c029840c/login-screen-acorn.tar.gz",
+        sha256: "208ebc2016a39daca64eba394529d0e8f551825236af8a5a8ab9c1dc9c390fa5",
         strip: false,
         libc: "musl",
     },
