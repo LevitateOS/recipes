@@ -96,6 +96,24 @@ fn configure(tree) {
     put(tree, "usr/lib/systemd/user/plasma-plasmashell.service.d/50-stop-before-dbus.conf",
         "[Unit]\nAfter=dbus-broker.service\n\n[Service]\nTimeoutStopSec=10s\n",
         0o644);
+    // The Secret Service (org.freedesktop.secrets), where programs keep their
+    // sign-ins through libsecret. KWallet's ksecretd provides it, but upstream
+    // ships no D-Bus activation file for that name: a login with a password
+    // starts ksecretd through pam_kwallet, and after an automatic login nothing
+    // did. A unit starts it, not Exec alone, so that a call from SSH or a
+    // console is refused at once (ksecretd aborts without a display), and so is
+    // one from a person who turned KWallet's Secret Service off for another
+    // provider. A provider that already has the name is left alone.
+    let secrets = "usr/share/dbus-1/services/org.freedesktop.secrets.service";
+    if is_file(join_path(tree, secrets)) { throw "plasma: a package now ships " + secrets + "; drop this recipe's own"; }
+    put(tree, secrets, "[D-BUS Service]\nName=org.freedesktop.secrets\nExec=/usr/bin/ksecretd\nSystemdService=ksecretd.service\n", 0o644);
+    put(tree, "usr/lib/systemd/user/ksecretd.service",
+        "[Unit]\nDescription=KDE Wallet as the Secret Service (org.freedesktop.secrets)\nPartOf=graphical-session.target\n" +
+        "ConditionEnvironment=|WAYLAND_DISPLAY\nConditionEnvironment=|DISPLAY\n\n" +
+        "[Service]\nType=dbus\nBusName=org.freedesktop.secrets\n" +
+        "ExecCondition=/bin/sh -c '[ \"$(kreadconfig6 --file kwalletrc --group org.freedesktop.secrets --key apiEnabled --default true)\" != false ]'\n" +
+        "ExecStart=/usr/bin/ksecretd\nSlice=background.slice\nTimeoutStartSec=20s\n",
+        0o644);
     // Nothing provides the Unity GTK module its user unit starts.
     put_link(tree, "etc/systemd/user/unity-gtk-module.service", "/dev/null");
 
