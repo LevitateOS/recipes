@@ -60,10 +60,17 @@ const PACKAGE = #{ name: "desktop-libs", description: "Libraries more than one s
 // gobject-introspection: Orca (screen-reader) does not start without its DBus
 // typelib, which Fedora's packages do not declare; plasma's upower-libs needs
 // it too.
+// python3-dbus: the firewalld of LevitateOS 1.3 needs it. Computers with 1.3
+// read this recipe too, and their firewall group is updated by itself.
+// libgcrypt and libgpg-error (here), hwinfo-libs, libx86emu and ntfs-3g-libs
+// (filesystems) are kept in the pins by hand: the base of 1.3 has none of them,
+// and gpg, KDE Wallet and FFmpeg need the first two. The base after 1.3 has
+// them, so the next `cargo xtask base groups levitate` leaves them out again
+// (docs/release-runbook.md, part 3).
 // poppler-utils: printing (cups-filters) and thumbnailers both need it.
 // libnotify (musl): recagent's desktop notices need notify-send, also without
 // the printing group.
-const PACKAGES = #{ glibc: ["libXScrnSaver", "openal-soft", "libatomic", "git-core", "bzip2", "unzip", "gobject-introspection"], musl: ["file", "openssl", "pkgconf", "lang", "qt6-qttranslations", "poppler-utils", "libnotify"], emberos: ["glib2"] };
+const PACKAGES = #{ glibc: ["libXScrnSaver", "openal-soft", "libatomic", "git-core", "bzip2", "unzip", "gobject-introspection", "python3-dbus"], musl: ["file", "openssl", "pkgconf", "lang", "qt6-qttranslations", "poppler-utils", "libnotify"], emberos: ["glib2"] };
 
 // Accounts the packages' files or daemons need that their own
 // usr/lib/sysusers.d does not make (sysusers.d `g`/`u` lines). Fedora packages
