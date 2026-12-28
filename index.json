@@ -1,5 +1,5 @@
 {
-  "commit": "b55b5e21b7f26f9a8c55450abdd048475606a512",
+  "commit": "04fb2c3d73ad42aa1eb06ecf980a59d6b7c8aa86",
   "recipes": [
     {
       "about": {
@@ -945,14 +945,14 @@
       "description": "Libraries more than one system group needs",
       "files": [
         {
-          "bytes": 5661,
+          "bytes": 6179,
           "path": "desktop-libs.rhai",
-          "sha256": "1685995dffb6286c880519cd6b61e922f18969834e6912f1b4cc2066091486f9"
+          "sha256": "f337a809334f4e268d9d84867513d650f774b0d2098e7e0238369a1a65168a57"
         },
         {
-          "bytes": 176185,
+          "bytes": 177059,
           "path": "desktop-libs.pins",
-          "sha256": "7f6644341b57e1356a097eec3032b992f66439472693867748440f393485a8f5"
+          "sha256": "480bb9815fc929689aadf49c4f96520f2260d18b9254023982ba382de48dba0e"
         }
       ],
       "functions": [
@@ -985,7 +985,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.28"
     },
     {
       "about": {
@@ -1686,9 +1686,9 @@
           "sha256": "dcca747c69019070ebacd7818b9450ab8cadf0389479b8e184f0abd9103e781a"
         },
         {
-          "bytes": 4012,
+          "bytes": 4707,
           "path": "filesystems.pins",
-          "sha256": "5034ab37bb5227a37ad3f442e28c2d95dcf0bd899e461e409e803e5fd864fbc9"
+          "sha256": "764738a11daead067150dafc26fa44f402427504190f1e9ee488306e4ce45ce1"
         }
       ],
       "functions": [
@@ -1720,7 +1720,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.28"
     },
     {
       "about": {
@@ -3021,7 +3021,7 @@
         ],
         "license": "(MIT OR Apache-2.0) AND OFL-1.1",
         "steps": {
-          "build": "Unpacks it and keeps the two programs, the login rules (PAM), the settings file, the service, the accounts, the brand files and the guest session's files.",
+          "build": "Unpacks it and keeps the programs, the login page, the login rules (PAM), the settings file, the service, the accounts, the brand files and the guest session's files.",
           "download": "Downloads the pinned prebuilt archive for this system's C library and checks its SHA-256.",
           "install": "Publishes the system tree for Recipe to write into the system root, with a receipt, and starts the login screen at boot."
         },
@@ -3037,9 +3037,9 @@
       "description": "reclogin, the login screen",
       "files": [
         {
-          "bytes": 8915,
+          "bytes": 9210,
           "path": "login-screen.rhai",
-          "sha256": "0346d93d216effc9858fa28cc7dc55ab2f658a5d60744c376c823c767c3dbbde"
+          "sha256": "545284efb31c155dca85f61ef9a056dd4df4b4d210c732fabdb26f2c7e90f265"
         }
       ],
       "functions": [
@@ -3055,7 +3055,7 @@
           "objects.githubusercontent.com:443",
           "release-assets.githubusercontent.com:443"
         ],
-        "network_max_bytes": 12582912,
+        "network_max_bytes": 16777216,
         "outputs": {
           "system": "directory"
         },
@@ -3071,7 +3071,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.25"
+      "version": "2026.12.28"
     },
     {
       "about": {
@@ -4379,9 +4379,9 @@
           "sha256": "a425513166dc50fccb9bd3c54501ff0233a1e446b9b0c7dc49e77d6b94931771"
         },
         {
-          "bytes": 1664,
+          "bytes": 1439,
           "path": "print-manager.pins",
-          "sha256": "934c30aba2be21fd1a88bbff930262a217b86045375f64ebff20d771819983b1"
+          "sha256": "839aff8d50b40381ce4a4d901c5fa7f7d17095880e1a7cc40f73820cf49eca65"
         }
       ],
       "functions": [],
@@ -4410,7 +4410,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.28"
     },
     {
       "about": {
@@ -4848,9 +4848,9 @@
       "description": "Recipe and Recdirstat, LevitateOS's desktop apps",
       "files": [
         {
-          "bytes": 6445,
+          "bytes": 6447,
           "path": "rec-apps.rhai",
-          "sha256": "963dab547fb676e676acc6276e72020a87aa6d84f5edbcf34e121d9c7f6b9989"
+          "sha256": "0988f18789a12a02398daadfd17f83a8691482f20bac540422f6ed9cee79f028"
         }
       ],
       "functions": [],
@@ -4879,7 +4879,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.28"
+      "version": "2026.12.28.1"
     },
     {
       "about": {
