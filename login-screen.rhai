@@ -21,10 +21,10 @@ const RECIPE_API = 1;
 const NEEDS = #{
     outputs: #{ system: "directory" },
     network: ["github.com:443", "release-assets.githubusercontent.com:443", "objects.githubusercontent.com:443"],
-    // Two stripped programs, the fonts, the three background pictures and the
-    // licences: the larger archive (LevitateOS, glibc: 11159003 bytes),
+    // Three stripped programs, the fonts, the three background pictures and the
+    // licences: the larger archive (LevitateOS, glibc: 15044697 bytes),
     // rounded up.
-    network_max_bytes: 12582912,
+    network_max_bytes: 16777216,
     timeout_secs: 1800,
 };
 
@@ -38,13 +38,13 @@ const ABOUT = #{
     license: "(MIT OR Apache-2.0) AND OFL-1.1",
     steps: #{
         download: "Downloads the pinned prebuilt archive for this system's C library and checks its SHA-256.",
-        build: "Unpacks it and keeps the two programs, the login rules (PAM), the settings file, the service, the accounts, the brand files and the guest session's files.",
+        build: "Unpacks it and keeps the programs, the login page, the login rules (PAM), the settings file, the service, the accounts, the brand files and the guest session's files.",
         install: "Publishes the system tree for Recipe to write into the system root, with a receipt, and starts the login screen at boot.",
     },
     keeps: [],
 };
 
-const PACKAGE = #{ name: "login-screen", version: "2026.12.25", description: "reclogin, the login screen" };
+const PACKAGE = #{ name: "login-screen", version: "2026.12.28", description: "reclogin, the login screen" };
 
 let deps = ["desktop-libs"];
 
@@ -55,8 +55,8 @@ let deps = ["desktop-libs"];
 // so nothing is left out when it is unpacked (strip: false).
 const SOURCES = #{
     glibc: #{
-        url: "https://github.com/LevitateOS/prebuilt/releases/download/login-screen-1b363607d0f2cd57/login-screen-levitate.tar.gz",
-        sha256: "c419244194a7cbac74e05de15d633400de1f58bd7156ad6b3ee005241bad0256",
+        url: "https://github.com/LevitateOS/prebuilt/releases/download/login-screen-b77a22bfea21c698/login-screen-levitate.tar.gz",
+        sha256: "404ea66b7b14b9a1fe1ee374b7b45962015635674eaad66406fb3ce08b052ad8",
         strip: false,
         libc: "glibc",
     },
@@ -123,6 +123,11 @@ const PLACED = [
 ];
 // systemd (LevitateOS, glibc) and OpenRC (AcornOS, musl).
 const PLACED_SYSTEMD = [
+    // The login page and the program that changes it. The musl archive pinned
+    // above has neither; they move to PLACED with its next pin.
+    ["usr/bin/reclogin-page", 0o755],
+    ["usr/share/reclogin/page/page.html", 0o644],
+    ["usr/share/reclogin/page/page.css", 0o644],
     // LevitateOS's background pictures (brand.json's "backgrounds").
     ["usr/share/reclogin/backgrounds/tree.png", 0o644],
     ["usr/share/reclogin/backgrounds/balloon.png", 0o644],
