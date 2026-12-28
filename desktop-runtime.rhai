@@ -143,7 +143,7 @@ const RECORD = "share/desktop-runtime/pins";
 // What every sdk holds; verify checks them.
 const REQUIRED = ["lib/ld-linux-x86-64.so.2", "lib/libc.so.6", "lib/libgtk-3.so.0", "lib/libnss3.so",
                   "lib/locale/C.utf8/LC_CTYPE", "share/glib-2.0/schemas/gschemas.compiled",
-                  "lib/gdk-pixbuf-2.0/2.10.0/loaders.cache", RECORD];
+                  "lib/gdk-pixbuf-2.0/2.10.0/loaders.cache", "share/desktop-runtime/pins"];
 
 // Recipe has downloaded the pins (src.packages, in pin order); this recipe
 // unpacks them itself, because the sdk keeps only part of them, flat.
@@ -209,7 +209,8 @@ fn build(src, out) {
     mkdir(join_path(share, "desktop-runtime"));
     write_file(join_path(share, "desktop-runtime/environment"), ENVIRONMENT);
     write_file(join_path(out, RECORD), record);
-    rm(u);
+    // `u` stays: Recipe writes target_extract_rpm's manifest into it when the
+    // run ends, and fails if the folder is gone. WORK is scratch.
 
     // The closure check runs a program, so it is part of build (verify only reads).
     let check = join_path(WORK, "closure-check.py");

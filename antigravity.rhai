@@ -66,7 +66,7 @@ const ABOUT = #{
     category: "development",
     libc: ["glibc"],
     libc_carried: true,
-    details: "Runs Antigravity, Google's agent-first desktop application for software development. It needs a Google account and network access to Google's services. Its build is linked against glibc, and it was made and tried on LevitateOS. It carries the desktop runtime (GTK, NSS, X11, GLib and the C library) inside its own package instead of using the host's, so the desktop image does not have to ship them; the package is about 600 MB. Its sandbox uses unprivileged user namespaces, since the setuid helper is not installed; a kernel without them stops it with an error. The program can check for newer versions through its bundled updater; updates are made by Recipe (recipe update antigravity), and the program's own update setting can be set to manual or none. The package is proprietary Google software.",
+    details: "Runs Antigravity, Google's agent-first desktop application for software development. It needs a Google account and network access to Google's services. Its build is linked against glibc, and it was made and tried on LevitateOS. It carries the desktop runtime (GTK, NSS, X11, GLib and the C library) inside its own package instead of using the host's, so the desktop image does not have to ship them (its language server is the exception and uses the host's C library); the package is about 600 MB. Its sandbox uses unprivileged user namespaces, since the setuid helper is not installed; a kernel without them stops it with an error. The program can check for newer versions through its bundled updater; updates are made by Recipe (recipe update antigravity), and the program's own update setting can be set to manual or none. The package is proprietary Google software.",
     homepage: "https://antigravity.google",
     license: "proprietary (Google terms; bundles Electron MIT, Chromium and Apache-2.0 parts)",
     adds: #{ programs: ["antigravity"], menu: ["Antigravity"] },
@@ -152,7 +152,14 @@ fn build(src, out) {
     write_file(desktop, DESKTOP_ENTRY);
     chmod(desktop, 0o644);
 
+    // language_server stays as shipped, out of carry_libraries' sight: that reads each file under lib/ in one
+    // call, and Ginux refuses a read over 256 MiB (the server is 272 MiB). It needs only glibc, so it runs on the
+    // system's.
+    let server = join_path(app, "resources/bin/language_server");
+    let aside = join_path(out, "share/language_server");
+    mv(server, aside);
     carry_libraries(out, PREFIX, [join_path(sdk, "lib")]);
+    mv(aside, server);
 
     let starter = join_path(out, "bin/antigravity");
     mkdir(dirname(starter));
