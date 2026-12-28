@@ -1,5 +1,5 @@
 {
-  "commit": "04fb2c3d73ad42aa1eb06ecf980a59d6b7c8aa86",
+  "commit": "779aff48665b7aa7d18043049c4dee002d253877",
   "recipes": [
     {
       "about": {
@@ -1834,12 +1834,12 @@
         {
           "bytes": 6743,
           "path": "firewall.rhai",
-          "sha256": "a9954d05bc52ecd5459be4e4f3d6f718e5981936bb5bf0f93da105731f2a20c5"
+          "sha256": "156c22f41af775969a29dae8abd9d01033adb0bfae6bf9737d3ac3570de19022"
         },
         {
           "bytes": 3247,
           "path": "firewall.pins",
-          "sha256": "6d1be546e2414108fc45faeefec8467da6032de3a59d9a6bb997029364429f1f"
+          "sha256": "c7a49ddf2c1dc321836ac7ee8fc88ec33057c6792117e5011e5bffe8f5a1ed6b"
         }
       ],
       "functions": [
@@ -1874,7 +1874,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.28"
     },
     {
       "about": {
