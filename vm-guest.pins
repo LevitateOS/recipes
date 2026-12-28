@@ -1,5 +1,5 @@
 # vm-guest.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-26. musl: Alpine v3.25, locked 2026-12-27.
+# glibc: Fedora 45, locked 2026-12-27. musl: Alpine v3.25, locked 2026-12-27.
 version 2026.12.27
 
 [glibc rpm]

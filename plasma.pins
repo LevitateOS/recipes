@@ -1,6 +1,6 @@
 # plasma.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-26. No musl build.
-version 2026.12.26
+# glibc: Fedora 45, locked 2026-12-27. No musl build.
+version 2026.12.27
 
 [glibc rpm]
 accountsservice 759425bb99b5408edde1d64642bf356ac04933f3ff26999d45dd964a8d19972d 149203 var https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/a/accountsservice-26.27.3-2.fc45.x86_64.rpm GPL-3.0-or-later
@@ -25,7 +25,6 @@ dmidecode 4d22640486be9e005a09ef3b5c5398757b5546672df5dc33a654bb74e9bb3e58 10441
 egl-utils 38eeb0385fa3103637ac417b646b796b3eab1810bb89d76e4d314136dbe5c104 103968 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/e/egl-utils-9.0.0-12.fc45.x86_64.rpm MIT
 flatpak-libs 4b5586af01a06262be29b1e98da9dd67e748fb87c0def5f77716e17c91473095 470437 - https://kojipkgs.fedoraproject.org/packages/flatpak/1.19.0^really1.18.6/1.fc45/data/signed/f577861e/x86_64/flatpak-libs-1.19.0^really1.18.6-1.fc45.x86_64.rpm LGPL-2.1-or-later
 fwupd 37c8fd5f720b0920a03ee4e39e9cae6b676e874f62d04312725af369553328f4 3344130 var https://kojipkgs.fedoraproject.org/packages/fwupd/2.1.10/1.fc45/data/signed/f577861e/x86_64/fwupd-2.1.10-1.fc45.x86_64.rpm LGPL-2.1-or-later
-gobject-introspection e47eb1b6312e5b9413b73b157bc042e54877fdb382802862f4f4c19adea8f82a 125940 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/g/gobject-introspection-1.86.0-11.fc45.x86_64.rpm GPL-2.0-or-later AND LGPL-2.0-or-later AND LGPL-2.1-or-later AND BSD-2-Clause
 gpsd-libs 8cb6889d6ec0cba92a2f0862a1c5e72adb5a7712f37438dacc27b594c35fc989 73834 - https://kojipkgs.fedoraproject.org/packages/gpsd/3.27.5/8.fc45/data/signed/f577861e/x86_64/gpsd-libs-3.27.5-8.fc45.x86_64.rpm BSD-2-Clause
 gtk2 a361586d0b31fabc9eb7677a83762f83b4d39e3fa3bd75a1d50e0ad45e537677 3595537 - https://kojipkgs.fedoraproject.org/packages/gtk2/2.24.33/29.fc45/data/signed/f577861e/x86_64/gtk2-2.24.33-29.fc45.x86_64.rpm LicenseRef-Callaway-LGPLv2+
 gtk2-engines 449122fef96a717d89a3c16daea10908289598b40a750df9285ac783db051aa0 326716 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/g/gtk2-engines-2.20.2-35.fc45.x86_64.rpm LGPL-2.1-or-later

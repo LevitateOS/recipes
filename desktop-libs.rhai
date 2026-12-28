@@ -57,10 +57,13 @@ const PACKAGE = #{ name: "desktop-libs", description: "Libraries more than one s
 // git-core, bzip2, unzip: dev-tools names them as programs it brings, but
 // plasma, kwrite and ark need them too; they live here so none of those
 // groups has to declare dev-tools (dev-tools declares desktop-libs).
+// gobject-introspection: Orca (screen-reader) does not start without its DBus
+// typelib, which Fedora's packages do not declare; plasma's upower-libs needs
+// it too.
 // poppler-utils: printing (cups-filters) and thumbnailers both need it.
 // libnotify (musl): recagent's desktop notices need notify-send, also without
 // the printing group.
-const PACKAGES = #{ glibc: ["libXScrnSaver", "openal-soft", "libatomic", "git-core", "bzip2", "unzip"], musl: ["file", "openssl", "pkgconf", "lang", "qt6-qttranslations", "poppler-utils", "libnotify"], emberos: ["glib2"] };
+const PACKAGES = #{ glibc: ["libXScrnSaver", "openal-soft", "libatomic", "git-core", "bzip2", "unzip", "gobject-introspection"], musl: ["file", "openssl", "pkgconf", "lang", "qt6-qttranslations", "poppler-utils", "libnotify"], emberos: ["glib2"] };
 
 // Accounts the packages' files or daemons need that their own
 // usr/lib/sysusers.d does not make (sysusers.d `g`/`u` lines). Fedora packages
