@@ -1,5 +1,5 @@
 {
-  "commit": "779aff48665b7aa7d18043049c4dee002d253877",
+  "commit": "8e5e7008969159dcd3f49ea1ca5d91c7bbb6eb32",
   "recipes": [
     {
       "about": {
@@ -96,7 +96,8 @@
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
-          "levitateos"
+          "levitateos",
+          "bloodloss"
         ]
       },
       "build_deps": [],
@@ -106,14 +107,14 @@
       "description": "KDE's archive manager",
       "files": [
         {
-          "bytes": 1965,
+          "bytes": 1978,
           "path": "ark.rhai",
-          "sha256": "7f3094fb2737a5529eb84264c742628056555a19d90c6628f2cae9137f3c43c9"
+          "sha256": "45b9ae36f982e11c25df4f48db87db2416f3636916d90c8fded370e4294935ce"
         },
         {
           "bytes": 1140,
           "path": "ark.pins",
-          "sha256": "e7bfefd26d7fa959912fffe227e2900f62baca48ca92b5a963a1565414873c2c"
+          "sha256": "4d305c3853944b6b8f692f1b2fba27f6fe214b71703563d8bdfad4eb9e517f8a"
         }
       ],
       "functions": [],
@@ -142,7 +143,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.29"
     },
     {
       "about": {
@@ -162,7 +163,8 @@
         },
         "systems": [
           "levitateos",
-          "acornos"
+          "acornos",
+          "bloodloss"
         ]
       },
       "build_deps": [],
@@ -172,14 +174,14 @@
       "description": "Sound: PipeWire and WirePlumber",
       "files": [
         {
-          "bytes": 6197,
+          "bytes": 6651,
           "path": "audio.rhai",
-          "sha256": "03df0ce082adcf128a6d51db9b879ca419e748dba4d9bec4a688a17bfc4b9456"
+          "sha256": "b1332bf32601a6a99eb4552986f0b6917b64bfc4e161d48785852e40a22d768d"
         },
         {
           "bytes": 7224,
           "path": "audio.pins",
-          "sha256": "b6903f7508163724764c8cd6014e63186b1fc1cf8233845171cd41888f7ee8c4"
+          "sha256": "bab7392f1ae975bc91ede14ffff67ec3af3fea3c5104f8e11886c95838dadeba"
         }
       ],
       "functions": [
@@ -210,7 +212,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.29"
     },
     {
       "about": {
@@ -238,7 +240,8 @@
         "systems": [
           "levitateos",
           "emberos",
-          "acornos"
+          "acornos",
+          "bloodloss"
         ]
       },
       "build_deps": [],
@@ -246,9 +249,9 @@
       "description": "Versioned, encrypted file backups with restic",
       "files": [
         {
-          "bytes": 5986,
+          "bytes": 5999,
           "path": "backup.rhai",
-          "sha256": "701cc4e3605f2af9588b81b62cb8f0b01952bdd5b80e5a06cd7f27f2199c3550"
+          "sha256": "f34c78fd68710586bcac317ad3a8054c95227ce08229228766d0ab5e3bd090a3"
         }
       ],
       "functions": [
@@ -359,7 +362,8 @@
         },
         "systems": [
           "levitateos",
-          "acornos"
+          "acornos",
+          "bloodloss"
         ]
       },
       "build_deps": [],
@@ -371,14 +375,14 @@
       "description": "Bluetooth",
       "files": [
         {
-          "bytes": 4020,
+          "bytes": 5177,
           "path": "bluetooth.rhai",
-          "sha256": "958270b9fca99b4fc1c5de6b0825e7f1746ed69fd928d4db5505b325208f98e1"
+          "sha256": "4b28ea9ddfdcb8c6a423cf1e693955e501d1fef9bcc3bb9430fc86200636477a"
         },
         {
           "bytes": 3248,
           "path": "bluetooth.pins",
-          "sha256": "d26b93d7fa425d6fe80f6d2d172c4f15abcb8a5617531092c273359618ef8825"
+          "sha256": "f12a4de7a8928bd3d3960ade3dfe215f99c1115ead5e83914a0a61edfc02cff1"
         }
       ],
       "functions": [
@@ -409,7 +413,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.29"
     },
     {
       "about": {
@@ -495,7 +499,8 @@
           "install": "Unpacks the RPM natively into one system tree, without running its scripts, places the program, menu entries, icons and Widevine licence, links the commands and turns off the component updater, and writes the tree into the system root with a receipt."
         },
         "systems": [
-          "levitateos"
+          "levitateos",
+          "bloodloss"
         ]
       },
       "build_deps": [],
@@ -506,9 +511,9 @@
       "description": "Google Chrome web browser",
       "files": [
         {
-          "bytes": 7984,
+          "bytes": 7997,
           "path": "chrome.rhai",
-          "sha256": "21d351ad0727e664779149a8fa1b2b4bfb51d1ef2f38c936f5d9f8ec2b6c3a9d"
+          "sha256": "8abfc93e7a322d97919034f39624d33d9f15b40471f83ce2a3adb6ca93d0aca3"
         }
       ],
       "functions": [
@@ -567,7 +572,8 @@
         },
         "systems": [
           "levitateos",
-          "acornos"
+          "acornos",
+          "bloodloss"
         ]
       },
       "build_deps": [],
@@ -578,14 +584,14 @@
       "description": "The Chromium web browser",
       "files": [
         {
-          "bytes": 3305,
+          "bytes": 3318,
           "path": "chromium.rhai",
-          "sha256": "fbe0fb3ec96dc365edfcd0af69e83ac0f260a15be487ad8ce4203eeca5bd0ebb"
+          "sha256": "5fc739c23b4e64eaa4bbd1cf28dad21e777f0af815f3c826e2e3e99bf943362a"
         },
         {
           "bytes": 2527,
           "path": "chromium.pins",
-          "sha256": "c77f6fb2f3ccc36b63bbca3b5db87b1e1e06fbbb631c7a3b8b1aa5f2ce1ad0cb"
+          "sha256": "6fdb080b9f9693d0f67cea4de0740ac5786a1a5032beeab72bdda4086bba5032"
         }
       ],
       "functions": [],
@@ -614,7 +620,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.29"
     },
     {
       "about": {
@@ -756,7 +762,8 @@
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt; the library goes into its own folder, /usr/lib64/ffmpeg, which the dynamic loader prefers."
         },
         "systems": [
-          "levitateos"
+          "levitateos",
+          "bloodloss"
         ]
       },
       "build_deps": [],
@@ -766,9 +773,9 @@
       "description": "Full FFmpeg codecs: H.264, HEVC, AAC",
       "files": [
         {
-          "bytes": 9207,
+          "bytes": 9196,
           "path": "codecs.rhai",
-          "sha256": "b5ccc113b4894acaece6421af48397606944f2e82b6103ceba6efc518810837b"
+          "sha256": "8961778a7aad5cbbe668a318902159767ac8d92ee03a5a11e763bc8670e14c6f"
         }
       ],
       "functions": [],
@@ -796,7 +803,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "9.0.2-3.fc45"
+      "version": "9.0.3-1.fc45"
     },
     {
       "about": {
@@ -937,7 +944,8 @@
         "systems": [
           "levitateos",
           "acornos",
-          "emberos"
+          "emberos",
+          "bloodloss"
         ]
       },
       "build_deps": [],
@@ -945,14 +953,14 @@
       "description": "Libraries more than one system group needs",
       "files": [
         {
-          "bytes": 6179,
+          "bytes": 6192,
           "path": "desktop-libs.rhai",
-          "sha256": "f337a809334f4e268d9d84867513d650f774b0d2098e7e0238369a1a65168a57"
+          "sha256": "f943a8bc467bd5ee539885e0f5f036db452de983905df41145d9374beb3ff8ea"
         },
         {
-          "bytes": 177059,
+          "bytes": 176410,
           "path": "desktop-libs.pins",
-          "sha256": "480bb9815fc929689aadf49c4f96520f2260d18b9254023982ba382de48dba0e"
+          "sha256": "9026e470870848f1271523c91d9d3a06d26858953f106dc677da4f8d1a32e503"
         }
       ],
       "functions": [
@@ -985,7 +993,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.28"
+      "version": "2026.12.29"
     },
     {
       "about": {
@@ -1016,7 +1024,7 @@
         {
           "bytes": 30701,
           "path": "desktop-runtime.pins",
-          "sha256": "2fe7b2b6aeb1126e10cfbce559f3a30a5ee30d3d83a74387c457b0e24d801b91"
+          "sha256": "b02ccddc37949715ee4a781a54ae6b4e1740f40e2dd381d2aa53e0b00952445b"
         }
       ],
       "functions": [
@@ -1048,7 +1056,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "45.20261213"
+      "version": "45.20261229"
     },
     {
       "about": {
@@ -1083,7 +1091,8 @@
         "systems": [
           "levitateos",
           "acornos",
-          "emberos"
+          "emberos",
+          "bloodloss"
         ]
       },
       "build_deps": [],
@@ -1094,14 +1103,14 @@
       "description": "C and C++ compilers, linker and libc headers",
       "files": [
         {
-          "bytes": 3861,
+          "bytes": 3874,
           "path": "dev-c.rhai",
-          "sha256": "16c180c6b51d94ec6f201b5d77262bc157b9e3b5bc0ec08bae2b64230b3c7b53"
+          "sha256": "9e20d82f19786582e05017390c09b99a7ce937a937e7f80e091dff07cb35e055"
         },
         {
           "bytes": 22829,
           "path": "dev-c.pins",
-          "sha256": "5228037cc1b1b1e6ade228ca859f3516c65456e3bbf766325c34d028b707c058"
+          "sha256": "0ce9e2cb196b9abde5c73406bd78c90d297cae035c3693d6843f39f39f0fc5aa"
         }
       ],
       "functions": [
@@ -1133,7 +1142,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.29"
     },
     {
       "about": {
@@ -1163,7 +1172,8 @@
         "systems": [
           "levitateos",
           "acornos",
-          "emberos"
+          "emberos",
+          "bloodloss"
         ]
       },
       "build_deps": [],
@@ -1173,14 +1183,14 @@
       "description": "Node.js with npm, npx and corepack",
       "files": [
         {
-          "bytes": 5391,
+          "bytes": 5404,
           "path": "dev-node.rhai",
-          "sha256": "316c81d488455162283af16bbfa1e2d4cf2b32259b029e47b8fba0e7a2f8aadd"
+          "sha256": "0554e5193ee2cf74d92a8e9b26325f2a4d7b663afd5980ef52d7fb90ac70c727"
         },
         {
           "bytes": 6384,
           "path": "dev-node.pins",
-          "sha256": "fe85d9266ec94e127a356835ba48548565e5908839ac8ce7e4afbb2a6ad2cff4"
+          "sha256": "0635f95997155daaf9e627845b97891b94c1a1db0117e54e5a1728e1d7f467b9"
         }
       ],
       "functions": [
@@ -1213,7 +1223,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.29"
     },
     {
       "about": {
@@ -1246,7 +1256,8 @@
         "systems": [
           "levitateos",
           "acornos",
-          "emberos"
+          "emberos",
+          "bloodloss"
         ]
       },
       "build_deps": [],
@@ -1257,14 +1268,14 @@
       "description": "Rust compiler, cargo, rustfmt and clippy",
       "files": [
         {
-          "bytes": 2878,
+          "bytes": 2891,
           "path": "dev-rust.rhai",
-          "sha256": "c9a8b9fedecd8863419913d45c86bd14b231897defed31749680dc8d8a4dc2d2"
+          "sha256": "26561aa6244e9f4bb01e735d8b74ca25679762b7d16d57fdb1f0e37ca2bf20cd"
         },
         {
           "bytes": 5608,
           "path": "dev-rust.pins",
-          "sha256": "80e12539000656538b6a6ff722e22b9895ebfc3c24c9be69d49dc691c427dc5f"
+          "sha256": "15ff98cd387c1cd33c6478aa8bb41e2e6e76acebe71c55ca256088d6fd6f2e8e"
         }
       ],
       "functions": [],
@@ -1294,7 +1305,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.29"
     },
     {
       "about": {
@@ -1338,7 +1349,8 @@
         "systems": [
           "levitateos",
           "acornos",
-          "emberos"
+          "emberos",
+          "bloodloss"
         ]
       },
       "build_deps": [],
@@ -1348,14 +1360,14 @@
       "description": "Command-line tools for developers and coding agents",
       "files": [
         {
-          "bytes": 5885,
+          "bytes": 5898,
           "path": "dev-tools.rhai",
-          "sha256": "b195aa3a80ef6497020fb0f828e549188d8b7b786321666246cf188e290c6f8e"
+          "sha256": "f0a157c4b8237cdda33990ddbb9d46b9daeed6ece5452f136cfff87fdddce586"
         },
         {
           "bytes": 22693,
           "path": "dev-tools.pins",
-          "sha256": "9eb6c742a729eba8734d4abfbb1c43e8afd3236e27dec3adccc7004db4e6f8c9"
+          "sha256": "bf18298da6f9efffb773ce310cb8d95c1960f2dae82b60693151e08d40eae1a8"
         }
       ],
       "functions": [
@@ -1387,7 +1399,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.29"
     },
     {
       "about": {
@@ -1413,7 +1425,8 @@
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
-          "levitateos"
+          "levitateos",
+          "bloodloss"
         ]
       },
       "build_deps": [],
@@ -1423,14 +1436,14 @@
       "description": "KDE's file manager",
       "files": [
         {
-          "bytes": 1955,
+          "bytes": 1968,
           "path": "dolphin.rhai",
-          "sha256": "7b219c6159677bd0d5de98d38bbafa4380c7cab3990a92ba543866481a18f4d9"
+          "sha256": "fe11cee33e3ea7284b7982de1709b1380915e772d41600cc15a432ee4d89868e"
         },
         {
           "bytes": 1312,
           "path": "dolphin.pins",
-          "sha256": "14000dc987d08b06bc897e6dd67583df30e6b112a920f505371f4598b6a59cd4"
+          "sha256": "80acef572fecc0f8eda759593c2a3f1438b8e7c0b1582d85960a55d4cd31691e"
         }
       ],
       "functions": [],
@@ -1459,7 +1472,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.29"
     },
     {
       "about": {
@@ -1483,7 +1496,8 @@
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
-          "levitateos"
+          "levitateos",
+          "bloodloss"
         ]
       },
       "build_deps": [],
@@ -1495,14 +1509,14 @@
       "description": "KDE's crash handler",
       "files": [
         {
-          "bytes": 2040,
+          "bytes": 2053,
           "path": "drkonqi.rhai",
-          "sha256": "9f8e61c0a1216c0ad52ffa6d48da6d35029490af1cb3263a99d2a5f43a7cb5a9"
+          "sha256": "2fc15a523855253708a6a2d7006c9987c0fd8b308c4fc3ca3f31ddcc0c7beba4"
         },
         {
           "bytes": 2508,
           "path": "drkonqi.pins",
-          "sha256": "73487223bc8c5d6264d8368aeeffee550379d3426d43fe2993bf58ed93780e6d"
+          "sha256": "f26aeda3f0b3084ead9dd143d8fd014e0fff4574ee7ff8e5f38160b8e2a26132"
         }
       ],
       "functions": [],
@@ -1531,7 +1545,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.29"
     },
     {
       "about": {
@@ -1671,7 +1685,8 @@
         "systems": [
           "levitateos",
           "acornos",
-          "emberos"
+          "emberos",
+          "bloodloss"
         ]
       },
       "build_deps": [],
@@ -1681,14 +1696,14 @@
       "description": "Filesystem tools (exFAT and NTFS on desktops; exFAT, XFS, LVM, mdadm and parted on EmberOS)",
       "files": [
         {
-          "bytes": 4316,
+          "bytes": 4329,
           "path": "filesystems.rhai",
-          "sha256": "dcca747c69019070ebacd7818b9450ab8cadf0389479b8e184f0abd9103e781a"
+          "sha256": "1f68455c8cfa2801978e6cc2d992756819913b459fa5eba99835e80f7f114ca3"
         },
         {
-          "bytes": 4707,
+          "bytes": 4012,
           "path": "filesystems.pins",
-          "sha256": "764738a11daead067150dafc26fa44f402427504190f1e9ee488306e4ce45ce1"
+          "sha256": "49e9be00ee3dcc90ce2c7f6f3ff629964578c4a2779208d06ca73ba126cdb524"
         }
       ],
       "functions": [
@@ -1720,7 +1735,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.28"
+      "version": "2026.12.29"
     },
     {
       "about": {
@@ -1748,7 +1763,8 @@
         },
         "systems": [
           "levitateos",
-          "acornos"
+          "acornos",
+          "bloodloss"
         ]
       },
       "build_deps": [],
@@ -1758,19 +1774,19 @@
       "description": "The Firefox web browser",
       "files": [
         {
-          "bytes": 5664,
+          "bytes": 5738,
           "path": "firefox.rhai",
-          "sha256": "96d06ae59d44dc736f619558a2940960fb639142bdb4fab37ab5498a56342720"
+          "sha256": "baf9cb5a207a2faed6e46869159760a70680cccce2a24110832d7ac5dfcf6c9a"
         },
         {
-          "bytes": 4719,
+          "bytes": 6046,
           "path": "os-facts.rhai",
-          "sha256": "9b448406d3b0304884688cd4cb6bb36942377b9b3485932036105bd2d4c367bc"
+          "sha256": "f462f5a4cb096b8881f79a3eefe5d289d11fb1fd74ba634a1808728a229d1c28"
         },
         {
           "bytes": 1814,
           "path": "firefox.pins",
-          "sha256": "69e2d92c880d7eefe3a9fd09f806a63574db02deac094c5207c9d89730417899"
+          "sha256": "4d434698a97563c932c894d44a2fed1e4e12e67c20a0b053b324bee88e314c5f"
         }
       ],
       "functions": [
@@ -1801,7 +1817,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.29"
     },
     {
       "about": {
@@ -1822,7 +1838,8 @@
         "systems": [
           "levitateos",
           "acornos",
-          "emberos"
+          "emberos",
+          "bloodloss"
         ]
       },
       "build_deps": [],
@@ -1832,14 +1849,14 @@
       "description": "recfirewall, a firewall your AI can manage",
       "files": [
         {
-          "bytes": 6743,
+          "bytes": 6756,
           "path": "firewall.rhai",
-          "sha256": "156c22f41af775969a29dae8abd9d01033adb0bfae6bf9737d3ac3570de19022"
+          "sha256": "a6c419f1b0c1ec286d539193cf2193745d0677995bf74790776366793016e925"
         },
         {
-          "bytes": 3247,
+          "bytes": 3249,
           "path": "firewall.pins",
-          "sha256": "c7a49ddf2c1dc321836ac7ee8fc88ec33057c6792117e5011e5bffe8f5a1ed6b"
+          "sha256": "d906c46a3bae0f0b7d3def566114549a594daf263cdbdfb4372d8c208c5b5944"
         }
       ],
       "functions": [
@@ -1874,7 +1891,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.28"
+      "version": "2026.12.29.1"
     },
     {
       "about": {
@@ -1957,7 +1974,8 @@
         },
         "systems": [
           "levitateos",
-          "acornos"
+          "acornos",
+          "bloodloss"
         ]
       },
       "build_deps": [],
@@ -1967,14 +1985,14 @@
       "description": "Fonts for Chinese, Japanese and Korean",
       "files": [
         {
-          "bytes": 1961,
+          "bytes": 1974,
           "path": "fonts-cjk.rhai",
-          "sha256": "00ffd569b79d4d8c065a70d930162be792297273b2f77f1dd3ee5e6d543b0afd"
+          "sha256": "c973a134d17d04f39ecf0bc88d61a5947d3791a941dde1dc626ff3e40a316a84"
         },
         {
           "bytes": 638,
           "path": "fonts-cjk.pins",
-          "sha256": "5394ad7e3939a71d8a6ddc873118c876df05cb37867faaac5bdc166d99a72749"
+          "sha256": "90e3b2685f74508ce56807487b30302f91fff413661d1045b78d03cc61e36563"
         }
       ],
       "functions": [],
@@ -2002,7 +2020,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.29"
     },
     {
       "about": {
@@ -2022,7 +2040,8 @@
         },
         "systems": [
           "levitateos",
-          "acornos"
+          "acornos",
+          "bloodloss"
         ]
       },
       "build_deps": [],
@@ -2032,14 +2051,14 @@
       "description": "Fonts for documents",
       "files": [
         {
-          "bytes": 2130,
+          "bytes": 2143,
           "path": "fonts-office.rhai",
-          "sha256": "b4df8ca585f4a82370a9cf47b5ff98195c83db05b1379bfec3567e2190399e3a"
+          "sha256": "813fd7c0c6432c9925c3c5d84c8e5d62c9acbdcc2c857936080fdeda7f26b175"
         },
         {
           "bytes": 1364,
           "path": "fonts-office.pins",
-          "sha256": "59f3deef7c3d9fd0bce0e239d70eb78ffbfadff5287720a367efb96ba88d1547"
+          "sha256": "b14da64708ae038be43b72cbe94966be9e3d331fe1b46e4af5cc096c15365647"
         }
       ],
       "functions": [],
@@ -2067,7 +2086,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.29"
     },
     {
       "about": {
@@ -2087,7 +2106,8 @@
         },
         "systems": [
           "levitateos",
-          "acornos"
+          "acornos",
+          "bloodloss"
         ]
       },
       "build_deps": [],
@@ -2097,14 +2117,14 @@
       "description": "The Noto fonts the desktop uses",
       "files": [
         {
-          "bytes": 2066,
+          "bytes": 2079,
           "path": "fonts.rhai",
-          "sha256": "33804987fb12ee4a2af59242003f520fa8597f7e183ea47612fe5ac5848987fe"
+          "sha256": "9581bafcae63b3054da26067f9cf85f8ac5ef4d3a2f4206dbd73512ebb0f7361"
         },
         {
           "bytes": 1918,
           "path": "fonts.pins",
-          "sha256": "e30bfa76df556787a337a86d92c1d4f0b72d1ef5a11f786ef955f983e524dc71"
+          "sha256": "b0459e3178e37f5df0268d71eae3e3b56e1ee5045cccad0ee332758d8d17831c"
         }
       ],
       "functions": [],
@@ -2132,7 +2152,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.29"
     },
     {
       "about": {
@@ -2160,7 +2180,7 @@
         {
           "bytes": 1835,
           "path": "fzf.rhai",
-          "sha256": "a5d16a12747335da097e4e70360bdff2f18e38d3ee9e9f171273c48ae49bd554"
+          "sha256": "c60d879910498d565309cd341959c4b6bc4ddd1f3d6b0498576c039ea3786a61"
         }
       ],
       "functions": [],
@@ -2192,7 +2212,7 @@
         "github": "junegunn/fzf",
         "prefix": "v"
       },
-      "version": "0.76.0"
+      "version": "0.77.0"
     },
     {
       "about": {
@@ -2328,7 +2348,8 @@
         },
         "systems": [
           "levitateos",
-          "acornos"
+          "acornos",
+          "bloodloss"
         ]
       },
       "build_deps": [],
@@ -2338,14 +2359,14 @@
       "description": "Mesa's OpenGL, Vulkan and video decoding drivers",
       "files": [
         {
-          "bytes": 2425,
+          "bytes": 2438,
           "path": "graphics-drivers.rhai",
-          "sha256": "8c76f305883e8e8f80223d1dfeada353d4ec9688219a249e85650bcbd2312b5e"
+          "sha256": "4f868eac80711dd7fe0b4836e842330666b76a7024f5a18d124a0f15705f5d6b"
         },
         {
           "bytes": 2834,
           "path": "graphics-drivers.pins",
-          "sha256": "04e667ca9f9912d0ea3ec288bd68caf1784038fd545bcef7478f79680f340da5"
+          "sha256": "f394539e945b599e2813db2c95ff29794e91ef49b5e290bf84323f7554832c3e"
         }
       ],
       "functions": [],
@@ -2374,7 +2395,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.29"
     },
     {
       "about": {
@@ -2401,7 +2422,8 @@
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
-          "levitateos"
+          "levitateos",
+          "bloodloss"
         ]
       },
       "build_deps": [],
@@ -2411,14 +2433,14 @@
       "description": "KDE's image viewer",
       "files": [
         {
-          "bytes": 2452,
+          "bytes": 2465,
           "path": "gwenview.rhai",
-          "sha256": "092896b07acddf44f43e7433871bf7b32a9840254564214f76cc0c3c6e5fd24a"
+          "sha256": "b9797d273db17b5ff26514006f74faf6ad278232288638d0d62a793820b458d3"
         },
         {
           "bytes": 1700,
           "path": "gwenview.pins",
-          "sha256": "51f0d1cbd11b25a76a2af26f8b63b15eb4a7832fe843c34387b9279a96ee8109"
+          "sha256": "66bc98f719e4ffb55f3238a981b1f37d20ffacdc1db2d52087d90be59b872a88"
         }
       ],
       "functions": [],
@@ -2446,7 +2468,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.29"
     },
     {
       "about": {
@@ -2526,7 +2548,8 @@
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
-          "levitateos"
+          "levitateos",
+          "bloodloss"
         ]
       },
       "build_deps": [],
@@ -2536,14 +2559,14 @@
       "description": "Haruna video player",
       "files": [
         {
-          "bytes": 2661,
+          "bytes": 2674,
           "path": "haruna.rhai",
-          "sha256": "cddc612495d04fe643ec6d90602d097961dab1690288f9947b5fd98c691c03d4"
+          "sha256": "0c0b32f972cd62a93c385125d93350f39f9085af8c0b5755387e19425fc1e3f7"
         },
         {
           "bytes": 7172,
           "path": "haruna.pins",
-          "sha256": "a64903364172816a88208371ffed6b8f904a9db4dfd281a9de9d220e5d5dd306"
+          "sha256": "47c62e3bf0ca2569e35b1003f1aa1730af67a2a6504b483999f196d4bb94ee5c"
         }
       ],
       "functions": [],
@@ -2571,7 +2594,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.29"
     },
     {
       "about": {
@@ -2656,7 +2679,8 @@
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
-          "levitateos"
+          "levitateos",
+          "bloodloss"
         ]
       },
       "build_deps": [],
@@ -2666,14 +2690,14 @@
       "description": "KDE's calculator",
       "files": [
         {
-          "bytes": 1918,
+          "bytes": 1931,
           "path": "kcalc.rhai",
-          "sha256": "b19997be9a4b858029a35ea7fbc424fdc0d3ca282f0edf06bef462f159cc34f9"
+          "sha256": "f6d16e8ee7aad3a5d5ca7f7c346bc15a3e2cf6358d547a82e8d124c8dd667baf"
         },
         {
           "bytes": 373,
           "path": "kcalc.pins",
-          "sha256": "16708f8bc0c89d4e520cf21d5a48b6af352e41d2773a13d7078bf8fdde3fc347"
+          "sha256": "90b08e740cbbb7e77506c6d68f1f3e9e813646f44b7679c8abc824ef3ed5c188"
         }
       ],
       "functions": [],
@@ -2702,7 +2726,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.29"
     },
     {
       "about": {
@@ -2728,7 +2752,8 @@
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
-          "levitateos"
+          "levitateos",
+          "bloodloss"
         ]
       },
       "build_deps": [],
@@ -2738,9 +2763,9 @@
       "description": "KDE's terminal",
       "files": [
         {
-          "bytes": 2926,
+          "bytes": 3245,
           "path": "konsole.rhai",
-          "sha256": "2d1f45ba0205346be4e8c207bdebdb999b834af19f4497fb7ac68f3e3d52ea47"
+          "sha256": "e7c00ce81359697a5784893acbe8d4b0a39707ad52f552c1f29cf8b6b22ca308"
         },
         {
           "bytes": 12176,
@@ -2748,14 +2773,14 @@
           "sha256": "328dbe364104ea405663c509ec8e59fd519fa73e0167142290ab88ac8f5f78da"
         },
         {
-          "bytes": 4719,
+          "bytes": 6046,
           "path": "os-facts.rhai",
-          "sha256": "9b448406d3b0304884688cd4cb6bb36942377b9b3485932036105bd2d4c367bc"
+          "sha256": "f462f5a4cb096b8881f79a3eefe5d289d11fb1fd74ba634a1808728a229d1c28"
         },
         {
           "bytes": 1556,
           "path": "konsole.pins",
-          "sha256": "27b4da3a76fc2e41c69737455c732bfbfe8665a7e1114a2ff70458bafef40658"
+          "sha256": "1de1d1ba4a5e3a871752f17df166bfe25813f94e4d9f8637c978472ea045d6e3"
         }
       ],
       "functions": [
@@ -2786,7 +2811,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.29"
     },
     {
       "about": {
@@ -2812,7 +2837,8 @@
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
-          "levitateos"
+          "levitateos",
+          "bloodloss"
         ]
       },
       "build_deps": [],
@@ -2822,14 +2848,14 @@
       "description": "KDE's text editor",
       "files": [
         {
-          "bytes": 1958,
+          "bytes": 1971,
           "path": "kwrite.rhai",
-          "sha256": "fcdbfc565f78234c225d0c0b609de7693b21706ef13b9be8d8508914f03052c0"
+          "sha256": "18985aadc32129f7fb9d9c0ff344d167aa5f09e6aafe9b6c511975d4d05c6688"
         },
         {
           "bytes": 645,
           "path": "kwrite.pins",
-          "sha256": "e7d39233e33947390547636ac3c6d2ef089c03cadfa2f0c98b2e102c67920f2b"
+          "sha256": "0c564cb7df04f908559a72288adb737856e3ee4f8722bd4fef6c1c9d91e33996"
         }
       ],
       "functions": [],
@@ -2858,7 +2884,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.29"
     },
     {
       "about": {
@@ -2876,7 +2902,8 @@
           "install": "Writes the system tree into the system root, with a receipt."
         },
         "systems": [
-          "levitateos"
+          "levitateos",
+          "bloodloss"
         ]
       },
       "build_deps": [],
@@ -2886,14 +2913,14 @@
       "description": "32-bit libraries for 32-bit programs and Steam",
       "files": [
         {
-          "bytes": 9317,
+          "bytes": 9330,
           "path": "lib32.rhai",
-          "sha256": "2f915b0c6385c491ff197bb3fb83f9de04e6a26641c584a0dbdad92f309826d2"
+          "sha256": "1096fec6d56951391b1308379e01f6e9388f92829e2bb6534204a6ce62abf866"
         },
         {
           "bytes": 33967,
           "path": "lib32.pins",
-          "sha256": "732c7f87f14e7651f222a368e5ede613b785955aebf7bf7f73c7707ddd4ab2a7"
+          "sha256": "f52f4f287b437478a4eec0b6d6c1699c414efe4c6292491dab1a3a00b02663b0"
         }
       ],
       "functions": [
@@ -2924,7 +2951,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.29"
     },
     {
       "about": {
@@ -3027,7 +3054,8 @@
         },
         "systems": [
           "levitateos",
-          "acornos"
+          "acornos",
+          "bloodloss"
         ]
       },
       "build_deps": [],
@@ -3037,9 +3065,9 @@
       "description": "reclogin, the login screen",
       "files": [
         {
-          "bytes": 9210,
+          "bytes": 9223,
           "path": "login-screen.rhai",
-          "sha256": "545284efb31c155dca85f61ef9a056dd4df4b4d210c732fabdb26f2c7e90f265"
+          "sha256": "b3231239b91232228da5b615c015e29b87457e3e243b717f4cb9999bdefbd6e2"
         }
       ],
       "functions": [
@@ -3071,7 +3099,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.28"
+      "version": "2026.12.29"
     },
     {
       "about": {
@@ -3246,9 +3274,9 @@
       "description": "The LXQt desktop on X11",
       "files": [
         {
-          "bytes": 25447,
+          "bytes": 33712,
           "path": "lxqt.rhai",
-          "sha256": "c127cd89bb0097a62c1a6c838f0a0df44535f3c7a023f82b828219a45b3c7036"
+          "sha256": "109e4b57d7be42093df9fe4eb1df30dee2990a023983892d8a0d08369cdcbea8"
         },
         {
           "bytes": 18000,
@@ -3261,9 +3289,9 @@
           "sha256": "328dbe364104ea405663c509ec8e59fd519fa73e0167142290ab88ac8f5f78da"
         },
         {
-          "bytes": 4719,
+          "bytes": 6046,
           "path": "os-facts.rhai",
-          "sha256": "9b448406d3b0304884688cd4cb6bb36942377b9b3485932036105bd2d4c367bc"
+          "sha256": "f462f5a4cb096b8881f79a3eefe5d289d11fb1fd74ba634a1808728a229d1c28"
         },
         {
           "bytes": 28821,
@@ -3319,7 +3347,8 @@
         "systems": [
           "levitateos",
           "acornos",
-          "emberos"
+          "emberos",
+          "bloodloss"
         ]
       },
       "build_deps": [],
@@ -3327,14 +3356,14 @@
       "description": "Manual pages",
       "files": [
         {
-          "bytes": 3708,
+          "bytes": 3721,
           "path": "manuals.rhai",
-          "sha256": "8767f039fac9305f192a93343aa13842c27cba62e3d8fd931ee547837fb5cc01"
+          "sha256": "a29f6dfbd92b68bf2983b411e3d71c7e66032be4db129a5037eb3f8f256bf515"
         },
         {
           "bytes": 2255,
           "path": "manuals.pins",
-          "sha256": "e5f10c06d60f2ca3c487f6e65130257727f1ee8afb2aed913108914c72c242c9"
+          "sha256": "4f63c909a0038ed1e362a519b0e7316d08b5a33b1a3aa125a399d880b40dd1d4"
         }
       ],
       "functions": [
@@ -3365,7 +3394,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.29"
     },
     {
       "about": {
@@ -3644,7 +3673,8 @@
         },
         "systems": [
           "levitateos",
-          "acornos"
+          "acornos",
+          "bloodloss"
         ]
       },
       "build_deps": [],
@@ -3655,14 +3685,14 @@
       "description": "Network settings in the desktop, with OpenVPN",
       "files": [
         {
-          "bytes": 2949,
+          "bytes": 2962,
           "path": "network-ui.rhai",
-          "sha256": "3a8c6eeebd5baa71b40d1c7ed5fa9baa83f57f091c47213f9caca270617ee56a"
+          "sha256": "c2e2df4935af681a50969efc57ecb81e4a35c1fe928c2f4c9a884b6270ccd158"
         },
         {
           "bytes": 5949,
           "path": "network-ui.pins",
-          "sha256": "8da0805144e1a15317d6c10a99d7cdeded3ad8e79c69d0ba7948621d158b022b"
+          "sha256": "f1b464b0b9dff148fadeb763b5bf6efe0503f3f968f4ceb972ba8492f8a024e7"
         }
       ],
       "functions": [],
@@ -3691,7 +3721,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.29"
     },
     {
       "about": {
@@ -3712,7 +3742,8 @@
         "systems": [
           "levitateos",
           "acornos",
-          "emberos"
+          "emberos",
+          "bloodloss"
         ]
       },
       "build_deps": [],
@@ -3722,14 +3753,14 @@
       "description": "NetworkManager (WiFi on desktop variants, wired-only on EmberOS)",
       "files": [
         {
-          "bytes": 5543,
+          "bytes": 5556,
           "path": "network.rhai",
-          "sha256": "2cde07e5164338f8e1bbf03098b58c5bd7ef5b4b42e44876ad23d6aaa2ea9037"
+          "sha256": "85789c444be555e3adc5d012529050e6615543eb037a24381fed874b03e298e9"
         },
         {
           "bytes": 5168,
           "path": "network.pins",
-          "sha256": "bf0b4789262f2b9960fc88235b103bdc36307490a8ab35eda7da8a5252cd8dd9"
+          "sha256": "c9f7194a9c6d5b24cfa6e6bb3825604080aef6367d03ade4f6ae3673374597bc"
         }
       ],
       "functions": [
@@ -3762,7 +3793,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.29"
     },
     {
       "about": {
@@ -3842,7 +3873,8 @@
           "install": "Unpacks the RPM natively into one system tree, without running its scripts, places the program, launchers, menu entry, icons and licences, and writes the tree into the system root with a receipt."
         },
         "systems": [
-          "levitateos"
+          "levitateos",
+          "bloodloss"
         ]
       },
       "build_deps": [],
@@ -3853,14 +3885,14 @@
       "description": "ONLYOFFICE Desktop Editors office suite",
       "files": [
         {
-          "bytes": 7217,
+          "bytes": 7230,
           "path": "onlyoffice.rhai",
-          "sha256": "9530a45b262159e0018ab2d80c67a4efe20be744cb7f0a560be5aa96b3609deb"
+          "sha256": "a805296b387ea3a18a98e3d8e357da732f27264d74be82a197e7bbe771e80d42"
         },
         {
           "bytes": 660,
           "path": "onlyoffice.pins",
-          "sha256": "616a8a883748677114e85cf744f201815c95fb26d81c1d46fd0e760694349b90"
+          "sha256": "450b21c453b9c45f1b3990e2af393c8f3885a5b344d7ddd04553289c6ff0fc3e"
         }
       ],
       "functions": [
@@ -3893,7 +3925,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.29"
     },
     {
       "about": {
@@ -3928,7 +3960,7 @@
         {
           "bytes": 3151,
           "path": "opencode.rhai",
-          "sha256": "8a2b91b4d387191041d3a396e02448850a58add79a5c4632f13df6f088f5a302"
+          "sha256": "7f442208420f74f56a8843c48050a27c49f030de7bd1f4740ca36ff3f5830de1"
         }
       ],
       "functions": [],
@@ -3960,7 +3992,7 @@
         "github": "anomalyco/opencode",
         "prefix": "v"
       },
-      "version": "2.6.7-1"
+      "version": "2.7.0-1"
     },
     {
       "about": {
@@ -4077,9 +4109,9 @@
           "sha256": "328dbe364104ea405663c509ec8e59fd519fa73e0167142290ab88ac8f5f78da"
         },
         {
-          "bytes": 4719,
+          "bytes": 6046,
           "path": "os-facts.rhai",
-          "sha256": "9b448406d3b0304884688cd4cb6bb36942377b9b3485932036105bd2d4c367bc"
+          "sha256": "f462f5a4cb096b8881f79a3eefe5d289d11fb1fd74ba634a1808728a229d1c28"
         },
         {
           "bytes": 544,
@@ -4149,7 +4181,7 @@
         {
           "bytes": 3542,
           "path": "pi.rhai",
-          "sha256": "7c6f43ce78513140db321451b3afa7992276c3060ee2484a18a212d7f065a312"
+          "sha256": "0b05d0648b747dd2709ef553dc7dcfb4e3d5683ffa3694e71197fa02458caa36"
         }
       ],
       "functions": [
@@ -4184,7 +4216,7 @@
         "github": "earendil-works/pi",
         "prefix": "v"
       },
-      "version": "1.11.0-1"
+      "version": "1.12.0-1"
     },
     {
       "about": {
@@ -4210,7 +4242,8 @@
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
-          "levitateos"
+          "levitateos",
+          "bloodloss"
         ]
       },
       "build_deps": [],
@@ -4220,14 +4253,14 @@
       "description": "KDE's system monitor",
       "files": [
         {
-          "bytes": 2105,
+          "bytes": 2118,
           "path": "plasma-systemmonitor.rhai",
-          "sha256": "c1c118fbcd0127541265dcf85ecef195c537dd2b37e4eac13febeeed15a7843c"
+          "sha256": "20a6ccdcfd64b1564a084042234ee0e31198cb6dab68f68f0347268ba8fda449"
         },
         {
           "bytes": 623,
           "path": "plasma-systemmonitor.pins",
-          "sha256": "45a16bca7cd91f79c69ebb17c4a56282843edec680d902cff91c0a083cf9b8b2"
+          "sha256": "a9754bcd8bd5f3c35ab5ef859f04f6fc6a286dccb5f733d9e781ab8eabf48d36"
         }
       ],
       "functions": [],
@@ -4256,7 +4289,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.29"
     },
     {
       "about": {
@@ -4274,7 +4307,8 @@
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
-          "levitateos"
+          "levitateos",
+          "bloodloss"
         ]
       },
       "build_deps": [],
@@ -4287,9 +4321,9 @@
       "description": "The KDE Plasma desktop on Wayland",
       "files": [
         {
-          "bytes": 15082,
+          "bytes": 16114,
           "path": "plasma.rhai",
-          "sha256": "f4543824f1377841ed3581743cbb78610f64c482cd3a254bd2174cf00f57fe0b"
+          "sha256": "c708be4d707d97dd5dfeadf4ed37ff755164f59c4aed755e65f8248b96284e77"
         },
         {
           "bytes": 18000,
@@ -4302,14 +4336,14 @@
           "sha256": "328dbe364104ea405663c509ec8e59fd519fa73e0167142290ab88ac8f5f78da"
         },
         {
-          "bytes": 4719,
+          "bytes": 6046,
           "path": "os-facts.rhai",
-          "sha256": "9b448406d3b0304884688cd4cb6bb36942377b9b3485932036105bd2d4c367bc"
+          "sha256": "f462f5a4cb096b8881f79a3eefe5d289d11fb1fd74ba634a1808728a229d1c28"
         },
         {
-          "bytes": 48624,
+          "bytes": 48135,
           "path": "plasma.pins",
-          "sha256": "e7a6ea914e2bee1333b24b53c918a07e335b586d276f960d92dde7e17928563d"
+          "sha256": "0b989c338f05ad13c3f6ba5074980b9dbb8430c24da838de6d3db05241551346"
         }
       ],
       "functions": [
@@ -4340,7 +4374,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.29"
     },
     {
       "about": {
@@ -4362,7 +4396,8 @@
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
-          "levitateos"
+          "levitateos",
+          "bloodloss"
         ]
       },
       "build_deps": [],
@@ -4374,14 +4409,14 @@
       "description": "Plasma's printer settings",
       "files": [
         {
-          "bytes": 2097,
+          "bytes": 2110,
           "path": "print-manager.rhai",
-          "sha256": "a425513166dc50fccb9bd3c54501ff0233a1e446b9b0c7dc49e77d6b94931771"
+          "sha256": "47efb2f99101ef4366ce2cee50b54e17ade48932e0ff914481c17073578cdb78"
         },
         {
           "bytes": 1439,
           "path": "print-manager.pins",
-          "sha256": "839aff8d50b40381ce4a4d901c5fa7f7d17095880e1a7cc40f73820cf49eca65"
+          "sha256": "20dd38c1e9398ffc1953dcceca99243a5961588686610fed8eb7224005955ba5"
         }
       ],
       "functions": [],
@@ -4410,7 +4445,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.28"
+      "version": "2026.12.29"
     },
     {
       "about": {
@@ -4430,7 +4465,8 @@
         },
         "systems": [
           "levitateos",
-          "acornos"
+          "acornos",
+          "bloodloss"
         ]
       },
       "build_deps": [],
@@ -4440,14 +4476,14 @@
       "description": "Printing: CUPS with driverless printers",
       "files": [
         {
-          "bytes": 6341,
+          "bytes": 6354,
           "path": "printing.rhai",
-          "sha256": "712f217d3e6205d291bdb74a81034d65d7ed2f2c87b46b27059e9ad18df26a95"
+          "sha256": "9548136744a1ee0a559175deef176698ec4b5362ad3bc1beff859c84cb4e71fa"
         },
         {
           "bytes": 15792,
           "path": "printing.pins",
-          "sha256": "8a7142adfccd85b4ec4e1aacde076644850628246e52ed1359a40cdd0784a711"
+          "sha256": "23bf5a1eac781b2071657375faa4dc63a2773ceec36610bd452542222e400cc8"
         }
       ],
       "functions": [
@@ -4478,7 +4514,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.29"
     },
     {
       "about": {
@@ -4720,9 +4756,9 @@
           "sha256": "328dbe364104ea405663c509ec8e59fd519fa73e0167142290ab88ac8f5f78da"
         },
         {
-          "bytes": 4719,
+          "bytes": 6046,
           "path": "os-facts.rhai",
-          "sha256": "9b448406d3b0304884688cd4cb6bb36942377b9b3485932036105bd2d4c367bc"
+          "sha256": "f462f5a4cb096b8881f79a3eefe5d289d11fb1fd74ba634a1808728a229d1c28"
         },
         {
           "bytes": 928,
@@ -4837,7 +4873,8 @@
         },
         "systems": [
           "levitateos",
-          "acornos"
+          "acornos",
+          "bloodloss"
         ]
       },
       "build_deps": [],
@@ -4848,9 +4885,9 @@
       "description": "Recipe and Recdirstat, LevitateOS's desktop apps",
       "files": [
         {
-          "bytes": 6447,
+          "bytes": 6250,
           "path": "rec-apps.rhai",
-          "sha256": "0988f18789a12a02398daadfd17f83a8691482f20bac540422f6ed9cee79f028"
+          "sha256": "e80780a48407e9b4351ece90703d2b2bf7670db3865f641024d6367adf094f40"
         }
       ],
       "functions": [],
@@ -4879,7 +4916,72 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.28.1"
+      "version": "2026.12.29"
+    },
+    {
+      "about": {
+        "category": "utilities",
+        "details": "recsecret, a password store implementing the freedesktop Secret Service (org.freedesktop.secrets). Logging in opens it automatically with no second password. An AI agent can inspect its explicit state and manage names without reading secrets.",
+        "homepage": "https://github.com/LevitateOS/recsecret",
+        "keeps": [],
+        "kind": "system",
+        "libc": [
+          "glibc",
+          "musl"
+        ],
+        "license": "MIT OR Apache-2.0",
+        "steps": {
+          "download": "Downloads the pinned recsecret prebuilt archive for this system's C library and checks its SHA-256.",
+          "install": "Installs recsecret, pam_recsecret.so, D-Bus activation files, systemd user unit (on systemd systems), and licence texts into the system root."
+        },
+        "systems": [
+          "levitateos",
+          "acornos",
+          "bloodloss"
+        ]
+      },
+      "build_deps": [],
+      "deps": [
+        "desktop-libs"
+      ],
+      "description": "recsecret password store (org.freedesktop.secrets)",
+      "files": [
+        {
+          "bytes": 3499,
+          "path": "recsecret.rhai",
+          "sha256": "37d747af46ce0e40d51a7a6e1bb7c242f22ba36ce6dc90e86b1aded5d2f92cbc"
+        }
+      ],
+      "functions": [
+        "build"
+      ],
+      "name": "recsecret",
+      "needs": {
+        "defines": {},
+        "inputs": {},
+        "memory_mib": 2048,
+        "network": [
+          "github.com:443",
+          "objects.githubusercontent.com:443",
+          "release-assets.githubusercontent.com:443"
+        ],
+        "network_max_bytes": 16777216,
+        "outputs": {
+          "system": "directory"
+        },
+        "storage_max_bytes": null,
+        "storage_max_objects": 16384,
+        "timeout_secs": 1800
+      },
+      "runs_in": "host",
+      "steps": [
+        "download",
+        "build",
+        "install",
+        "cleanup"
+      ],
+      "upstream": null,
+      "version": "2026.12.29"
     },
     {
       "about": {
@@ -5028,7 +5130,8 @@
         },
         "systems": [
           "levitateos",
-          "acornos"
+          "acornos",
+          "bloodloss"
         ]
       },
       "build_deps": [],
@@ -5040,14 +5143,14 @@
       "description": "The Orca screen reader, with speech",
       "files": [
         {
-          "bytes": 2807,
+          "bytes": 2820,
           "path": "screen-reader.rhai",
-          "sha256": "5c1e5e21684a622f46549f5d43748f3036a3a0ceb71bd23d4a60d22a77ee96ac"
+          "sha256": "e4a3d4abf30d15d1794861ca00133094624c6c161db30e4a89c313ea3bc7b8a1"
         },
         {
           "bytes": 11391,
           "path": "screen-reader.pins",
-          "sha256": "9875852a8d8dae73182824da89d1d62e4c4ad61aa3e8d02993f58faca1383ea6"
+          "sha256": "84c5d049412c62a5e8087bdc2ce479a89013db896ac7637fd827cdd475fd6ff4"
         }
       ],
       "functions": [
@@ -5078,7 +5181,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.29"
     },
     {
       "about": {
@@ -5185,9 +5288,9 @@
       "description": "A scanning program, with the scanner drivers",
       "files": [
         {
-          "bytes": 2625,
+          "bytes": 3138,
           "path": "simple-scan.rhai",
-          "sha256": "c26c7c0a5633e5cc9359290f0f80bf92cd3cb14972a90e6e4190e30b118a50c8"
+          "sha256": "2858ea04039e77c29a2ac3667cbb6851a9c28ddef641188359bf3e589846aff4"
         },
         {
           "bytes": 26038,
@@ -5195,7 +5298,9 @@
           "sha256": "51708f69bb44dd3e42a88c91c1cd6e37361cfa086926586b5a4f83803fe76db6"
         }
       ],
-      "functions": [],
+      "functions": [
+        "configure"
+      ],
       "name": "simple-scan",
       "needs": {
         "defines": {},
@@ -5246,7 +5351,8 @@
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
-          "levitateos"
+          "levitateos",
+          "bloodloss"
         ]
       },
       "build_deps": [],
@@ -5256,14 +5362,14 @@
       "description": "KDE's scanning program, with the scanner drivers",
       "files": [
         {
-          "bytes": 2619,
+          "bytes": 2632,
           "path": "skanlite.rhai",
-          "sha256": "154e72b8363cc64cd4ef769b399b61719aafa5b8722414513740244be192d3a3"
+          "sha256": "e03aa0314bd45c890f06fce7a485f110f7cfeef016dab4d4842b33d87f7910c2"
         },
         {
           "bytes": 2895,
           "path": "skanlite.pins",
-          "sha256": "8bd2d47257edbd8d49864d8e275d266764ae09e96e1ef7fc27e743190a08cb06"
+          "sha256": "656ca76b0549d7d8d8b1d15d1eeccc4506ab4b0f4b15cf5b9ba2b1ac95140b25"
         }
       ],
       "functions": [
@@ -5294,7 +5400,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.29"
     },
     {
       "about": {
@@ -5320,7 +5426,8 @@
           "install": "Unpacks the packages natively into one system tree, without running their scripts, and writes it into the system root with a receipt."
         },
         "systems": [
-          "levitateos"
+          "levitateos",
+          "bloodloss"
         ]
       },
       "build_deps": [],
@@ -5330,14 +5437,14 @@
       "description": "KDE's screenshot tool",
       "files": [
         {
-          "bytes": 2019,
+          "bytes": 2032,
           "path": "spectacle.rhai",
-          "sha256": "25868d4599941744e7bb1b166d0bf1c71793c71e8fbbc065264caeee02f38327"
+          "sha256": "b7db87d069d5e1c784d035cae712bb57d557165646061494ee7ddb5c465f8b8f"
         },
         {
           "bytes": 732,
           "path": "spectacle.pins",
-          "sha256": "dc52944fec78411836c0fb4539437b6c9013568046464c0377d3e65f34f8f9da"
+          "sha256": "037044fbf0aa1472af97c669f04c09cfc674b50e9da34be8b28ac1a93c538381"
         }
       ],
       "functions": [],
@@ -5366,7 +5473,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.29"
     },
     {
       "about": {
@@ -5386,7 +5493,8 @@
         },
         "systems": [
           "levitateos",
-          "acornos"
+          "acornos",
+          "bloodloss"
         ]
       },
       "build_deps": [],
@@ -5396,14 +5504,14 @@
       "description": "English spelling dictionaries",
       "files": [
         {
-          "bytes": 2067,
+          "bytes": 2080,
           "path": "spelling.rhai",
-          "sha256": "b8d9695b6e20f2102c66e644e480d7d2a6fbf496082aa93c2d8245f85f29b241"
+          "sha256": "721fd3fe557127ddf62d82400416d5dd996b04d4d9195b5712151f35a9b70472"
         },
         {
           "bytes": 5657,
           "path": "spelling.pins",
-          "sha256": "c3a4865118b57923c879b6e9809df276cf0c221889ddaa73893b2e265cc1017e"
+          "sha256": "e40db0216dabdb04670c65b722ac4d6510606f839ea8e0b3fd28c76c4bbbba6b"
         }
       ],
       "functions": [],
@@ -5432,7 +5540,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.29"
     },
     {
       "about": {
@@ -5458,7 +5566,8 @@
           "install": "Unpacks the .deb natively into one system tree, without running its scripts, places the program, menu entry, icons and licences, and writes the tree into the system root with a receipt."
         },
         "systems": [
-          "levitateos"
+          "levitateos",
+          "bloodloss"
         ]
       },
       "build_deps": [],
@@ -5469,14 +5578,14 @@
       "description": "Spotify music streaming client",
       "files": [
         {
-          "bytes": 7261,
+          "bytes": 7274,
           "path": "spotify.rhai",
-          "sha256": "5e3e8a34664f671ebccb9a379f2e51ae9968bc979296cef1731e0c235f2016a9"
+          "sha256": "525a7ff3b729ee3e8c5fca42fd7987b4fb57681d1f2731b73d30fd69f417eb2f"
         },
         {
           "bytes": 1557,
           "path": "spotify.pins",
-          "sha256": "b85bfc175d263d09ffd430c5cee351fe2aced123d87446b3b17ec7331b93d8bb"
+          "sha256": "8295777b7731cb19d0a830aa8cba0663381059c18470221fa7015a4ab075d9c5"
         }
       ],
       "functions": [
@@ -5507,7 +5616,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.29"
     },
     {
       "about": {
@@ -5533,7 +5642,8 @@
           "install": "Unpacks the Fedora packages natively into one system tree, without running their scripts, places Valve's launcher, client bootstrap, menu entry, icons and device rules in it (nothing is compiled), and writes the tree into the system root with a receipt."
         },
         "systems": [
-          "levitateos"
+          "levitateos",
+          "bloodloss"
         ]
       },
       "build_deps": [],
@@ -5546,14 +5656,14 @@
       "description": "Valve's Steam launcher and what it needs",
       "files": [
         {
-          "bytes": 10735,
+          "bytes": 10748,
           "path": "steam.rhai",
-          "sha256": "3f7e6b696489b18d2f692d7ed03a3a253149f91046a822ab59ba270045fa2d65"
+          "sha256": "bd2dd07f19d7836cc1f315cb8b9436fc3a0d9a8fb727c938ce62791fe35e0574"
         },
         {
           "bytes": 640,
           "path": "steam.pins",
-          "sha256": "f681aae0ea0c3a0cce6faaa2ea83eec761a7587796dbf32a4e3d7d4fa294ff95"
+          "sha256": "a22b1319b90e33f7d585d88787fcea71c7a7ee995c7b1a0a7bf30f41d103f5c9"
         }
       ],
       "functions": [
@@ -5584,7 +5694,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.29"
     },
     {
       "about": {
@@ -5604,7 +5714,8 @@
         },
         "systems": [
           "levitateos",
-          "acornos"
+          "acornos",
+          "bloodloss"
         ]
       },
       "build_deps": [],
@@ -5614,14 +5725,14 @@
       "description": "File thumbnails",
       "files": [
         {
-          "bytes": 2639,
+          "bytes": 2652,
           "path": "thumbnailers.rhai",
-          "sha256": "66939b9bb635b30fc6a51222f7626547cdc6d566ba403eb4477f0bcab133938f"
+          "sha256": "98b9e86b358eb4f302d9a1fa4c825b19f0018260012087a4e43db5a2cf16b176"
         },
         {
           "bytes": 914,
           "path": "thumbnailers.pins",
-          "sha256": "ac9e1e7d4025e75d1e230c15fd97b820f1fb0ebd80fab685f5ff700ed8affd92"
+          "sha256": "085cad7b128c3ca10f7ea4de4383d5a1dbf748fc32c09bb6fed61fbfc0ef17f6"
         }
       ],
       "functions": [
@@ -5652,7 +5763,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.29"
     },
     {
       "about": {
@@ -5672,7 +5783,8 @@
         },
         "systems": [
           "levitateos",
-          "acornos"
+          "acornos",
+          "bloodloss"
         ]
       },
       "build_deps": [],
@@ -5682,14 +5794,14 @@
       "description": "Thunderbolt device authorisation",
       "files": [
         {
-          "bytes": 2935,
+          "bytes": 2948,
           "path": "thunderbolt.rhai",
-          "sha256": "6de3421661ece48e333c2f5b2a3fb74d5f286956f3c8ccc80511868c5978a18e"
+          "sha256": "f114554f5da98961ac7749e79d712056ec9f817efbeedc3a9e9d767374a73ccc"
         },
         {
           "bytes": 1110,
           "path": "thunderbolt.pins",
-          "sha256": "04e6c6d5bc2b99992622db2cf7adc6ae557603b99ed629154b8d9ceeab847e03"
+          "sha256": "7ed1c857aa77aca1d5377c295c77fc34af2b12122239a7245e68699e14adf1da"
         }
       ],
       "functions": [
@@ -5720,7 +5832,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.29"
     },
     {
       "about": {
@@ -5800,7 +5912,8 @@
         },
         "systems": [
           "levitateos",
-          "acornos"
+          "acornos",
+          "bloodloss"
         ]
       },
       "build_deps": [],
@@ -5810,14 +5923,14 @@
       "description": "Guest agent for SPICE virtual machines",
       "files": [
         {
-          "bytes": 2867,
+          "bytes": 2880,
           "path": "vm-guest.rhai",
-          "sha256": "912625741009cf6911273202b17f51253ed9addfc30283ee56349d43a3ee5daa"
+          "sha256": "a6925594cfe2588b96e5a42d7c2c89e61deea690ba14968005b5e1518b891465"
         },
         {
           "bytes": 822,
           "path": "vm-guest.pins",
-          "sha256": "5c4bb18969f4869f650bc3afd5e3513372aab45c1d15fbcee89821a10b1a188f"
+          "sha256": "b9a8dfe682d38744ef79dccfeae4ef88af0d7c1d45d0914f20ad1e0a3ebf7ce5"
         }
       ],
       "functions": [
@@ -5847,7 +5960,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.29"
     },
     {
       "about": {
