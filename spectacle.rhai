@@ -21,7 +21,7 @@ const ABOUT = #{
     kind: "app",
     category: "graphics",
     libc: ["glibc"],
-    systems: ["levitateos"],
+    systems: ["levitateos", "bloodloss"],
     details: "Spectacle takes screenshots and screen recordings of the whole screen, a window or a region.",
     homepage: "https://apps.kde.org/spectacle/",
     license: "GPL-2.0-or-later",

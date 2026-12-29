@@ -63,7 +63,7 @@ const ABOUT = #{
     kind: "app",
     category: "games",
     libc: ["glibc"],
-    systems: ["levitateos"],
+    systems: ["levitateos", "bloodloss"],
     details: "Valve's Steam: the store, library and launcher for games, Counter-Strike 2 among them. This installs Valve's Steam launcher, the menu entry and icon, the device rules that let Steam controllers, other game pads and VR headsets work without root, and the 32-bit libraries Steam and its runtime load (the lib32 group). On first start the launcher downloads the Steam client from Valve into ~/.local/share/Steam. The Steam client updates itself there, from Valve, every time it starts, and it has no setting to turn that off: Recipe installs and updates the launcher, the device rules and the libraries, and the client and the games are Steam's own. Graphics: the system's own drivers are Mesa's (OpenGL and Vulkan, 64- and 32-bit), meant for AMD and Intel graphics; on NVIDIA they are nouveau and its Vulkan driver. For NVIDIA's proprietary driver, install its recipe, which must bring its 32-bit libraries too; that recipe is still to be written. Games run in Steam's runtime container (Steam Linux Runtime), which needs unprivileged user namespaces in the kernel. Needs a Steam account and network access to Valve. Steam is proprietary software under Valve's Steam Subscriber Agreement; the recipe downloads it from Valve and LevitateOS does not redistribute it. Built for glibc and LevitateOS; AcornOS (musl) cannot run it.",
     homepage: "https://store.steampowered.com/about/",
     license: "proprietary (Valve: Steam Subscriber Agreement) AND MIT (steam-devices); Fedora packages under their own licences",

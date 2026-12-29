@@ -21,7 +21,7 @@ const ABOUT = #{
     kind: "app",
     category: "graphics",
     libc: ["glibc"],
-    systems: ["levitateos"],
+    systems: ["levitateos", "bloodloss"],
     details: "Skanlite scans images and documents, over SANE and its scanner drivers, which this group brings.",
     homepage: "https://apps.kde.org/skanlite/",
     license: "GPL-2.0-or-later",

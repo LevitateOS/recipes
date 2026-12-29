@@ -21,7 +21,7 @@ const ABOUT = #{
     kind: "system",
     category: "media",
     libc: ["glibc", "musl"],
-    systems: ["levitateos", "acornos"],
+    systems: ["levitateos", "acornos", "bloodloss"],
     details: "Thumbnails of images, documents and videos in the file manager.",
     homepage: "https://kde.org",
     license: "GPL-2.0-or-later",

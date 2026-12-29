@@ -30,7 +30,7 @@ const ABOUT = #{
     kind: "system",
     category: "development",
     libc: ["glibc", "musl"],
-    systems: ["levitateos", "acornos", "emberos"],
+    systems: ["levitateos", "acornos", "emberos", "bloodloss"],
     details: "The Rust toolchain on the system PATH: rustc, cargo, rustfmt and clippy. It brings the C toolchain from dev-c, which rustc links through.",
     homepage: "https://www.rust-lang.org",
     license: "MIT OR Apache-2.0",

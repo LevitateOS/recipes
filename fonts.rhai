@@ -21,7 +21,7 @@ const ABOUT = #{
     kind: "system",
     category: "utilities",
     libc: ["glibc", "musl"],
-    systems: ["levitateos", "acornos"],
+    systems: ["levitateos", "acornos", "bloodloss"],
     details: "Google's Noto fonts: sans, monospace and colour emoji on LevitateOS, the Noto set and colour emoji on AcornOS.",
     homepage: "https://fonts.google.com/noto",
     license: "OFL-1.1",

@@ -23,7 +23,7 @@ const ABOUT = #{
     kind: "system",
     category: "utilities",
     libc: ["glibc", "musl"],
-    systems: ["levitateos", "acornos", "emberos"],
+    systems: ["levitateos", "acornos", "emberos", "bloodloss"],
     details: "The man command (man-db on LevitateOS and EmberOS, mandoc with the Linux man-pages on AcornOS).",
     homepage: "https://man-db.gitlab.io/man-db/",
     license: "GPL-2.0-or-later AND BSD-3-Clause",

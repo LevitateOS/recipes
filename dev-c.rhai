@@ -35,7 +35,7 @@ const ABOUT = #{
     kind: "system",
     category: "development",
     libc: ["glibc", "musl"],
-    systems: ["levitateos", "acornos", "emberos"],
+    systems: ["levitateos", "acornos", "emberos", "bloodloss"],
     details: "A C and C++ toolchain on the system PATH: gcc and g++ (cc, c++), the GNU linker and assembler, the C library headers, pkg-config and the GDB debugger. make comes with dev-tools.",
     homepage: "https://gcc.gnu.org",
     license: "GPL-3.0-or-later AND LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND GCC-exception-3.1",

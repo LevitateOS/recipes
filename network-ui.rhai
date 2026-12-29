@@ -21,7 +21,7 @@ const ABOUT = #{
     kind: "system",
     category: "utilities",
     libc: ["glibc", "musl"],
-    systems: ["levitateos", "acornos"],
+    systems: ["levitateos", "acornos", "bloodloss"],
     details: "The desktop's network applet and settings (Plasma's on LevitateOS, nm-applet on AcornOS) and NetworkManager's OpenVPN support.",
     homepage: "https://networkmanager.dev",
     license: "GPL-2.0-or-later AND LGPL-2.1-or-later",

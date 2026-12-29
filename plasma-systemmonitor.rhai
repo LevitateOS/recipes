@@ -21,7 +21,7 @@ const ABOUT = #{
     kind: "app",
     category: "utilities",
     libc: ["glibc"],
-    systems: ["levitateos"],
+    systems: ["levitateos", "bloodloss"],
     details: "System Monitor shows processes, CPU, memory, disk and network use, and ends programs.",
     homepage: "https://apps.kde.org/plasma-systemmonitor/",
     license: "GPL-2.0-or-later",

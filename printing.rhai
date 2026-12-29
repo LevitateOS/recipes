@@ -22,7 +22,7 @@ const ABOUT = #{
     kind: "system",
     category: "utilities",
     libc: ["glibc", "musl"],
-    systems: ["levitateos", "acornos"],
+    systems: ["levitateos", "acornos", "bloodloss"],
     details: "CUPS with its filters and driverless network printers found through Avahi; IPP over USB on LevitateOS, and the printer settings program system-config-printer on AcornOS. On AcornOS, USB printers and scanners that only speak IPP over USB are not supported. Plasma's printer settings are the print-manager recipe, which needs both this and Plasma.",
     homepage: "https://openprinting.github.io/cups/",
     license: "Apache-2.0 WITH LLVM-exception AND GPL-2.0-or-later AND LGPL-2.1-or-later",

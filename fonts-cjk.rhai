@@ -21,7 +21,7 @@ const ABOUT = #{
     kind: "system",
     category: "utilities",
     libc: ["glibc", "musl"],
-    systems: ["levitateos", "acornos"],
+    systems: ["levitateos", "acornos", "bloodloss"],
     details: "Noto Sans CJK, for Chinese, Japanese and Korean text.",
     homepage: "https://fonts.google.com/noto",
     license: "OFL-1.1",

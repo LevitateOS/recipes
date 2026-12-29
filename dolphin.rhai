@@ -21,7 +21,7 @@ const ABOUT = #{
     kind: "app",
     category: "utilities",
     libc: ["glibc"],
-    systems: ["levitateos"],
+    systems: ["levitateos", "bloodloss"],
     details: "Dolphin, the file manager of the Plasma desktop.",
     homepage: "https://apps.kde.org/dolphin/",
     license: "GPL-2.0-or-later",

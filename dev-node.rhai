@@ -46,7 +46,7 @@ const ABOUT = #{
     kind: "system",
     category: "development",
     libc: ["glibc", "musl"],
-    systems: ["levitateos", "acornos", "emberos"],
+    systems: ["levitateos", "acornos", "emberos", "bloodloss"],
     details: "Node.js, the newest major the system's repositories carry (26), with node, npm and npx on the PATH, and corepack (from npm's own tarball) for pnpm and yarn. Packages npm installs that compile native addons need the dev-c group.",
     homepage: "https://nodejs.org",
     license: "MIT AND ISC AND Artistic-2.0 AND BSD-3-Clause AND Apache-2.0 AND Unicode-3.0",

@@ -47,7 +47,7 @@ const ABOUT = #{
     kind: "app",
     category: "office",
     libc: ["glibc"],
-    systems: ["levitateos"],
+    systems: ["levitateos", "bloodloss"],
     details: "ONLYOFFICE Desktop Editors, the office suite for documents, spreadsheets and presentations. Fetched from ONLYOFFICE and not redistributed by LevitateOS. Recipe updates it; it has no update repository or service on Linux to turn off. Built for glibc and LevitateOS; AcornOS (musl) cannot run it.",
     homepage: "https://www.onlyoffice.com/desktop.aspx",
     license: "AGPL-3.0-only AND LGPL-3.0-only AND CC-BY-SA-4.0 AND MIT AND BSD-3-Clause AND Apache-2.0",

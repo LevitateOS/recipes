@@ -21,7 +21,7 @@ const ABOUT = #{
     kind: "system",
     category: "utilities",
     libc: ["glibc", "musl"],
-    systems: ["levitateos", "acornos"],
+    systems: ["levitateos", "acornos", "bloodloss"],
     details: "spice-vdagent: clipboard sharing and display resizing in a SPICE (libvirt) virtual machine.",
     homepage: "https://www.spice-space.org",
     license: "GPL-3.0-or-later",

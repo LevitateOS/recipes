@@ -23,7 +23,7 @@ const ABOUT = #{
     kind: "system",
     category: "utilities",
     libc: ["glibc", "musl"],
-    systems: ["levitateos", "acornos", "emberos"],
+    systems: ["levitateos", "acornos", "emberos", "bloodloss"],
     details: "Tools to check and format exFAT drives, and NTFS-3G to read and write NTFS drives. On EmberOS (Rocky Linux 10, which has no ntfs-3g package) it is the server filesystem tools instead: exFAT, XFS, LVM, mdadm RAID and parted.",
     homepage: "https://github.com/exfatprogs/exfatprogs",
     license: "GPL-2.0-or-later",

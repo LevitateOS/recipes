@@ -51,6 +51,50 @@ fn of_os(os_id) {
         },
         };
     }
+    // BLOODLOSS: distro/variants/bloodloss/distro.toml
+    if os_id == "bloodloss" {
+        return #{
+            id: "bloodloss",
+            name: "BLOODLOSS",
+            home_url: "https://levitateos.org",
+            desktop: "plasma",
+            appearance: "dark",
+            light: #{
+            surface: "#F1EEEA",
+            surface_raised: "#FAF8F5",
+            surface_sunken: "#E3DDD6",
+            text: "#0A0909",
+            text_secondary: "#3B3533",
+            text_muted: "#6E6763",
+            rule: "#C9C4BF",
+            hairline: "#DDD7D1",
+            accent: "#0A0909",
+            highlight: "#C81D38",
+            band: "#0A0909",
+            on_band: "#F1EEEA",
+            ok: "#3D5E31",
+            warn: "#8C5D00",
+            bad: "#B31932",
+        },
+            dark: #{
+            surface: "#0A0909",
+            surface_raised: "#141111",
+            surface_sunken: "#1B1615",
+            text: "#F1EEEA",
+            text_secondary: "#C9C4BF",
+            text_muted: "#99938E",
+            rule: "#3B3533",
+            hairline: "#3B3533",
+            accent: "#F1EEEA",
+            highlight: "#E82F4A",
+            band: "#0A0909",
+            on_band: "#F1EEEA",
+            ok: "#9DB08A",
+            warn: "#D9B26A",
+            bad: "#FF4A60",
+        },
+        };
+    }
     // EmberOS: distro/variants/ember/distro.toml
     if os_id == "emberos" {
         return #{

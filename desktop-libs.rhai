@@ -27,7 +27,7 @@ const NEEDS = #{
 const ABOUT = #{
     kind: "library",
     libc: ["glibc", "musl"],
-    systems: ["levitateos", "acornos", "emberos"],
+    systems: ["levitateos", "acornos", "emberos", "bloodloss"],
     details: "What two or more of the system groups need, kept in one place so each group can be removed without taking another's libraries with it: Qt, the KDE Frameworks on LevitateOS, GTK, Mesa's libraries, codecs and the like on the desktop variants; the shared C-library packages on EmberOS. Its packages are chosen by the generator, not named by hand: every package more than one group's closure needs.",
     homepage: "https://levitateos.org",
     license: "LGPL-2.1-or-later AND LGPL-3.0-only AND GPL-2.0-or-later AND MIT AND BSD-3-Clause",

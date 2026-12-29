@@ -44,7 +44,7 @@ const NEEDS = #{
 const ABOUT = #{
     kind: "library",
     libc: ["glibc"],
-    systems: ["levitateos"],
+    systems: ["levitateos", "bloodloss"],
     details: "The 32-bit (i686) libraries 32-bit programs and Steam's runtime load on LevitateOS: the 32-bit C library and its loader, the C++ and GCC runtimes, Mesa's OpenGL, EGL and Vulkan drivers with the GL dispatch and Vulkan loader, VA-API and VDPAU, X11 and Wayland client libraries, PipeWire, PulseAudio and ALSA clients, OpenAL, SDL3, NSS and NetworkManager's client library, all from Fedora 45 at the versions of the system's own 64-bit builds. It also brings the 64-bit builds of the few of these libraries the system lacks. 32-bit programs and directories only: the 64-bit system already has the configuration, data and commands these packages share with their 64-bit builds, so those parts are left out. NVIDIA's proprietary driver is not here; its 32-bit libraries come with that driver.",
     homepage: "https://fedoraproject.org/wiki/Multilib",
     license: "LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND MPL-2.0",

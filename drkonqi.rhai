@@ -21,7 +21,7 @@ const ABOUT = #{
     kind: "app",
     category: "utilities",
     libc: ["glibc"],
-    systems: ["levitateos"],
+    systems: ["levitateos", "bloodloss"],
     details: "DrKonqi shows what happened when a KDE program crashes and helps report it. Fedora's build needs Konsole.",
     homepage: "https://invent.kde.org/plasma/drkonqi",
     license: "GPL-2.0-or-later",

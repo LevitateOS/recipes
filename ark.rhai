@@ -21,7 +21,7 @@ const ABOUT = #{
     kind: "app",
     category: "utilities",
     libc: ["glibc"],
-    systems: ["levitateos"],
+    systems: ["levitateos", "bloodloss"],
     details: "Ark opens, makes and unpacks archives (zip, tar, 7z and others) from Dolphin or on its own.",
     homepage: "https://apps.kde.org/ark/",
     license: "GPL-2.0-or-later",

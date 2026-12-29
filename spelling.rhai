@@ -21,7 +21,7 @@ const ABOUT = #{
     kind: "system",
     category: "utilities",
     libc: ["glibc", "musl"],
-    systems: ["levitateos", "acornos"],
+    systems: ["levitateos", "acornos", "bloodloss"],
     details: "Hunspell and its English dictionaries, for spell checking in the programs that use it.",
     homepage: "https://hunspell.github.io",
     license: "LGPL-2.1-or-later",

@@ -21,7 +21,7 @@ const ABOUT = #{
     kind: "app",
     category: "utilities",
     libc: ["glibc"],
-    systems: ["levitateos"],
+    systems: ["levitateos", "bloodloss"],
     details: "KCalc, a scientific calculator.",
     homepage: "https://apps.kde.org/kcalc/",
     license: "GPL-2.0-or-later",

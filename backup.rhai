@@ -54,7 +54,7 @@ const ABOUT = #{
     kind: "system",
     category: "utilities",
     libc: ["glibc", "musl"],
-    systems: ["levitateos", "emberos", "acornos"],
+    systems: ["levitateos", "emberos", "acornos", "bloodloss"],
     details: "restic, the backup program: versioned, deduplicated snapshots of your files, encrypted with a password you choose, kept on a USB disk, in another folder, on an SFTP server, or in cloud storage through rclone. A deleted or changed file is still in the earlier snapshots. The docs' backup page shows the setup, the daily command and how to read a disk back after a reinstall.",
     homepage: "https://restic.net",
     license: "BSD-2-Clause",

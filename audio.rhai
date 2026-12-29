@@ -21,7 +21,7 @@ const ABOUT = #{
     kind: "system",
     category: "media",
     libc: ["glibc", "musl"],
-    systems: ["levitateos", "acornos"],
+    systems: ["levitateos", "acornos", "bloodloss"],
     details: "PipeWire with WirePlumber as its session manager, and the PulseAudio and ALSA routes into it, so every program's sound plays.",
     homepage: "https://pipewire.org",
     license: "MIT AND LGPL-2.1-or-later",

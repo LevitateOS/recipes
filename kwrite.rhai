@@ -21,7 +21,7 @@ const ABOUT = #{
     kind: "app",
     category: "utilities",
     libc: ["glibc"],
-    systems: ["levitateos"],
+    systems: ["levitateos", "bloodloss"],
     details: "KWrite, a plain text editor built on KDE's editor component.",
     homepage: "https://apps.kde.org/kwrite/",
     license: "LGPL-2.0-or-later",

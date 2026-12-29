@@ -26,7 +26,7 @@ const ABOUT = #{
     kind: "app",
     category: "utilities",
     libc: ["glibc"],
-    systems: ["levitateos"],
+    systems: ["levitateos", "bloodloss"],
     details: "Konsole, the terminal of the Plasma desktop, with tabs, split views and profiles.",
     homepage: "https://konsole.kde.org",
     license: "GPL-2.0-or-later",
@@ -51,7 +51,12 @@ let deps = ["desktop-libs"];
 // Konsole's colours: the OS's terminal schemes in both modes, and a default
 // profile on the dark one (a terminal is dark on both distros).
 fn configure(tree) {
-    let os = os_facts::of(PACKAGE_FORMAT);
+    let os = if HOST_OS_ID != () { os_facts::of_os(HOST_OS_ID) } else { os_facts::of(PACKAGE_FORMAT) };
+    if os.id == "bloodloss" {
+        let rc = read_file_or_empty(join_path(tree, "etc/xdg/konsolerc"));
+        put(tree, "etc/xdg/konsolerc", look::ini_set(rc, "Desktop Entry", "DefaultProfile", "Blood.profile"), 0o644);
+        return;
+    }
     for m in ["light", "dark"] {
         put(tree, "usr/share/konsole/" + look::scheme_name(os, m) + ".colorscheme", look::terminal_scheme(os, m), 0o644);
     }

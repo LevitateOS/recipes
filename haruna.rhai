@@ -30,7 +30,7 @@ const ABOUT = #{
     kind: "app",
     category: "media",
     libc: ["glibc"],
-    systems: ["levitateos"],
+    systems: ["levitateos", "bloodloss"],
     details: "Haruna, a Qt/QML video player built on libmpv. H.264/HEVC files need the `codecs` recipe: this uses the system's FFmpeg, whose cut-down build leaves those formats out.",
     homepage: "https://invent.kde.org/multimedia/haruna/",
     license: "BSD-3-Clause AND CC-BY-4.0 AND CC-BY-SA-4.0 AND GPL-2.0-or-later AND GPL-3.0-or-later AND MIT",

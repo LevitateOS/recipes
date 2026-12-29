@@ -21,7 +21,7 @@ const ABOUT = #{
     kind: "system",
     category: "utilities",
     libc: ["glibc", "musl"],
-    systems: ["levitateos", "acornos"],
+    systems: ["levitateos", "acornos", "bloodloss"],
     details: "Orca reads the screen aloud through Speech Dispatcher and the eSpeak NG voice; AcornOS adds the Onboard on-screen keyboard.",
     homepage: "https://orca.gnome.org",
     license: "LGPL-2.1-or-later AND GPL-2.0-or-later AND GPL-3.0-or-later",

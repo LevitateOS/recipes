@@ -21,7 +21,7 @@ const ABOUT = #{
     kind: "system",
     category: "utilities",
     libc: ["glibc", "musl"],
-    systems: ["levitateos", "acornos"],
+    systems: ["levitateos", "acornos", "bloodloss"],
     details: "BlueZ and the desktop's Bluetooth settings and applet (BlueDevil on LevitateOS, Blueman on AcornOS).",
     homepage: "https://www.bluez.org",
     license: "GPL-2.0-or-later AND LGPL-2.1-or-later",

@@ -21,7 +21,7 @@ const ABOUT = #{
     kind: "app",
     category: "utilities",
     libc: ["glibc"],
-    systems: ["levitateos"],
+    systems: ["levitateos", "bloodloss"],
     details: "Plasma's printer settings page and print queue applet, over CUPS. It needs both the Plasma desktop and the printing stack.",
     homepage: "https://invent.kde.org/plasma/print-manager",
     license: "GPL-2.0-or-later",

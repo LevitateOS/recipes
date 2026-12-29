@@ -21,7 +21,7 @@ const ABOUT = #{
     kind: "system",
     category: "drivers-codecs",
     libc: ["glibc", "musl"],
-    systems: ["levitateos", "acornos"],
+    systems: ["levitateos", "acornos", "bloodloss"],
     details: "Mesa's open drivers for OpenGL and Vulkan, its VA-API video decoding, and Intel's media driver.",
     homepage: "https://mesa3d.org",
     license: "MIT AND BSD-3-Clause",

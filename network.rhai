@@ -28,7 +28,7 @@ const ABOUT = #{
     kind: "system",
     category: "utilities",
     libc: ["glibc", "musl"],
-    systems: ["levitateos", "acornos", "emberos"],
+    systems: ["levitateos", "acornos", "emberos", "bloodloss"],
     details: "NetworkManager, which brings wired networks up and keeps them up; nmcli comes with it. On LevitateOS and AcornOS it also carries WiFi support over wpa_supplicant for wireless networks. On EmberOS (headless server) it is wired-only: no WiFi, no wpa_supplicant.",
     homepage: "https://networkmanager.dev",
     license: "GPL-2.0-or-later AND LGPL-2.1-or-later AND BSD-3-Clause",

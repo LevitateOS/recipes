@@ -34,7 +34,7 @@ const ABOUT = #{
     kind: "app",
     category: "web",
     libc: ["glibc", "musl"],
-    systems: ["levitateos", "acornos"],
+    systems: ["levitateos", "acornos", "bloodloss"],
     details: "Chromium, the open-source web browser, as the distribution builds it: Fedora's build on LevitateOS, Alpine's on AcornOS. It ships no Widevine, so Netflix and the Spotify web player do not play in it; Google Chrome (the chrome recipe) is the build that carries Widevine.",
     homepage: "https://www.chromium.org/Home",
     license: "BSD-3-Clause AND LGPL-2.1-or-later AND Apache-2.0 AND IJG AND MIT AND GPL-2.0-or-later AND ISC AND OpenSSL AND (MPL-1.1 OR GPL-2.0-only OR LGPL-2.0-only)",

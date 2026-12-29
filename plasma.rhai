@@ -27,7 +27,7 @@ const ABOUT = #{
     kind: "system",
     category: "utilities",
     libc: ["glibc"],
-    systems: ["levitateos"],
+    systems: ["levitateos", "bloodloss"],
     details: "KDE Plasma on Wayland: the workspace and panel, KWin with Xwayland for X11 programs, sound and screen settings, power management, the system information centre, GTK theming, the Breeze theme and icons, the desktop portal, the polkit agent, the wallet unlocked at login and the crash handler, with battery state, power profiles and mounting removable drives. LevitateOS's default desktop; removing it and installing another desktop is how desktops are changed.",
     homepage: "https://kde.org/plasma-desktop/",
     license: "GPL-2.0-or-later AND LGPL-2.1-or-later AND GPL-3.0-or-later",
@@ -71,7 +71,7 @@ let deps = ["desktop-libs", "audio", "fonts", "spelling"];
 // no file indexing of the home folder, the clock's authorization) is written
 // here.
 fn configure(tree) {
-    let os = os_facts::of(PACKAGE_FORMAT);
+    let os = if HOST_OS_ID != () { os_facts::of_os(HOST_OS_ID) } else { os_facts::of(PACKAGE_FORMAT) };
     let mode = os.appearance;
     enable_service(tree, "power-profiles-daemon.service", "");
     put(tree, "etc/systemd/system/power-profiles-daemon.service.d/50-after-graphical.conf",
@@ -148,35 +148,59 @@ fn configure(tree) {
     tree_text(tree, "usr/share/icons/breeze_cursors/index.theme");
     put(tree, "etc/xdg/kcminputrc", "[Mouse]\ncursorTheme=breeze_cursors\n", 0o644);
     let lnf = "usr/share/plasma/look-and-feel/";
-    let theme = if mode == "dark" { "org.kde.breezedark.desktop" } else { "org.kde.breeze.desktop" };
-    for m in ["light", "dark"] {
-        put(tree, "usr/share/color-schemes/" + look::scheme_name(os, m) + ".colors", look::kde_colour_scheme(os, m), 0o644);
-    }
-    // Plasma copies a Global Theme's defaults into each user's kdedefaults,
-    // which is read ahead of /etc/xdg: Breeze's name Breeze's colour schemes
-    // and its wallpaper, so they name the OS's.
-    let found = false;
-    for pair in [["org.kde.breeze.desktop", "BreezeLight", "light"], ["org.kde.breezedark.desktop", "BreezeDark", "dark"],
-                 ["org.kde.breezetwilight.desktop", "", ""]] {
-        let defaults = lnf + pair[0] + "/contents/defaults";
-        let t = tree_text(tree, defaults);
-        let wallpaper = "Image=Next\n";
-        if !t.contains(wallpaper) { throw "plasma: the Global Theme " + pair[0] + " no longer names its wallpaper (Image=Next)"; }
-        t = t.replace(wallpaper, "Image=" + os.name + "\n");
-        if pair[1] != "" {
-            let packaged = "ColorScheme=" + pair[1] + "\n";
-            if !t.contains(packaged) { throw "plasma: the Global Theme " + pair[0] + " no longer names the colour scheme " + pair[1]; }
-            t = t.replace(packaged, "ColorScheme=" + look::scheme_name(os, pair[2]) + "\n");
+    let bloodloss = os.id == "bloodloss";
+    let theme = if bloodloss { "org.levitateos.blood.desktop" } else if mode == "dark" { "org.kde.breezedark.desktop" } else { "org.kde.breeze.desktop" };
+    if bloodloss {
+        // BLOODLOSS ships its complete Plasma 6 look in blood/desktop/
+        // (installed by distro/builder/src/blood_desktop.rs) and the
+        // Inter and JetBrains Mono fonts in /usr/share/fonts/bloodloss/.
+        let globals = "[KDE]\nLookAndFeelPackage=org.levitateos.blood.desktop\nwidgetStyle=Breeze\n\n";
+        globals += "[General]\nColorScheme=Blood\naccentColorFromWallpaper=false\n";
+        globals += "font=JetBrains Mono,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1\n";
+        globals += "fixed=JetBrains Mono,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1\n";
+        globals += "menuFont=JetBrains Mono,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1\n";
+        globals += "toolBarFont=JetBrains Mono,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1\n";
+        globals += "smallestReadableFont=Inter,10.5,-1,5,400,0,0,0,0,0,0,0,0,0,0,1\n\n";
+        globals += "[WM]\nactiveFont=JetBrains Mono,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1\n\n";
+        globals += "[Icons]\nTheme=Blood\n\n";
+        globals += look::kde_colour_groups(os, mode);
+        put(tree, "etc/xdg/kdeglobals", globals, 0o644);
+        put(tree, "etc/xdg/kwinrc",
+            "[org.kde.kdecoration2]\nBorderSizeAuto=false\nlibrary=org.kde.kwin.aurorae.v2\ntheme=__aurorae__svg__Blood\nBorderSize=Tiny\nButtonsOnLeft=M\nButtonsOnRight=IAX\n",
+            0o644);
+        put(tree, "etc/xdg/plasmashellrc", "[Shell]\nShellPackage=org.levitateos.blood.shell\n", 0o644);
+        put(tree, "etc/xdg/plasmarc", "[Theme]\nname=blood\n", 0o644);
+        put(tree, "etc/xdg/ksplashrc", "[KSplash]\nEngine=KSplashQML\nTheme=org.levitateos.blood.desktop\n", 0o644);
+    } else {
+        for m in ["light", "dark"] {
+            put(tree, "usr/share/color-schemes/" + look::scheme_name(os, m) + ".colors", look::kde_colour_scheme(os, m), 0o644);
         }
-        put(tree, defaults, t, 0o644);
-        if pair[0] == theme { found = true; }
+        // Plasma copies a Global Theme's defaults into each user's kdedefaults,
+        // which is read ahead of /etc/xdg: Breeze's name Breeze's colour schemes
+        // and its wallpaper, so they name the OS's.
+        let found = false;
+        for pair in [["org.kde.breeze.desktop", "BreezeLight", "light"], ["org.kde.breezedark.desktop", "BreezeDark", "dark"],
+                     ["org.kde.breezetwilight.desktop", "", ""]] {
+            let defaults = lnf + pair[0] + "/contents/defaults";
+            let t = tree_text(tree, defaults);
+            let wallpaper = "Image=Next\n";
+            if !t.contains(wallpaper) { throw "plasma: the Global Theme " + pair[0] + " no longer names its wallpaper (Image=Next)"; }
+            t = t.replace(wallpaper, "Image=" + os.name + "\n");
+            if pair[1] != "" {
+                let packaged = "ColorScheme=" + pair[1] + "\n";
+                if !t.contains(packaged) { throw "plasma: the Global Theme " + pair[0] + " no longer names the colour scheme " + pair[1]; }
+                t = t.replace(packaged, "ColorScheme=" + look::scheme_name(os, pair[2]) + "\n");
+            }
+            put(tree, defaults, t, 0o644);
+            if pair[0] == theme { found = true; }
+        }
+        if !found { throw "plasma: the Global Theme " + theme + " is not in the packages"; }
+        let globals = "[KDE]\nLookAndFeelPackage=" + theme + "\n\n";
+        globals += "[General]\nColorScheme=" + look::scheme_name(os, mode) + "\naccentColorFromWallpaper=false\n\n";
+        globals += "[Icons]\nTheme=" + look::icon_theme(mode) + "\n\n";
+        globals += look::kde_colour_groups(os, mode);
+        put(tree, "etc/xdg/kdeglobals", globals, 0o644);
     }
-    if !found { throw "plasma: the Global Theme " + theme + " is not in the packages"; }
-    let globals = "[KDE]\nLookAndFeelPackage=" + theme + "\n\n";
-    globals += "[General]\nColorScheme=" + look::scheme_name(os, mode) + "\naccentColorFromWallpaper=false\n\n";
-    globals += "[Icons]\nTheme=" + look::icon_theme(mode) + "\n\n";
-    globals += look::kde_colour_groups(os, mode);
-    put(tree, "etc/xdg/kdeglobals", globals, 0o644);
     let about = "[General]\nLogoPath=/usr/share/icons/hicolor/scalable/apps/" + name + ".svg\nVariant=Desktop\n";
     if os.home_url != "" { about += "Website=" + os.home_url + "\n"; }
     put(tree, "etc/xdg/kcm-about-distrorc", about, 0o644);
@@ -186,8 +210,11 @@ fn configure(tree) {
 
     // The lock screen reads as the login screen (same wallpaper through the
     // packaged wallpaper handling, the login's header and button): only
-    // presentation, never the authentication logic.
-    lockscreen::apply(tree, os, mode);
+    // presentation, never the authentication logic. BLOODLOSS owns its own
+    // lock and leave screens in org.levitateos.blood.shell.
+    if !bloodloss {
+        lockscreen::apply(tree, os, mode);
+    }
 
     // What Fedora's kde-settings set for every user, as the defaults of
     // /etc/xdg: a start with an empty session (Plasma restores the previous

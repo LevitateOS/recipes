@@ -53,7 +53,7 @@ const ABOUT = #{
     kind: "app",
     category: "media",
     libc: ["glibc"],
-    systems: ["levitateos"],
+    systems: ["levitateos", "bloodloss"],
     details: "Spotify, the music streaming client. Needs a Spotify account and network access to Spotify. Fetched from Spotify and not redistributed by LevitateOS; proprietary software under Spotify's end-user agreement. Recipe updates it; the apt repository and keys that would update it itself are not installed. Built for glibc and LevitateOS; AcornOS (musl) cannot run it.",
     homepage: "https://www.spotify.com",
     license: "proprietary (Spotify end-user agreement; bundles CEF and third-party parts)",

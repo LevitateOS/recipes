@@ -46,7 +46,7 @@ const ABOUT = #{
     kind: "system",
     category: "utilities",
     libc: ["glibc", "musl"],
-    systems: ["levitateos", "acornos", "emberos"],
+    systems: ["levitateos", "acornos", "emberos", "bloodloss"],
     details: "The everyday command-line tools for developing and for coding agents: git with its credential helpers, patch, file, rsync, tree, wget, strace, make, zip and unzip, xz, zstd and bzip2, lsof, the openssl command, dig, nc and cmake. Compilers and language runtimes are the optional dev-c, dev-rust and dev-node groups.",
     homepage: "https://git-scm.com",
     license: "GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-or-later AND BSD-3-Clause AND Info-ZIP AND OpenSSL AND MPL-2.0 AND ISC",

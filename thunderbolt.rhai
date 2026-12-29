@@ -21,7 +21,7 @@ const ABOUT = #{
     kind: "system",
     category: "drivers-codecs",
     libc: ["glibc", "musl"],
-    systems: ["levitateos", "acornos"],
+    systems: ["levitateos", "acornos", "bloodloss"],
     details: "bolt, which authorises Thunderbolt devices; Plasma's settings page for it on LevitateOS. On AcornOS nothing asks: authorise a device once with `boltctl enroll`.",
     homepage: "https://gitlab.freedesktop.org/bolt/bolt",
     license: "LGPL-2.1-or-later",

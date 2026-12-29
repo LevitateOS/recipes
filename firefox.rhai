@@ -23,7 +23,7 @@ const ABOUT = #{
     kind: "app",
     category: "web",
     libc: ["glibc", "musl"],
-    systems: ["levitateos", "acornos"],
+    systems: ["levitateos", "acornos", "bloodloss"],
     details: "Firefox, Mozilla's web browser, as the distribution builds it: Fedora's build on LevitateOS, Alpine's long-term (ESR) build on AcornOS, whose menu entry is \"Firefox ESR\". ESR starts with a new profile; the profile of the earlier Firefox stays in ~/.mozilla, but the older ESR cannot open it.",
     homepage: "https://www.firefox.com",
     license: "MPL-2.0",
@@ -54,7 +54,7 @@ let deps = ["desktop-libs"];
 // (Recipe updates it), and gives one toolbar bookmark: the OS's website, named
 // after the OS, where it has one. No page of ours opens at start.
 fn configure(tree) {
-    let os = os_facts::of(PACKAGE_FORMAT);
+    let os = if HOST_OS_ID != () { os_facts::of_os(HOST_OS_ID) } else { os_facts::of(PACKAGE_FORMAT) };
     let dir = if PACKAGE_FORMAT == "rpm" { "usr/lib64/firefox/" } else { "usr/lib/firefox-esr/" };
     // Alpine's ESR names its command firefox-esr: `firefox` is it, as on LevitateOS.
     if PACKAGE_FORMAT == "apk" {

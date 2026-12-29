@@ -61,7 +61,7 @@ const ABOUT = #{
     kind: "app",
     category: "web",
     libc: ["glibc"],
-    systems: ["levitateos"],
+    systems: ["levitateos", "bloodloss"],
     details: "Google Chrome, Google's web browser. Unlike Chromium (the chromium recipe) it carries Widevine, so Netflix and the Spotify web player play in it. Fetched from Google and not redistributed by LevitateOS; proprietary software under Google Chrome's terms. Recipe updates it; its own updater (the cron job and repository) is not installed and the component updater is turned off. Built for glibc and LevitateOS; AcornOS (musl) cannot run it.",
     homepage: "https://www.google.com/chrome/",
     license: "proprietary (Google Chrome Terms; bundles Widevine CDM)",

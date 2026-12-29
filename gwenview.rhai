@@ -29,7 +29,7 @@ const ABOUT = #{
     kind: "app",
     category: "graphics",
     libc: ["glibc"],
-    systems: ["levitateos"],
+    systems: ["levitateos", "bloodloss"],
     details: "Gwenview, KDE's image viewer.",
     homepage: "https://apps.kde.org/gwenview/",
     license: "GPL-2.0-or-later AND IJG AND LGPL-2.1-or-later AND MIT AND (GPL-2.0-only OR GPL-3.0-only)",

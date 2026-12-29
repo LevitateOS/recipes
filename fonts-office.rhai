@@ -21,7 +21,7 @@ const ABOUT = #{
     kind: "system",
     category: "utilities",
     libc: ["glibc", "musl"],
-    systems: ["levitateos", "acornos"],
+    systems: ["levitateos", "acornos", "bloodloss"],
     details: "The Liberation fonts, metric-compatible with Arial, Times New Roman and Courier New, so documents keep their layout; Noto Serif too on LevitateOS.",
     homepage: "https://github.com/liberationfonts",
     license: "OFL-1.1",
