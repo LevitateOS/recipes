@@ -645,11 +645,8 @@ fn configure(tree) {
     //  .config/lxqt/session.conf (liblxqt's `lock_command`, which lxqt-leave,
     //  the lock shortcut and the power manager run): a command that does
     //  nothing, so the desktop's own "Lock screen" does not lock.
-    //  .local/share/keyrings/login.keyring: an empty keyring without a
-    //  password (gnome-keyring's plain-text format), so the first use finds
-    //  the default keyring and does not ask to create one.
+    //  The guest password store is ephemeral in memory via pam_recsecret.so guest.
     let guest = "usr/share/reclogin/guest-home/";
     put(tree, guest + ".xscreensaver", "lock:\t\tFalse\nlockTimeout:\t0:00:00\n", 0o644);
     put(tree, guest + ".config/lxqt/session.conf", "[General]\nlock_command=true\n", 0o644);
-    put(tree, guest + ".local/share/keyrings/login.keyring", "[keyring]\ndisplay-name=Login\nctime=0\nmtime=0\nlock-on-idle=false\nlock-after=false\n", 0o644);
 }

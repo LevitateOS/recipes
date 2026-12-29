@@ -1,0 +1,77 @@
+const RECIPE_API = 1;
+// recsecret: our own password store implementing the freedesktop Secret Service
+// (org.freedesktop.secrets, draft 0.2), with pam_recsecret.so for login and
+// password changes.
+//
+// Prebuilt URLs and SHA-256 digests in SOURCES await the first published
+// `recsecret-<key16>` release (do NOT run `recipe index` until published).
+//
+// Both glibc (LevitateOS) and musl (AcornOS) ship their own prebuilt tree
+// because pam_recsecret.so is a shared library linked against the distro's libc
+// (on musl compiled with `-C target-feature=-crt-static`).
+const NEEDS = #{
+    outputs: #{ system: "directory" },
+    network: ["github.com:443", "release-assets.githubusercontent.com:443", "objects.githubusercontent.com:443"],
+    network_max_bytes: 16777216,
+    timeout_secs: 1800,
+};
+
+const ABOUT = #{
+    kind: "system",
+    category: "utilities",
+    libc: ["glibc", "musl"],
+    systems: ["levitateos", "acornos", "bloodloss"],
+    details: "recsecret, a password store implementing the freedesktop Secret Service (org.freedesktop.secrets). Logging in opens it automatically with no second password. An AI agent can inspect its explicit state and manage names without reading secrets.",
+    homepage: "https://github.com/LevitateOS/recsecret",
+    license: "MIT OR Apache-2.0",
+    steps: #{
+        download: "Downloads the pinned recsecret prebuilt archive for this system's C library and checks its SHA-256.",
+        install: "Installs recsecret, pam_recsecret.so, D-Bus activation files, systemd user unit (on systemd systems), and licence texts into the system root.",
+    },
+    keeps: [],
+};
+
+const PACKAGE = #{ name: "recsecret", version: "0.1.0", description: "recsecret password store (org.freedesktop.secrets)" };
+
+// libsecret is already shipped by desktop-libs on both glibc and musl.
+let deps = ["desktop-libs"];
+
+// Pending first prebuilt publish (`prebuilt publish recsecret <distro>`).
+const SOURCES = #{
+    glibc: #{
+        url: "https://github.com/LevitateOS/prebuilt/releases/download/recsecret-PENDING/recsecret-levitate.tar.gz",
+        sha256: "0000000000000000000000000000000000000000000000000000000000000000",
+        strip: false,
+        libc: "glibc",
+    },
+    musl: #{
+        url: "https://github.com/LevitateOS/prebuilt/releases/download/recsecret-PENDING/recsecret-acorn.tar.gz",
+        sha256: "0000000000000000000000000000000000000000000000000000000000000000",
+        strip: false,
+        libc: "musl",
+    },
+};
+
+fn build(src, out) {
+    let prebuilt = if HOST_LIBC == "glibc" { src.glibc } else { src.musl };
+    let pam_dir = if HOST_LIBC == "glibc" { "usr/lib64/security" } else { "usr/lib/security" };
+    let files = [
+        ["usr/bin/recsecret", 0o755],
+        [pam_dir + "/pam_recsecret.so", 0o755],
+        ["usr/share/dbus-1/services/org.freedesktop.secrets.service", 0o644],
+        ["usr/share/licenses/recsecret/LICENSE-MIT", 0o644],
+        ["usr/share/licenses/recsecret/LICENSE-APACHE", 0o644],
+        ["usr/share/licenses/recsecret/THIRD-PARTY-LICENSES.txt", 0o644],
+    ];
+    if PACKAGE_FORMAT == "rpm" {
+        files.push(["usr/lib/systemd/user/recsecret.service", 0o644]);
+    }
+    for file in files {
+        let from = join_path(prebuilt, file[0]);
+        if !is_file(from) { throw "the prebuilt recsecret lacks /" + file[0]; }
+        let dest = join_path(out, file[0]);
+        mkdir(dirname(dest));
+        copy_file(from, dest);
+        target_mode(out, file[0], file[1]);
+    }
+}
