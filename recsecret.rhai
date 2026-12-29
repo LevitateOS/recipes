@@ -63,7 +63,7 @@ fn build(src, out) {
         ["usr/share/licenses/recsecret/LICENSE-APACHE", 0o644],
         ["usr/share/licenses/recsecret/THIRD-PARTY-LICENSES.txt", 0o644],
     ];
-    if PACKAGE_FORMAT == "rpm" {
+    if HOST_LIBC == "glibc" {
         files.push(["usr/lib/systemd/user/recsecret.service", 0o644]);
     }
     for file in files {
