@@ -327,17 +327,22 @@ fn xscreensaver_defaults(tree, os, p) {
 // administrator's password. The mark is the base's file (the image's
 // branding); this only points at it.
 fn palette_ini(p) {
-    "[Palette]\n" +
-    "window_color=" + p.surface + "\n" +
-    "window_text_color=" + p.text + "\n" +
-    "base_color=" + p.surface_raised + "\n" +
-    "text_color=" + p.text + "\n" +
-    "highlight_color=" + p.accent + "\n" +
-    "highlighted_text_color=" + p.surface + "\n" +
-    "link_color=" + p.accent + "\n" +
-    "link_visited_color=" + p.highlight + "\n" +
-    "tooltip_base_color=" + p.surface_raised + "\n" +
-    "tooltip_text_color=" + p.text + "\n"
+    let text = "[Palette]\n";
+    for row in [
+        ["window_color", p.surface],
+        ["window_text_color", p.text],
+        ["base_color", p.surface_raised],
+        ["text_color", p.text],
+        ["highlight_color", p.accent],
+        ["highlighted_text_color", p.surface],
+        ["link_color", p.accent],
+        ["link_visited_color", p.highlight],
+        ["tooltip_base_color", p.surface_raised],
+        ["tooltip_text_color", p.text],
+    ] {
+        text += row[0] + "=" + row[1] + "\n";
+    }
+    text
 }
 
 fn copy_tree_into(src, dst) {
@@ -354,65 +359,71 @@ fn copy_tree_into(src, dst) {
 }
 
 fn openbox_themerc(p) {
-    "border.width: 1\n" +
-    "padding.width: 4\n" +
-    "padding.height: 3\n" +
-    "window.handle.width: 0\n" +
-    "window.client.padding.width: 0\n" +
-    "menu.overlap.x: -2\n" +
-    "menu.border.width: 1\n" +
-    "menu.border.color: " + p.rule + "\n" +
-    "menu.separator.color: " + p.hairline + "\n" +
-    "menu.title.bg: flat solid\n" +
-    "menu.title.bg.color: " + p.surface_sunken + "\n" +
-    "menu.title.text.color: " + p.text_secondary + "\n" +
-    "menu.items.bg: flat solid\n" +
-    "menu.items.bg.color: " + p.surface_raised + "\n" +
-    "menu.items.text.color: " + p.text + "\n" +
-    "menu.items.disabled.text.color: " + p.text_muted + "\n" +
-    "menu.items.active.bg: flat solid\n" +
-    "menu.items.active.bg.color: " + p.band + "\n" +
-    "menu.items.active.text.color: " + p.on_band + "\n" +
-    "window.active.title.bg: flat solid\n" +
-    "window.active.title.bg.color: " + p.band + "\n" +
-    "window.active.label.bg: parentrelative\n" +
-    "window.active.label.text.color: " + p.on_band + "\n" +
-    "window.active.border.color: " + p.rule + "\n" +
-    "window.active.button.unpressed.bg: parentrelative\n" +
-    "window.active.button.unpressed.image.color: " + p.on_band + "\n" +
-    "window.active.button.pressed.bg: flat solid\n" +
-    "window.active.button.pressed.bg.color: " + p.surface_sunken + "\n" +
-    "window.active.button.pressed.image.color: " + p.on_band + "\n" +
-    "window.active.button.hover.bg: flat solid\n" +
-    "window.active.button.hover.bg.color: " + p.surface_raised + "\n" +
-    "window.active.button.hover.image.color: " + p.accent + "\n" +
-    "window.active.button.disabled.image.color: " + p.text_muted + "\n" +
-    "window.active.button.toggled.unpressed.bg: parentrelative\n" +
-    "window.active.button.toggled.unpressed.image.color: " + p.on_band + "\n" +
-    "window.inactive.title.bg: flat solid\n" +
-    "window.inactive.title.bg.color: " + p.surface_sunken + "\n" +
-    "window.inactive.label.bg: parentrelative\n" +
-    "window.inactive.label.text.color: " + p.text_muted + "\n" +
-    "window.inactive.border.color: " + p.hairline + "\n" +
-    "window.inactive.button.unpressed.bg: parentrelative\n" +
-    "window.inactive.button.unpressed.image.color: " + p.text_muted + "\n" +
-    "window.inactive.button.pressed.bg: parentrelative\n" +
-    "window.inactive.button.pressed.image.color: " + p.text_secondary + "\n" +
-    "window.inactive.button.hover.bg: parentrelative\n" +
-    "window.inactive.button.hover.image.color: " + p.text + "\n" +
-    "window.inactive.button.disabled.image.color: " + p.hairline + "\n" +
-    "window.inactive.button.toggled.unpressed.bg: parentrelative\n" +
-    "window.inactive.button.toggled.unpressed.image.color: " + p.text_muted + "\n" +
-    "osd.bg: flat solid\n" +
-    "osd.bg.color: " + p.surface_raised + "\n" +
-    "osd.border.width: 1\n" +
-    "osd.border.color: " + p.rule + "\n" +
-    "osd.label.bg: parentrelative\n" +
-    "osd.label.text.color: " + p.text + "\n" +
-    "osd.hilight.bg: flat solid\n" +
-    "osd.hilight.bg.color: " + p.accent + "\n" +
-    "osd.unhilight.bg: flat solid\n" +
-    "osd.unhilight.bg.color: " + p.surface_sunken + "\n"
+    let text = "";
+    for row in [
+        ["border.width", "1"],
+        ["padding.width", "4"],
+        ["padding.height", "3"],
+        ["window.handle.width", "0"],
+        ["window.client.padding.width", "0"],
+        ["menu.overlap.x", "-2"],
+        ["menu.border.width", "1"],
+        ["menu.border.color", p.rule],
+        ["menu.separator.color", p.hairline],
+        ["menu.title.bg", "flat solid"],
+        ["menu.title.bg.color", p.surface_sunken],
+        ["menu.title.text.color", p.text_secondary],
+        ["menu.items.bg", "flat solid"],
+        ["menu.items.bg.color", p.surface_raised],
+        ["menu.items.text.color", p.text],
+        ["menu.items.disabled.text.color", p.text_muted],
+        ["menu.items.active.bg", "flat solid"],
+        ["menu.items.active.bg.color", p.band],
+        ["menu.items.active.text.color", p.on_band],
+        ["window.active.title.bg", "flat solid"],
+        ["window.active.title.bg.color", p.band],
+        ["window.active.label.bg", "parentrelative"],
+        ["window.active.label.text.color", p.on_band],
+        ["window.active.border.color", p.rule],
+        ["window.active.button.unpressed.bg", "parentrelative"],
+        ["window.active.button.unpressed.image.color", p.on_band],
+        ["window.active.button.pressed.bg", "flat solid"],
+        ["window.active.button.pressed.bg.color", p.surface_sunken],
+        ["window.active.button.pressed.image.color", p.on_band],
+        ["window.active.button.hover.bg", "flat solid"],
+        ["window.active.button.hover.bg.color", p.surface_raised],
+        ["window.active.button.hover.image.color", p.accent],
+        ["window.active.button.disabled.image.color", p.text_muted],
+        ["window.active.button.toggled.unpressed.bg", "parentrelative"],
+        ["window.active.button.toggled.unpressed.image.color", p.on_band],
+        ["window.inactive.title.bg", "flat solid"],
+        ["window.inactive.title.bg.color", p.surface_sunken],
+        ["window.inactive.label.bg", "parentrelative"],
+        ["window.inactive.label.text.color", p.text_muted],
+        ["window.inactive.border.color", p.hairline],
+        ["window.inactive.button.unpressed.bg", "parentrelative"],
+        ["window.inactive.button.unpressed.image.color", p.text_muted],
+        ["window.inactive.button.pressed.bg", "parentrelative"],
+        ["window.inactive.button.pressed.image.color", p.text_secondary],
+        ["window.inactive.button.hover.bg", "parentrelative"],
+        ["window.inactive.button.hover.image.color", p.text],
+        ["window.inactive.button.disabled.image.color", p.hairline],
+        ["window.inactive.button.toggled.unpressed.bg", "parentrelative"],
+        ["window.inactive.button.toggled.unpressed.image.color", p.text_muted],
+        ["osd.bg", "flat solid"],
+        ["osd.bg.color", p.surface_raised],
+        ["osd.border.width", "1"],
+        ["osd.border.color", p.rule],
+        ["osd.label.bg", "parentrelative"],
+        ["osd.label.text.color", p.text],
+        ["osd.hilight.bg", "flat solid"],
+        ["osd.hilight.bg.color", p.accent],
+        ["osd.unhilight.bg", "flat solid"],
+        ["osd.unhilight.bg.color", p.surface_sunken],
+    ] {
+        text += row[0] + ": " + row[1] + "\n";
+    }
+    text
 }
 
 fn replace_ini_section(text, section, body) {
