@@ -3,12 +3,9 @@ const RECIPE_API = 1;
 // (disk-gui), installed into the system root (`recipe --system install
 // rec-apps`) with a receipt. The prebuilt archives also hold two apps that
 // are NOT installed here: the Recab app (recab-gui) and the Updater
-// (updater-gui). Their programs and polkit policies are in every system's
-// base (distro/contract BASE_DESKTOP_APP_FILES, added by the builder), so an
-// update replaces them with the base; only their launchers and icons depend
-// on the kind of installation, and the installer places those from
-// recsetup's /usr/lib/recsetup/ab-only and /usr/lib/recsetup/mutable-only
-// trees (AB_DESKTOP_APP_FILES, MUTABLE_DESKTOP_APP_FILES). So FILES leaves
+// (updater-gui). Each is a package of its own, `recab-gui` and `updater-gui`
+// (tools/gui/recab/, tools/gui/updater/), and the installer installs the one
+// that fits the kind of installation, with its menu entry and icon. So FILES leaves
 // out every file with "recab" or "updater" in its path, icons included. FILES
 // does carry usr/share/licenses/desktop-apps (LICENSE-MIT, LICENSE-APACHE and
 // NOTICE: the licence of all four apps and the notice that they use Qt under
