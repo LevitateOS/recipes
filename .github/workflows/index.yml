@@ -1,8 +1,9 @@
 name: Index
 
-# A source is used through index.json: Recipe lists from it and checks every
-# downloaded file against it. An index that is behind the recipes makes
-# installs stop with a checksum error, so a push that leaves it behind fails.
+# A source is used through index.json: Recipe lists from it, fetches every file at
+# the commit it names and checks it against it. So the index must be right for that
+# commit. It may be behind the recipes: the pins for the next system release wait
+# there until that release is published.
 
 on:
   push:
@@ -27,5 +28,9 @@ jobs:
           rustup toolchain install stable --profile minimal
           git clone --depth 1 https://github.com/LevitateOS/recipe "$RUNNER_TEMP/recipe"
           cargo +stable build --release --bin recipe --manifest-path "$RUNNER_TEMP/recipe/Cargo.toml"
-      - name: The index is current
-        run: '"$RUNNER_TEMP/recipe/target/release/recipe" index --check'
+      - name: The index is right for the commit it names
+        run: |
+          cp index.json "$RUNNER_TEMP/index.json"
+          git checkout --detach "$(jq -r .commit index.json)"
+          cp "$RUNNER_TEMP/index.json" index.json
+          "$RUNNER_TEMP/recipe/target/release/recipe" index --check

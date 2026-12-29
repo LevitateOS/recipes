@@ -47,10 +47,14 @@ the recipes in it install without a network until a newer index is fetched.
    [specification and authoring guide](https://github.com/LevitateOS/recipe/blob/master/WRITING_RECIPES.md).
    `recipe info ./NAME.rhai` checks that it compiles.
 2. Commit.
-3. Run `recipe index` here and commit `index.json`.
+3. Run `recipe index` here and commit `index.json`: this gives the recipes to
+   every computer. Not while the pins of the next system release wait here:
+   they are for its base, and the index follows when it is published
+   (LevitateOS repository, `docs/release-runbook.md`, sections 3 and 10).
 
 `recipe index` refuses a recipe that cannot be read and a file that is not
-committed. A push whose index is behind the recipes fails the Index check.
+committed. Recipe fetches every file at the commit the index names; the Index
+check fails when the index is not right for that commit.
 
 ## Layout
 
