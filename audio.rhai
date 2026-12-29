@@ -121,6 +121,15 @@ fn configure(tree) {
         // in LXQt, whose session management it relies on.
         put(tree, "usr/libexec/rec-audio-session", REC_AUDIO_SESSION, 0o755);
         put(tree, "etc/xdg/autostart/rec-audio-session.desktop", REC_AUDIO_DESKTOP, 0o644);
+        // Enable rtkit on OpenRC if its init script is present so PipeWire
+        // gets real-time priority without relying on systemd D-Bus activation.
+        for svc in ["rtkit-daemon", "rtkit"] {
+            if exists(join_path(tree, "etc/init.d/" + svc)) {
+                enable_service(tree, "", svc);
+                put(tree, "etc/conf.d/" + svc, "rc_after=\"reclogin\"\n", 0o644);
+                break;
+            }
+        }
         return;
     }
     if PACKAGE_FORMAT != "rpm" { return; }

@@ -50,3 +50,16 @@ const PACKAGES = #{
 const ACCOUNTS = #{ musl: ["g scanner -", "u saned - 'SANE network scanning daemon' /run/saned /sbin/nologin", "m saned scanner"] };
 
 let deps = ["desktop-libs"];
+
+// Same as skanlite.rhai: stop the Epson driver from searching the network on
+// every scan start. One with a network scanner names it in this file.
+fn configure(tree) {
+    let file = "etc/sane.d/epsonds.conf";
+    if !exists(join_path(tree, file)) { return; }
+    let text = "";
+    for line in tree_text(tree, file).split("\n") {
+        if trim(line) == "net autodiscovery" { line = "#net autodiscovery"; }
+        text += line + "\n";
+    }
+    put(tree, file, text.sub_string(0, text.len() - 1), 0o644);
+}

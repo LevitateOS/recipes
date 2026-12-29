@@ -326,6 +326,121 @@ fn xscreensaver_defaults(tree, os, p) {
 // XScreenSaver daemon), and what a user at the machine may do without the
 // administrator's password. The mark is the base's file (the image's
 // branding); this only points at it.
+fn palette_ini(p) {
+    "[Palette]\n" +
+    "window_color=" + p.surface + "\n" +
+    "window_text_color=" + p.text + "\n" +
+    "base_color=" + p.surface_raised + "\n" +
+    "text_color=" + p.text + "\n" +
+    "highlight_color=" + p.accent + "\n" +
+    "highlighted_text_color=" + p.surface + "\n" +
+    "link_color=" + p.accent + "\n" +
+    "link_visited_color=" + p.highlight + "\n" +
+    "tooltip_base_color=" + p.surface_raised + "\n" +
+    "tooltip_text_color=" + p.text + "\n"
+}
+
+fn copy_tree_into(src, dst) {
+    mkdir(dst);
+    for entry in glob_list(src + "/*") {
+        let name = basename(entry);
+        let to = dst + "/" + name;
+        if is_dir(entry) {
+            copy_tree_into(entry, to);
+        } else if is_file(entry) {
+            copy_file(entry, to);
+        }
+    }
+}
+
+fn openbox_themerc(p) {
+    "border.width: 1\n" +
+    "padding.width: 4\n" +
+    "padding.height: 3\n" +
+    "window.handle.width: 0\n" +
+    "window.client.padding.width: 0\n" +
+    "menu.overlap.x: -2\n" +
+    "menu.border.width: 1\n" +
+    "menu.border.color: " + p.rule + "\n" +
+    "menu.separator.color: " + p.hairline + "\n" +
+    "menu.title.bg: flat solid\n" +
+    "menu.title.bg.color: " + p.surface_sunken + "\n" +
+    "menu.title.text.color: " + p.text_secondary + "\n" +
+    "menu.items.bg: flat solid\n" +
+    "menu.items.bg.color: " + p.surface_raised + "\n" +
+    "menu.items.text.color: " + p.text + "\n" +
+    "menu.items.disabled.text.color: " + p.text_muted + "\n" +
+    "menu.items.active.bg: flat solid\n" +
+    "menu.items.active.bg.color: " + p.band + "\n" +
+    "menu.items.active.text.color: " + p.on_band + "\n" +
+    "window.active.title.bg: flat solid\n" +
+    "window.active.title.bg.color: " + p.band + "\n" +
+    "window.active.label.bg: parentrelative\n" +
+    "window.active.label.text.color: " + p.on_band + "\n" +
+    "window.active.border.color: " + p.rule + "\n" +
+    "window.active.button.unpressed.bg: parentrelative\n" +
+    "window.active.button.unpressed.image.color: " + p.on_band + "\n" +
+    "window.active.button.pressed.bg: flat solid\n" +
+    "window.active.button.pressed.bg.color: " + p.surface_sunken + "\n" +
+    "window.active.button.pressed.image.color: " + p.on_band + "\n" +
+    "window.active.button.hover.bg: flat solid\n" +
+    "window.active.button.hover.bg.color: " + p.surface_raised + "\n" +
+    "window.active.button.hover.image.color: " + p.accent + "\n" +
+    "window.active.button.disabled.image.color: " + p.text_muted + "\n" +
+    "window.active.button.toggled.unpressed.bg: parentrelative\n" +
+    "window.active.button.toggled.unpressed.image.color: " + p.on_band + "\n" +
+    "window.inactive.title.bg: flat solid\n" +
+    "window.inactive.title.bg.color: " + p.surface_sunken + "\n" +
+    "window.inactive.label.bg: parentrelative\n" +
+    "window.inactive.label.text.color: " + p.text_muted + "\n" +
+    "window.inactive.border.color: " + p.hairline + "\n" +
+    "window.inactive.button.unpressed.bg: parentrelative\n" +
+    "window.inactive.button.unpressed.image.color: " + p.text_muted + "\n" +
+    "window.inactive.button.pressed.bg: parentrelative\n" +
+    "window.inactive.button.pressed.image.color: " + p.text_secondary + "\n" +
+    "window.inactive.button.hover.bg: parentrelative\n" +
+    "window.inactive.button.hover.image.color: " + p.text + "\n" +
+    "window.inactive.button.disabled.image.color: " + p.hairline + "\n" +
+    "window.inactive.button.toggled.unpressed.bg: parentrelative\n" +
+    "window.inactive.button.toggled.unpressed.image.color: " + p.text_muted + "\n" +
+    "osd.bg: flat solid\n" +
+    "osd.bg.color: " + p.surface_raised + "\n" +
+    "osd.border.width: 1\n" +
+    "osd.border.color: " + p.rule + "\n" +
+    "osd.label.bg: parentrelative\n" +
+    "osd.label.text.color: " + p.text + "\n" +
+    "osd.hilight.bg: flat solid\n" +
+    "osd.hilight.bg.color: " + p.accent + "\n" +
+    "osd.unhilight.bg: flat solid\n" +
+    "osd.unhilight.bg.color: " + p.surface_sunken + "\n"
+}
+
+fn replace_ini_section(text, section, body) {
+    let header = "[" + section + "]";
+    let out = "";
+    let skipping = false;
+    let replaced = false;
+    for line in text.split("\n") {
+        let t = trim(line);
+        if t.starts_with("[") && t.ends_with("]") {
+            if skipping { skipping = false; }
+            if t == header {
+                out += header + "\n" + body;
+                skipping = true;
+                replaced = true;
+                continue;
+            }
+        }
+        if skipping { continue; }
+        out += line + "\n";
+    }
+    if !replaced {
+        if !out.ends_with("\n") { out += "\n"; }
+        out += "\n" + header + "\n" + body;
+    }
+    out
+}
+
 fn configure(tree) {
     let os = os_facts::of(PACKAGE_FORMAT);
     let mode = os.appearance;
@@ -337,9 +452,57 @@ fn configure(tree) {
     let cursor = "Adwaita";
     if !is_dir(join_path(tree, "usr/share/icons/" + cursor + "/cursors")) { throw "lxqt: the packages lack the cursor theme " + cursor; }
     put(tree, "usr/share/icons/default/index.theme", "[Icon Theme]\nInherits=" + cursor + "\n", 0o644);
-    if !is_dir(join_path(tree, "usr/share/lxqt/themes/" + mode)) { throw "lxqt: the packages lack the LXQt theme " + mode; }
+
+    // Selectable Qt palettes so users can pick AcornOS back in LXQt Appearance settings.
+    put(tree, "usr/share/lxqt/palettes/AcornOS", palette_ini(p), 0o644);
+    put(tree, "usr/share/lxqt/palettes/AcornOSDark", palette_ini(look::palette(os, "dark")), 0o644);
+    put(tree, "usr/share/lxqt/palettes/AcornOSLight", palette_ini(look::palette(os, "light")), 0o644);
+
+    // Custom acornos-dark / acornos-light LXQt themes derived from the packaged themes,
+    // with wallpaper.cfg so switching LXQt theme switches the wallpaper too.
+    for m in ["dark", "light"] {
+        let base_dir = join_path(tree, "usr/share/lxqt/themes/" + m);
+        if !is_dir(base_dir) { throw "lxqt: the packages lack the LXQt theme " + m; }
+        let theme_rel = "usr/share/lxqt/themes/acornos-" + m;
+        let theme_dir = join_path(tree, theme_rel);
+        copy_tree_into(base_dir, theme_dir);
+        let tp = look::palette(os, m);
+        let wall = if m == "dark" {
+            "/usr/share/wallpapers/AcornOS/contents/images_dark/3840x2160.jpg"
+        } else {
+            "/usr/share/wallpapers/AcornOS/contents/images/3840x2160.jpg"
+        };
+        put(tree, theme_rel + "/wallpaper.cfg", "wallpaper=" + wall + "\n", 0o644);
+        let panel_qss = theme_rel + "/lxqt-panel.qss";
+        if exists(join_path(tree, panel_qss)) {
+            put(tree, panel_qss, tree_text(tree, panel_qss) +
+                "\n/* AcornOS palette */\n" +
+                "LXQtPanel #BackgroundWidget { background: " + tp.surface_sunken + "; color: " + tp.text + "; border-top: 1px solid " + tp.hairline + "; }\n" +
+                "QMenu { background: " + tp.surface_raised + "; color: " + tp.text + "; border: 1px solid " + tp.rule + "; }\n" +
+                "QMenu::item:selected { background: " + tp.band + "; color: " + tp.on_band + "; }\n", 0o644);
+        }
+        let notif_qss = theme_rel + "/lxqt-notificationd.qss";
+        if exists(join_path(tree, notif_qss)) {
+            put(tree, notif_qss, tree_text(tree, notif_qss) +
+                "\n/* AcornOS palette */\n" +
+                "Notification { background: " + tp.surface_raised + "; color: " + tp.text + "; border: 1px solid " + tp.rule + "; }\n", 0o644);
+        }
+        let runner_qss = theme_rel + "/lxqt-runner.qss";
+        if exists(join_path(tree, runner_qss)) {
+            put(tree, runner_qss, tree_text(tree, runner_qss) +
+                "\n/* AcornOS palette */\n" +
+                "#panel { background: " + tp.surface_raised + "; color: " + tp.text + "; border: 1px solid " + tp.rule + "; }\n", 0o644);
+        }
+        let leave_qss = theme_rel + "/lxqt-leave.qss";
+        if exists(join_path(tree, leave_qss)) {
+            put(tree, leave_qss, tree_text(tree, leave_qss) +
+                "\n/* AcornOS palette */\n" +
+                "QDialog { background: " + tp.surface + "; color: " + tp.text + "; border: 1px solid " + tp.rule + "; }\n", 0o644);
+        }
+    }
+
     let conf = tree_text(tree, "usr/share/lxqt/lxqt.conf");
-    conf = look::ini_set(conf, "General", "theme", mode);
+    conf = look::ini_set(conf, "General", "theme", "acornos-" + mode);
     conf = look::ini_set(conf, "General", "icon_theme", look::icon_theme(mode));
     conf = look::ini_set(conf, "Qt", "style", "Fusion");
     for pair in [["window_color", p.surface], ["window_text_color", p.text], ["base_color", p.surface_raised],
@@ -362,15 +525,16 @@ fn configure(tree) {
     if mode == "dark" {
         put(tree, "usr/share/glib-2.0/schemas/90_" + os.id + ".gschema.override", "[org.gnome.desktop.interface]\ncolor-scheme='prefer-dark'\n", 0o644);
     }
-    let decoration = if mode == "dark" { "Onyx" } else { "Clearlooks" };
-    tree_text(tree, "usr/share/themes/" + decoration + "/openbox-3/themerc");
+    // Custom Openbox decoration matching the AcornOS palette (replaces Onyx's
+    // light inactive titlebars on dark mode).
+    put(tree, "usr/share/themes/AcornOS/openbox-3/themerc", openbox_themerc(p), 0o644);
     let rc = "etc/xdg/openbox/rc.xml";
     let xml = tree_text(tree, rc);
     let theme = xml.index_of("<theme>");
     let open = if theme < 0 { -1 } else { xml.index_of("<name>", theme) };
     let close = if open < 0 { -1 } else { xml.index_of("</name>", open) };
     if close < 0 { throw "lxqt: Openbox's settings name no theme"; }
-    put(tree, rc, xml.sub_string(0, open + 6) + decoration + xml.sub_string(close), 0o644);
+    put(tree, rc, xml.sub_string(0, open + 6) + "AcornOS" + xml.sub_string(close), 0o644);
 
     // The OS's mark on the menu button.
     let icon = "usr/share/icons/hicolor/scalable/apps/distributor-logo-" + os.id + ".svg";
@@ -378,6 +542,14 @@ fn configure(tree) {
     let text = tree_text(tree, panel);
     if !text.contains("[fancymenu]\n") { throw "lxqt: the panel's settings have no fancymenu button"; }
     text = text.replace("[fancymenu]\n", "[fancymenu]\nownIcon=true\nicon=/" + icon + "\n");
+    // Pin Recipe, file manager and browser on the panel (matching Plasma).
+    text = replace_ini_section(text, "quicklaunch",
+        "alignment=Left\n" +
+        "apps\\1\\desktop=/usr/share/applications/org.levitateos.recipe.desktop\n" +
+        "apps\\2\\desktop=/usr/share/applications/pcmanfm-qt.desktop\n" +
+        "apps\\3\\desktop=/usr/share/applications/org.mozilla.firefox-esr.desktop\n" +
+        "apps\\size=3\n" +
+        "type=quicklaunch\n");
     // One small CPU meter and one memory meter on the default panel, with the
     // tray indicators: cpuload draws a bare bar (showText=false, the default,
     // made explicit), sysstat a memory graph (data/type and data/source are
@@ -433,6 +605,11 @@ fn configure(tree) {
     for file in glob_list(join_path(tree, "usr/share/xscreensaver/config/*.xml")) { rm(file); }
 
     xscreensaver_defaults(tree, os, p);
+    // Ensure xscreensaver has an explicit PAM file before /etc/pam.d/other is
+    // locked down to pam_deny.so.
+    if !exists(join_path(tree, "etc/pam.d/xscreensaver")) && !exists(join_path(tree, "usr/lib/pam.d/xscreensaver")) {
+        put(tree, "etc/pam.d/xscreensaver", "auth       include      base-auth\naccount    include      base-account\n", 0o644);
+    }
 
     put(tree, "etc/xdg/lxqt/lxqt-powermanagement.conf", POWER_CONF, 0o644);
     put(tree, "etc/redshift.conf", REDSHIFT_CONF, 0o644);

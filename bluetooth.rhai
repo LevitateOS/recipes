@@ -68,9 +68,15 @@ fn configure(tree) {
         put(tree, "etc/conf.d/bluetooth", "rc_after=\"reclogin\"\n", 0o644);
     }
     // A headset's or car's buttons and display work with the media player of
-    // the session through this user service, which Fedora's presets enable.
+    // the session through this user service (systemd preset on rpm, LXQt
+    // autostart entry on apk/musl).
     if PACKAGE_FORMAT == "rpm" {
         tree_text(tree, "usr/lib/systemd/user/mpris-proxy.service");
         put_link(tree, "etc/systemd/user/default.target.wants/mpris-proxy.service", "/usr/lib/systemd/user/mpris-proxy.service");
+    } else if exists(join_path(tree, "usr/bin/mpris-proxy")) {
+        put(tree, "etc/xdg/autostart/mpris-proxy.desktop",
+            "[Desktop Entry]\nType=Application\nName=Bluetooth media buttons\n" +
+            "TryExec=/usr/bin/mpris-proxy\nExec=/usr/bin/mpris-proxy\n" +
+            "OnlyShowIn=LXQt;\n", 0o644);
     }
 }
