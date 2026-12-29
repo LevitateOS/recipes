@@ -93,15 +93,15 @@ const ABOUT = #{
     keeps: [],
 };
 
-const PACKAGE = #{ name: "codecs", version: "9.0.2-3.fc45", description: "Full FFmpeg codecs: H.264, HEVC, AAC" };
+const PACKAGE = #{ name: "codecs", version: "9.0.3-1.fc45", description: "Full FFmpeg codecs: H.264, HEVC, AAC" };
 
 let deps = ["desktop-libs"];
 
 // RPM Fusion free's packages for x86_64 (glibc only, like the system).
 const SOURCES = #{
     freeworld: #{
-        url: "https://download1.rpmfusion.org/free/fedora/releases/45/Everything/x86_64/os/Packages/l/libavcodec-freeworld-9.0.2-3.fc45.x86_64.rpm",
-        sha256: "ec274cdcf948f69a0719ae4300784d17bd96e20258532ef3cfd2f094fea5193b",
+        url: "https://download1.rpmfusion.org/free/fedora/updates/45/x86_64/l/libavcodec-freeworld-9.0.3-1.fc45.x86_64.rpm",
+        sha256: "cd33aee7b669328ca1a2bf0a6d78a400402c32c10b8846bed06b0d6fecbd0c4f",
         format: "rpm",
         strip: false,
         libc: "glibc",

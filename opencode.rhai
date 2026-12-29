@@ -30,22 +30,22 @@ const ABOUT = #{
     keeps: [],
 };
 
-const PACKAGE = #{ name: "opencode", version: "2.6.7-1", description: "opencode terminal coding agent" };
+const PACKAGE = #{ name: "opencode", version: "2.7.0-1", description: "opencode terminal coding agent" };
 const UPSTREAM = #{ github: "anomalyco/opencode", prefix: "v" };
 
 const SOURCES = #{
     glibc: #{
-        url: "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-linux-x64.tar.gz",
-        sha256: "528ca8f31e1260ac12e3a1898227637fec5254fd0286f0b56dbe740b8ba87217",
+        url: "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-linux-x64.tar.gz",
+        sha256: "da3079ad0a80fa2c4c751ac5a14e1d6f7877f2529cbc417a039fe563e7171c60",
         libc: "glibc",
     },
     musl: #{
-        url: "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-linux-x64-musl.tar.gz",
-        sha256: "18c3cc58bf2b81da9722d435e7af45609d194b3a504dc2cbf5806785176451a6",
+        url: "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-linux-x64-musl.tar.gz",
+        sha256: "36e0e3b5ab6675c37cbbb5311b46c295526e64d3bff998725e2dffe44f352383",
         libc: "musl",
     },
     licence: #{
-        url: "https://raw.githubusercontent.com/anomalyco/opencode/v2.6.7/LICENSE",
+        url: "https://raw.githubusercontent.com/anomalyco/opencode/v2.7.0/LICENSE",
         sha256: "625f0f619133f89bbbb2abe37369613dfa1885eba1e50d02170deb62bb42cb6b",
     },
 };

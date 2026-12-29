@@ -24,16 +24,16 @@ const ABOUT = #{
     keeps: [],
 };
 
-const PACKAGE = #{ name: "fzf", version: "0.76.0", description: "Interactive fuzzy finder" };
+const PACKAGE = #{ name: "fzf", version: "0.77.0", description: "Interactive fuzzy finder" };
 const UPSTREAM = #{ github: "junegunn/fzf", prefix: "v" };
 
 const SOURCES = #{
     release: #{
-        url: "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_amd64.tar.gz",
-        sha256: "7eb7b8db41cd3d996979cc816e79221613aa841ab895943b4156fca44177d4a5",
+        url: "https://github.com/junegunn/fzf/releases/download/v0.77.0/fzf-0.77.0-linux_amd64.tar.gz",
+        sha256: "20d43040c0e5f188a0c7b24590dd77b7a8ad511dadd37407312ecbdeb7a28831",
     },
     licence: #{
-        url: "https://raw.githubusercontent.com/junegunn/fzf/v0.76.0/LICENSE",
+        url: "https://raw.githubusercontent.com/junegunn/fzf/v0.77.0/LICENSE",
         sha256: "a296f423c0d30ce3581435e78e7e36c5fe73984a882d8720c72e713b4593588b",
     },
 };

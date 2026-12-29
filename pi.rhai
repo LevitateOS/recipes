@@ -33,16 +33,16 @@ const ABOUT = #{
     keeps: [],
 };
 
-const PACKAGE = #{ name: "pi", version: "1.11.0-1", description: "pi terminal coding agent" };
+const PACKAGE = #{ name: "pi", version: "1.12.0-1", description: "pi terminal coding agent" };
 const UPSTREAM = #{ github: "earendil-works/pi", prefix: "v" };
 
 const SOURCES = #{
     release: #{
-        url: "https://github.com/earendil-works/pi/releases/download/v1.11.0/pi-linux-x64.tar.gz",
-        sha256: "347e2f9f2a33eca08b60587e227ea9262772bf1f344708a9b7fc31f7d2bcb6ba",
+        url: "https://github.com/earendil-works/pi/releases/download/v1.12.0/pi-linux-x64.tar.gz",
+        sha256: "993e539ef8b49a0b90e6ea2bf343521af1f340917e4bbeef66c30b71711a0966",
     },
     licence: #{
-        url: "https://raw.githubusercontent.com/earendil-works/pi/v1.11.0/LICENSE",
+        url: "https://raw.githubusercontent.com/earendil-works/pi/v1.12.0/LICENSE",
         sha256: "4780a6e9d4b2213784027092b8f305d49059728495fab1ddb93f3c6fb8b283c7",
     },
 };
