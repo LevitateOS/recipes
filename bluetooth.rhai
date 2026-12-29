@@ -71,6 +71,16 @@ fn configure(tree) {
     // the session through this user service (systemd preset on rpm, LXQt
     // autostart entry on apk/musl).
     if PACKAGE_FORMAT == "rpm" {
+        // File transfer (obexd) ends at once for an account without a session
+        // at the screen, such as one over SSH. Systemd's user bus gives up
+        // after five tries, but a private bus (dbus-run-session) starts Exec
+        // itself, and Plasma's Bluetooth module asks again without end: over
+        // 200 starts a second, each logged. So only the unit starts it.
+        let obex = "usr/share/dbus-1/services/org.bluez.obex.service";
+        let start = "\nExec=/usr/libexec/bluetooth/obexd\n";
+        let text = tree_text(tree, obex);
+        if !text.contains(start) || !text.contains("\nSystemdService=") { throw "bluetooth: " + obex + " changed; check that only its unit starts obexd"; }
+        put(tree, obex, text.replace(start, "\nExec=/bin/false\n"), 0o644);
         tree_text(tree, "usr/lib/systemd/user/mpris-proxy.service");
         put_link(tree, "etc/systemd/user/default.target.wants/mpris-proxy.service", "/usr/lib/systemd/user/mpris-proxy.service");
     } else if exists(join_path(tree, "usr/bin/mpris-proxy")) {
