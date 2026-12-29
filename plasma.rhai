@@ -51,7 +51,10 @@ const PACKAGES = #{
         "plasma-desktop", "plasma-workspace", "kwin", "xorg-x11-server-Xwayland", "plasma-pa",
         "powerdevil", "kscreen", "kinfocenter", "kde-gtk-config", "breeze-gtk",
         "xdg-desktop-portal-kde", "polkit-kde", "upower",
-        "power-profiles-daemon", "udisks2", "kf6-kimageformats", "xdg-user-dirs"
+        "power-profiles-daemon", "udisks2", "kf6-kimageformats", "xdg-user-dirs",
+        // kwalletd6, through which KDE programs reach recsecret, and the window in which
+        // gpg asks for a key's password. No other package here requires them.
+        "kf6-kwallet", "pinentry-qt"
     ],
 };
 
