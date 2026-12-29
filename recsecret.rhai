@@ -39,13 +39,13 @@ let deps = ["desktop-libs"];
 // Pending first prebuilt publish (`prebuilt publish recsecret <distro>`).
 const SOURCES = #{
     glibc: #{
-        url: "https://github.com/LevitateOS/prebuilt/releases/download/recsecret-PENDING/recsecret-levitate.tar.gz",
+        url: "https://github.com/LevitateOS/prebuilt/releases/download/recsecret-0000000000000000/recsecret-levitate.tar.gz",
         sha256: "0000000000000000000000000000000000000000000000000000000000000000",
         strip: false,
         libc: "glibc",
     },
     musl: #{
-        url: "https://github.com/LevitateOS/prebuilt/releases/download/recsecret-PENDING/recsecret-acorn.tar.gz",
+        url: "https://github.com/LevitateOS/prebuilt/releases/download/recsecret-0000000000000000/recsecret-acorn.tar.gz",
         sha256: "0000000000000000000000000000000000000000000000000000000000000000",
         strip: false,
         libc: "musl",
