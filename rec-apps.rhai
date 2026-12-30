@@ -9,7 +9,8 @@ const RECIPE_API = 1;
 // out every file with "recab" or "updater" in its path, icons included. FILES
 // does carry usr/share/licenses/desktop-apps (LICENSE-MIT, LICENSE-APACHE and
 // NOTICE: the licence of all four apps and the notice that they use Qt under
-// the LGPL-3.0).
+// the LGPL-3.0). AcornOS also gets recsecret-ask, the window in which recsecret,
+// its password store, asks for the password (tools/gui/secret/).
 //
 // The programs are the OS builder's pinned prebuilt tree (the
 // LevitateOS/prebuilt release `desktop-apps-<key16>` that `prebuilt publish
@@ -42,7 +43,7 @@ const ABOUT = #{
     keeps: [],
 };
 
-const PACKAGE = #{ name: "rec-apps", version: "2026.12.30.2", description: "Recipe and Recdirstat, LevitateOS's desktop apps" };
+const PACKAGE = #{ name: "rec-apps", version: "2026.12.30.3", description: "Recipe and Recdirstat, LevitateOS's desktop apps" };
 
 let deps = ["desktop-libs", "backup"];
 
@@ -78,6 +79,7 @@ const FILES = [
     ["glibc/usr/share/licenses/desktop-apps/NOTICE",                "usr/share/licenses/desktop-apps/NOTICE", 0o644],
     ["musl/usr/bin/recipe-gui",                                     "usr/bin/recipe-gui", 0o755],
     ["musl/usr/bin/disk-gui",                                       "usr/bin/disk-gui", 0o755],
+    ["musl/usr/bin/recsecret-ask",                                  "usr/bin/recsecret-ask", 0o755],
     ["musl/usr/share/applications/org.levitateos.recipe.desktop",   "usr/share/applications/org.levitateos.recipe.desktop", 0o644],
     ["musl/usr/share/applications/org.levitateos.disk.desktop",     "usr/share/applications/org.levitateos.disk.desktop", 0o644],
     ["musl/usr/share/polkit-1/actions/org.levitateos.recipe.policy", "usr/share/polkit-1/actions/org.levitateos.recipe.policy", 0o644],
