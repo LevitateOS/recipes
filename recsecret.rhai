@@ -6,6 +6,10 @@ const RECIPE_API = 1;
 // Prebuilt URLs and SHA-256 digests in SOURCES await the first published
 // `recsecret-<key16>` release (do NOT run `recipe index` until published).
 //
+// It is AcornOS's password store. LevitateOS keeps passwords in KDE Wallet; its first
+// 1.4 release (serial 6) installed recsecret, and there an update leaves the program
+// alone, which reads those passwords out, without the files that start it.
+//
 // Both glibc (LevitateOS) and musl (AcornOS) ship their own prebuilt tree
 // because pam_recsecret.so is a shared library linked against the distro's libc
 // (on musl compiled with `-C target-feature=-crt-static`).
@@ -20,13 +24,13 @@ const ABOUT = #{
     kind: "system",
     category: "utilities",
     libc: ["glibc", "musl"],
-    systems: ["levitateos", "acornos", "bloodloss"],
+    systems: ["levitateos", "acornos"],
     details: "recsecret, a password store implementing the freedesktop Secret Service (org.freedesktop.secrets). Logging in opens it automatically with no second password. An AI agent can inspect its explicit state and manage names without reading secrets.",
     homepage: "https://github.com/LevitateOS/recsecret",
     license: "MIT OR Apache-2.0",
     steps: #{
         download: "Downloads the pinned recsecret prebuilt archive for this system's C library and checks its SHA-256.",
-        install: "Installs recsecret, pam_recsecret.so, D-Bus activation files, systemd user unit (on systemd systems), and licence texts into the system root.",
+        install: "Installs recsecret, pam_recsecret.so, the D-Bus file that starts it (on AcornOS), and licence texts into the system root.",
     },
     keeps: [],
 };
@@ -58,13 +62,12 @@ fn build(src, out) {
     let files = [
         ["usr/bin/recsecret", 0o755],
         [pam_dir + "/pam_recsecret.so", 0o755],
-        ["usr/share/dbus-1/services/org.freedesktop.secrets.service", 0o644],
         ["usr/share/licenses/recsecret/LICENSE-MIT", 0o644],
         ["usr/share/licenses/recsecret/LICENSE-APACHE", 0o644],
         ["usr/share/licenses/recsecret/THIRD-PARTY-LICENSES.txt", 0o644],
     ];
-    if HOST_LIBC == "glibc" {
-        files.push(["usr/lib/systemd/user/recsecret.service", 0o644]);
+    if HOST_LIBC != "glibc" {
+        files.push(["usr/share/dbus-1/services/org.freedesktop.secrets.service", 0o644]);
     }
     for file in files {
         let from = join_path(prebuilt, file[0]);
