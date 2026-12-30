@@ -23,13 +23,13 @@ const ABOUT = #{
     keeps: [],
 };
 
-const PACKAGE = #{ name: "delta", version: "0.26.2", description: "Syntax-highlighted pager for diffs" };
+const PACKAGE = #{ name: "delta", version: "0.26.3", description: "Syntax-highlighted pager for diffs" };
 const UPSTREAM = #{ github: "dandavison/delta" };
 
 const SOURCES = #{
     release: #{
-        url: "https://github.com/dandavison/delta/releases/download/0.26.2/delta-0.26.2-x86_64-unknown-linux-musl.tar.gz",
-        sha256: "1f7d1d415cf26e880161d6dd5ae622d88e5c9d58a70878e35fb2a66014c3a202",
+        url: "https://github.com/dandavison/delta/releases/download/0.26.3/delta-0.26.3-x86_64-unknown-linux-musl.tar.gz",
+        sha256: "b9fb6e6d85b4fa2524b96d9aca47ae3c012de6a0257031a3c64ef368d5380ace",
     },
 };
 
