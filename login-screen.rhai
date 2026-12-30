@@ -44,7 +44,7 @@ const ABOUT = #{
     keeps: [],
 };
 
-const PACKAGE = #{ name: "login-screen", version: "2026.12.30", description: "reclogin, the login screen" };
+const PACKAGE = #{ name: "login-screen", version: "2026.12.30.1", description: "reclogin, the login screen" };
 
 let deps = ["desktop-libs"];
 
@@ -61,8 +61,8 @@ const SOURCES = #{
         libc: "glibc",
     },
     musl: #{
-        url: "https://github.com/LevitateOS/prebuilt/releases/download/login-screen-852b1799d5bf2c6e/login-screen-acorn.tar.gz",
-        sha256: "2ed5309552ccdcbf49d8c00f8899539bf16d3f6b2f48393fe5671fed16924d7b",
+        url: "https://github.com/LevitateOS/prebuilt/releases/download/login-screen-8933b8f4e07ef40f/login-screen-acorn.tar.gz",
+        sha256: "20e3000955ddd5e35d06f47de8c17bc3e29b47ecfb0a7118d54ddfb2d0e83cdb",
         strip: false,
         libc: "musl",
     },

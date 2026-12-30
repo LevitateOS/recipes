@@ -35,7 +35,7 @@ const ABOUT = #{
     keeps: [],
 };
 
-const PACKAGE = #{ name: "recsecret", version: "2026.12.30", description: "recsecret password store (org.freedesktop.secrets)" };
+const PACKAGE = #{ name: "recsecret", version: "2026.12.30.1", description: "recsecret password store (org.freedesktop.secrets)" };
 
 // libsecret is already shipped by desktop-libs on both glibc and musl.
 let deps = ["desktop-libs"];
@@ -49,8 +49,8 @@ const SOURCES = #{
         libc: "glibc",
     },
     musl: #{
-        url: "https://github.com/LevitateOS/prebuilt/releases/download/recsecret-0000000000000000/recsecret-acorn.tar.gz",
-        sha256: "0000000000000000000000000000000000000000000000000000000000000000",
+        url: "https://github.com/LevitateOS/prebuilt/releases/download/recsecret-a9c445a8e4ac7266/recsecret-acorn.tar.gz",
+        sha256: "6de7cbd0474416d6dcb5cbfebb12c88ba6630b9886309d2d0d48c4ef4763395b",
         strip: false,
         libc: "musl",
     },

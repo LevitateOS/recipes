@@ -42,7 +42,7 @@ const ABOUT = #{
     keeps: [],
 };
 
-const PACKAGE = #{ name: "rec-apps", version: "2026.12.30.1", description: "Recipe and Recdirstat, LevitateOS's desktop apps" };
+const PACKAGE = #{ name: "rec-apps", version: "2026.12.30.2", description: "Recipe and Recdirstat, LevitateOS's desktop apps" };
 
 let deps = ["desktop-libs", "backup"];
 
@@ -56,8 +56,8 @@ const SOURCES = #{
         libc: "glibc",
     },
     musl: #{
-        url: "https://github.com/LevitateOS/prebuilt/releases/download/desktop-apps-d8697d6c33db8627/desktop-apps-acorn.tar.gz",
-        sha256: "f319d3323951c760d06fae57ab9b2c29057433b5fd071789fbfa5af14e1ab130",
+        url: "https://github.com/LevitateOS/prebuilt/releases/download/desktop-apps-509b2ec2505b8095/desktop-apps-acorn.tar.gz",
+        sha256: "05dbf617269524db1e065ba1cc5cdd5290429ca37855f0136b4c53755da82b1f",
         strip: false,
         libc: "musl",
     },
