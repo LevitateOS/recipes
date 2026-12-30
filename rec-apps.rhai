@@ -42,7 +42,7 @@ const ABOUT = #{
     keeps: [],
 };
 
-const PACKAGE = #{ name: "rec-apps", version: "2026.12.29", description: "Recipe and Recdirstat, LevitateOS's desktop apps" };
+const PACKAGE = #{ name: "rec-apps", version: "2026.12.30", description: "Recipe and Recdirstat, LevitateOS's desktop apps" };
 
 let deps = ["desktop-libs", "backup"];
 
@@ -50,7 +50,7 @@ let deps = ["desktop-libs", "backup"];
 // Their paths start at usr/, so the top folder is kept (strip: false).
 const SOURCES = #{
     glibc: #{
-        url: "https://github.com/LevitateOS/prebuilt/releases/download/desktop-apps-4e67f90607bab8b0/desktop-apps-levitate.tar.gz",
+        url: "https://github.com/LevitateOS/prebuilt/releases/download/desktop-apps-7e68299f26228362/desktop-apps-levitate.tar.gz",
         sha256: "e199de266a7a5d4255f5a16ccbb70a60fd8612875457b91466d32ce0b2414d32",
         strip: false,
         libc: "glibc",

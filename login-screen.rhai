@@ -44,7 +44,7 @@ const ABOUT = #{
     keeps: [],
 };
 
-const PACKAGE = #{ name: "login-screen", version: "2026.12.29", description: "reclogin, the login screen" };
+const PACKAGE = #{ name: "login-screen", version: "2026.12.30", description: "reclogin, the login screen" };
 
 let deps = ["desktop-libs"];
 
@@ -55,8 +55,8 @@ let deps = ["desktop-libs"];
 // so nothing is left out when it is unpacked (strip: false).
 const SOURCES = #{
     glibc: #{
-        url: "https://github.com/LevitateOS/prebuilt/releases/download/login-screen-175b64b593ba0c20/login-screen-levitate.tar.gz",
-        sha256: "9f831aacd8b134b8ab9ccca42405e9669159fee258b5bb2b3c4d9b7d057c8456",
+        url: "https://github.com/LevitateOS/prebuilt/releases/download/login-screen-68184d585ee89c18/login-screen-levitate.tar.gz",
+        sha256: "526a66823602c47c9666dceb5e3a01370dc4b06a40f287384d329e221f5f51d5",
         strip: false,
         libc: "glibc",
     },

@@ -35,7 +35,7 @@ const ABOUT = #{
     keeps: [],
 };
 
-const PACKAGE = #{ name: "recsecret", version: "2026.12.29", description: "recsecret password store (org.freedesktop.secrets)" };
+const PACKAGE = #{ name: "recsecret", version: "2026.12.30", description: "recsecret password store (org.freedesktop.secrets)" };
 
 // libsecret is already shipped by desktop-libs on both glibc and musl.
 let deps = ["desktop-libs"];
@@ -43,8 +43,8 @@ let deps = ["desktop-libs"];
 // Pending first prebuilt publish (`prebuilt publish recsecret <distro>`).
 const SOURCES = #{
     glibc: #{
-        url: "https://github.com/LevitateOS/prebuilt/releases/download/recsecret-ec5d251102c7a3c3/recsecret-levitate.tar.gz",
-        sha256: "60ba956f9f749871e97111a2f4df0388fcfb2f592b958443f918475d75199030",
+        url: "https://github.com/LevitateOS/prebuilt/releases/download/recsecret-d918f9aba0a34af4/recsecret-levitate.tar.gz",
+        sha256: "320a48eeb43be2d28b51bdbf108e1fa60305c3bcdd727363caf0ddaec4fccf92",
         strip: false,
         libc: "glibc",
     },
