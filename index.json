@@ -1,5 +1,5 @@
 {
-  "commit": "3a6916c6191af590bc940f25fd66fae5b3d26956",
+  "commit": "33971a063b540022a4f65f64893938bf0ab8ef87",
   "recipes": [
     {
       "about": {
@@ -114,7 +114,7 @@
         {
           "bytes": 1140,
           "path": "ark.pins",
-          "sha256": "4d305c3853944b6b8f692f1b2fba27f6fe214b71703563d8bdfad4eb9e517f8a"
+          "sha256": "c0eec5b9b5e38f50bc78daee8534066ecec32b3a7a669a558ea3c34896190fb5"
         }
       ],
       "functions": [],
@@ -143,7 +143,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.29"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -181,7 +181,7 @@
         {
           "bytes": 7224,
           "path": "audio.pins",
-          "sha256": "bab7392f1ae975bc91ede14ffff67ec3af3fea3c5104f8e11886c95838dadeba"
+          "sha256": "ed5937e2175d0444a45bf7ec61bffc8d8c195c3d72af07dd00ace02ca75099bb"
         }
       ],
       "functions": [
@@ -212,7 +212,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.29"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -382,7 +382,7 @@
         {
           "bytes": 3248,
           "path": "bluetooth.pins",
-          "sha256": "f12a4de7a8928bd3d3960ade3dfe215f99c1115ead5e83914a0a61edfc02cff1"
+          "sha256": "25b717dffd1bb8a3d90aacd968f36cb47f4991a398d110a96c072183dce61feb"
         }
       ],
       "functions": [
@@ -413,7 +413,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.29"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -591,7 +591,7 @@
         {
           "bytes": 2527,
           "path": "chromium.pins",
-          "sha256": "6fdb080b9f9693d0f67cea4de0740ac5786a1a5032beeab72bdda4086bba5032"
+          "sha256": "677ab30f6e9dc126edff55272f7eed7646a882edbc635e58a4de2d017a3b7794"
         }
       ],
       "functions": [],
@@ -620,7 +620,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.29"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -894,7 +894,7 @@
         {
           "bytes": 1580,
           "path": "delta.rhai",
-          "sha256": "e11f7caf96b6cf25d572ae5c2d63eb025444a09ecc82b3fab0b78f2160164523"
+          "sha256": "70b7a4d35bf2ab6a1041942bd3789178716c73804d5f577a80ae0b729f443d41"
         }
       ],
       "functions": [],
@@ -924,7 +924,7 @@
       "upstream": {
         "github": "dandavison/delta"
       },
-      "version": "0.26.1"
+      "version": "0.26.2"
     },
     {
       "about": {
@@ -958,9 +958,9 @@
           "sha256": "f943a8bc467bd5ee539885e0f5f036db452de983905df41145d9374beb3ff8ea"
         },
         {
-          "bytes": 176410,
+          "bytes": 176413,
           "path": "desktop-libs.pins",
-          "sha256": "9026e470870848f1271523c91d9d3a06d26858953f106dc677da4f8d1a32e503"
+          "sha256": "50e89ef8f056e4fc5249fc5fbd709fea1746ca81108092acf6add74c5c740bfd"
         }
       ],
       "functions": [
@@ -993,7 +993,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.29"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -1022,9 +1022,9 @@
           "sha256": "1204e9081e6ce316992b44d3881de554a47f8a61f4c413caea9ba72c23a1abee"
         },
         {
-          "bytes": 30701,
+          "bytes": 30704,
           "path": "desktop-runtime.pins",
-          "sha256": "b02ccddc37949715ee4a781a54ae6b4e1740f40e2dd381d2aa53e0b00952445b"
+          "sha256": "16d46e4cfa118d1a9c8ca2e52cd7663f5776cb9660e4769d384c1dadbe9ae13a"
         }
       ],
       "functions": [
@@ -1056,7 +1056,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "45.20261229"
+      "version": "45.20261230"
     },
     {
       "about": {
@@ -1110,7 +1110,7 @@
         {
           "bytes": 22829,
           "path": "dev-c.pins",
-          "sha256": "0ce9e2cb196b9abde5c73406bd78c90d297cae035c3693d6843f39f39f0fc5aa"
+          "sha256": "029321e317b46370d26792f394a7a4da523d5f45c6fffb1d2b55a5c04bf2b6a0"
         }
       ],
       "functions": [
@@ -1142,7 +1142,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.29"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -1190,7 +1190,7 @@
         {
           "bytes": 6384,
           "path": "dev-node.pins",
-          "sha256": "0635f95997155daaf9e627845b97891b94c1a1db0117e54e5a1728e1d7f467b9"
+          "sha256": "9a3aadf940abfb63f99999a8371b6da0f4f223b870aab9aa999072b214316120"
         }
       ],
       "functions": [
@@ -1223,7 +1223,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.29"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -1275,7 +1275,7 @@
         {
           "bytes": 5608,
           "path": "dev-rust.pins",
-          "sha256": "15ff98cd387c1cd33c6478aa8bb41e2e6e76acebe71c55ca256088d6fd6f2e8e"
+          "sha256": "9f415305eb13e9251d3cd89700ea3835cf50448e8f8e754413a7fcefeb3ec715"
         }
       ],
       "functions": [],
@@ -1305,7 +1305,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.29"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -1367,7 +1367,7 @@
         {
           "bytes": 22693,
           "path": "dev-tools.pins",
-          "sha256": "bf18298da6f9efffb773ce310cb8d95c1960f2dae82b60693151e08d40eae1a8"
+          "sha256": "b719f8c072981620a686fd7ac346af70ccb117c677b6015e8f5f5514841b6180"
         }
       ],
       "functions": [
@@ -1399,7 +1399,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.29"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -1443,7 +1443,7 @@
         {
           "bytes": 1312,
           "path": "dolphin.pins",
-          "sha256": "80acef572fecc0f8eda759593c2a3f1438b8e7c0b1582d85960a55d4cd31691e"
+          "sha256": "f850801dbaf369cef63c6fec3433eafcccf5ac1d58d93be0760d8d467169f45d"
         }
       ],
       "functions": [],
@@ -1472,7 +1472,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.29"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -1516,7 +1516,7 @@
         {
           "bytes": 2508,
           "path": "drkonqi.pins",
-          "sha256": "f26aeda3f0b3084ead9dd143d8fd014e0fff4574ee7ff8e5f38160b8e2a26132"
+          "sha256": "6d9c783acd06b7a8467a67d68b07eb9ad2bd5876a3aa0a260b5be8827ad1b92a"
         }
       ],
       "functions": [],
@@ -1545,7 +1545,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.29"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -1703,7 +1703,7 @@
         {
           "bytes": 4012,
           "path": "filesystems.pins",
-          "sha256": "49e9be00ee3dcc90ce2c7f6f3ff629964578c4a2779208d06ca73ba126cdb524"
+          "sha256": "ceb8ab07a1b4a3a3029feae9df7ec55c7beffb6a5cbdd9d229a64177b69be0b1"
         }
       ],
       "functions": [
@@ -1735,7 +1735,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.29"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -1786,7 +1786,7 @@
         {
           "bytes": 1814,
           "path": "firefox.pins",
-          "sha256": "4d434698a97563c932c894d44a2fed1e4e12e67c20a0b053b324bee88e314c5f"
+          "sha256": "2d098441b7075add0a02f6b78c979ba46d5f2bae774ea979dec83427b3a5b557"
         }
       ],
       "functions": [
@@ -1817,7 +1817,75 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.29"
+      "version": "2026.12.30"
+    },
+    {
+      "about": {
+        "category": "utilities",
+        "details": "recfirewall, a firewall your AI can manage, and the nftables program it loads its rules with. One file, /etc/recfirewall.toml, says what may reach this computer, from where and why; everything else is refused. It comes with SSH and the discovery of printers and other devices open. A small service holds the rules, so that no other program can change or wipe them. `recfirewall state` shows what is open. At its first start it takes over the ports that were opened in firewalld.",
+        "homepage": "https://github.com/LevitateOS/recfirewall",
+        "keeps": [],
+        "kind": "system",
+        "libc": [
+          "glibc"
+        ],
+        "license": "(MIT OR Apache-2.0) AND GPL-2.0-only",
+        "steps": {
+          "download": "Takes each pinned package and the pinned BLOODLOSS firewall prebuilt by their SHA-256, from the install medium's cache, the distribution's mirror or the LevitateOS mirror, and GitHub.",
+          "install": "Unpacks the packages natively into one system tree, without running their scripts, adds recfirewall with its settings and its service, enabled at boot, and writes the tree into the system root with a receipt."
+        },
+        "systems": [
+          "bloodloss"
+        ]
+      },
+      "build_deps": [],
+      "deps": [
+        "desktop-libs"
+      ],
+      "description": "recfirewall, a firewall your AI can manage",
+      "files": [
+        {
+          "bytes": 6089,
+          "path": "firewall-bloodloss.rhai",
+          "sha256": "bb0ad31c7bd0df70c10db8850e76b9647657faa7f018ebad72d921ab0f47388a"
+        },
+        {
+          "bytes": 1576,
+          "path": "firewall-bloodloss.pins",
+          "sha256": "443e301c912ff077f82b2ad6770d167ee2cce5291789995782a819b45bd56010"
+        }
+      ],
+      "functions": [
+        "configure"
+      ],
+      "name": "firewall-bloodloss",
+      "needs": {
+        "defines": {},
+        "inputs": {},
+        "memory_mib": 4096,
+        "network": [
+          "dl.fedoraproject.org:443",
+          "github.com:443",
+          "kojipkgs.fedoraproject.org:443",
+          "objects.githubusercontent.com:443",
+          "release-assets.githubusercontent.com:443"
+        ],
+        "network_max_bytes": 4194304,
+        "outputs": {
+          "system": "directory"
+        },
+        "storage_max_bytes": null,
+        "storage_max_objects": 262144,
+        "timeout_secs": 7200
+      },
+      "runs_in": "host",
+      "steps": [
+        "download",
+        "install",
+        "cleanup"
+      ],
+      "upstream": null,
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -1838,8 +1906,7 @@
         "systems": [
           "levitateos",
           "acornos",
-          "emberos",
-          "bloodloss"
+          "emberos"
         ]
       },
       "build_deps": [],
@@ -1849,14 +1916,14 @@
       "description": "recfirewall, a firewall your AI can manage",
       "files": [
         {
-          "bytes": 6756,
+          "bytes": 6743,
           "path": "firewall.rhai",
-          "sha256": "a6c419f1b0c1ec286d539193cf2193745d0677995bf74790776366793016e925"
+          "sha256": "1455353908d5cb87afbff53fab246e7fccf91b4ca32c3557d337b5a904c0e6e1"
         },
         {
-          "bytes": 3249,
+          "bytes": 3247,
           "path": "firewall.pins",
-          "sha256": "d906c46a3bae0f0b7d3def566114549a594daf263cdbdfb4372d8c208c5b5944"
+          "sha256": "5b153a039c0bb971844b81cd95fa0771f2216aad3ec0475e1035cce878843a38"
         }
       ],
       "functions": [
@@ -1891,7 +1958,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.29.1"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -1992,7 +2059,7 @@
         {
           "bytes": 638,
           "path": "fonts-cjk.pins",
-          "sha256": "90e3b2685f74508ce56807487b30302f91fff413661d1045b78d03cc61e36563"
+          "sha256": "85c9612bf81c67994c64303829bfd4425085db52a7995d6d401e7efbfa279e79"
         }
       ],
       "functions": [],
@@ -2020,7 +2087,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.29"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -2058,7 +2125,7 @@
         {
           "bytes": 1364,
           "path": "fonts-office.pins",
-          "sha256": "b14da64708ae038be43b72cbe94966be9e3d331fe1b46e4af5cc096c15365647"
+          "sha256": "d41cd971195c80a5f482d763e602596880c79c18057a46b40c00d930f15b57e8"
         }
       ],
       "functions": [],
@@ -2086,7 +2153,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.29"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -2124,7 +2191,7 @@
         {
           "bytes": 1918,
           "path": "fonts.pins",
-          "sha256": "b0459e3178e37f5df0268d71eae3e3b56e1ee5045cccad0ee332758d8d17831c"
+          "sha256": "d9eb07e5585d80ec36e2aeda3cc480b1361b9984ca3fc84028148ec594f4f1d5"
         }
       ],
       "functions": [],
@@ -2152,7 +2219,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.29"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -2366,7 +2433,7 @@
         {
           "bytes": 2834,
           "path": "graphics-drivers.pins",
-          "sha256": "f394539e945b599e2813db2c95ff29794e91ef49b5e290bf84323f7554832c3e"
+          "sha256": "8289308490fce158849fb8392ba4b3b7f93e6648aba95e29da82f9e5b3aea9fc"
         }
       ],
       "functions": [],
@@ -2395,7 +2462,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.29"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -2440,7 +2507,7 @@
         {
           "bytes": 1700,
           "path": "gwenview.pins",
-          "sha256": "66bc98f719e4ffb55f3238a981b1f37d20ffacdc1db2d52087d90be59b872a88"
+          "sha256": "526efc02898304218c5c499c23fa76cf97e83251fbdf1508efbc59613cac29ea"
         }
       ],
       "functions": [],
@@ -2468,7 +2535,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.29"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -2566,7 +2633,7 @@
         {
           "bytes": 7172,
           "path": "haruna.pins",
-          "sha256": "47c62e3bf0ca2569e35b1003f1aa1730af67a2a6504b483999f196d4bb94ee5c"
+          "sha256": "b8505f19f4ad9dcfd102aa28b61552cb681c30829da974883b8fd18a45dda703"
         }
       ],
       "functions": [],
@@ -2594,7 +2661,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.29"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -2697,7 +2764,7 @@
         {
           "bytes": 373,
           "path": "kcalc.pins",
-          "sha256": "90b08e740cbbb7e77506c6d68f1f3e9e813646f44b7679c8abc824ef3ed5c188"
+          "sha256": "ab504da98305d04c1b8a3e7fdcd35c4eb17609c180281ef66d40dcefbb9d46e5"
         }
       ],
       "functions": [],
@@ -2726,7 +2793,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.29"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -2780,7 +2847,7 @@
         {
           "bytes": 1556,
           "path": "konsole.pins",
-          "sha256": "1de1d1ba4a5e3a871752f17df166bfe25813f94e4d9f8637c978472ea045d6e3"
+          "sha256": "f76d67f731094f4d1800591ce55bc4332c9431a3f4eaf51d8b9c5958eb282502"
         }
       ],
       "functions": [
@@ -2811,7 +2878,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.29"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -2855,7 +2922,7 @@
         {
           "bytes": 645,
           "path": "kwrite.pins",
-          "sha256": "0c564cb7df04f908559a72288adb737856e3ee4f8722bd4fef6c1c9d91e33996"
+          "sha256": "d638bd1950fff181e0e9e71efb8bcae3d79504def7956a58a1a6aa3be7a84b6e"
         }
       ],
       "functions": [],
@@ -2884,7 +2951,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.29"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -2918,9 +2985,9 @@
           "sha256": "1096fec6d56951391b1308379e01f6e9388f92829e2bb6534204a6ce62abf866"
         },
         {
-          "bytes": 33967,
+          "bytes": 33968,
           "path": "lib32.pins",
-          "sha256": "f52f4f287b437478a4eec0b6d6c1699c414efe4c6292491dab1a3a00b02663b0"
+          "sha256": "9b6ace4c6933ca02e90e161889989ae5c544886f2149dcf7e21b2fe8ed26972d"
         }
       ],
       "functions": [
@@ -2951,7 +3018,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.29"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -3038,6 +3105,69 @@
     {
       "about": {
         "category": "utilities",
+        "details": "reclogin, the login screen of BLOODLOSS: it lists the people who use this computer, asks for the password through the system's own login rules, and starts the desktop they choose. It draws straight to the screen, on console 7; the text logins on consoles 1 to 6 stay. Removing it leaves the text logins.",
+        "homepage": "https://github.com/LevitateOS/reclogin",
+        "keeps": [],
+        "kind": "system",
+        "libc": [
+          "glibc"
+        ],
+        "license": "(MIT OR Apache-2.0) AND OFL-1.1",
+        "steps": {
+          "build": "Unpacks it and keeps the programs, the login page, the login rules (PAM), the settings file, the service, the accounts, the BLOODLOSS brand files and the guest session's files.",
+          "download": "Downloads the pinned BLOODLOSS login-screen prebuilt archive and checks its SHA-256.",
+          "install": "Publishes the system tree for Recipe to write into the system root, with a receipt, and starts the login screen at boot."
+        },
+        "systems": [
+          "bloodloss"
+        ]
+      },
+      "build_deps": [],
+      "deps": [
+        "desktop-libs"
+      ],
+      "description": "reclogin, the login screen of BLOODLOSS",
+      "files": [
+        {
+          "bytes": 7093,
+          "path": "login-screen-bloodloss.rhai",
+          "sha256": "053eb2a2ed5ac43e84d36f4d099c66e06410820cc1c3467d30250bb62f3a92d5"
+        }
+      ],
+      "functions": [
+        "build"
+      ],
+      "name": "login-screen-bloodloss",
+      "needs": {
+        "defines": {},
+        "inputs": {},
+        "memory_mib": 2048,
+        "network": [
+          "github.com:443",
+          "objects.githubusercontent.com:443",
+          "release-assets.githubusercontent.com:443"
+        ],
+        "network_max_bytes": 16777216,
+        "outputs": {
+          "system": "directory"
+        },
+        "storage_max_bytes": null,
+        "storage_max_objects": 16384,
+        "timeout_secs": 1800
+      },
+      "runs_in": "host",
+      "steps": [
+        "download",
+        "build",
+        "install",
+        "cleanup"
+      ],
+      "upstream": null,
+      "version": "2026.12.30"
+    },
+    {
+      "about": {
+        "category": "utilities",
         "details": "reclogin, the login screen: it lists the people who use this computer, asks for the password through the system's own login rules, and starts the desktop they choose. It draws straight to the screen, on console 7; the text logins on consoles 1 to 6 stay. Removing it leaves the text logins.",
         "homepage": "https://github.com/LevitateOS/reclogin",
         "keeps": [],
@@ -3054,8 +3184,7 @@
         },
         "systems": [
           "levitateos",
-          "acornos",
-          "bloodloss"
+          "acornos"
         ]
       },
       "build_deps": [],
@@ -3065,9 +3194,9 @@
       "description": "reclogin, the login screen",
       "files": [
         {
-          "bytes": 9223,
+          "bytes": 9210,
           "path": "login-screen.rhai",
-          "sha256": "b3231239b91232228da5b615c015e29b87457e3e243b717f4cb9999bdefbd6e2"
+          "sha256": "7baa94e236b301d0bf9fd471540514e9c4f30877c28075635f39e807bf9dfbff"
         }
       ],
       "functions": [
@@ -3099,7 +3228,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.29"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -3363,7 +3492,7 @@
         {
           "bytes": 2255,
           "path": "manuals.pins",
-          "sha256": "4f63c909a0038ed1e362a519b0e7316d08b5a33b1a3aa125a399d880b40dd1d4"
+          "sha256": "6bdfc4968d1740f8f5b90999a1da4704335c07046a3fe44fce28f471f8b36ac4"
         }
       ],
       "functions": [
@@ -3394,7 +3523,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.29"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -3692,7 +3821,7 @@
         {
           "bytes": 5949,
           "path": "network-ui.pins",
-          "sha256": "f1b464b0b9dff148fadeb763b5bf6efe0503f3f968f4ceb972ba8492f8a024e7"
+          "sha256": "0784aad03a8d28829bfe5641bdf75f7d5bfd60f861f96265b5328721f40f0033"
         }
       ],
       "functions": [],
@@ -3721,7 +3850,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.29"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -3760,7 +3889,7 @@
         {
           "bytes": 5168,
           "path": "network.pins",
-          "sha256": "c9f7194a9c6d5b24cfa6e6bb3825604080aef6367d03ade4f6ae3673374597bc"
+          "sha256": "5c39d711a67ad949a9139a0744569ecf227a72fe3e02a43dc4fb9b503dc183fb"
         }
       ],
       "functions": [
@@ -3793,7 +3922,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.29"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -3892,7 +4021,7 @@
         {
           "bytes": 660,
           "path": "onlyoffice.pins",
-          "sha256": "450b21c453b9c45f1b3990e2af393c8f3885a5b344d7ddd04553289c6ff0fc3e"
+          "sha256": "160a37f9852c0a4069a01f7e6773e4fd2e16c963957412dc523ff208e653d6e3"
         }
       ],
       "functions": [
@@ -3925,7 +4054,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.29"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -4260,7 +4389,7 @@
         {
           "bytes": 623,
           "path": "plasma-systemmonitor.pins",
-          "sha256": "a9754bcd8bd5f3c35ab5ef859f04f6fc6a286dccb5f733d9e781ab8eabf48d36"
+          "sha256": "035408e13a178a4712197dcf8ac584a220006f1be4a465598e203862469f072e"
         }
       ],
       "functions": [],
@@ -4289,7 +4418,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.29"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -4321,9 +4450,9 @@
       "description": "The KDE Plasma desktop on Wayland",
       "files": [
         {
-          "bytes": 16114,
+          "bytes": 17110,
           "path": "plasma.rhai",
-          "sha256": "c708be4d707d97dd5dfeadf4ed37ff755164f59c4aed755e65f8248b96284e77"
+          "sha256": "bf77cb1c26d7cae254baba344e6c836d1fd50a0be5ff797bb60088b2e225024f"
         },
         {
           "bytes": 18000,
@@ -4341,9 +4470,9 @@
           "sha256": "f462f5a4cb096b8881f79a3eefe5d289d11fb1fd74ba634a1808728a229d1c28"
         },
         {
-          "bytes": 48135,
+          "bytes": 48624,
           "path": "plasma.pins",
-          "sha256": "0b989c338f05ad13c3f6ba5074980b9dbb8430c24da838de6d3db05241551346"
+          "sha256": "1b87aff61a01a5c62818c1d53654f03cf0bab15c38a480f229376b253a3681fb"
         }
       ],
       "functions": [
@@ -4374,7 +4503,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.29"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -4416,7 +4545,7 @@
         {
           "bytes": 1439,
           "path": "print-manager.pins",
-          "sha256": "20dd38c1e9398ffc1953dcceca99243a5961588686610fed8eb7224005955ba5"
+          "sha256": "1a6809884a16ebe895b10959a2e115f6d4c4561159310bdd4d7fb56ac315dd53"
         }
       ],
       "functions": [],
@@ -4445,7 +4574,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.29"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -4483,7 +4612,7 @@
         {
           "bytes": 15792,
           "path": "printing.pins",
-          "sha256": "23bf5a1eac781b2071657375faa4dc63a2773ceec36610bd452542222e400cc8"
+          "sha256": "bee9880532fb1c9f7c2ed27262042976a19e92b2912009ce02f83d126ab9b4bd"
         }
       ],
       "functions": [
@@ -4514,7 +4643,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.29"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -4858,6 +4987,66 @@
     {
       "about": {
         "category": "utilities",
+        "details": "Recipe, the software catalog and installer, and Recdirstat, which shows where the space on the disk goes and how alike the two systems are. Built in the BLOODLOSS look from LevitateOS's desktop-apps source.",
+        "homepage": "https://github.com/LevitateOS/desktop-apps",
+        "keeps": [],
+        "kind": "system",
+        "libc": [
+          "glibc"
+        ],
+        "license": "MIT OR Apache-2.0",
+        "steps": {
+          "download": "Downloads the pinned BLOODLOSS desktop-apps prebuilt archive and checks its SHA-256.",
+          "install": "Unpacks it, keeps the two apps' programs, menu entries and icons, Recipe's polkit action, and the apps' licence and Qt notice (not the Recab app or the Updater, whose programs and policies come from the base; only their launchers and icons come from the installer), and writes them into the system root with a receipt."
+        },
+        "systems": [
+          "bloodloss"
+        ]
+      },
+      "build_deps": [],
+      "deps": [
+        "desktop-libs",
+        "backup"
+      ],
+      "description": "Recipe and Recdirstat, BLOODLOSS's desktop apps",
+      "files": [
+        {
+          "bytes": 4270,
+          "path": "rec-apps-bloodloss.rhai",
+          "sha256": "d710552454792efdd26c544114adf5ab20d7daf2123d83a85a298dd02b16628f"
+        }
+      ],
+      "functions": [],
+      "name": "rec-apps-bloodloss",
+      "needs": {
+        "defines": {},
+        "inputs": {},
+        "memory_mib": 2048,
+        "network": [
+          "github.com:443",
+          "objects.githubusercontent.com:443",
+          "release-assets.githubusercontent.com:443"
+        ],
+        "network_max_bytes": 8388608,
+        "outputs": {
+          "system": "directory"
+        },
+        "storage_max_bytes": null,
+        "storage_max_objects": 16384,
+        "timeout_secs": 1800
+      },
+      "runs_in": "host",
+      "steps": [
+        "download",
+        "install",
+        "cleanup"
+      ],
+      "upstream": null,
+      "version": "2026.12.30"
+    },
+    {
+      "about": {
+        "category": "utilities",
         "details": "Recipe, the software catalog and installer, and Recdirstat, which shows where the space on the disk goes and how alike the two systems are. Built from LevitateOS's desktop-apps source for each OS's own Qt.",
         "homepage": "https://github.com/LevitateOS/desktop-apps",
         "keeps": [],
@@ -4873,8 +5062,7 @@
         },
         "systems": [
           "levitateos",
-          "acornos",
-          "bloodloss"
+          "acornos"
         ]
       },
       "build_deps": [],
@@ -4885,9 +5073,9 @@
       "description": "Recipe and Recdirstat, LevitateOS's desktop apps",
       "files": [
         {
-          "bytes": 6250,
+          "bytes": 6239,
           "path": "rec-apps.rhai",
-          "sha256": "e80780a48407e9b4351ece90703d2b2bf7670db3865f641024d6367adf094f40"
+          "sha256": "31b387c6b44bbaf87eb79894ed2260d65c5f9e7c396243794fa7e19489808670"
         }
       ],
       "functions": [],
@@ -4916,7 +5104,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.29"
+      "version": "2026.12.30.1"
     },
     {
       "about": {
@@ -4932,12 +5120,11 @@
         "license": "MIT OR Apache-2.0",
         "steps": {
           "download": "Downloads the pinned recsecret prebuilt archive for this system's C library and checks its SHA-256.",
-          "install": "Installs recsecret, pam_recsecret.so, D-Bus activation files, systemd user unit (on systemd systems), and licence texts into the system root."
+          "install": "Installs recsecret, pam_recsecret.so, the D-Bus file that starts it (on AcornOS), and licence texts into the system root."
         },
         "systems": [
           "levitateos",
-          "acornos",
-          "bloodloss"
+          "acornos"
         ]
       },
       "build_deps": [],
@@ -4947,9 +5134,9 @@
       "description": "recsecret password store (org.freedesktop.secrets)",
       "files": [
         {
-          "bytes": 3499,
+          "bytes": 3659,
           "path": "recsecret.rhai",
-          "sha256": "37d747af46ce0e40d51a7a6e1bb7c242f22ba36ce6dc90e86b1aded5d2f92cbc"
+          "sha256": "0acd93b46d614d2dc07b30fa5d3eb913cb85150ed0788b0f9d6df7e89d9f4d60"
         }
       ],
       "functions": [
@@ -4981,7 +5168,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.29"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -5150,7 +5337,7 @@
         {
           "bytes": 11391,
           "path": "screen-reader.pins",
-          "sha256": "84c5d049412c62a5e8087bdc2ce479a89013db896ac7637fd827cdd475fd6ff4"
+          "sha256": "e3813ef4e9083b92ba07fbd9b7660b1e4fcce2d4871cdd5bcc94dc78c03b9d76"
         }
       ],
       "functions": [
@@ -5181,7 +5368,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.29"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -5369,7 +5556,7 @@
         {
           "bytes": 2895,
           "path": "skanlite.pins",
-          "sha256": "656ca76b0549d7d8d8b1d15d1eeccc4506ab4b0f4b15cf5b9ba2b1ac95140b25"
+          "sha256": "a92e9de558e2e7ce022415dcbb40e72785fadd8877966e4bc29a1e8800986367"
         }
       ],
       "functions": [
@@ -5400,7 +5587,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.29"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -5444,7 +5631,7 @@
         {
           "bytes": 732,
           "path": "spectacle.pins",
-          "sha256": "037044fbf0aa1472af97c669f04c09cfc674b50e9da34be8b28ac1a93c538381"
+          "sha256": "989ebedeb14dcac594e7bc191f4cf375d9ab891e6d207836276c883595622d9a"
         }
       ],
       "functions": [],
@@ -5473,7 +5660,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.29"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -5511,7 +5698,7 @@
         {
           "bytes": 5657,
           "path": "spelling.pins",
-          "sha256": "e40db0216dabdb04670c65b722ac4d6510606f839ea8e0b3fd28c76c4bbbba6b"
+          "sha256": "e90f367e8ddfc8c7f2f9ca2965f09b329a43ebdba8fe0e6af06e88484bf70bff"
         }
       ],
       "functions": [],
@@ -5540,7 +5727,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.29"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -5585,7 +5772,7 @@
         {
           "bytes": 1557,
           "path": "spotify.pins",
-          "sha256": "8295777b7731cb19d0a830aa8cba0663381059c18470221fa7015a4ab075d9c5"
+          "sha256": "d39491d1db7d2fb7f7405629f38817c9a5fead9baaf14e065ed6452e4438cafa"
         }
       ],
       "functions": [
@@ -5616,7 +5803,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.29"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -5663,7 +5850,7 @@
         {
           "bytes": 640,
           "path": "steam.pins",
-          "sha256": "a22b1319b90e33f7d585d88787fcea71c7a7ee995c7b1a0a7bf30f41d103f5c9"
+          "sha256": "6570ad75d65f59863d528668a01dd5c6ef8b40507bbf3e31c632089a6e989d7e"
         }
       ],
       "functions": [
@@ -5694,7 +5881,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.29"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -5732,7 +5919,7 @@
         {
           "bytes": 914,
           "path": "thumbnailers.pins",
-          "sha256": "085cad7b128c3ca10f7ea4de4383d5a1dbf748fc32c09bb6fed61fbfc0ef17f6"
+          "sha256": "ab7de59a52dfe87921275d09e689cbb0446f2c43bf0b255fd162ba81fabb714e"
         }
       ],
       "functions": [
@@ -5763,7 +5950,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.29"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -5801,7 +5988,7 @@
         {
           "bytes": 1110,
           "path": "thunderbolt.pins",
-          "sha256": "7ed1c857aa77aca1d5377c295c77fc34af2b12122239a7245e68699e14adf1da"
+          "sha256": "419927347fd77873311559cf7c136591855f3e3da7eb5314e0121ae9c5232abe"
         }
       ],
       "functions": [
@@ -5832,7 +6019,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.29"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -5930,7 +6117,7 @@
         {
           "bytes": 822,
           "path": "vm-guest.pins",
-          "sha256": "b9a8dfe682d38744ef79dccfeae4ef88af0d7c1d45d0914f20ad1e0a3ebf7ce5"
+          "sha256": "bbb14fefe27422564381c2681cd61eccbb2daa44e0c2ef42991c6d2f7af4d5d9"
         }
       ],
       "functions": [
@@ -5960,7 +6147,68 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.29"
+      "version": "2026.12.30"
+    },
+    {
+      "about": {
+        "category": "utilities",
+        "details": "recweb, the web console of BLOODLOSS: software, the two roots, releases, services, logs, disks, network and a terminal, in a browser on port 9090. It is started by its socket on the first connection and stops again when idle, and runs as its own account recweb. The firewall keeps port 9090 closed; open it for private addresses to reach the console from another computer. Removing it leaves the system as it is without a web console.",
+        "homepage": "https://github.com/LevitateOS/recweb",
+        "keeps": [],
+        "kind": "system",
+        "libc": [
+          "glibc"
+        ],
+        "license": "(MIT OR Apache-2.0) AND OFL-1.1 AND MIT",
+        "steps": {
+          "build": "Unpacks it and keeps the program, its service and socket units, its account and the licences.",
+          "download": "Downloads the pinned BLOODLOSS web-console prebuilt archive and checks its SHA-256.",
+          "install": "Publishes the system tree for Recipe to write into the system root, with a receipt, and enables the socket at boot."
+        },
+        "systems": [
+          "bloodloss"
+        ]
+      },
+      "build_deps": [],
+      "deps": [],
+      "description": "recweb, the web console",
+      "files": [
+        {
+          "bytes": 5793,
+          "path": "web-console-bloodloss.rhai",
+          "sha256": "85ec8ef150fff17c25fc13c72b01f4cd1bf96576dbb1f2d378c6752bf38ef90a"
+        }
+      ],
+      "functions": [
+        "build"
+      ],
+      "name": "web-console-bloodloss",
+      "needs": {
+        "defines": {},
+        "inputs": {},
+        "memory_mib": 2048,
+        "network": [
+          "github.com:443",
+          "objects.githubusercontent.com:443",
+          "release-assets.githubusercontent.com:443"
+        ],
+        "network_max_bytes": 4194304,
+        "outputs": {
+          "system": "directory"
+        },
+        "storage_max_bytes": null,
+        "storage_max_objects": 16384,
+        "timeout_secs": 1800
+      },
+      "runs_in": "host",
+      "steps": [
+        "download",
+        "build",
+        "install",
+        "cleanup"
+      ],
+      "upstream": null,
+      "version": "2026.12.30"
     },
     {
       "about": {
