@@ -1,5 +1,5 @@
 {
-  "commit": "8e5e7008969159dcd3f49ea1ca5d91c7bbb6eb32",
+  "commit": "3a6916c6191af590bc940f25fd66fae5b3d26956",
   "recipes": [
     {
       "about": {
@@ -894,7 +894,7 @@
         {
           "bytes": 1580,
           "path": "delta.rhai",
-          "sha256": "ec0309b899932c3b9dd1f8eb503435fcbd87bdb5efab9cf4d365578fb2d07dcb"
+          "sha256": "e11f7caf96b6cf25d572ae5c2d63eb025444a09ecc82b3fab0b78f2160164523"
         }
       ],
       "functions": [],
@@ -924,7 +924,7 @@
       "upstream": {
         "github": "dandavison/delta"
       },
-      "version": "0.25.0"
+      "version": "0.26.1"
     },
     {
       "about": {
@@ -5989,7 +5989,7 @@
         {
           "bytes": 5827,
           "path": "web-console.rhai",
-          "sha256": "dd7920cce00a35c9bc53637bfd98a63b1d846597fb539f7a3d627e4d23811371"
+          "sha256": "c534e80881da351394b43d04f8f8e8e4436baae7429c1e9f94d2c4090028e3ef"
         }
       ],
       "functions": [
@@ -6021,7 +6021,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.25"
+      "version": "2026.12.30"
     },
     {
       "about": {
