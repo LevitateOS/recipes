@@ -48,7 +48,7 @@ const ABOUT = #{
     keeps: [],
 };
 
-const PACKAGE = #{ name: "web-console-bloodloss", version: "2026.12.30.2", description: "recweb, the web console" };
+const PACKAGE = #{ name: "web-console-bloodloss", version: "2026.12.30.3", description: "recweb, the web console" };
 
 // recweb is static and its helpers (recipe, recab, recupdate) are in the base.
 // It does not depend on the firewall group, so either can be removed alone.
@@ -57,8 +57,8 @@ let deps = [];
 // The archive is the blood family's: files directly at its root, nothing to strip.
 const SOURCES = #{
     glibc: #{
-        url: "https://github.com/LevitateOS/prebuilt/releases/download/blood-fda1eb52a8e47559/blood-web.tar.gz",
-        sha256: "cdf53b50e7c198fb9fad751465acedd33aa10faa26c23466769863e2302a6ca7",
+        url: "https://github.com/LevitateOS/prebuilt/releases/download/blood-7af6b4d2f2858f13/blood-web.tar.gz",
+        sha256: "96a718012b8373d850201672ba5998570d46f29326fde50751ddf7e576c69630",
         strip: false,
         libc: "glibc",
     },
