@@ -1,6 +1,6 @@
 # firewall-bloodloss.pins: written by `cargo xtask base groups`; do not edit.
 # glibc: Fedora 45, locked 2026-12-30. No musl build.
-version 2026.12.30
+version 2026.12.30.1
 
 [glibc rpm]
 iptables-libs 2e918ea84115596b7469fbe5a335e5f25cd438f8f3a412acd6f10c1c50550676 415476 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/i/iptables-libs-1.8.13-3.fc45.x86_64.rpm GPL-2.0-only AND Artistic-2.0 AND ISC

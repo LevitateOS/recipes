@@ -39,7 +39,7 @@ const ABOUT = #{
     keeps: [],
 };
 
-const PACKAGE = #{ name: "rec-apps-bloodloss", version: "2026.12.30", description: "Recipe and Recdirstat, BLOODLOSS's desktop apps" };
+const PACKAGE = #{ name: "rec-apps-bloodloss", version: "2026.12.30.1", description: "Recipe and Recdirstat, BLOODLOSS's desktop apps" };
 
 let deps = ["desktop-libs", "backup"];
 
@@ -47,8 +47,8 @@ let deps = ["desktop-libs", "backup"];
 // paths start at usr/, so the top folder is kept (strip: false).
 const SOURCES = #{
     glibc: #{
-        url: "https://github.com/LevitateOS/prebuilt/releases/download/desktop-apps-0000000000000000/desktop-apps-bloodloss.tar.gz",
-        sha256: "0000000000000000000000000000000000000000000000000000000000000000",
+        url: "https://github.com/LevitateOS/prebuilt/releases/download/desktop-apps-b8b1b6d37ac4b444/desktop-apps-bloodloss.tar.gz",
+        sha256: "018d45eb16ee6b396946b86cf610858b612e79497c2812cb7f94a10632adfd08",
         strip: false,
         libc: "glibc",
     },

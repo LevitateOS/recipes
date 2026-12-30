@@ -64,8 +64,8 @@ let deps = ["desktop-libs"];
 // The archive is the blood family's: files directly at its root, nothing to strip.
 const SOURCES = #{
     recfirewall: #{
-        url: "https://github.com/LevitateOS/prebuilt/releases/download/blood-0000000000000000/blood-firewall.tar.gz",
-        sha256: "0000000000000000000000000000000000000000000000000000000000000000",
+        url: "https://github.com/LevitateOS/prebuilt/releases/download/blood-f2f48fa5f60ad3d4/blood-firewall.tar.gz",
+        sha256: "12057943c033dbe72ab1277b0f6972a8fa46e7c78962462fb7ecc49356428989",
         strip: false,
     },
 };
