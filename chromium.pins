@@ -1,6 +1,6 @@
 # chromium.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-29. musl: Alpine v3.25, locked 2026-12-27.
-version 2026.12.29
+# glibc: Fedora 45, locked 2026-12-30. musl: Alpine v3.25, locked 2026-12-27.
+version 2026.12.30
 
 [glibc rpm]
 chromium 7098a818db7fe80aca8c01265dd86c5db82a93b6f96a13c5d87873f4c35cf0be 147612554 - https://kojipkgs.fedoraproject.org/packages/chromium/159.0.8154.112/1.fc45/data/signed/f577861e/x86_64/chromium-159.0.8154.112-1.fc45.x86_64.rpm BSD-3-Clause AND LGPL-2.1-or-later AND Apache-2.0 AND IJG AND MIT AND GPL-2.0-or-later AND ISC AND OpenSSL AND (MPL-1.1 OR GPL-2.0-only OR LGPL-2.0-only)

@@ -1,6 +1,6 @@
 # lib32.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-29. No musl build.
-version 2026.12.29
+# glibc: Fedora 45, locked 2026-12-30. No musl build.
+version 2026.12.30
 
 [glibc rpm]
 NetworkManager-libnm.i686 020fb498c9f3a2967c55fc43f67b5a20ad8a5ddb8188b7b8f580ceabd50f89f9 2319099 - https://kojipkgs.fedoraproject.org/packages/NetworkManager/1.58.1/4.fc45/data/signed/f577861e/i686/NetworkManager-libnm-1.58.1-4.fc45.i686.rpm LGPL-2.1-or-later
@@ -91,12 +91,12 @@ libzstd.i686 306c8ff0a52aa7d5351efa5f6ea2be1efa1efa6c33097a9da23712094bcf28e0 29
 llvm-filesystem.i686 e90d23086c04c2b89cef155877a12a92eb39b61aa241db508659b3969405321c 15454 - https://kojipkgs.fedoraproject.org/packages/llvm/23.1.8/2.fc45/data/signed/f577861e/i686/llvm-filesystem-23.1.8-2.fc45.i686.rpm Apache-2.0 WITH LLVM-exception OR NCSA
 llvm-libs.i686 8273a35eadf4e3a0d5c000ab445f5634017004a7e8fea75fa0a61658f963a4c0 36578331 - https://kojipkgs.fedoraproject.org/packages/llvm/23.1.8/2.fc45/data/signed/f577861e/i686/llvm-libs-23.1.8-2.fc45.i686.rpm Apache-2.0 WITH LLVM-exception OR NCSA
 lm_sensors-libs.i686 16d2df7ea78f934d0aa4c0360f53694da4969395e5db46bacadcd1baf803844d 42561 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/lm_sensors-libs-3.6.0-25.fc45.i686.rpm LGPL-2.1-or-later
-mesa-dri-drivers.i686 3c6987a9d5995ac59445dadf72d3beffbedb4f8fb5dd5d4ed7fa384bb78687b6 15371579 - https://kojipkgs.fedoraproject.org/packages/mesa/26.3.2/2.fc45/data/signed/f577861e/i686/mesa-dri-drivers-26.3.2-2.fc45.i686.rpm MIT AND BSD-3-Clause AND SGI-B-2.0
-mesa-filesystem.i686 22ebf105669e7d8557f93096febec359438d82fbd31e05f18ec9626ad12a3d69 9017 - https://kojipkgs.fedoraproject.org/packages/mesa/26.3.2/2.fc45/data/signed/f577861e/i686/mesa-filesystem-26.3.2-2.fc45.i686.rpm MIT AND BSD-3-Clause AND SGI-B-2.0
-mesa-libEGL.i686 18365f77fd3b7343943fc6badde75e8d51315e0c14b27c47bd2084eb66bd029b 147631 - https://kojipkgs.fedoraproject.org/packages/mesa/26.3.2/2.fc45/data/signed/f577861e/i686/mesa-libEGL-26.3.2-2.fc45.i686.rpm MIT AND BSD-3-Clause AND SGI-B-2.0
-mesa-libGL.i686 217db9e4e3c285751ec5ebdcf3fe036dcef67a4dbd4b89640553c09a6f71db58 147714 - https://kojipkgs.fedoraproject.org/packages/mesa/26.3.2/2.fc45/data/signed/f577861e/i686/mesa-libGL-26.3.2-2.fc45.i686.rpm MIT AND BSD-3-Clause AND SGI-B-2.0
-mesa-libgbm.i686 94e046b56b8ea19e2c220e28c9f27c4be434421d95e8a54a1da8304deeb4e9e8 15715 - https://kojipkgs.fedoraproject.org/packages/mesa/26.3.2/2.fc45/data/signed/f577861e/i686/mesa-libgbm-26.3.2-2.fc45.i686.rpm MIT AND BSD-3-Clause AND SGI-B-2.0
-mesa-vulkan-drivers.i686 c012df7cfb8fbf2b49d90019bc98c1df5a2d6c0a2099d753db986252a44701eb 31432244 - https://kojipkgs.fedoraproject.org/packages/mesa/26.3.2/2.fc45/data/signed/f577861e/i686/mesa-vulkan-drivers-26.3.2-2.fc45.i686.rpm MIT AND BSD-3-Clause AND SGI-B-2.0
+mesa-dri-drivers.i686 6187a3c6e02d7e6f9fe991ed14a5cf0fa91c4d211f35a22bc5471daa275a8608 15356751 - https://kojipkgs.fedoraproject.org/packages/mesa/26.3.3/1.fc45/data/signed/f577861e/i686/mesa-dri-drivers-26.3.3-1.fc45.i686.rpm MIT AND BSD-3-Clause AND SGI-B-2.0
+mesa-filesystem.i686 e4c18b38735bc931a6c213881df430b622f78baa4b50fcf591488a65b08ef566 9117 - https://kojipkgs.fedoraproject.org/packages/mesa/26.3.3/1.fc45/data/signed/f577861e/i686/mesa-filesystem-26.3.3-1.fc45.i686.rpm MIT AND BSD-3-Clause AND SGI-B-2.0
+mesa-libEGL.i686 574fbcd37f8f6fb1c7b889b9605c4ce711b23d9acad6a0af4b012fd531ac42f1 147964 - https://kojipkgs.fedoraproject.org/packages/mesa/26.3.3/1.fc45/data/signed/f577861e/i686/mesa-libEGL-26.3.3-1.fc45.i686.rpm MIT AND BSD-3-Clause AND SGI-B-2.0
+mesa-libGL.i686 d0f79d91c8848f1402d5513f02be59020a6f241dc45320b8325500d9cff9f233 147833 - https://kojipkgs.fedoraproject.org/packages/mesa/26.3.3/1.fc45/data/signed/f577861e/i686/mesa-libGL-26.3.3-1.fc45.i686.rpm MIT AND BSD-3-Clause AND SGI-B-2.0
+mesa-libgbm.i686 952b07f7d8e647448459e65031b6b4ca89c2dd809c26b0d6658fce186cf3b9f1 15821 - https://kojipkgs.fedoraproject.org/packages/mesa/26.3.3/1.fc45/data/signed/f577861e/i686/mesa-libgbm-26.3.3-1.fc45.i686.rpm MIT AND BSD-3-Clause AND SGI-B-2.0
+mesa-vulkan-drivers.i686 bda78468ee93291e5ead555903533a534f90c54c6d0e01cc863490d7e85b2b85 31443103 - https://kojipkgs.fedoraproject.org/packages/mesa/26.3.3/1.fc45/data/signed/f577861e/i686/mesa-vulkan-drivers-26.3.3-1.fc45.i686.rpm MIT AND BSD-3-Clause AND SGI-B-2.0
 mpg123-libs.i686 a87a6a346b891fe46cc34b7693838359a3582bcb21dcbc76e880c69b8d22d442 375894 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/m/mpg123-libs-1.33.6-3.fc45.i686.rpm GPL-2.0-or-later
 ncurses-libs.i686 6da64a68765ded01eb77e35f68eef7fb90d640a1d6c27efd9789a5a1873b0431 371042 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/n/ncurses-libs-6.6-3.fc45.i686.rpm MIT-open-group
 nettle.i686 ed4b4dcdeecee557871ab5932063d2947f4c2f209087d54808d92bd703f83b4d 456950 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/n/nettle-4.0-5.fc45.i686.rpm LGPL-3.0-or-later OR GPL-2.0-or-later
@@ -121,4 +121,4 @@ systemd-libs.i686 b1e26d8bdbfc7680f0021f40389a5e75514ddc7bf769335ef5d5a316a5545f
 vulkan-loader.i686 510d9666a052f489ba816350d093995470c56b2df628589f3dda9d2835b9f72c 205366 - https://kojipkgs.fedoraproject.org/packages/vulkan-loader/1.4.363.0/1.fc45/data/signed/f577861e/i686/vulkan-loader-1.4.363.0-1.fc45.i686.rpm Apache-2.0
 webrtc-audio-processing.i686 7a3231585b67b1bc45abe8f56d2ec77c25fe64f0c29ce6cc557b290a5dde905a 482339 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/w/webrtc-audio-processing-2.1-11.fc45.i686.rpm BSD-3-Clause
 xz-libs.i686 e2e6593ec748973602669f2d6b38e8d839af0e1bea62198ed081fa5c08dbb2c6 129951 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/x/xz-libs-5.8.3-2.fc45.i686.rpm 0BSD
-zlib-ng-compat.i686 42223f9327809ea2ff28856319cabdc32b9506007bd71404c0411eefd028dc9d 100936 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/z/zlib-ng-compat-2.3.3-6.fc45.i686.rpm Zlib
+zlib-ng-compat.i686 9d93bcec3eb4502dc66308d379a3cbd1280e18a36ed9b215b2206bbf01d30706 100671 - https://kojipkgs.fedoraproject.org/packages/zlib-ng/2.3.3/7.fc45/data/signed/f577861e/i686/zlib-ng-compat-2.3.3-7.fc45.i686.rpm Zlib

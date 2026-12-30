@@ -1,6 +1,6 @@
 # desktop-runtime.pins: written by `recipes/generators/desktop-runtime-pins.py`; do not edit.
-# Fedora 45 release and updates, generated 2026-12-29: the seeds and every package whose shared library one of them links against.
-version 45.20261229
+# Fedora 45 release and updates, generated 2026-12-30: the seeds and every package whose shared library one of them links against.
+version 45.20261230
 
 [any rpm]
 alsa-lib 1563c75f83862048ce9690687f06f38c73d1a23148a8b331086bb8762fcc59e3 580394 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/a/alsa-lib-1.2.16.1-2.fc45.x86_64.rpm LGPL-2.1-or-later
@@ -97,7 +97,7 @@ libxml2 7c21dbf8e1dde792c35687b9a340b398b4640b1e2633a87cf6026975fd659456 693013 
 libxshmfence 31c2eb73ba93fe602eb9a90a8ff8f1278419c7f26d7d98b7d38a512f8b93f0a6 13401 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/libxshmfence-1.3.2-9.fc45.x86_64.rpm HPND-sell-variant
 libzstd 53be9e9c4553ab13559847b9582787452cc4b43eecda4cf891a81d641bcc9ab2 295743 - https://kojipkgs.fedoraproject.org/packages/zstd/1.6.0/1.fc45/data/signed/f577861e/x86_64/libzstd-1.6.0-1.fc45.x86_64.rpm BSD-3-Clause OR GPL-2.0-only
 lzo fb84f83c9896ce93bd77a0796be99a9254e63fadf13001b59693b3128407ea2f 72246 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/lzo-2.10-17.fc45.x86_64.rpm gpl-2.0-or-later
-mesa-libgbm 7b48523cffe959e0f7bf6b87999b7661901d354708371fc89ec1c30ca1ee535e 15223 - https://kojipkgs.fedoraproject.org/packages/mesa/26.3.2/2.fc45/data/signed/f577861e/x86_64/mesa-libgbm-26.3.2-2.fc45.x86_64.rpm MIT AND BSD-3-Clause AND SGI-B-2.0
+mesa-libgbm 7cf5ed2e50175631b41331973be99d90837ccdcab67f05e5a6e8256752913462 15306 - https://kojipkgs.fedoraproject.org/packages/mesa/26.3.3/1.fc45/data/signed/f577861e/x86_64/mesa-libgbm-26.3.3-1.fc45.x86_64.rpm MIT AND BSD-3-Clause AND SGI-B-2.0
 ncurses-libs bc8d79cdd67d96248c93bd1a3eec1e499ec2d1f96cb6922a709df6df06d5cd38 351947 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/n/ncurses-libs-6.6-3.fc45.x86_64.rpm MIT-open-group
 nettle c6e93f21d9b7e16078f2f057f3fd1ebcd913d02a030480550a396b2a774c46b4 439963 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/n/nettle-4.0-5.fc45.x86_64.rpm LGPL-3.0-or-later OR GPL-2.0-or-later
 nspr 3c1615f014e3e4b3173d422760a05d224e3727bf8607e2ad891de0c185ba2fa4 148840 - https://kojipkgs.fedoraproject.org/packages/nss/3.135.0/1.fc45/data/signed/f577861e/x86_64/nspr-4.41.0-2.fc45.x86_64.rpm MPL-2.0
@@ -113,4 +113,4 @@ pixman 1901e43f205f236d487166d0ad27f9c2250c0f940399665606dfbe41e9ffc827 303814 -
 readline f47c0a94e9f775fa5711bada265880af7dc7d3de6404b817c94bc4bf9a8522ea 234270 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/r/readline-8.3-6.fc45.x86_64.rpm GPL-3.0-or-later AND GPL-2.0-or-later AND GFDL-1.3-no-invariants-or-later
 sqlite-libs 5bc6fb8d9a70a52c4392c95e0f4f47ad900c03260e6437230ccb8d56605be17b 843811 - https://kojipkgs.fedoraproject.org/packages/sqlite/3.54.1/2.fc45/data/signed/f577861e/x86_64/sqlite-libs-3.54.1-2.fc45.x86_64.rpm blessing
 systemd-libs 4bf1fbda6fb652a2fa8d55b1dab586a56a4653864fff1ed261f6ec0c7b1c0b7a 987796 - https://kojipkgs.fedoraproject.org/packages/systemd/262.2/1.fc45/data/signed/f577861e/x86_64/systemd-libs-262.2-1.fc45.x86_64.rpm LGPL-2.1-or-later AND MIT
-zlib-ng-compat 1bab05fecdd71fc4a946852d83405f238c89cccb63987c0941c7f2f0184a99e2 92600 - https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/z/zlib-ng-compat-2.3.3-6.fc45.x86_64.rpm Zlib
+zlib-ng-compat 0a5b7dc5f0c1953063db103baf1ffa1204287c2a665d696f4b00f5728f49f0e1 92410 - https://kojipkgs.fedoraproject.org/packages/zlib-ng/2.3.3/7.fc45/data/signed/f577861e/x86_64/zlib-ng-compat-2.3.3-7.fc45.x86_64.rpm Zlib
