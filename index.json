@@ -1,5 +1,5 @@
 {
-  "commit": "33971a063b540022a4f65f64893938bf0ab8ef87",
+  "commit": "59413a89b6afa05d1a394e87f11aa5dd13e7c8e7",
   "recipes": [
     {
       "about": {
@@ -181,7 +181,7 @@
         {
           "bytes": 7224,
           "path": "audio.pins",
-          "sha256": "ed5937e2175d0444a45bf7ec61bffc8d8c195c3d72af07dd00ace02ca75099bb"
+          "sha256": "157a9473a7d1cb351543a0656d9573e5e6c94d01fbebb57ba327ae7d6a0f031a"
         }
       ],
       "functions": [
@@ -382,7 +382,7 @@
         {
           "bytes": 3248,
           "path": "bluetooth.pins",
-          "sha256": "25b717dffd1bb8a3d90aacd968f36cb47f4991a398d110a96c072183dce61feb"
+          "sha256": "c986e7915f7c7ca7ceaef555a2fed7a9bae1f027f396219bac4d0969481d4a24"
         }
       ],
       "functions": [
@@ -591,7 +591,7 @@
         {
           "bytes": 2527,
           "path": "chromium.pins",
-          "sha256": "677ab30f6e9dc126edff55272f7eed7646a882edbc635e58a4de2d017a3b7794"
+          "sha256": "f0788786ccfcbf4a0ca3f717273d5fc8da2128fbf037a0d79601de3581bc0f84"
         }
       ],
       "functions": [],
@@ -894,7 +894,7 @@
         {
           "bytes": 1580,
           "path": "delta.rhai",
-          "sha256": "70b7a4d35bf2ab6a1041942bd3789178716c73804d5f577a80ae0b729f443d41"
+          "sha256": "00b237b302cadc439a60222f8be963a1a253c81d5aae7aa48ef85b450e7eaa0a"
         }
       ],
       "functions": [],
@@ -924,7 +924,7 @@
       "upstream": {
         "github": "dandavison/delta"
       },
-      "version": "0.26.2"
+      "version": "0.26.3"
     },
     {
       "about": {
@@ -958,9 +958,9 @@
           "sha256": "f943a8bc467bd5ee539885e0f5f036db452de983905df41145d9374beb3ff8ea"
         },
         {
-          "bytes": 176413,
+          "bytes": 174837,
           "path": "desktop-libs.pins",
-          "sha256": "50e89ef8f056e4fc5249fc5fbd709fea1746ca81108092acf6add74c5c740bfd"
+          "sha256": "d282d5758efa90270ba423c3e78738e4965fdb5228d861baef883eccd959bb3b"
         }
       ],
       "functions": [
@@ -1110,7 +1110,7 @@
         {
           "bytes": 22829,
           "path": "dev-c.pins",
-          "sha256": "029321e317b46370d26792f394a7a4da523d5f45c6fffb1d2b55a5c04bf2b6a0"
+          "sha256": "04733f1d9842df8ecaeaa48c6738069c458d3e50526c0729f142c1fbb4b25e82"
         }
       ],
       "functions": [
@@ -1190,7 +1190,7 @@
         {
           "bytes": 6384,
           "path": "dev-node.pins",
-          "sha256": "9a3aadf940abfb63f99999a8371b6da0f4f223b870aab9aa999072b214316120"
+          "sha256": "a81b9e3c346524046ba0a832e1e10e7e7a3411c3420f74d21f283b4664b0dd24"
         }
       ],
       "functions": [
@@ -1275,7 +1275,7 @@
         {
           "bytes": 5608,
           "path": "dev-rust.pins",
-          "sha256": "9f415305eb13e9251d3cd89700ea3835cf50448e8f8e754413a7fcefeb3ec715"
+          "sha256": "7188b18e5e2e2be6cc0a84c74c5e69a553fb79a62b3acffb4b1b783eb1857988"
         }
       ],
       "functions": [],
@@ -1367,7 +1367,7 @@
         {
           "bytes": 22693,
           "path": "dev-tools.pins",
-          "sha256": "b719f8c072981620a686fd7ac346af70ccb117c677b6015e8f5f5514841b6180"
+          "sha256": "7bf6671c4cc3167e881bf9c19bee70ab0a57b1f35a4be76673638704c7e3a15b"
         }
       ],
       "functions": [
@@ -1703,7 +1703,7 @@
         {
           "bytes": 4012,
           "path": "filesystems.pins",
-          "sha256": "ceb8ab07a1b4a3a3029feae9df7ec55c7beffb6a5cbdd9d229a64177b69be0b1"
+          "sha256": "4afa57764873d9e38eee727c87ed9ec71cc340ee32d9738c65da05737e877eb1"
         }
       ],
       "functions": [
@@ -1786,7 +1786,7 @@
         {
           "bytes": 1814,
           "path": "firefox.pins",
-          "sha256": "2d098441b7075add0a02f6b78c979ba46d5f2bae774ea979dec83427b3a5b557"
+          "sha256": "23826c80041b1a29f2ece4758a6b86ef35c27994dacb2ff02d801d01d9789e25"
         }
       ],
       "functions": [
@@ -1847,12 +1847,12 @@
         {
           "bytes": 6089,
           "path": "firewall-bloodloss.rhai",
-          "sha256": "bb0ad31c7bd0df70c10db8850e76b9647657faa7f018ebad72d921ab0f47388a"
+          "sha256": "142a7b86c13f8dedc89d35ef47ba17c44d4b992fe01f2425cef0b6f9c7400ca8"
         },
         {
-          "bytes": 1576,
+          "bytes": 1578,
           "path": "firewall-bloodloss.pins",
-          "sha256": "443e301c912ff077f82b2ad6770d167ee2cce5291789995782a819b45bd56010"
+          "sha256": "29f345271459cbc67535886a5d6b0b051ad88639975347c711f37fd0e02005dc"
         }
       ],
       "functions": [
@@ -1885,7 +1885,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.30"
+      "version": "2026.12.30.1"
     },
     {
       "about": {
@@ -1923,7 +1923,7 @@
         {
           "bytes": 3247,
           "path": "firewall.pins",
-          "sha256": "5b153a039c0bb971844b81cd95fa0771f2216aad3ec0475e1035cce878843a38"
+          "sha256": "425031b9a85b4ffd282734611879aef6ca2f8b0addf548e6b3d0a3dde9b9fcba"
         }
       ],
       "functions": [
@@ -1993,7 +1993,7 @@
         {
           "bytes": 2958,
           "path": "firmware-updates.pins",
-          "sha256": "5c86a0372fe88b8c0e4300c9654e155233b02afb54d7409be790632daf0853bb"
+          "sha256": "c96daa4e0f76108dcc820869e58ed4b66b93d7a504488817ddb0c64b6394fd0e"
         }
       ],
       "functions": [],
@@ -2021,7 +2021,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -2059,7 +2059,7 @@
         {
           "bytes": 638,
           "path": "fonts-cjk.pins",
-          "sha256": "85c9612bf81c67994c64303829bfd4425085db52a7995d6d401e7efbfa279e79"
+          "sha256": "c99566fd5ef0ecfb40931dde83ad67a775a88ba6b2ad9fd307984defaac58403"
         }
       ],
       "functions": [],
@@ -2125,7 +2125,7 @@
         {
           "bytes": 1364,
           "path": "fonts-office.pins",
-          "sha256": "d41cd971195c80a5f482d763e602596880c79c18057a46b40c00d930f15b57e8"
+          "sha256": "a8eea9f1138ead453051b855eb66bb9245b3e744bffb3554ab2a2122aa5bcb43"
         }
       ],
       "functions": [],
@@ -2191,7 +2191,7 @@
         {
           "bytes": 1918,
           "path": "fonts.pins",
-          "sha256": "d9eb07e5585d80ec36e2aeda3cc480b1361b9984ca3fc84028148ec594f4f1d5"
+          "sha256": "98fcc97bf3205c6aee1b83050e79197e897809126ee087c95ae87a885f48abb8"
         }
       ],
       "functions": [],
@@ -2433,7 +2433,7 @@
         {
           "bytes": 2834,
           "path": "graphics-drivers.pins",
-          "sha256": "8289308490fce158849fb8392ba4b3b7f93e6648aba95e29da82f9e5b3aea9fc"
+          "sha256": "b94fafd012cea3b5d01c647470a6bf6e1c2a211b017603f63d3f29d7544c1b65"
         }
       ],
       "functions": [],
@@ -3071,7 +3071,7 @@
         {
           "bytes": 12810,
           "path": "libreoffice.pins",
-          "sha256": "338f519638c6ae60ab5f21da53301d51a8fc64043941bd44cc83fb9aafe9b6f6"
+          "sha256": "a99e9edccaf70f5603ee781890efd8db63e3f01cce65644b7870d9a67c59baf7"
         }
       ],
       "functions": [
@@ -3100,7 +3100,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -3129,9 +3129,9 @@
       "description": "reclogin, the login screen of BLOODLOSS",
       "files": [
         {
-          "bytes": 7093,
+          "bytes": 7095,
           "path": "login-screen-bloodloss.rhai",
-          "sha256": "053eb2a2ed5ac43e84d36f4d099c66e06410820cc1c3467d30250bb62f3a92d5"
+          "sha256": "1f3b740e80533e74dd4fcc998a69cc8527dddd46cd33442ee8c347f29faef77d"
         }
       ],
       "functions": [
@@ -3163,7 +3163,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.30"
+      "version": "2026.12.30.1"
     },
     {
       "about": {
@@ -3194,9 +3194,9 @@
       "description": "reclogin, the login screen",
       "files": [
         {
-          "bytes": 9210,
+          "bytes": 9212,
           "path": "login-screen.rhai",
-          "sha256": "7baa94e236b301d0bf9fd471540514e9c4f30877c28075635f39e807bf9dfbff"
+          "sha256": "70d27ea6f75648ae80faa3e76e857a2736d059174d7d0dff23b57510253b9f7c"
         }
       ],
       "functions": [
@@ -3228,7 +3228,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.30"
+      "version": "2026.12.30.1"
     },
     {
       "about": {
@@ -3271,7 +3271,7 @@
         {
           "bytes": 1613,
           "path": "lximage-qt.pins",
-          "sha256": "9c721e2f553e0c56a70c85b789a34b315fc2ab566ceac0d25c4d718532402189"
+          "sha256": "d7a68809d5c04b6c96b819949cac1895f077e7299eca5316eb5550e3486c5aa9"
         }
       ],
       "functions": [],
@@ -3299,7 +3299,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -3343,7 +3343,7 @@
         {
           "bytes": 726,
           "path": "lxqt-archiver.pins",
-          "sha256": "50e947e32fcb0a39b57b3732422837a2cb0a5a36873bca7d0c1c67409259e39d"
+          "sha256": "83de9a46e69a9e0abe0206ab737900f6e5297365605bd90fbcd82eda0dc968b1"
         }
       ],
       "functions": [],
@@ -3371,7 +3371,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -3425,7 +3425,7 @@
         {
           "bytes": 28821,
           "path": "lxqt.pins",
-          "sha256": "f169e7b3c504656eacc8fea9f0413240160e4ace2f07dc6e9be1c0d06c4f061e"
+          "sha256": "321833faf33ff9db635dc51d2751bcb3b23fa9fdb066dca4362dafe2c49877fe"
         }
       ],
       "functions": [
@@ -3455,7 +3455,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -3492,7 +3492,7 @@
         {
           "bytes": 2255,
           "path": "manuals.pins",
-          "sha256": "6bdfc4968d1740f8f5b90999a1da4704335c07046a3fe44fce28f471f8b36ac4"
+          "sha256": "7a5768d23180e6b947702b1875e9b2cfb8eac13dc55066cd760bba9003b7a860"
         }
       ],
       "functions": [
@@ -3626,7 +3626,7 @@
         {
           "bytes": 1892,
           "path": "mousepad.pins",
-          "sha256": "9d672ecaec3d13dd98a2eba5b9300cac7b99f0e7e925fd7c751d868b3bc11b09"
+          "sha256": "550515422c7077f28595c27a820589c2a0593c3edcd5551bfa96b3b628eb07d0"
         }
       ],
       "functions": [],
@@ -3654,7 +3654,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -3697,7 +3697,7 @@
         {
           "bytes": 3158,
           "path": "mpv.pins",
-          "sha256": "8feedd1287742a9c5e25690ba93b4fbe62e808e021f8182c24ab1ad8ae4dd8c4"
+          "sha256": "919f5a25490e09bc19b0d06027e42ade8780e5db5c581b0075c882a5799a650f"
         }
       ],
       "functions": [],
@@ -3724,7 +3724,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -3821,7 +3821,7 @@
         {
           "bytes": 5949,
           "path": "network-ui.pins",
-          "sha256": "0784aad03a8d28829bfe5641bdf75f7d5bfd60f861f96265b5328721f40f0033"
+          "sha256": "326eb9cc5c833c5a47d0ff975e9213ed1fbde1e5237da0cc7681fb32aea9094f"
         }
       ],
       "functions": [],
@@ -3889,7 +3889,7 @@
         {
           "bytes": 5168,
           "path": "network.pins",
-          "sha256": "5c39d711a67ad949a9139a0744569ecf227a72fe3e02a43dc4fb9b503dc183fb"
+          "sha256": "939a8e209e97ecce6c8e3eb36fa051c805e1d771d0f66e084ed589a9e32fd982"
         }
       ],
       "functions": [
@@ -4164,7 +4164,7 @@
         {
           "bytes": 773,
           "path": "pavucontrol-qt.pins",
-          "sha256": "cb6f9dc29e7544909e059f10971284a81406436e4e9a6a2ff56f7c25c0c6b679"
+          "sha256": "943da2fdaf81aa49946b95c102cdc176cc8da708e54e828c2d9a7d9e26b6f743"
         }
       ],
       "functions": [],
@@ -4192,7 +4192,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -4245,7 +4245,7 @@
         {
           "bytes": 544,
           "path": "pcmanfm-qt.pins",
-          "sha256": "f3025c39a5d674db90f45469fe23af11f82ccf971c2cca37e02564062ea0f187"
+          "sha256": "1c36bfb403d3966df2fa66996631e504a6b0c19b1a2a834c54eac157909db7d9"
         }
       ],
       "functions": [
@@ -4275,7 +4275,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -4612,7 +4612,7 @@
         {
           "bytes": 15792,
           "path": "printing.pins",
-          "sha256": "bee9880532fb1c9f7c2ed27262042976a19e92b2912009ce02f83d126ab9b4bd"
+          "sha256": "f6f8c345415db917146c943fcf244f7a1009527e698c61aa5ce7699b660ade4e"
         }
       ],
       "functions": [
@@ -4740,7 +4740,7 @@
         {
           "bytes": 1403,
           "path": "qalculate-qt.pins",
-          "sha256": "d024e8e0cb4448d62dca43a19def544907f7be72ee6553b658dfa54f38b9b742"
+          "sha256": "47395d1caaf4b7499c494b9dc3ad11d4f7f7ec3f49f05a8c7f7885c216e22a2e"
         }
       ],
       "functions": [],
@@ -4768,7 +4768,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -4811,7 +4811,7 @@
         {
           "bytes": 511,
           "path": "qps.pins",
-          "sha256": "15c663ce8008f071a2f1ebe147efdbbfd461a8e176da8070234e795995b76a7d"
+          "sha256": "9ddfccbb7f2cf6a669e2babca1799da331e78a60c518f500fd713ddb94803d81"
         }
       ],
       "functions": [],
@@ -4839,7 +4839,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -4892,7 +4892,7 @@
         {
           "bytes": 928,
           "path": "qterminal.pins",
-          "sha256": "7d8056b6ea5a5c7905a1165245917f3878f9c0fa0af5bfc3c21303a3e5965356"
+          "sha256": "567f1506d15b08284b420d08d68250c2a9545f766479d552360dcfd1b7273bda"
         }
       ],
       "functions": [
@@ -4922,7 +4922,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -5011,9 +5011,9 @@
       "description": "Recipe and Recdirstat, BLOODLOSS's desktop apps",
       "files": [
         {
-          "bytes": 4270,
+          "bytes": 4272,
           "path": "rec-apps-bloodloss.rhai",
-          "sha256": "d710552454792efdd26c544114adf5ab20d7daf2123d83a85a298dd02b16628f"
+          "sha256": "1fa854064a030670deb7ba55abc6429467ec3a085205d11181b8d0ede00afaee"
         }
       ],
       "functions": [],
@@ -5042,7 +5042,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.30"
+      "version": "2026.12.30.1"
     },
     {
       "about": {
@@ -5073,9 +5073,9 @@
       "description": "Recipe and Recdirstat, LevitateOS's desktop apps",
       "files": [
         {
-          "bytes": 6239,
+          "bytes": 6470,
           "path": "rec-apps.rhai",
-          "sha256": "31b387c6b44bbaf87eb79894ed2260d65c5f9e7c396243794fa7e19489808670"
+          "sha256": "cb9ae85ea7261e5fdaafff5f8f8cbd2c3081021d04baf77777639a7704a3301e"
         }
       ],
       "functions": [],
@@ -5104,7 +5104,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.30.1"
+      "version": "2026.12.30.3"
     },
     {
       "about": {
@@ -5134,9 +5134,9 @@
       "description": "recsecret password store (org.freedesktop.secrets)",
       "files": [
         {
-          "bytes": 3659,
+          "bytes": 3661,
           "path": "recsecret.rhai",
-          "sha256": "0acd93b46d614d2dc07b30fa5d3eb913cb85150ed0788b0f9d6df7e89d9f4d60"
+          "sha256": "bcc453bd0a9763dac786a32087caece403b86cd9a7e8d4cf85afd02d26ef7759"
         }
       ],
       "functions": [
@@ -5168,7 +5168,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.30"
+      "version": "2026.12.30.2"
     },
     {
       "about": {
@@ -5211,7 +5211,7 @@
         {
           "bytes": 536,
           "path": "resources.pins",
-          "sha256": "a53d7734eb327db1417bad928a3043cb77d7e5ca3fa5e1274e93b433cdfc1a82"
+          "sha256": "c7c6badcb10f056ff3df1b55193b9b087395158db7e8dcc7bb8836269bd1270d"
         }
       ],
       "functions": [],
@@ -5239,7 +5239,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -5337,7 +5337,7 @@
         {
           "bytes": 11391,
           "path": "screen-reader.pins",
-          "sha256": "e3813ef4e9083b92ba07fbd9b7660b1e4fcce2d4871cdd5bcc94dc78c03b9d76"
+          "sha256": "a06dad8f099be276e3bb498d149bf6d678ade3759e624414b62484180634679b"
         }
       ],
       "functions": [
@@ -5411,7 +5411,7 @@
         {
           "bytes": 542,
           "path": "screengrab.pins",
-          "sha256": "75df3d574a0b33b56efa9635c546a60c1451793831c25144f29b8b5df7fbb319"
+          "sha256": "975dc680c892bfef580df5c3f0456187e856b0f6e240f4df052ff39bbc5f2dcb"
         }
       ],
       "functions": [],
@@ -5439,7 +5439,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -5482,7 +5482,7 @@
         {
           "bytes": 26038,
           "path": "simple-scan.pins",
-          "sha256": "51708f69bb44dd3e42a88c91c1cd6e37361cfa086926586b5a4f83803fe76db6"
+          "sha256": "2f252ce6173651de62bbba29fe1b945375cc007289a82b028736a39ff164df96"
         }
       ],
       "functions": [
@@ -5512,7 +5512,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.30"
     },
     {
       "about": {
@@ -5698,7 +5698,7 @@
         {
           "bytes": 5657,
           "path": "spelling.pins",
-          "sha256": "e90f367e8ddfc8c7f2f9ca2965f09b329a43ebdba8fe0e6af06e88484bf70bff"
+          "sha256": "8f7900ef89d7c3380ae3c8330e80c22d3ef9ab06f07bf89bad6b678eda5a521f"
         }
       ],
       "functions": [],
@@ -5919,7 +5919,7 @@
         {
           "bytes": 914,
           "path": "thumbnailers.pins",
-          "sha256": "ab7de59a52dfe87921275d09e689cbb0446f2c43bf0b255fd162ba81fabb714e"
+          "sha256": "60e9596ff9c2e4ecbdc6418457cd496475f17bbd5d3f2eb8583a33b946caea20"
         }
       ],
       "functions": [
@@ -5988,7 +5988,7 @@
         {
           "bytes": 1110,
           "path": "thunderbolt.pins",
-          "sha256": "419927347fd77873311559cf7c136591855f3e3da7eb5314e0121ae9c5232abe"
+          "sha256": "d3e4826fbd9cd9a4e6949551834d6ef51801b7899308eff85736b6dd9ad0486b"
         }
       ],
       "functions": [
@@ -6117,7 +6117,7 @@
         {
           "bytes": 822,
           "path": "vm-guest.pins",
-          "sha256": "bbb14fefe27422564381c2681cd61eccbb2daa44e0c2ef42991c6d2f7af4d5d9"
+          "sha256": "6335ca0b282061dc868a199e657d33f540f723dcffb356e9c54fd931855b279c"
         }
       ],
       "functions": [
@@ -6174,9 +6174,9 @@
       "description": "recweb, the web console",
       "files": [
         {
-          "bytes": 5793,
+          "bytes": 5795,
           "path": "web-console-bloodloss.rhai",
-          "sha256": "85ec8ef150fff17c25fc13c72b01f4cd1bf96576dbb1f2d378c6752bf38ef90a"
+          "sha256": "688358014e1f25ccfacbb21f6aeda44a3dab3e9b7d87f2e0f815db4e5acb285f"
         }
       ],
       "functions": [
@@ -6208,7 +6208,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.30"
+      "version": "2026.12.30.1"
     },
     {
       "about": {
@@ -6299,12 +6299,12 @@
         {
           "bytes": 7367,
           "path": "xlibre.rhai",
-          "sha256": "114c0d096ce25efd1ea5a50854857c0e996469f199e32afa1a167c0d01f66b73"
+          "sha256": "ddf3166abac52291bf13d294e9744a0624581c9a08bd2922ff68b9872b3deb70"
         },
         {
-          "bytes": 1375,
+          "bytes": 1377,
           "path": "xlibre.pins",
-          "sha256": "8f97eb06e7c63fca01fee46bbef918309366bfac7442f174c07f7d9df327e94c"
+          "sha256": "2a975ce7917206dea6db2f5c577cabba2c494d131d3da9940f2d2040854a89ee"
         }
       ],
       "functions": [
@@ -6337,7 +6337,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.27"
+      "version": "2026.12.30.1"
     },
     {
       "about": {
