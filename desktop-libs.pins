@@ -465,9 +465,6 @@ flite f8deeafc8369a797e6235c8a27a796eaa1811096e5f76a3e7735544dd8a2381a 13747676 
 fontconfig 8c9a6ba86895c11d7f85ec4f98347eb2e5565ff342fd46bb43d37d8018ab7d2d 184998 var https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/fontconfig-2.18.4-r0.apk MIT
 freetype 3b29df0c081fce1ecab6841801cc188a5b0135b4aa9b9998baa811200f63304a 354376 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/freetype-2.14.3-r0.apk FTL OR GPL-2.0-or-later
 fribidi 276dc95a682a1a1b485d44e6f7ad268eb3630b1080416ff695a38c3ac56d7640 32622 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/fribidi-1.0.18-r1.apk LGPL-2.1-or-later
-gcr 9df35f0f3d8290c29004c65a86f54be867307be2afdfaa6b822764632d173023 70827 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/gcr-3.41.2-r3.apk LGPL-2.0-or-later
-gcr-base b9f7c4f416a411e9f46e664f82724abf4360a509ec8bde8a3da3273e8421de17 401876 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/gcr-base-3.41.2-r3.apk LGPL-2.0-or-later
-gcr-lang a0282703e92ea4632db180be43d2851fd187101037162a242db4fb66be96f063 338246 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/gcr-lang-3.41.2-r3.apk LGPL-2.0-or-later
 gcr4-base 540d3de0233d1ba09879b05aaed38582ff21c8fb2b48fb4fa666405f4867e681 283695 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/gcr4-base-4.4.0.1-r1.apk LGPL-2.0-or-later
 gdbm de5d5cfcfd3cc5039e7e4f546cd681f8e00c47e8d824559634c44f279c5d31b4 31903 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/gdbm-1.26-r0.apk GPL-3.0-or-later
 gdk-pixbuf a042db7213ac86df92e64bd35e3bb28dd1d376d623b22352f88d98f5d102e910 93943 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/gdk-pixbuf-2.44.8-r0.apk LGPL-2.1-or-later
@@ -479,10 +476,6 @@ glslang-libs d18b0ce650132268b6c3218382e6bbf2847549da341c599654a447758f8d6440 77
 glycin-image-rs f888d41be3c88d3be878f3505e2c165196308b496447e06eec08f53bb694fbbe 1938437 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/glycin-image-rs-2.2.6-r0.apk MPL-2.0 OR LGPL-2.0-or-later
 glycin-svg bc75aef583501e60b46f40817ca5f2d739334c8e137a840c6ebd0bb68775ebb7 677873 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/glycin-svg-2.2.6-r0.apk MPL-2.0 OR LGPL-2.0-or-later
 gmp 2f453d0d7f508170a311cd49bf23024eb36079c2626919fd0d251918d64cde98 220072 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/gmp-6.3.0-r4.apk LGPL-3.0-or-later OR GPL-2.0-or-later
-gnome-keyring d495759734f2f8d0e712c819b7bd767701ffc4c4ca37c0d1d9086fa9f968d57e 1052987 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/gnome-keyring-51.1-r0.apk GPL-2.0-only LGPL-2.0-only
-gnome-keyring-lang 325a06d57665bd1d8b50a4fa54047b3a2bcd5f19156f523e7e615cc8269e3b98 208442 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/gnome-keyring-lang-51.1-r0.apk GPL-2.0-only LGPL-2.0-only
-gnome-keyring-openrc d1f41780640cbb2737d6086f27c31a46678196cb35c8e1568d9fce10e17fc6d6 2053 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/gnome-keyring-openrc-51.1-r0.apk GPL-2.0-only LGPL-2.0-only
-gnome-keyring-pam 78148b1fa0486dbaa843d2b43d6ff9d6272b99d8f8110149e2509c4d0eebbf43 12767 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/gnome-keyring-pam-51.1-r0.apk GPL-2.0-only LGPL-2.0-only
 gnutls ec16381af082be5338d4f7323dadfcc0e82d0031c30143d89c606867c6a4789e 971433 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/gnutls-3.8.14-r0.apk LGPL-2.1-or-later
 gobject-introspection 2de71ecf6c4c76f6bf7352bfcf241054df13bdee8554ea89333fbebafb9b9e74 94561 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/gobject-introspection-1.86.0-r2.apk LGPL-2.0-or-later AND GPL-2.0-or-later AND MIT
 graphene e47bf084692d886d69fd47d26b9a3ffd1893d0e8a1d46c888711fc2a60fdb3b3 50461 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/graphene-1.10.8-r6.apk MIT
