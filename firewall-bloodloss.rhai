@@ -71,12 +71,12 @@ const SOURCES = #{
 };
 
 const FILES = [
-    ["recfirewall", "usr/bin/recfirewall", 0o755],
-    ["recfirewall.toml", "etc/recfirewall.toml", 0o644],
-    ["org.levitateos.recfirewall.policy", "usr/share/polkit-1/actions/org.levitateos.recfirewall.policy", 0o644],
-    ["LICENSE-MIT", "usr/share/licenses/firewall/LICENSE-MIT", 0o644],
-    ["LICENSE-APACHE", "usr/share/licenses/firewall/LICENSE-APACHE", 0o644],
-    ["THIRD-PARTY-LICENSES.txt", "usr/share/licenses/firewall/THIRD-PARTY-LICENSES.txt", 0o644],
+    ["recfirewall/recfirewall", "usr/bin/recfirewall", 0o755],
+    ["recfirewall/recfirewall.toml", "etc/recfirewall.toml", 0o644],
+    ["recfirewall/org.levitateos.recfirewall.policy", "usr/share/polkit-1/actions/org.levitateos.recfirewall.policy", 0o644],
+    ["recfirewall/LICENSE-MIT", "usr/share/licenses/firewall/LICENSE-MIT", 0o644],
+    ["recfirewall/LICENSE-APACHE", "usr/share/licenses/firewall/LICENSE-APACHE", 0o644],
+    ["recfirewall/THIRD-PARTY-LICENSES.txt", "usr/share/licenses/firewall/THIRD-PARTY-LICENSES.txt", 0o644],
 ];
 
 fn configure(tree, src) {
