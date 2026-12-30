@@ -1,5 +1,5 @@
 {
-  "commit": "59413a89b6afa05d1a394e87f11aa5dd13e7c8e7",
+  "commit": "d417507131d40880f3870c987f9ff65d90373a25",
   "recipes": [
     {
       "about": {
@@ -1847,12 +1847,12 @@
         {
           "bytes": 6089,
           "path": "firewall-bloodloss.rhai",
-          "sha256": "142a7b86c13f8dedc89d35ef47ba17c44d4b992fe01f2425cef0b6f9c7400ca8"
+          "sha256": "42b022749b96af83b1940e264e827b18936402fe0cad2c96e0435cfdc27a00a6"
         },
         {
           "bytes": 1578,
           "path": "firewall-bloodloss.pins",
-          "sha256": "29f345271459cbc67535886a5d6b0b051ad88639975347c711f37fd0e02005dc"
+          "sha256": "d6c80c8ed5bde963ed33c838059d3d46239792ca8e086e251af6d7e64a3ff950"
         }
       ],
       "functions": [
@@ -1885,7 +1885,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.30.1"
+      "version": "2026.12.30.2"
     },
     {
       "about": {
@@ -3131,7 +3131,7 @@
         {
           "bytes": 7095,
           "path": "login-screen-bloodloss.rhai",
-          "sha256": "1f3b740e80533e74dd4fcc998a69cc8527dddd46cd33442ee8c347f29faef77d"
+          "sha256": "d5ce4529294e5c049e4e6274193e5f1f9c6d4d68aa40cf9f107e967fcdea38cf"
         }
       ],
       "functions": [
@@ -3163,7 +3163,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.30.1"
+      "version": "2026.12.30.4"
     },
     {
       "about": {
@@ -6176,7 +6176,7 @@
         {
           "bytes": 5795,
           "path": "web-console-bloodloss.rhai",
-          "sha256": "688358014e1f25ccfacbb21f6aeda44a3dab3e9b7d87f2e0f815db4e5acb285f"
+          "sha256": "4bf1b5fd45c96e9106cf50433378cd2c31a31aec2933b2955d83d53bcdc4c95c"
         }
       ],
       "functions": [
@@ -6208,7 +6208,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "2026.12.30.1"
+      "version": "2026.12.30.3"
     },
     {
       "about": {
