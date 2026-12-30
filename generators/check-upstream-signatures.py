@@ -75,6 +75,11 @@ TABLE = [
     ("codecs", "x265", "rpm", RPMFUSION_FREE),
     ("codecs", "vvenc", "rpm", RPMFUSION_FREE),
     ("codecs", "numactl", "rpm", FEDORA_45),
+    ("firefox-codecs", "freeworld", "rpm", RPMFUSION_FREE),
+    ("firefox-codecs", "x264", "rpm", RPMFUSION_FREE),
+    ("firefox-codecs", "x265", "rpm", RPMFUSION_FREE),
+    ("firefox-codecs", "vvenc", "rpm", RPMFUSION_FREE),
+    ("firefox-codecs", "numactl", "rpm", FEDORA_45),
     ("steam", "valve", "apt-source", VALVE),
     ("antigravity", "release", "none", None),
 ]
