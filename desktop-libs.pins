@@ -1,5 +1,5 @@
 # desktop-libs.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-30. musl: Alpine v3.25, locked 2026-12-27.
+# glibc: Fedora 45, locked 2026-12-30. musl: Alpine v3.25, locked 2026-12-30.
 version 2026.12.30
 
 [glibc rpm]
@@ -441,7 +441,6 @@ avahi-libs d87a39508b044ce249c5fd9a4492152d8deab7ebb1879498e65e013487798755 4235
 bc 3e754960b2b313698f33ba4be25b5789c05f4770b96f427f92ce3cae1266cac4 56065 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/bc-1.08.2-r1.apk GPL-3.0-or-later
 bubblewrap 83d8602d197a2ed777d919cbfd75d3793fda3fd1150a18cf96724247516ad369 28326 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/bubblewrap-0.13.1-r1.apk LGPL-2.1-or-later
 bubblewrap-bash-completion 1dd8c0781d6834a89a21461c6e5a8fe4b266d27b23e34c631352d9d709a69c25 2188 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/bubblewrap-bash-completion-0.13.1-r1.apk LGPL-2.1-or-later
-ca-certificates 5702c1776910ecdb12917c0d5f77427714ee52e7cea10a1c9471ba334958ad03 129344 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/ca-certificates-20261020-r0.apk MPL-2.0 AND MIT
 cairo c88bd511e52fd611d72554e42f105dd18f61e937eb0893cf215268a833addfa5 514803 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/cairo-1.18.4-r1.apk LGPL-2.1-or-later OR MPL-1.1
 cairo-gobject eec68231e11f79188e08e5a9311eadd3b9dc817eb7387088b7bd72431fff62c6 9387 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/cairo-gobject-1.18.4-r1.apk LGPL-2.1-or-later OR MPL-1.1
 cdparanoia-libs fe9cc3627e195cf44ac3514928b9f934817fa9e4c7d72e215f6c69f2b6ee960d 40621 - https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/cdparanoia-libs-10.2-r14.apk LGPL-2.1-or-later

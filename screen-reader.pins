@@ -1,5 +1,5 @@
 # screen-reader.pins: written by `cargo xtask base groups`; do not edit.
-# glibc: Fedora 45, locked 2026-12-30. musl: Alpine v3.25, locked 2026-12-27.
+# glibc: Fedora 45, locked 2026-12-30. musl: Alpine v3.25, locked 2026-12-30.
 version 2026.12.30
 
 [glibc rpm]

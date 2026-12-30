@@ -1,6 +1,6 @@
 # lximage-qt.pins: written by `cargo xtask base groups`; do not edit.
-# No glibc build. musl: Alpine v3.25, locked 2026-12-27.
-version 2026.12.27
+# No glibc build. musl: Alpine v3.25, locked 2026-12-30.
+version 2026.12.30
 
 [musl apk]
 karchive 7fb5852b360afc9dc8a55fcd55bf02ba93cd029a3bc3c9f64dff5dc03e148c98 138879 - https://dl-cdn.alpinelinux.org/alpine/v3.25/community/x86_64/karchive-6.32.0-r0.apk LGPL-2.0-or-later AND LGPL-2.1-or-later
