@@ -43,7 +43,7 @@ const ABOUT = #{
     keeps: [],
 };
 
-const PACKAGE = #{ name: "login-screen-bloodloss", version: "2026.12.30.1", description: "reclogin, the login screen of BLOODLOSS" };
+const PACKAGE = #{ name: "login-screen-bloodloss", version: "2026.12.30.2", description: "reclogin, the login screen of BLOODLOSS" };
 
 let deps = ["desktop-libs"];
 
@@ -52,8 +52,8 @@ let deps = ["desktop-libs"];
 // folder is kept (strip: false).
 const SOURCES = #{
     glibc: #{
-        url: "https://github.com/LevitateOS/prebuilt/releases/download/login-screen-c09676f0c4d089f3/login-screen-bloodloss.tar.gz",
-        sha256: "4fb5ad90f14c721234a2757deef5f10ff91d47bbd0fdcd35c8d1bdfbe0db6231",
+        url: "https://github.com/LevitateOS/prebuilt/releases/download/login-screen-8d381c1ad42a9970/login-screen-bloodloss.tar.gz",
+        sha256: "0a3a73495ce3fa07a39c338b4caea18a7c2c335e7a4f8c69e81b023fd22d5ccb",
         strip: false,
         libc: "glibc",
     },
