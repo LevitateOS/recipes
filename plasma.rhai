@@ -58,7 +58,9 @@ const PACKAGES = #{
     ],
 };
 
-let deps = ["desktop-libs", "audio", "fonts", "spelling"];
+// recsecret keeps the passwords (kwalletrc below turns KDE's own store off), so an
+// update of a system from before it installs it too.
+let deps = ["desktop-libs", "audio", "fonts", "spelling", "recsecret"];
 
 // What the OS builder's desktop policy did for Plasma, moved here so it goes
 // with Plasma: power profiles at boot, Recipe as the software app on the
