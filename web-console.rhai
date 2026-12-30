@@ -49,7 +49,7 @@ const ABOUT = #{
     keeps: [],
 };
 
-const PACKAGE = #{ name: "web-console", version: "2026.12.25", description: "recweb, the web console" };
+const PACKAGE = #{ name: "web-console", version: "2026.12.30", description: "recweb, the web console" };
 
 // recweb is static and its helpers (recipe, recab, recupdate) are in the base.
 // It does not depend on the firewall group, so either can be removed alone.
@@ -58,8 +58,8 @@ let deps = [];
 // The archive is the tools family's: files directly at its root, nothing to strip.
 const SOURCES = #{
     glibc: #{
-        url: "https://github.com/LevitateOS/prebuilt/releases/download/tools-502769c738c58649/tools-recweb.tar.gz",
-        sha256: "9893b95eff83fe2ec2090896c11531f06dd06844d572f84e85bb638e3e9bbfb3",
+        url: "https://github.com/LevitateOS/prebuilt/releases/download/tools-c18bebc852ce8600/tools-recweb.tar.gz",
+        sha256: "2899247d9823c110e4bfd7e65744b8164fce9029082790e3b9ea3a627aa17f7b",
         strip: false,
         libc: "glibc",
     },
