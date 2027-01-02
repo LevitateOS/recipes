@@ -33,7 +33,7 @@ const ABOUT = #{
     category: "utilities",
     libc: ["glibc", "musl"],
     systems: ["levitateos", "acornos"],
-    details: "Recipe, the software catalog and installer, and Recdirstat, which shows where the space on the disk goes and how alike the two systems are. Built from LevitateOS's desktop-apps source for each OS's own Qt.",
+    details: "Recipe, the software installer for recipes you can read or write, and Recdirstat, which shows where the space on the disk goes and how alike the two systems are. Built from LevitateOS's desktop-apps source for each OS's own Qt.",
     homepage: "https://github.com/LevitateOS/desktop-apps",
     license: "MIT OR Apache-2.0",
     steps: #{

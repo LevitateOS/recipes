@@ -29,7 +29,7 @@ const ABOUT = #{
     category: "utilities",
     libc: ["glibc"],
     systems: ["bloodloss"],
-    details: "Recipe, the software catalog and installer, and Recdirstat, which shows where the space on the disk goes and how alike the two systems are. Built in the BLOODLOSS look from LevitateOS's desktop-apps source.",
+    details: "Recipe, the software installer for recipes you can read or write, and Recdirstat, which shows where the space on the disk goes and how alike the two systems are. Built in the BLOODLOSS look from LevitateOS's desktop-apps source.",
     homepage: "https://github.com/LevitateOS/desktop-apps",
     license: "MIT OR Apache-2.0",
     steps: #{
