@@ -86,14 +86,4 @@ fn configure(tree) {
     // recagent needs; strace and gdb still work on the programs they start.
     let yama = join_path(tree, "usr/lib/sysctl.d/10-default-yama-scope.conf");
     if exists(yama) { rm(yama); }
-    // Rocky's libtirpc (lsof needs it) ships its library in /lib64, which is a link to
-    // usr/lib64 on our systems: the files go where the link leads.
-    let lib64 = join_path(tree, "lib64");
-    if is_dir(lib64) {
-        mkdir(join_path(tree, "usr/lib64"));
-        for path in glob_list(join_path(lib64, "*")) {
-            mv(path, join_path(tree, "usr/lib64/" + basename(path)));
-        }
-        rm(lib64);
-    }
 }
